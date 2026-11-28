@@ -34,10 +34,15 @@ import os
 # sucesos del campo (incendios, muertes, robos, lo insólito) 1.187, contra maquinaria/AgTech/empresas 39 y
 # mercados/precios 57. Con 12 por día los topes eran 2 por cada uno de esos cuatro (hasta 8 de los que menos llegan);
 # ahora 1 cada uno, y el resto para el campo y la ganadería.
-MEZCLA_DEFECTO = {"agro": 45, "ganaderia": 30, "maquinaria": 7, "mercados": 6, "agtech": 6, "empresas": 6}
+# 28/11/2026 (Chrome, 14-27/11, vistas medianas en IG): sucesos rurales 1.546, clima 448, zona 325, ganadería 178 (la que
+# más interacción y seguimientos trae), granos/siembra 150 (36 posteos: lo que MÁS salía), mercados 132, tecnología 116.
+# Menos granos, siembra y mercados; más sucesos, clima, zona y ganadería.
+MEZCLA_DEFECTO = {"agro": 44, "ganaderia": 36, "maquinaria": 6, "mercados": 4, "agtech": 5, "empresas": 5}
 REFUERZO = 10
 MAX_MISMO_TEMA = 2          # por día: el mismo cultivo, empresa o tema
-MAX_CLIMA = 3               # por día, salvo una urgente: rinde más que el resto, pero 5 de 9 cansan (06/11/2026)
+MAX_CLIMA = 4               # por día, salvo una urgente (06/11/2026: 3; 28/11/2026: 4, el clima rinde el triple que granos)
+MAX_GRANOS = 2              # 28/11/2026: siembra/campaña y precios, juntos, como mucho 2 por día (salvo urgentes)
+TEMAS_GRANOS = ("campana", "precios")
 
 
 def _entero(nombre: str, defecto: int) -> int:
@@ -79,10 +84,11 @@ def pasadas() -> list:
 
 # Lo que suma cada tema fundamental al ORDEN (no al puntaje), según las vistas reales (06/11/2026).
 # 20/11/2026: recalibrado (ver MEZCLA_DEFECTO): clima empuja más; precios, campaña y mercados del mundo restan.
-EMPUJE_TEMA = {"clima": 15, "sanidad": 5, "ganaderia": 5, "tecnologia": 0, "costos": 0, "reglas": 0, "dolar": 0,
-               "internacional": -3, "precios": -4, "campana": -2}
+# 28/11/2026: clima 15→18, ganadería 5→10, sanidad 5→7; precios −4→−9, campaña −2→−9, internacional −3→−6.
+EMPUJE_TEMA = {"clima": 18, "sanidad": 7, "ganaderia": 10, "tecnologia": 0, "costos": 0, "reglas": 0, "dolar": 0,
+               "internacional": -6, "precios": -9, "campana": -9}
 URGENTE_TOLERANCIA = 10     # una urgente entra aunque le falten hasta 10 puntos para el mínimo
-BONO_ZONA = 8               # una nota de un diario de la zona sale antes (ordena; el mínimo se mira igual)
+BONO_ZONA = 14              # una nota de la zona sale antes (ordena; el mínimo se mira igual). 28/11/2026: 8→14
 
 
 def bono_video() -> int:
@@ -192,7 +198,7 @@ def minimo_de(s: dict, minimo: int, formato: str) -> int:
 #   INNOVACION_TOLERANCIA puntos menos y va adelante (el puntaje de la IA no premia la innovación: sin esto casi
 #   nunca llegaba al mínimo);
 # - el mismo subtema que el último posteo va un poco atrás (VARIEDAD), para que el feed no repita.
-BONO_POLICIAL_RURAL = 20    # 20/11/2026: de 12 a 20 (los sucesos del campo, 1.187 de alcance mediano)
+BONO_POLICIAL_RURAL = 26    # 20/11/2026: de 12 a 20; 28/11/2026: 26 (sucesos rurales, 1.546 vistas medianas)
 INNOVACION = ("agtech", "maquinaria")
 BONO_INNOVACION = 15
 VARIEDAD = 8
@@ -303,11 +309,12 @@ def elegir(candidatos: list, de_hoy: list, cupo_dia: int = None, minimo: int = N
     tope = topes(cupo_dia)
     usados = {}
     temas = {}
-    clima = 0
+    clima = granos = 0
     for p in de_hoy:
         s = p.get("score") or {}
         usados[s.get("subtema")] = usados.get(s.get("subtema"), 0) + 1
         clima += s.get("tema_doc") == "clima"
+        granos += s.get("tema_doc") in TEMAS_GRANOS
         if s.get("tema"):
             temas[s["tema"]] = temas.get(s["tema"], 0) + 1
     lugar = cupo_dia - len(de_hoy)
@@ -337,6 +344,9 @@ def elegir(candidatos: list, de_hoy: list, cupo_dia: int = None, minimo: int = N
         if s.get("tema_doc") == "clima" and clima >= MAX_CLIMA + bool(s.get("urgente")):
             descartados.append((c, f"ya hay {clima} de clima hoy"))
             continue
+        if s.get("tema_doc") in TEMAS_GRANOS and not s.get("urgente") and granos >= MAX_GRANOS:
+            descartados.append((c, f"ya hay {granos} de siembra/precios hoy"))
+            continue
         if lugar <= 0:
             descartados.append((c, f"cupo del día lleno ({cupo_dia})"))
             continue
@@ -347,6 +357,7 @@ def elegir(candidatos: list, de_hoy: list, cupo_dia: int = None, minimo: int = N
         lugar -= 1
         usados[s["subtema"]] = usados.get(s["subtema"], 0) + 1
         clima += s.get("tema_doc") == "clima"
+        granos += s.get("tema_doc") in TEMAS_GRANOS
         if s.get("tema"):
             temas[s["tema"]] = temas.get(s["tema"], 0) + 1
     for c in reserva:

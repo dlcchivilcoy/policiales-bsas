@@ -209,8 +209,8 @@ def cand(i, score, sub, tema="", com=0):
 
 
 os.environ.pop("AGRO_MEZCLA", None)
-chequear("topes de la mezcla con 12 por día (20/11/2026: 1 por cada subtema de poco alcance)",
-         SE.topes(12) == {"agro": 6, "ganaderia": 4, "mercados": 1, "agtech": 1, "maquinaria": 1, "empresas": 1})
+chequear("topes de la mezcla con 12 por día (28/11/2026: ganadería 5, 1 por cada subtema de poco alcance)",
+         SE.topes(12) == {"agro": 6, "ganaderia": 5, "mercados": 1, "agtech": 1, "maquinaria": 1, "empresas": 1})
 chequear("clima adelante y precios restan (20/11/2026: alcance mediano 383 contra 57)",
          SE.EMPUJE_TEMA["clima"] > SE.EMPUJE_TEMA["ganaderia"] > 0 > SE.EMPUJE_TEMA["precios"])
 os.environ["AGRO_MEZCLA"] = "agro:50,mercados:50"
@@ -1143,14 +1143,14 @@ chequear("para el carrusel pesa lo que se puede explicar; para el reel, el punta
          SE.elegir([_x, _y], [], formato="carrusel")[0][0]["id"] == "x"
          and SE.elegir([_x, _y], [], formato="reel")[0][0]["id"] == "y")
 
-_hoy6 = [{"score": dict(SC.limpiar({"subtema": s_}), tema=f"t{i_}")} for i_, s_ in enumerate(("ganaderia", "mercados", "ganaderia", "mercados"))]
+_hoy6 = [{"score": dict(SC.limpiar({"subtema": s_}), tema=f"t{i_}")} for i_, s_ in enumerate(("ganaderia", "ganaderia", "ganaderia", "mercados"))]
 _pend = [_cand("g", "ganaderia", 77), _cand("m", "mercados", 76)]
 chequear("13:00 del 17/10: con solo ganadería y mercados pendientes y su tope lleno, el horario no queda vacío",
          SE.elegir(_pend, _hoy6, cupo_dia=6)[0] == [] and SE.elegir(_pend, _hoy6, cupo_dia=6, relajar=True)[0][0]["id"] == "g")
-chequear("topes de la mezcla hacia arriba (6 por día: 2 de ganadería)", SE.topes(6)["ganaderia"] == 2)
-_cli = [_cand(f"c{i}", "agro", 90 - i, tema_doc="clima", tema=f"t{i}") for i in range(5)]
+chequear("topes de la mezcla hacia arriba (6 por día: 3 de ganadería)", SE.topes(6)["ganaderia"] == 3)
+_cli = [_cand(f"c{i}", "agro", 90 - i, tema_doc="clima", tema=f"t{i}") for i in range(6)]
 _el_cli = SE.elegir(_cli, [], cupo_dia=20)[0]
-chequear("clima: hasta 3 por día, aunque haya más", len(_el_cli) == 3)
+chequear("clima: hasta 4 por día, aunque haya más (28/11/2026)", len(_el_cli) == 4)
 _z = _cand("z", "agro", 70, tema="z")
 _z["score"]["de_zona"] = True
 chequear("una nota de un diario de la zona sale antes que otra algo mejor puntuada, sin bajar el mínimo",
@@ -1260,13 +1260,17 @@ with tempfile.TemporaryDirectory() as _tpt:
                             lluvia_mm=2, redactar=_ia_pt, generar=_gen_pt, mirar=lambda r: False) is not None)
     finally:
         PA.MEMORIA, PA.MEMORIA_REAL, PA.SALIDA = _o_pt
-_hoy_cli = [{"score": {"subtema": "agro", "tema_doc": "clima", "tema": f"h{i}"}} for i in range(3)]
-chequear("clima: con 3 ya publicadas hoy, una más no entra",
+_hoy_cli = [{"score": {"subtema": "agro", "tema_doc": "clima", "tema": f"h{i}"}} for i in range(4)]
+chequear("clima: con 4 ya publicadas hoy, una más no entra",
          SE.elegir([_cand("n", "agro", 88, tema_doc="clima", tema="n")], _hoy_cli, cupo_dia=20)[0] == [])
 _urg = _cand("u", "agro", 88, tema_doc="clima", tema="u", urgente=True)
 chequear("clima: una alerta urgente entra igual", len(SE.elegir([_urg], _hoy_cli, cupo_dia=20)[0]) == 1)
 chequear("clima: y no más de una por encima del tope, aunque la IA marque todo como urgente",
-         SE.elegir([_urg], _hoy_cli + [{"score": {"subtema": "agro", "tema_doc": "clima", "tema": "h4"}}], cupo_dia=20)[0] == [])
+         SE.elegir([_urg], _hoy_cli + [{"score": {"subtema": "agro", "tema_doc": "clima", "tema": "h5"}}], cupo_dia=20)[0] == [])
+_gr = [{"score": {"subtema": "agro", "tema_doc": t_, "tema": f"g{i}"}} for i, t_ in enumerate(("campana", "precios"))]
+chequear("siembra y precios: con 2 hoy, una más no entra (28/11/2026)",
+         SE.elegir([_cand("s", "agro", 90, tema_doc="campana", tema="s")], _gr, cupo_dia=20)[0] == []
+         and len(SE.elegir([_cand("s", "agro", 90, tema_doc="campana", tema="s")], _gr[:1], cupo_dia=20)[0]) == 1)
 _hoy_tema = [{"score": dict(SC.limpiar({"subtema": "mercados"}), tema="trazabilidad bovina")}]
 chequear("relajado, nunca entra otra del mismo tema que algo de hoy",
          SE.elegir([dict(_cand("t", "mercados", 80), score=dict(_cand("t", "mercados", 80)["score"], tema="trazabilidad bovina"))],

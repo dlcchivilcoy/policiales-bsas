@@ -91,7 +91,7 @@ def activo() -> bool:
 # @diarioyradioagro, sin @diarioyradio de colaborador y sin la copia en la página de Facebook del diario.
 # AGRO_ZONA_COLAB=1 y AGRO_ZONA_FB_DIARIO=1 los vuelven.
 def con_colab() -> bool:
-    return _var("AGRO_ZONA_COLAB", "0") == "1"
+    return _var("AGRO_ZONA_COLAB", "1") == "1"        # 28/11/2026: vuelve la colab (solo zona y sucesos rurales)
 
 
 def fb_diario() -> bool:
@@ -105,15 +105,35 @@ def lluvia_min() -> float:
         return 10.0
 
 
-def ventana(dia) -> tuple:
-    """(desde, hasta) de ese día: fuera de esto la corrida no publica."""
-    txt = _var("AGRO_ZONA_VENTANA", "11:00-12:30")
-    try:
-        a, b = [datetime.combine(dia, datetime.strptime(x.strip(), "%H:%M").time(), TZ_AR) for x in txt.split("-")]
-        return a, b
-    except ValueError:
-        return (datetime.combine(dia, datetime.strptime("11:00", "%H:%M").time(), TZ_AR),
-                datetime.combine(dia, datetime.strptime("12:30", "%H:%M").time(), TZ_AR))
+# 28/11/2026 (métricas 14-27/11: los reels de datos de la zona hicieron 3 a 4,3 mil vistas, de lo mejor de la cuenta):
+# DOS por día, el de las 11:25 y otro a la noche (19:22, entre dos posteos de la grilla), con temas distintos.
+# AGRO_ZONA_VENTANAS="11:00-12:30,19:00-20:00"; con una sola ventana vuelve a uno por día.
+VENTANAS_DEFECTO = "11:00-12:30,19:00-20:00"
+
+
+def ventanas(dia) -> list:
+    """[(desde, hasta)] de ese día, en orden: la corrida publica el n-ésimo reel en la n-ésima ventana."""
+    txt = _var("AGRO_ZONA_VENTANAS", "") or _var("AGRO_ZONA_VENTANA", "") or VENTANAS_DEFECTO
+    salida = []
+    for parte in txt.split(","):
+        try:
+            a, b = [datetime.combine(dia, datetime.strptime(x.strip(), "%H:%M").time(), TZ_AR)
+                    for x in parte.split("-")]
+            salida.append((a, b))
+        except ValueError:
+            continue
+    return sorted(salida) or [(datetime.combine(dia, datetime.strptime("11:00", "%H:%M").time(), TZ_AR),
+                               datetime.combine(dia, datetime.strptime("12:30", "%H:%M").time(), TZ_AR))]
+
+
+def ventana(dia, ahora: datetime = None) -> tuple:
+    """(desde, hasta): la ventana que contiene `ahora` (o la primera)."""
+    vs = ventanas(dia)
+    if ahora is not None:
+        for a, b in vs:
+            if a - timedelta(minutes=30) <= ahora <= b:
+                return a, b
+    return vs[0]
 
 
 # ─────────────────────────────────────────────────────────────────────────────────────────────
@@ -133,8 +153,9 @@ def guardar(mem: dict, ruta: Path = None) -> None:
     ruta.write_text(json.dumps(mem, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def ya_hoy(mem: dict, dia: str) -> bool:
-    return any(r.get("dia") == dia and r.get("publicado") for r in mem.get("reels") or [])
+def ya_hoy(mem: dict, dia: str, cuantos: int = 1) -> bool:
+    """¿Ya salieron `cuantos` reels ese día?"""
+    return sum(1 for r in mem.get("reels") or [] if r.get("dia") == dia and r.get("publicado")) >= cuantos
 
 
 def lluvia_hoy(dia: str, ruta: Path = None) -> bool:
@@ -1186,7 +1207,9 @@ def publicar(p: dict, log=print, publicar_reel=None, aceptar=None, fb_del_diario
     publicar_reel = publicar_reel or PUB.publicar_reel
     res = publicar_reel(p, None, ("facebook", "instagram"), log=log, portada_url=PUB._subir_portada(p))
     ig = res.get("instagram") or {}
-    if ig.get("id") and ig.get("colab") == "si":
+    if res.get("colab_aceptada"):                          # ya la aceptó publicar_reel (28/11/2026)
+        res["colab"] = res["colab_aceptada"]
+    elif ig.get("id") and ig.get("colab") == "si":
         try:
             res["colab"] = (aceptar or PUB.aceptar_colab)(ig["id"], log=log)
         except Exception as e:                             # noqa: BLE001 — la colab se puede aceptar a mano
@@ -1229,19 +1252,22 @@ def corrida(publicar_: bool, tema_pedido: str = "", ahora: datetime = None, ruta
         inf["estado"] = "apagado"
         return inf
     if publicar_ and not tema_pedido:
-        desde, hasta = ventana(hoy)
-        if not (desde - timedelta(minutes=30) <= ahora <= hasta):
+        vs = ventanas(hoy)
+        n = next((i for i, (a, b) in enumerate(vs) if a - timedelta(minutes=30) <= ahora <= b), None)
+        if n is None:
             inf["estado"] = "fuera_de_hora"
-            log(f"Reel de la zona: {ahora:%H:%M} está fuera de {desde:%H:%M}-{hasta:%H:%M}; no se hace nada")
+            log(f"Reel de la zona: {ahora:%H:%M} está fuera de "
+                f"{', '.join(f'{a:%H:%M}-{b:%H:%M}' for a, b in vs)}; no se hace nada")
             return inf
-        if ya_hoy(mem, dia):
+        if ya_hoy(mem, dia, n + 1):
             inf["estado"] = "ya_salio"
-            log("Reel de la zona: el de hoy ya salió")
+            log(f"Reel de la zona: el {n + 1}.º de hoy ya salió")
             return inf
     af = af if af is not None else datos_argenfields()
     disponibles = temas_disponibles(af, hoy)
     lluvia_mm = None
-    if not tema_pedido or tema_pedido == "lluvia":
+    lluvia_ya = any(r.get("dia") == dia and r.get("tema") == "lluvia" for r in mem.get("reels") or [])
+    if (not tema_pedido and not lluvia_ya) or tema_pedido == "lluvia":
         try:
             from agro import reel_clima as RC
             lluvia_mm = (lluvia_fn or RC.lluvia_chivilcoy)(ahora)
@@ -1256,7 +1282,6 @@ def corrida(publicar_: bool, tema_pedido: str = "", ahora: datetime = None, ruta
         inf["estado"] = "sin_tema"
         return inf
     if publicar_:
-        _desde, hasta = ventana(hoy)
         # Para no publicar dos veces si la corrida se corta: queda anotado ANTES de publicar.
         anotado = {"dia": dia, "tema": clave, "cuando": ahora.isoformat(timespec="minutes"), "publicado": None}
         mem.setdefault("reels", []).append(anotado)

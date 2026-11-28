@@ -46,6 +46,10 @@ for franja, gana in (("manana", "precio"), ("tarde", "analisis"), ("noche", "suc
     SE.FRANJA = franja
     orden = sorted((("precio", precio), ("analisis", analisis), ("suceso", suceso)),
                    key=lambda x: SE.prioridad(x[1], "carrusel"), reverse=True)
+    if franja == "manana":                      # 28/11/2026: precios resta más; igual le gana a un suceso de mañana
+        chequear("a la mañana, precio antes que suceso",
+                 [n for n, _ in orden].index("precio") < [n for n, _ in orden].index("suceso"))
+        continue
     chequear(f"a la {franja} va primero {gana}", orden[0][0] == gana)
 SE.FRANJA = "noche"
 chequear("el policial del campo a la noche suma el doble", SE.bono_franja(suceso) == 2 * SE.BONO_FRANJA)

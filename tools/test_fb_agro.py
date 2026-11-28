@@ -58,7 +58,7 @@ sys.modules["reels.publicador"] = falso_pb
 sys.modules["reels.web"] = falso_web
 import reels  # noqa: E402
 reels.publicador, reels.web = falso_pb, falso_web
-PUB._carrusel_instagram = lambda urls, cap: llamadas.append("ig") or {"id": "ig1"}
+PUB._carrusel_instagram = lambda urls, cap, **k: llamadas.append("ig") or {"id": "ig1"}
 PUB._fotos_facebook = lambda urls, msg: llamadas.append("fb") or {"id": "fb1"}
 PUB.historias_de_carruseles = lambda: False
 

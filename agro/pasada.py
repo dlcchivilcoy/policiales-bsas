@@ -553,6 +553,8 @@ def pasada(max_piezas: int = 0, con_reel: bool = True, horas: int = 48, log=prin
         base = carpeta / f"{k + 1:02d}_{WEB.slugify(g['titular'] or rep['titulo'], 40)}"
         pieza = {"id": rep["id"], "rep": rep, "grupo": c["grupo"], "score": s, "guion": g, "formato": formato,
                  "youtube": con_youtube(horario)}
+        from agro import publicar as _PUB
+        pieza["colab_diario"] = _PUB.colab_sucesos(s)      # 28/11/2026: colab solo en sucesos rurales
         tema = tema_siguiente(mem)
         clip = None
         carrusel_pieza = carrusel

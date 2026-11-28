@@ -107,12 +107,21 @@ with tempfile.TemporaryDirectory() as d:
     inf = RZ.corrida(True, ahora=HOY, **kw)
     chequear("a las 11:10 publica un reel", inf["estado"] == "ok" and len(publicados) == 1)
     p = publicados[0]
-    chequear("25/11: sin colab con el diario, solo Facebook e Instagram de agro",
-             p.get("colab_diario") is False and not RZ.fb_diario() and tuple(p["redes"]) == ("facebook", "instagram") and p["youtube"] is False)
+    chequear("28/11: con colab del diario (solo zona y sucesos rurales), Facebook e Instagram de agro",
+             p.get("colab_diario") is True and not RZ.fb_diario() and tuple(p["redes"]) == ("facebook", "instagram") and p["youtube"] is False)
     chequear("el texto cita la fuente y no lleva link de nota",
              "ArgenFields" in p["guion"]["descripcion"] and "/n/" not in p["guion"]["descripcion"])
     inf2 = RZ.corrida(True, ahora=HOY + timedelta(minutes=15), **kw)
     chequear("el respaldo de las 11:25 no repite", inf2["estado"] == "ya_salio" and len(publicados) == 1)
+    # 28/11/2026: un segundo reel a la noche (19:00-20:00), con otro tema; su respaldo tampoco repite.
+    tarde = HOY.replace(hour=19, minute=20)
+    inf3 = RZ.corrida(True, ahora=tarde, **kw)
+    chequear("a las 19:20 sale el segundo, con otro tema",
+             inf3["estado"] == "ok" and len(publicados) == 2 and inf3["tema"] != inf["tema"])
+    inf4 = RZ.corrida(True, ahora=tarde + timedelta(minutes=20), **kw)
+    chequear("el respaldo de las 19:40 no repite", inf4["estado"] == "ya_salio" and len(publicados) == 2)
+    chequear("a las 16 no publica (entre ventanas)",
+             RZ.corrida(True, ahora=HOY.replace(hour=16), **kw)["estado"] == "fuera_de_hora")
     mem_g = json.loads(ruta.read_text(encoding="utf-8"))
     chequear("queda anotado con las redes donde salió",
              mem_g["reels"][-1]["redes"] == ["instagram", "facebook", "facebook_diario"])

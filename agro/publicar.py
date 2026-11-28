@@ -368,6 +368,8 @@ def publicar_reel(pieza: dict, ya: dict = None, redes=REDES, log=print, portada_
                 log(f"   Instagram FALLÓ: {salida['instagram']['error']}")
         if historias_de_reels():
             _reel_a_historias(pieza, mp4, salida, redes, hecho, log)
+    if pieza.get("colab_diario") and pieza.get("aceptar_colab", True):
+        _aceptar_si_hay_colab(salida, log)
     return salida
 
 
@@ -476,17 +478,48 @@ def _reel_a_historias(pieza: dict, mp4: Path, salida: dict, redes, hecho, log=pr
 # ─────────────────────────────────────────────────────────────────────────────────────────────
 # Carrusel
 # ─────────────────────────────────────────────────────────────────────────────────────────────
-def _carrusel_instagram(urls: list, caption: str) -> dict:
-    """Las diapositivas como contenedores hijos y el CAROUSEL padre (lo mismo que nacionales)."""
+def _carrusel_instagram(urls: list, caption: str, colab: str = "") -> dict:
+    """Las diapositivas como contenedores hijos y el CAROUSEL padre (lo mismo que nacionales). `colab` (28/11/2026,
+    los sucesos rurales): el usuario invitado como colaborador; si Instagram no lo toma, sale solo en agro."""
     from reels import publicador as PB
     uid = os.environ.get("INSTAGRAM_USER_ID", "")
     tok = os.environ.get("INSTAGRAM_ACCESS_TOKEN", "")
     hijos = []
     for url in urls:
         hijos.append(PB._contenedor_listo(uid, tok, {"image_url": url, "is_carousel_item": "true"}))
-    padre = PB._contenedor_listo(uid, tok, {"media_type": "CAROUSEL", "children": ",".join(hijos),
-                                            "caption": caption[:PB.MAX_CAPTION_IG]})
-    return {"id": PB._publicar_contenedor(uid, tok, padre, caption) or None, "diapositivas": len(urls)}
+    params = {"media_type": "CAROUSEL", "children": ",".join(hijos), "caption": caption[:PB.MAX_CAPTION_IG]}
+    if colab:
+        try:
+            padre = PB._contenedor_listo(uid, tok, dict(params, collaborators=json.dumps([colab])))
+            return {"id": PB._publicar_contenedor(uid, tok, padre, caption) or None, "diapositivas": len(urls),
+                    "colab": "si"}
+        except PB.FalloRed:
+            pass                                       # sin colab, como siempre
+    padre = PB._contenedor_listo(uid, tok, params)
+    salida = {"id": PB._publicar_contenedor(uid, tok, padre, caption) or None, "diapositivas": len(urls)}
+    if colab:
+        salida["colab"] = "no"
+    return salida
+
+
+# 28/11/2026 (métricas 14-27/11: los sucesos rurales, 1.546 de vistas medianas, y los reels de datos de la zona, 3-4 mil,
+# son lo que más rinde): SOLO esas piezas salen en colaboración con @diarioyradio (las demás colabs siguen apagadas
+# desde el 25/11). AGRO_COLAB_SUCESOS=0 lo apaga.
+def colab_sucesos(score: dict) -> bool:
+    if (os.environ.get("AGRO_COLAB_SUCESOS") or "1").strip() == "0":
+        return False
+    s = score or {}
+    return bool(s.get("policial_rural") or s.get("suceso"))
+
+
+def _aceptar_si_hay_colab(salida: dict, log=print) -> None:
+    """Con la cuenta del diario, acepta la invitación (fuera de credenciales_agro)."""
+    ig = salida.get("instagram") or {}
+    if ig.get("id") and ig.get("colab") == "si" and "colab_aceptada" not in salida:
+        try:
+            salida["colab_aceptada"] = aceptar_colab(ig["id"], log=log)
+        except Exception as e:                         # noqa: BLE001 — se puede aceptar a mano desde la app
+            salida["colab_aceptada"] = {"estado": "pendiente", "detalle": f"{type(e).__name__}: {str(e)[:200]}"}
 
 
 def _fotos_facebook(urls: list, mensaje: str) -> dict:
@@ -553,7 +586,8 @@ def publicar_carrusel(pieza: dict, ya: dict = None, log=print) -> dict:
     with credenciales_agro():
         if not hecho("instagram"):
             try:
-                salida["instagram"] = _carrusel_instagram(urls, caption)
+                salida["instagram"] = _carrusel_instagram(
+                    urls, caption, colab=usuario_diario() if pieza.get("colab_diario") else "")
                 log(f"   Instagram (carrusel): {salida['instagram'].get('id')}")
             except Exception as e:                         # noqa: BLE001
                 salida["instagram"] = {"error": f"{type(e).__name__}: {str(e)[:200]}"}
@@ -570,6 +604,8 @@ def publicar_carrusel(pieza: dict, ya: dict = None, log=print) -> dict:
                 log(f"   Facebook FALLÓ: {salida['facebook']['error']}")
         if not pieza.get("datos") and historias_de_carruseles():
             _carrusel_a_historia(pieza, marca, salida, hecho, log)
+    if pieza.get("colab_diario"):
+        _aceptar_si_hay_colab(salida, log)
     return salida
 
 

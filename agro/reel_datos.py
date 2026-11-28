@@ -476,7 +476,9 @@ def _colab_y_diario(salida: dict, publicar_fb_diario, log) -> dict:
     Facebook del diario."""
     from agro import publicar as PUB
     ig = salida.get("instagram") or {}
-    if ig.get("id") and ig.get("colab") != "no":
+    if salida.get("colab_aceptada"):                       # ya la aceptó publicar_reel
+        salida["colab"] = salida["colab_aceptada"]
+    elif ig.get("id") and ig.get("colab") != "no":
         try:
             salida["colab"] = PUB.aceptar_colab(ig["id"], log=log)
         except Exception as e:                             # noqa: BLE001
