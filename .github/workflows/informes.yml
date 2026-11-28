@@ -1,0 +1,119 @@
+name: Informes - monitoreo diario de fuentes
+
+# 28/11/2026 (documento del editor «Prompt para Claude: informes económicos y agropecuarios → reels participativos»):
+# revisa TODOS LOS DÍAS las 14 fuentes de informes/fuentes.py (FADA, CAME, IARAF, IERAL, CONINAGRO, BCR, IPCVA, OCLA,
+# CREA, Bolsa de Cereales, CIARA-CEC, IDESA y CEPA), registra lo nuevo sin duplicados (estado/informes_registro.json),
+# elige hasta INFORMES_POR_DIA (2) y arma sus reels con todos los entregables (salida_informes/, en el artefacto).
+# Las piezas quedan en la COLA (estado/informes_cola.json).
+#
+# 28/11/2026, el editor: «todas en diarioyradioagro, 1 por día, en un horario óptimo entre las 18 y las 21» → la
+# corrida arranca 19:30 (cron-job.org, {"ref":"main","inputs":{"origen":"cron"}}), revisa y arma, y a las 20:05
+# (INFORMES_HORA) publica UNA de la cola en @diarioyradioagro (IG + FB): el hueco de la grilla de agro entre la noticia
+# de las 19:40 y la de las 20:30. El `schedule` de abajo es el RESPALDO (20:15); la cola frena el segundo intento.
+# Publica si AGRO_PUBLICAR es 1 (la misma variable de agro).
+# Interruptores (variables del repo): INFORMES=0 lo apaga; INFORMES_POR_DIA; INFORMES_PUNTAJE_MIN.
+
+on:
+  schedule:
+    - cron: "15 23 * * *"     # 20:15 en Argentina, respaldo (cron-job.org a las 19:30)
+  workflow_dispatch:
+    inputs:
+      origen:
+        description: "quién la dispara (cron = cron-job.org)"
+        default: "manual"
+      inventario:
+        description: '"si": solo el inventario y las propuestas'
+        default: ""
+      publicar:
+        description: '"si" publica aunque AGRO_PUBLICAR no esté en 1; "no" solo arma'
+        default: ""
+
+concurrency:
+  group: informes
+  cancel-in-progress: false
+
+permissions:
+  contents: write             # el registro, la cola y el video al Release temporal
+
+jobs:
+  informes:
+    if: ${{ vars.INFORMES != '0' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Revisar las fuentes y armar los reels del día
+        timeout-minutes: 80
+        env:
+          PYTHONUNBUFFERED: "1"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AGRO_FACEBOOK_PAGE_ID: ${{ secrets.AGRO_FACEBOOK_PAGE_ID }}
+          AGRO_FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.AGRO_FACEBOOK_PAGE_ACCESS_TOKEN }}
+          AGRO_INSTAGRAM_USER_ID: ${{ secrets.AGRO_INSTAGRAM_USER_ID }}
+          FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          IG_RESERVA_BOT: ${{ vars.IG_RESERVA_BOT }}
+          AGRO_MARGEN_MIN: ${{ vars.AGRO_MARGEN_MIN }}
+          AGRO_REEL_HISTORIA: ${{ vars.AGRO_REEL_HISTORIA }}
+          INFORMES_HORA: ${{ vars.INFORMES_HORA }}
+          INFORMES_DIAS_COLA: ${{ vars.INFORMES_DIAS_COLA }}
+          PUBLICAR_VAR: ${{ vars.AGRO_PUBLICAR }}
+          PUBLICAR_INPUT: ${{ github.event.inputs.publicar }}
+          INFORMES_POR_DIA: ${{ vars.INFORMES_POR_DIA }}
+          INFORMES_PUNTAJE_MIN: ${{ vars.INFORMES_PUNTAJE_MIN }}
+          INVENTARIO: ${{ github.event.inputs.inventario }}
+        run: |
+          set -o pipefail
+          ARGS=""
+          if [ "$INVENTARIO" = "si" ]; then ARGS="--inventario"
+          elif { [ "$PUBLICAR_VAR" = "1" ] || [ "$PUBLICAR_INPUT" = "si" ]; } && [ "$PUBLICAR_INPUT" != "no" ]; then
+            ARGS="--publicar"
+          fi
+          python -m informes.monitor $ARGS | tee informe_informes.md
+          cat informe_informes.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Guardar los reels
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: informes-${{ github.run_number }}
+          path: |
+            salida_informes/*/reel.mp4
+            salida_informes/*/portada.jpg
+            salida_informes/*/guion.md
+            salida_informes/*/subtitulos.srt
+            salida_informes/*/texto.txt
+            salida_informes/*/datos.json
+            salida_informes/*/ficha.json
+          retention-days: 14
+          compression-level: 0
+          if-no-files-found: ignore
+
+      - name: Recordar el registro y la cola
+        if: always()
+        run: |
+          if [ -z "$(git status --porcelain estado/informes_registro.json estado/informes_cola.json)" ]; then
+            echo "Sin cambios en el registro."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python tools/guardar_estado.py --solo informes_registro.json informes_cola.json

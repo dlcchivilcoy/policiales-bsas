@@ -1,13 +1,18 @@
 name: Agro - reels de los informes de FADA
 
 # 26/11/2026 (pedido del editor): cada informe nuevo de la Fundación FADA (https://fundacionfada.org/informes/, uno
-# cada 4 o 5 días) sale como un reel largo (hasta ~3 min) en @diarioyradioagro, con pregunta, respuesta, los datos del
-# informe, voz y subtítulos (agro/fada.py + el motor de finde/video.py).
+# cada 4 o 5 días) sale como reel en @diarioyradioagro, con pregunta, respuesta y los datos del informe, SIN voz ni
+# subtítulos (agro/fada.py + el motor de finde/video.py): menos de 1 minuto, o hasta 2 min 30 si el informe trae su
+# paquete de prensa con videos de sus economistas (agro/fada_videos.py: tramos con nombre, cargo y datos).
 #
 # 26/11/2026 (el editor: «que se fije los domingos»): solo los DOMINGOS, con los informes de la semana (hasta 2,
 # separados 35 min). Quién dispara: cron-job.org los domingos a las 16:45 con {"ref":"main","inputs":{"origen":"cron"}}; sale a las 16:50
 # (después de esperar el margen con el último posteo). Los días sin informe nuevo termina sin hacer nada. El `schedule:`
 # es el RESPALDO (17:05): la memoria (estado/agro_fada.json) frena el segundo intento.
+#
+# 28/11/2026 (el editor): cada informe se LEE entero primero y da VARIOS reels: uno por persona de los videos (con
+# las gráficas de FADA y placas que explican) y hasta 2 de gráficas (del paquete y del PDF). Hasta FADA_PIEZAS_DIA (6)
+# reels por domingo, separados 35 min; lo que no entra sale el domingo siguiente. Por eso la corrida dura más.
 #
 # Publica si la variable del repo AGRO_PUBLICAR es 1 (la misma de agro) y AGRO_FADA no es 0.
 
@@ -34,7 +39,7 @@ permissions:
 jobs:
   fada:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
         with:
@@ -49,7 +54,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Reel del informe de FADA
-        timeout-minutes: 110
+        timeout-minutes: 320
         env:
           PYTHONUNBUFFERED: "1"
           AGRO_FACEBOOK_PAGE_ID: ${{ secrets.AGRO_FACEBOOK_PAGE_ID }}
@@ -71,6 +76,8 @@ jobs:
           FADA_DIAS: ${{ vars.FADA_DIAS }}
           FADA_DIAS_SEMANA: ${{ vars.FADA_DIAS_SEMANA }}
           FADA_POR_DIA: ${{ vars.FADA_POR_DIA }}
+          FADA_PIEZAS_DIA: ${{ vars.FADA_PIEZAS_DIA }}
+          FADA_FOCO: ${{ vars.FADA_FOCO }}
           AGRO_MARGEN_MIN: ${{ vars.AGRO_MARGEN_MIN }}
           AGRO_REEL_HISTORIA: ${{ vars.AGRO_REEL_HISTORIA }}
           FINDE_VOZ: ${{ vars.FINDE_VOZ }}
@@ -93,11 +100,11 @@ jobs:
         with:
           name: agro-fada-${{ github.run_number }}
           path: |
-            salida_agro/fada_*/*.mp4
-            salida_agro/fada_*/*.jpg
-            salida_agro/fada_*/*.txt
-            salida_agro/fada_*/*.json
-            salida_agro/fada_*/*.srt
+            salida_agro/fada_*/**/*.mp4
+            salida_agro/fada_*/*/portada.jpg
+            salida_agro/fada_*/**/*.txt
+            salida_agro/fada_*/**/*.json
+            salida_agro/fada_*/**/*.srt
           retention-days: 7
           compression-level: 0
           if-no-files-found: ignore

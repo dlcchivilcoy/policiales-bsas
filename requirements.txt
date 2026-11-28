@@ -35,3 +35,5 @@ pypdf>=5.0
 # es edge-tts (voces neurales es-AR, sin clave).
 openpyxl>=3.1
 edge-tts>=7.0
+# 28/11/2026: los gráficos de los PDF de FADA se dibujan y se recortan (agro/fada_graficas.py)
+pymupdf>=1.24

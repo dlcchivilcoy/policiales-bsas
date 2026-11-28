@@ -706,6 +706,10 @@ def escena_bloque(im, t, f, pl):
     """Un dato más del informe (los reels largos de agro/fada.py): como la respuesta del estilo campo —pastilla con
     punto, número gigante que cuenta, unidad en naranja, texto— o una lista de filas (etiqueta y valor)."""
     b = pl["bloque"]
+    if b.get("grafica"):
+        return escena_grafica(im, t, f, pl)
+    if b.get("explica"):
+        return escena_explica(im, t, f, pl)
     ov, d = capa(im)
     pastilla(d, X0, 300, (b.get("volanta") or "EL DATO").upper()[:40], sans(26, "bold"), None, BLANCO, borde=NARANJA,
              punto=True, alfa=ease(t / 0.3))
@@ -722,8 +726,15 @@ def escena_bloque(im, t, f, pl):
             tar = Image.new("RGBA", (920, 150), (0, 0, 0, 0))
             dt = ImageDraw.Draw(tar)
             dt.rounded_rectangle((0, 0, 919, 149), 28, fill=(14, 15, 18, 215), outline=(255, 255, 255, 255), width=3)
-            dt.text((36, 75), str(etiqueta)[:30], font=sans(40, "bold"), fill=BLANCO, anchor="lm")
-            dt.text((884, 75), str(valor)[:14], font=MV.anton(80), fill=NARANJA, anchor="rm")
+            # 26/11/2026: «Se reduce a la» / «1 de cada 2 po»: el valor se achica hasta entrar, no se corta.
+            et, va, fe = str(etiqueta)[:34], str(valor)[:26], sans(40, "bold")
+            while len(et) > 4 and dt.textlength(et, font=fe) > 430:
+                et = et[:-2].rstrip() + "…" if not et.endswith("…") else et[:-3].rstrip() + "…"
+            fv = 80
+            while fv > 36 and dt.textlength(va, font=MV.anton(fv)) > 848 - dt.textlength(et, font=fe) - 40:
+                fv -= 4
+            dt.text((36, 75), et, font=fe, fill=BLANCO, anchor="lm")
+            dt.text((884, 75), va, font=MV.anton(fv), fill=NARANJA, anchor="rm")
             MV.pop_sprite(im, tar, (W / 2, y_filas + i * 170), k)
         return
     num = b.get("numero")
@@ -753,6 +764,111 @@ def escena_bloque(im, t, f, pl):
         yy += 110
     palabras_entran(im, (b.get("texto") or "").upper(), sans(38, "bold"), yy + 20, t - 0.5, (215, 218, 222), NARANJA,
                     (), centrado=False, paso=0.035)
+
+
+# ─────────────────────────────────────────────────────────────────────────────────────────────
+# Las GRÁFICAS de FADA y las placas que EXPLICAN (28/11/2026, el editor: «primero leelo para entender de qué trata y
+# contextualizar los videos, intercalando animaciones explicativas; también hay archivos de gráficas que podés usar si
+# tienen relación con los videos, lo mismo los gráficos de los PDF»)
+# ─────────────────────────────────────────────────────────────────────────────────────────────
+GRAFICA_MIN, GRAFICA_MAX = 4.8, 7.5   # segundos en pantalla de una gráfica (según lo cargada que esté)
+EXPLICA_MAX = 6.5
+Y_GRAFICA = (370, 1560)               # la franja de la gráfica: debajo de la pastilla, arriba de la barra
+
+
+@lru_cache(maxsize=24)
+def _grafica_sprite(ruta: str, ancho: int, alto: int) -> Image.Image:
+    """La gráfica entera (nunca recortada) dentro de ancho × alto, con borde blanco redondeado y sombra."""
+    g = Image.open(ruta).convert("RGB")
+    esc = min(ancho / g.width, alto / g.height)
+    g = g.resize((max(1, round(g.width * esc)), max(1, round(g.height * esc))), Image.LANCZOS)
+    pad = 10
+    sp = Image.new("RGBA", (g.width + 2 * pad + 24, g.height + 2 * pad + 24), (0, 0, 0, 0))
+    d = ImageDraw.Draw(sp)
+    d.rounded_rectangle((14, 18, sp.width - 4, sp.height - 2), 30, fill=(0, 0, 0, 120))        # la sombra
+    d.rounded_rectangle((4, 4, g.width + 2 * pad + 4, g.height + 2 * pad + 4), 30, fill=BLANCO + (255,))
+    masc = Image.new("L", g.size, 0)
+    ImageDraw.Draw(masc).rounded_rectangle((0, 0, g.width - 1, g.height - 1), 22, fill=255)
+    sp.paste(g, (pad + 4, pad + 4), masc)
+    return sp
+
+
+def _foco_valido(foco) -> tuple:
+    try:
+        y0, x0, y1, x1 = (float(v) / 1000 for v in foco)
+    except (TypeError, ValueError):
+        return ()
+    if not (0 <= x0 < x1 <= 1 and 0 <= y0 < y1 <= 1) or (x1 - x0) * (y1 - y0) > 0.6 or (x1 - x0) < 0.06:
+        return ()
+    return y0, x0, y1, x1
+
+
+def escena_grafica(im, t, f, pl):
+    """Una gráfica de FADA (de su paquete de prensa o recortada del PDF): entra con rebote, respira apenas y, si la
+    IA marcó la parte de la que se habla («foco»), el resto se apaga y esa parte queda enmarcada en naranja."""
+    import os
+    b = pl["bloque"]
+    ov, d = capa(im)
+    pastilla(d, X0, 262, (b.get("volanta") or "LA GRÁFICA").upper()[:40], sans(26, "bold"), None, BLANCO,
+             borde=NARANJA, punto=True, alfa=ease(t / 0.3))
+    im.alpha_composite(ov)
+    texto = (b.get("texto") or "").strip()
+    medir = ImageDraw.Draw(Image.new("L", (1, 1)))
+    ft = sans(42, "bold")
+    lineas = D.renglones(medir, texto, ft, X1 - X0)[:3] if texto else []
+    alto_txt = len(lineas) * 54 + (40 if lineas else 0)
+    y0, y1 = Y_GRAFICA[0], Y_GRAFICA[1] - alto_txt
+    sp = _grafica_sprite(str(b["grafica"]), 1000, y1 - y0)
+    cy = (y0 + y1) / 2
+    k = rebote(t / 0.55)
+    respira = 1.0 + 0.025 * ease(max(0.0, t - 0.6) / max(0.1, pl.get("dur", 6) - 0.6))
+    MV.pop_sprite(im, sp, (W / 2, cy + 60 * (1 - min(1.0, k))), (0.9 + 0.1 * k) * respira, alfa=min(1.0, t / 0.25))
+    foco = _foco_valido(b.get("foco")) if os.environ.get("FADA_FOCO", "1") != "0" else ()
+    u = ease((t - 1.3) / 0.5)
+    if foco and u > 0 and k >= 1:
+        e = respira
+        gw, gh = (sp.width - 44) * e, (sp.height - 44) * e        # la imagen sin el borde ni la sombra
+        gx, gy = W / 2 - gw / 2 - 6 * e, cy - gh / 2 - 8 * e
+        fy0, fx0, fy1, fx1 = foco
+        # Una caja chica (un ícono) se agranda alrededor de su centro: que entre la cifra y su rótulo.
+        cx_, cy_ = (fx0 + fx1) / 2, (fy0 + fy1) / 2
+        mw, mh = max(fx1 - fx0, 0.22) / 2, max(fy1 - fy0, 0.09) / 2
+        fx0, fx1 = max(0.0, cx_ - mw), min(1.0, cx_ + mw)
+        fy0, fy1 = max(0.0, cy_ - mh), min(1.0, cy_ + mh)
+        r = (gx + fx0 * gw - 10, gy + fy0 * gh - 10, gx + fx1 * gw + 10, gy + fy1 * gh + 10)
+        ov, d = capa(im)
+        sombra = Image.new("L", (W, H), 0)
+        ds = ImageDraw.Draw(sombra)
+        ds.rounded_rectangle((gx, gy, gx + gw, gy + gh), 22, fill=round(70 * u))
+        ds.rounded_rectangle(r, 18, fill=0)
+        capa_osc = Image.new("RGBA", (W, H), (10, 11, 13, 255))
+        capa_osc.putalpha(sombra)
+        im.alpha_composite(capa_osc)
+        d.rounded_rectangle(r, 18, outline=con_alfa(NARANJA, u), width=7)
+        im.alpha_composite(ov)
+    if lineas:
+        palabras_entran(im, "\n".join(lineas).replace("\n", " "), ft, Y_GRAFICA[1] - alto_txt + 30, t - 0.5,
+                        BLANCO, NARANJA, (), centrado=False, paso=0.03, sombra=True)
+
+
+def escena_explica(im, t, f, pl):
+    """La placa que EXPLICA un concepto del informe mientras la persona sigue hablando («¿Qué son las retenciones?»):
+    pastilla, el concepto grande, una línea naranja que se dibuja y la explicación palabra por palabra."""
+    b = pl["bloque"]
+    ov, d = capa(im)
+    pastilla(d, X0, 300, (b.get("volanta") or "PARA ENTENDER").upper()[:40], sans(26, "bold"), None, BLANCO,
+             borde=NARANJA, punto=True, alfa=ease(t / 0.3))
+    im.alpha_composite(ov)
+    titulo = (b.get("titulo") or "").upper()
+    y = palabras_entran(im, titulo, anton_que_entra(titulo, 120, 360), 420, t, BLANCO, NARANJA,
+                        resaltables(b.get("titulo") or ""), centrado=False, sombra=True)
+    u = ease((t - 0.45) / 0.5)
+    if u > 0:
+        ov, d = capa(im)
+        d.rounded_rectangle((X0, y + 34, X0 + round(260 * u), y + 44), 5, fill=NARANJA + (255,))
+        im.alpha_composite(ov)
+    palabras_entran(im, b.get("texto") or "", sans(48, "bold"), y + 100, t - 0.7, (228, 230, 234), NARANJA,
+                    resaltables(b.get("texto") or ""), centrado=False, paso=0.045, sombra=True)
 
 
 def escena_cierre(im, t, f, pl):
@@ -799,6 +915,155 @@ def _placa(tipo: str = "diario") -> Image.Image:
 
 def escena_placa(im, t, f, pl):
     MV.pop_sprite(im, _placa(f.get("placa") or "diario"), (W / 2, H / 2), 1.04 - 0.04 * ease(t / 1.2))
+
+
+ZOCALO_SEG = 3.2                     # cuánto se ve el nombre y el cargo de quien habla
+ZONA_DEFECTO = (1060, 1580)          # sin cara detectada: las placas abajo (el selfie tiene la cara arriba)
+
+
+def tarjeta_dato(dato: dict, avance: float = 1.0, ancho: int = 920, alto: int = 300, volanta: str = "") -> Image.Image:
+    """La tarjeta oscura con el número en naranja (que cuenta hasta su valor), la unidad y qué es."""
+    alto += 50 if volanta else 0
+    tar = Image.new("RGBA", (ancho, alto), (0, 0, 0, 0))
+    dt = ImageDraw.Draw(tar)
+    dt.rounded_rectangle((0, 0, ancho - 1, alto - 1), 32, fill=(14, 15, 18, 228), outline=(255, 255, 255, 255),
+                         width=3)
+    dt.rectangle((0, 40, 10, alto - 40), fill=NARANJA)
+    if volanta:
+        dt.ellipse((46, 38, 62, 54), fill=NARANJA)
+        dt.text((76, 46), volanta.upper()[:44], font=sans(28, "bold"), fill=BLANCO, anchor="lm")
+    dec = int(dato.get("dec") or 0)
+    final = numero_txt(float(dato["numero"]), dec) if dato.get("numero") is not None else ""
+    num = numero_txt(float(dato["numero"]) * ease(avance), dec) if final else ""
+    unidad = (dato.get("unidad") or "").strip()
+    arriba = 50 if volanta else 0
+    fn = MV.anton(128 if len(final) <= 5 else 100)
+    fu = MV.anton(72 if unidad == "%" else 48)
+    u_txt = unidad if unidad == "%" else unidad.upper()
+    ancho_num = (dt.textlength(final, font=fn) + (6 if unidad == "%" else 22)
+                 + (dt.textlength(u_txt, font=fu) + 26 if unidad else 0)) if final else 0
+    abajo = ancho - 20 - 46 - ancho_num < 300        # número largo: el texto va abajo, a lo ancho
+    cy = arriba + ((alto - arriba) * 0.36 if abajo else (alto - arriba) / 2)
+    x = 46
+    if final:
+        dt.text((x, cy), num, font=fn, fill=NARANJA, anchor="lm")
+        x += dt.textlength(final, font=fn) + (6 if unidad == "%" else 22)
+        if unidad:
+            dt.text((x, cy), u_txt, font=fu, fill=NARANJA, anchor="lm")
+            x += dt.textlength(u_txt, font=fu) + 26
+    if abajo:
+        x = 46
+    renglones = D.renglones(dt, dato.get("texto") or "", sans(36, "bold"), ancho - 20 - x)[:2 if abajo else 3]
+    y0 = cy + 62 if abajo else cy - len(renglones) * 23
+    for j, linea in enumerate(renglones):
+        dt.text((x, y0 + j * 46), linea, font=sans(36, "bold"), fill=(232, 234, 238))
+    return tar
+
+
+def zocalo(im, nombre: str, cargo: str, y: int, k: float):
+    """Nombre en la caja naranja y el cargo abajo, que entran desde la izquierda."""
+    if k <= 0 or not nombre:
+        return
+    ov, d = capa(im)
+    fn, fc = sans(48, "bold"), sans(34, "medium")
+    x = X0 - round(40 * (1 - k))
+    w = d.textlength(nombre, font=fn) + 60
+    d.rounded_rectangle((x, y, x + w, y + 84), 16, fill=con_alfa(NARANJA, k))
+    d.text((x + 30, y + 42), nombre, font=fn, fill=con_alfa(NEGRO, k), anchor="lm")
+    if cargo:
+        w2 = d.textlength(cargo, font=fc) + 60
+        d.rounded_rectangle((x, y + 96, x + w2, y + 160), 14, fill=(14, 15, 18, round(225 * k)))
+        d.text((x + 30, y + 128), cargo, font=fc, fill=con_alfa(BLANCO, k), anchor="lm")
+    im.alpha_composite(ov)
+
+
+@lru_cache(maxsize=1)
+def _oscurecer_clip() -> Image.Image:
+    """Sobre la persona que habla, apenas: una franja arriba (la marca) y abajo (el zócalo y los datos)."""
+    y = np.linspace(0, 1, H)[:, None]
+    a = (0.45 * np.clip((0.14 - y) / 0.14, 0, 1) + 0.55 * np.clip((y - 0.55) / 0.4, 0, 1)) * 255
+    im = Image.new("RGBA", (W, H), (8, 9, 11, 0))
+    im.putalpha(Image.fromarray(np.repeat(a, W, axis=1).astype("uint8")))
+    return im
+
+
+def _vf_clip(zoom: float = 1.0) -> str:
+    """Llenar el 9:16 y, con zoom, acercarse un poco (centrado a lo ancho y tirado hacia arriba, donde está la cara)."""
+    vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}"
+    if zoom > 1.001:
+        zw, zh = round(W * zoom) // 2 * 2, round(H * zoom) // 2 * 2
+        vf += f",scale={zw}:{zh},crop={W}:{H}:{(zw - W) // 2}:{round((zh - H) * 0.3)}"
+    return vf
+
+
+def cuadros_clip(c: dict, zoom: float = 1.0):
+    """Los cuadros del tramo [desde, hasta] del video de quien habla, llenando el 9:16."""
+    from agro import reel_zona as RZ
+    dur = c["hasta"] - c["desde"]
+    cmd = [RZ._ffmpeg(), "-loglevel", "error", "-ss", f"{c['desde']:.2f}", "-i", str(c["video"]), "-t", f"{dur:.2f}",
+           "-vf", _vf_clip(zoom) + f",fps={FPS}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-an", "-"]
+    proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+    tam, ultimo = W * H * 3, None
+    try:
+        while True:
+            crudo = proc.stdout.read(tam)
+            if len(crudo) < tam:
+                break
+            ultimo = Image.frombytes("RGB", (W, H), crudo)
+            yield ultimo
+    finally:
+        proc.kill()
+    while True:
+        yield ultimo if ultimo is not None else Image.new("RGB", (W, H), NEGRO)
+
+
+def zona_libre(c: dict, zoom: float = 1.0, muestras: int = 6) -> tuple:
+    """(y0, y1): la franja vertical SIN caras donde van las placas (26/11/2026, el editor: «que las placas no tapen
+    rostros»). OpenCV busca las caras en varios cuadros del tramo; la franja es la más alta de las dos que quedan
+    libres (arriba o abajo de las caras), dentro de lo que no tapa la marca (arriba) ni Instagram (abajo)."""
+    try:
+        import cv2
+        from agro import reel_zona as RZ
+        cascada = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+        dur = c["hasta"] - c["desde"]
+        caras = []
+        for k in range(muestras):
+            t = c["desde"] + dur * (k + 0.5) / muestras
+            r = subprocess.run([RZ._ffmpeg(), "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(c["video"]),
+                                "-frames:v", "1", "-vf", _vf_clip(zoom) + ",scale=540:960", "-f", "rawvideo",
+                                "-pix_fmt", "gray", "-"], capture_output=True)
+            if len(r.stdout) < 540 * 960:
+                continue
+            gris = np.frombuffer(r.stdout[:540 * 960], dtype=np.uint8).reshape(960, 540)
+            halladas = cascada.detectMultiScale(gris, 1.1, 6, minSize=(70, 70))
+            if len(halladas):                                    # la más grande (el estampado de un buzo engaña)
+                x, y, w, h = max(halladas, key=lambda r: r[2] * r[3])
+                caras.append((y * 2, (y + h) * 2))
+        if not caras:
+            return ZONA_DEFECTO
+        arriba = float(np.median([a for a, _ in caras])) - 90  # el pelo (y un margen por si se mueve)
+        abajo = float(np.median([b for _, b in caras])) + 70   # el mentón
+        franjas = [(210, arriba), (abajo, 1580)]
+        y0, y1 = max(franjas, key=lambda f: f[1] - f[0])
+        return (int(y0), int(y1)) if y1 - y0 >= 240 else ZONA_DEFECTO
+    except Exception:                                # noqa: BLE001 — sin detector, abajo
+        return ZONA_DEFECTO
+
+
+def audio_clip(c: dict, carpeta: Path):
+    """El sonido del tramo (mono 44,1 kHz), con una entrada y una salida cortas para que no corte en seco."""
+    from agro import reel_zona as RZ
+    carpeta.mkdir(parents=True, exist_ok=True)
+    wav = carpeta / f"_clip_{abs(hash((str(c['video']), c['desde']))) % 10**8}.wav"
+    subprocess.run([RZ._ffmpeg(), "-y", "-loglevel", "error", "-ss", f"{c['desde']:.2f}", "-i", str(c["video"]),
+                    "-t", f"{c['hasta'] - c['desde']:.2f}", "-vn", "-ac", "1", "-ar", str(SR), str(wav)], check=True)
+    audio = VZ.leer_wav(wav)
+    wav.unlink()
+    n = min(int(SR * 0.08), audio.size // 4)
+    if n:
+        audio[:n] *= np.linspace(0, 1, n)
+        audio[-n:] *= np.linspace(1, 0, n)
+    return audio
 
 
 ESCENAS = {"gancho": escena_gancho, "opciones": escena_opciones, "revelacion": escena_revelacion,
@@ -972,8 +1237,74 @@ def sin_voz(texto: str, carpeta: Path, nombre: str) -> dict:
     return {"audio": None, "dur": t + 0.5, "palabras": palabras, "voz": "sin voz (a pedido)"}
 
 
+# 26/11/2026, el editor sobre el reel de FADA: «sacale el subtítulo y que dure menos de 1 minuto, el tiempo suficiente
+# para que una persona promedio pueda leer todo y entenderlo». Con `sin_subtitulos` cada escena dura lo que se tarda en
+# LEER lo que muestra (no lo que se narraría) y no hay subtítulos.
+SEG_LECTURA = 0.30                   # por palabra en pantalla (~200 por minuto, con las animaciones)
+
+
+def lectura(texto: str, base: float = 1.0) -> float:
+    pal = (texto or "").split()
+    return base + SEG_LECTURA * len(pal) + 0.12 * sum(1 for p in pal if p[-1:] in ".,;:?!")
+
+
+def dur_lectura(nombre: str, ficha: dict, bloque=None) -> float:
+    if nombre == "gancho":
+        return max(2.8, lectura(ficha["narracion"]["gancho"], 1.2))
+    if nombre == "opciones":
+        return max(MINIMOS["opciones"], 1.9 + 0.15 * len((ficha.get("pregunta") or "").split()) + CUENTA)
+    if nombre == "revelacion":
+        r = ficha["respuesta"]
+        return max(3.6, lectura(f"{r.get('unidad') or ''} {r.get('texto') or ''}", 2.4))
+    if nombre == "bloque":
+        b = bloque or {}
+        if b.get("grafica"):                     # la gráfica se mira: lo que pide la IA (según lo cargada) o la lectura
+            try:
+                pedido = float(b.get("segundos") or 0)
+            except (TypeError, ValueError):
+                pedido = 0.0
+            return min(GRAFICA_MAX, max(GRAFICA_MIN, pedido, lectura(b.get("texto") or "", 3.4)))
+        if b.get("explica"):
+            return min(EXPLICA_MAX, max(3.8, lectura(f"{b.get('titulo') or ''} {b.get('texto') or ''}", 1.2)))
+        if b.get("filas"):
+            filas = b["filas"][:5]
+            texto = " ".join([b.get("titulo") or ""] + [f"{e} {v}" for e, v in filas])
+            return max(3.8, lectura(texto, 1.0 + 0.35 * len(filas)))
+        return max(3.4, lectura(f"{b.get('unidad') or ''} {b.get('texto') or ''}", 1.6))
+    if nombre == "cierre":
+        return max(MINIMOS["cierre"], lectura(ficha["cierre"], 2.0))
+    if nombre == "contexto":
+        return max(MINIMOS["contexto"], lectura(" ".join(c["texto"] for c in ficha.get("contexto") or []), 1.5))
+    return MINIMOS.get(nombre, 2.0)
+
+
+def _escenas(ficha: dict) -> list:
+    """[(nombre, bloque)] en orden. Los datos de los reels largos van antes del contexto."""
+    if ficha.get("directo"):                 # 28/11/2026: los reels de gráficas, sin pregunta: directo a los datos
+        return [("bloque", b) for b in ficha.get("bloques") or []] + [("cierre", None), ("placa", None)]
+    escenas = []
+    for n in ORDEN:
+        if n == "mapa" and not ficha.get("mapa"):
+            continue
+        if n == "contexto":
+            escenas += [("bloque", b) for b in ficha.get("bloques") or []]
+            if not ficha.get("contexto"):
+                continue
+        escenas.append((n, None))
+    return escenas
+
+
+def duracion(ficha: dict) -> float:
+    """Lo que va a durar un reel `sin_subtitulos` o uno de entrevista (para recortar ANTES de armarlo)."""
+    if ficha.get("secuencia"):
+        return round(sum(x["hasta"] - x["desde"] for x in ficha["secuencia"] if x["tipo"] == "clip") + PLACA_SEG, 1)
+    return round(sum(dur_lectura(n, ficha, b) for n, b in _escenas(ficha)), 1)
+
+
 def armar(ficha: dict, carpeta: Path, log=print, narrar=None, clip_fn=None) -> dict:
     """El reel completo: voz por escena, cuadros, sonido, MP4, portada JPG y subtítulos SRT."""
+    if ficha.get("secuencia"):
+        return armar_entrevista(ficha, carpeta, log=log, clip_fn=clip_fn)
     carpeta = Path(carpeta)
     carpeta.mkdir(parents=True, exist_ok=True)
     # 26/11/2026, el editor: «todos sin voz» → de fábrica sin narración; FINDE_CON_VOZ=1 la vuelve (salvo que la ficha
@@ -992,17 +1323,18 @@ def armar(ficha: dict, carpeta: Path, log=print, narrar=None, clip_fn=None) -> d
                "anio_txt": (ficha.get("anio_txt") or ("Censo 2022 · partido de Chivilcoy" if ficha["dia"] == "sabado"
                                                       else str(fu0.get("anio_dato") or ""))).strip()}
     planes, voces, subs, t, info_voz = [], [], [], 0.0, []
-    escenas = []
-    for n in ORDEN:
-        if n == "mapa" and not ficha.get("mapa"):
-            continue
-        if n == "contexto":                          # los bloques (reels largos) van antes del contexto
-            escenas += [("bloque", b) for b in ficha.get("bloques") or []]
-            if not ficha.get("contexto"):
-                continue
-        escenas.append((n, None))
+    sin_subs = bool(ficha.get("sin_subtitulos"))
+    escenas = _escenas(ficha)
     bloque_de = []
     for nombre, bloque in escenas:
+        if sin_subs and not con_voz:
+            dur = dur_lectura(nombre, ficha, bloque)
+            planes.append((nombre, t, dur))
+            bloque_de.append(bloque)
+            voces.append((t, None))
+            info_voz.append("sin voz ni subtítulos")
+            t += dur
+            continue
         texto = (bloque or {}).get("narracion", "") if nombre == "bloque" else (
             ficha["narracion"].get(nombre, "") if nombre != "placa" else "")
         nv = narrar(texto, carpeta / "voz", f"{nombre}_{len(planes):02d}") if texto else {"audio": None, "dur": 0.0, "palabras": [],
@@ -1049,7 +1381,8 @@ def armar(ficha: dict, carpeta: Path, log=print, narrar=None, clip_fn=None) -> d
                     im.alpha_composite(cabecera)
                 ESCENAS[nombre](im, tl, ficha, pl)
                 if nombre != "placa":
-                    dibujar_subtitulo(im, subs, tg, s)
+                    if not sin_subs:
+                        dibujar_subtitulo(im, subs, tg, s)
                     progreso(im, tg / total, estilo)
                 cuadro = im.convert("RGB")
                 limpio = cuadro
@@ -1069,9 +1402,13 @@ def armar(ficha: dict, carpeta: Path, log=print, narrar=None, clip_fn=None) -> d
         if wav.exists():
             wav.unlink()
         if clip and Path(clip).is_file() and Path(clip).parent == carpeta:
-            Path(clip).unlink()                      # el video de fondo no es un entregable
+            try:
+                Path(clip).unlink()                  # el video de fondo no es un entregable
+            except OSError:                          # Windows todavía lo tiene abierto
+                pass
     jpg = portada(ficha, carpeta / "portada.jpg", cabecera)
-    (carpeta / "subtitulos.srt").write_text(srt(subs), encoding="utf-8")
+    if subs:
+        (carpeta / "subtitulos.srt").write_text(srt(subs), encoding="utf-8")
     return {"archivo": str(mp4), "portada": str(jpg), "duracion": round(total, 1), "ancho": W, "alto": H,
             "peso_kb": round(mp4.stat().st_size / 1024), "voz": sorted(set(info_voz) - {"—"}), "estilo": estilo,
             "video_fondo": credito, "escenas": [(n, round(a, 2), round(b, 2)) for n, a, b in planes],
@@ -1104,3 +1441,241 @@ def portada(ficha: dict, destino: Path, cabecera=None) -> Path:
                         resaltables(ficha["titulo"]), sombra=True)
     im.convert("RGB").save(destino, "JPEG", quality=92)
     return destino
+
+
+# ─────────────────────────────────────────────────────────────────────────────────────────────
+# Reel de ENTREVISTA (los videos de los paquetes de prensa de FADA)
+# ─────────────────────────────────────────────────────────────────────────────────────────────
+# 26/11/2026, el editor: «quiero otro tipo de edición con los reels que usan partes de videos de sujetos: que siempre
+# estén presentes los sujetos hablando y se vayan intercalando los datos, esto le da más dinamismo; utilizá los
+# efectos, no uses el conteo regresivo, andá directo al grano; siempre tiene que estar la voz de fondo de algún sujeto
+# mientras vas intercalando imágenes con animaciones; que las placas no tapen rostros».
+#
+# Entonces: sin pregunta ni opciones. El audio es SIEMPRE la gente hablando, un tramo detrás del otro. Arriba de eso:
+#   - arranque: la cifra principal en una tarjeta (cuenta hasta su valor) mientras habla el primero;
+#   - el zócalo con nombre y cargo de cada uno;
+#   - la tarjeta del número que dice, en el momento en que lo dice;
+#   - CORTES: los datos del informe a pantalla completa (la placa animada sobre el video del campo) mientras la voz
+#     sigue debajo; se vuelve a la persona con la transición;
+#   - el cierre («Tu turno») sobre los últimos segundos del último que habla, y la placa final.
+# Las placas van en la franja sin caras (`zona_libre`, OpenCV) y los tramos se alternan con un acercamiento.
+PLACA_SEG = 2.2
+CORTE_MIN, CORTE_MAX = 3.4, 5.0
+DATO_SEG = 5.5
+CIERRE_SEG = 3.4
+TITULAR_SEG = 3.3
+
+
+def plan_entrevista(ficha: dict) -> list:
+    """[{c, t0, dur, zoom, ev: [(tipo, desde, hasta, dato)]}] con los tiempos relativos a cada tramo. Los datos que la
+    secuencia pone entre dos tramos van como CORTE al final del tramo anterior (la voz sigue); si no entran, pasan al
+    siguiente. Nada se pisa con el zócalo, el cierre ni otro corte."""
+    clips = [x for x in ficha["secuencia"] if x["tipo"] == "clip"]
+    tras, n = {}, -1
+    for x in ficha["secuencia"]:
+        if x["tipo"] == "clip":
+            n += 1
+        else:
+            tras.setdefault(max(n, 0), []).append(x["bloque"])
+    tramos, t, pendientes, alterna = [], 0.0, [], False
+    for i, c in enumerate(clips):
+        dur = c["hasta"] - c["desde"]
+        ev = []
+        d = c.get("dato")
+        z0 = TITULAR_SEG + 0.2 if i == 0 else 0.3
+        if i == 0:
+            # El arranque: la cifra que ESTÁ DICIENDO quien abre (si dice una); si no, la principal del informe.
+            r = ficha.get("respuesta") or {}
+            titular = d or ({"numero": r.get("numero"), "dec": r.get("dec", 0), "unidad": r.get("unidad"),
+                             "texto": r.get("texto")} if r.get("numero") is not None else None)
+            if titular:
+                ev.append(("titular", 0.1, TITULAR_SEG, titular))
+            d = None
+        if i == 0 or c.get("nombre") != clips[i - 1].get("nombre"):    # si sigue la misma persona, sin zócalo
+            ev.append(("zocalo", z0, z0 + ZOCALO_SEG, None))
+            libre = z0 + ZOCALO_SEG + 0.3
+        else:
+            libre = 0.8
+        fin = dur
+        if i == len(clips) - 1 and dur - CIERRE_SEG >= libre:
+            ev.append(("cierre", dur - CIERRE_SEG, dur, None))
+            fin = dur - CIERRE_SEG - 0.8
+        quedan = []
+        for b in reversed(pendientes + tras.get(i, [])):
+            tope = GRAFICA_MAX if b.get("grafica") else EXPLICA_MAX if b.get("explica") else CORTE_MAX
+            largo = min(tope, max(CORTE_MIN, dur_lectura("bloque", ficha, b)))
+            if fin - largo < libre:
+                quedan.insert(0, b)
+                continue
+            ev.append(("corte", round(fin - largo, 2), round(fin, 2), b))
+            fin -= largo + 1.5                      # entre dos cortes, la persona al menos un segundo y medio
+        pendientes = quedan
+        pisa = lambda a, b: any(e[0] in ("corte", "cierre", "zocalo") and a < e[2] and e[1] < b for e in ev)  # noqa: E731
+        if d and not any(e[0] == "corte" for e in ev):
+            # Sin dato del informe para este tramo: el número que DICE va a pantalla completa, animado, mientras sigue
+            # hablando (uno sí y uno no: el otro queda como tarjeta sobre la persona).
+            alterna = not alterna
+            a = max(float(d.get("en") or 0), libre)
+            if alterna and a + CORTE_MIN + 0.6 <= dur - 0.5 and not pisa(a, a + CORTE_MIN + 0.6):
+                ev.append(("corte", round(a, 2), round(a + CORTE_MIN + 0.6, 2),
+                           {"volanta": ficha.get("volanta") or "EL DATO", "numero": d.get("numero"),
+                            "dec": d.get("dec", 0), "unidad": d.get("unidad"), "texto": d.get("texto")}))
+                d = None
+        if d:
+            a = max(float(d.get("en") or 0), libre - 0.6)
+            b = min(a + DATO_SEG, min([e[1] for e in ev if e[0] == "cierre"] + [dur]) - 0.3)
+            if b - a >= 2.2 and not any(e[0] in ("corte", "cierre") and a < e[2] and e[1] < b for e in ev):
+                ev.append(("dato", round(a, 2), round(b, 2), d))
+        tramos.append({"c": c, "t0": round(t, 2), "dur": dur, "zoom": 1.0 if i % 2 == 0 else 1.12, "ev": ev})
+        t += dur
+    return tramos
+
+
+def tarjeta_cierre(texto: str, cuentas: str, ancho: int = 920) -> Image.Image:
+    medir = ImageDraw.Draw(Image.new("L", (1, 1)))
+    f = sans(46, "bold")
+    renglones = D.renglones(medir, texto, f, ancho - 92)[:3]
+    alto = 120 + len(renglones) * 56 + 150
+    tar = Image.new("RGBA", (ancho, alto), (0, 0, 0, 0))
+    d = ImageDraw.Draw(tar)
+    d.rounded_rectangle((0, 0, ancho - 1, alto - 1), 32, fill=(14, 15, 18, 232), outline=(255, 255, 255, 255), width=3)
+    pastilla(d, 46, 34, "TU TURNO", sans(26, "bold"), None, BLANCO, borde=NARANJA, punto=True)
+    for j, linea in enumerate(renglones):
+        d.text((46, 120 + j * 56), linea, font=f, fill=BLANCO)
+    y = 120 + len(renglones) * 56 + 24
+    pastilla(d, 46, y, "Contanos en los comentarios", sans(34, "bold"), NARANJA, NEGRO)
+    d.text((ancho - 46, y + 30), cuentas, font=sans(28, "medium"), fill=(190, 192, 196), anchor="rm")
+    return tar
+
+
+def _y_zocalo(zona: tuple) -> int:
+    y0, y1 = zona
+    return int(y1 - 180) if y0 > 600 else int(y0 + 10)
+
+
+def _encajar(sprite: Image.Image, zona: tuple) -> tuple:
+    """(centro_y, escala) para que la placa quede DENTRO de la franja sin caras."""
+    y0, y1 = zona
+    escala = min(1.0, (y1 - y0 - 20) / sprite.height)
+    return (y0 + y1) / 2, max(0.55, escala)
+
+
+def armar_entrevista(ficha: dict, carpeta: Path, log=print, clip_fn=None) -> dict:
+    carpeta = Path(carpeta)
+    carpeta.mkdir(parents=True, exist_ok=True)
+    s = ESTILOS["campo"]
+    marca = tuple(ficha.get("marca") or ("El campo", "en datos"))
+    chip = ficha.get("chip") or "ARGENTINA"
+    fuente = ficha.get("fuente_txt") or "Fuente: Fundación FADA"
+    tramos = plan_entrevista(ficha)
+    for tr in tramos:
+        tr["zona"] = zona_libre(tr["c"], tr["zoom"])
+        log(f"   tramo {tr['c']['nombre']}: {tr['dur']:.1f} s, placas en y {tr['zona'][0]}-{tr['zona'][1]}, "
+            f"{[e[0] for e in tr['ev']]}")
+    habla = tramos[-1]["t0"] + tramos[-1]["dur"]
+    total = habla + PLACA_SEG
+    voces = [(tr["t0"], audio_clip(tr["c"], carpeta)) for tr in tramos]
+    sonidos = []
+    for i, tr in enumerate(tramos):
+        t0 = tr["t0"]
+        if i:
+            sonidos.append((t0, MV.brisa(), 0.5))
+        for tipo, a, b, _d in tr["ev"]:
+            if tipo == "corte":
+                sonidos += [(t0 + a, MV.brisa(), 0.6), (t0 + b, MV.brisa(), 0.45), (t0 + a + 0.9, MV.pop(0.9), 0.5)]
+                sonidos += [(t0 + a + 0.15 + j * 0.06, MV.tic(0.9 + 0.03 * j), 0.18) for j in range(12)]
+            elif tipo in ("dato", "titular"):
+                sonidos.append((t0 + a, MV.pop(1.1), 0.55))
+                sonidos += [(t0 + a + 0.15 + j * 0.06, MV.tic(0.9 + 0.03 * j), 0.15) for j in range(10)]
+            elif tipo == "zocalo":
+                sonidos.append((t0 + a, MV.pop(1.3), 0.35))
+            elif tipo == "cierre":
+                sonidos.append((t0 + a, MV.pop(1.2), 0.5))
+    sonidos.append((habla + 0.3, MV.campanita(), 0.6))
+    wav = carpeta / "_mezcla.wav"
+    MV.guardar_wav(mezcla(total, voces, sonidos), wav)
+    clip, credito = (clip_fn or video_del_campo)(ficha, carpeta, log)
+    mp4, jpg = carpeta / "reel.mp4", carpeta / "portada.jpg"
+    from agro import reel_zona as RZ
+    cmd = [RZ._ffmpeg(), "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+           "-r", str(FPS), "-i", "-", "-i", str(wav), "-shortest", "-c:v", "libx264", "-pix_fmt", "yuv420p",
+           "-preset", "medium", "-crf", "21", "-profile:v", "high", "-c:a", "aac", "-b:a", "160k",
+           "-movflags", "+faststart", str(mp4)]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.PIPE)
+    cab = _cabecera("campo", fuente, "", marca, chip)
+    cab_corte = _cabecera("campo", fuente, "Video ilustrativo" if clip else "", marca, chip)
+    fondo = Fondo("campo", clip, total)
+    cierre = tarjeta_cierre(ficha.get("cierre") or "", ficha.get("cuentas") or "@diarioyradioagro")
+    antes, cambio, fuente_act, ultimo, portada_ok = None, -9.0, None, None, False
+    try:
+        for i, tr in enumerate(tramos):
+            c, zona = tr["c"], tr["zona"]
+            persona = cuadros_clip(c, tr["zoom"])
+            try:
+                for k in range(round(tr["dur"] * FPS)):
+                    tl = k / FPS
+                    tg = tr["t0"] + tl
+                    cara = next(persona)                 # corre siempre: la voz sigue aunque haya un corte
+                    corte = next((e for e in tr["ev"] if e[0] == "corte" and e[1] <= tl < e[2]), None)
+                    if corte:
+                        im = fondo.cuadro(0.35)
+                        im.alpha_composite(cab_corte)
+                        escena_bloque(im, tl - corte[1], ficha, {"bloque": corte[3], "dur": corte[2] - corte[1],
+                                                                 "s": s, "estilo": "campo"})
+                        src = ("corte", i, corte[1])
+                    else:
+                        im = cara.convert("RGBA")
+                        im.alpha_composite(_oscurecer_clip())
+                        im.alpha_composite(cab)
+                        for tipo, a, b, d in tr["ev"]:
+                            if not a <= tl < b or tipo == "corte":
+                                continue
+                            u, sale = tl - a, 1 - ease((tl - (b - 0.3)) / 0.3)
+                            if tipo == "zocalo":
+                                zocalo(im, c["nombre"], c.get("cargo") or "", _y_zocalo(zona), ease(u / 0.35) * sale)
+                            elif tipo in ("dato", "titular"):
+                                sp = tarjeta_dato(d, u / 0.9,
+                                                  volanta=(ficha.get("volanta") or "") if tipo == "titular" else "")
+                                cy, esc = _encajar(sp, zona)
+                                MV.pop_sprite(im, sp, (W / 2, cy), rebote(u / 0.5) * esc * sale)
+                            elif tipo == "cierre":
+                                cy, esc = _encajar(cierre, zona)
+                                MV.pop_sprite(im, cierre, (W / 2, cy), rebote(u / 0.5) * esc)
+                        src = ("clip", i)
+                    progreso(im, tg / total, "campo")
+                    cuadro = im.convert("RGB")
+                    if src != fuente_act:
+                        antes, cambio, fuente_act = ultimo, tg, src
+                    proc.stdin.write(MV.transicion(antes, cuadro, tg - cambio).tobytes())
+                    ultimo = cuadro
+                    if not portada_ok and i == 0 and tl >= min(2.2, TITULAR_SEG - 0.5):
+                        cuadro.save(jpg, "JPEG", quality=92)     # la portada: la cara y la cifra
+                        portada_ok = True
+            finally:
+                persona.close()
+        for k in range(round(PLACA_SEG * FPS)):
+            tl = k / FPS
+            im = Image.new("RGBA", (W, H), NEGRO + (255,))
+            escena_placa(im, tl, ficha, {})
+            proc.stdin.write(MV.transicion(ultimo, im.convert("RGB"), tl).tobytes())
+        proc.stdin.close()
+        err = proc.stderr.read().decode("utf-8", "replace")
+        if proc.wait() != 0 or not mp4.exists():
+            raise RuntimeError(f"ffmpeg: {err[-400:]}")
+    finally:
+        fondo.cerrar()
+        if proc.poll() is None:
+            proc.kill()
+        if wav.exists():
+            wav.unlink()
+        if clip and Path(clip).is_file() and Path(clip).parent == carpeta:
+            try:
+                Path(clip).unlink()
+            except OSError:                      # Windows todavía lo tiene abierto
+                pass
+    if not portada_ok:
+        portada(ficha, jpg, cab)
+    log(f"   entrevista: {len(tramos)} tramos, {habla:.1f} s de voz, total {total:.1f} s")
+    return {"archivo": str(mp4), "portada": str(jpg), "duracion": round(total, 1), "ancho": W, "alto": H,
+            "peso_kb": round(mp4.stat().st_size / 1024), "voz": ["quien habla"], "estilo": "campo",
+            "video_fondo": credito, "escenas": [("tramo", tr["t0"], tr["dur"]) for tr in tramos], "subtitulos": 0}
