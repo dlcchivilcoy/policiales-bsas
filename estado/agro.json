@@ -22395,6 +22395,66 @@
       "urgente": false,
       "potencial_carrusel": 7,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "bacfd0210d0a5b75": {
+      "conversacion": 15,
+      "historia_concreta": 5,
+      "cercania_pba": 15,
+      "interes_productores": 12,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 61,
+      "commercial_score": 40,
+      "subtema": "agro",
+      "tema": "clima",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Interesa por el pronóstico de lluvias para la campaña gruesa, aunque es una entrevista general.",
+      "tema_doc": "clima",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "9ebb0d0272713291": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 5,
+      "impacto_economico": 10,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 33,
+      "commercial_score": 25,
+      "subtema": "mercados",
+      "tema": "exportaciones",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un informe macroeconómico de la BCR sobre divisas que no le cambia el día a día al productor local.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "82eeb9629159f66e": {
+      "conversacion": 4,
+      "historia_concreta": 4,
+      "cercania_pba": 5,
+      "interes_productores": 10,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 35,
+      "commercial_score": 30,
+      "subtema": "agro",
+      "tema": "fertilizantes",
+      "ambito": "internacional",
+      "sensible": true,
+      "explicacion": "Informa sobre el mercado internacional de urea, un dato de costos pero muy lejano para el productor zonal.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -23903,7 +23963,10 @@
       "https://bichosdecampo.com/con-experiencias-concretadas-al-otro-lado-de-la-cordillera-los-drones-cosechadores-de-fruta-se-acercan-la-argentina-tienen-chances-de-colarse-en-la-produccion-local": "2026-11-28",
       "https://bichosdecampo.com/tomas-gortari-esta-cumpliendo-el-sueno-que-imagino-andando-en-bicicleta-con-un-singular-financiamiento-privado-esta-reinventando-todo-el-tambo-familiar-en-henderson-que-tendra-galpones-ordeno-rotat": "2026-11-28",
       "https://lamanana.com.ar/entidades-rurales-celebraron-la-aprobacion-de-la-ley-de-vandalismo": "2026-11-28",
-      "https://presentenoticias.com/noticias/2026/11/28/23481-el-senado-convirtio-en-ley-el-proyecto-de-vandalismo-rural-habra-penas-de-hasta-10-anos-de-prision": "2026-11-28"
+      "https://presentenoticias.com/noticias/2026/11/28/23481-el-senado-convirtio-en-ley-el-proyecto-de-vandalismo-rural-habra-penas-de-hasta-10-anos-de-prision": "2026-11-28",
+      "https://agrositio.com.ar/canal-agrositio/30-online/249553-mario-navarro-el-climatologo-que-pasa-con-el-nino-y-cuando-va-a-llover-bien.html": "2026-11-28",
+      "https://agrositio.com.ar/noticia/249551-la-liquidacion-de-divisas-del-agro-del-2027-seria-la-segunda-mas-alta-de-la-historia-argentina.html": "2026-11-28",
+      "https://bichosdecampo.com/se-abre-un-compas-de-espera-en-el-mercado-internacional-de-fertilizantes-nitrogenados-con-una-nueva-licitacion-en-india": "2026-11-28"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 17 noviembre 2026": "2026-11-17",
@@ -25410,7 +25473,10 @@
       "con experiencias concretadas al otro lado de la cordillera los drones cosechadores de fruta se acercan la argentina tienen chances de colarse en la produccion local": "2026-11-28",
       "tomas gortari esta cumpliendo el sueno que imagino andando en bicicleta con un singular financiamiento privado esta reinventando todo el tambo familiar en henderson que tendra galpones ordeno rotativo y hasta biodigestores": "2026-11-28",
       "entidades rurales celebraron la aprobacion de la ley de vandalismo": "2026-11-28",
-      "el senado convirtio en ley el proyecto de vandalismo rural habra penas de hasta 10 anos de prision": "2026-11-28"
+      "el senado convirtio en ley el proyecto de vandalismo rural habra penas de hasta 10 anos de prision": "2026-11-28",
+      "mario navarro el climatologo que pasa con el nino y cuando va a llover bien": "2026-11-28",
+      "el agro aportaria us 39 298 mill en 2027 y lograria la segunda mayor liquidacion de la historia": "2026-11-28",
+      "se abre un compas de espera en el mercado internacional de fertilizantes nitrogenados con una nueva licitacion en india": "2026-11-28"
     },
     "hash": {
       "d217b96fd9226847": "2026-11-17",
@@ -26917,65 +26983,13 @@
       "d4b4619450c1a933": "2026-11-28",
       "192a6903b1ff0ffc": "2026-11-28",
       "957e41a9fbb6e685": "2026-11-28",
-      "d2360ca105380e8c": "2026-11-28"
+      "d2360ca105380e8c": "2026-11-28",
+      "bacfd0210d0a5b75": "2026-11-28",
+      "9ebb0d0272713291": "2026-11-28",
+      "82eeb9629159f66e": "2026-11-28"
     }
   },
   "elegidas": [
-    {
-      "id": "a411b3a741c4",
-      "cuando": "2026-11-20T16:00-03:00",
-      "titulo_original": "Súper Niño: anticipan focos con más de 100 milímetros, un drástico cambio de temperatura y luego máximas de 45°C",
-      "descripcion": "La Bolsa de Cereales de Buenos Aires prevé dos ingresos de aire frío entre el 19 de noviembre y el 2 de diciembre, seguidos por un rápido repunte de la temperatura; habrá focos con más de 100 milímetros en La Pampa y el noroeste del país, mientras amplios sectores recibirán menos de 10 milímetros",
-      "fuente": "LA NACION Campo",
-      "url": "https://www.lanacion.com.ar/economia/campo/super-nino-anticipan-focos-con-mas-de-100-milimetros-un-drastico-cambio-de-temperatura-y-luego-nid20112026/",
-      "titular": "Alerta por lluvias de 100 milímetros y temperaturas de hasta 45°C",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 85,
-        "commercial_score": 75,
-        "subtema": "agro",
-        "tema": "pronóstico y tormentas",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Alerta de lluvias fuertes y calor extremo que preocupa a toda la zona por el estado de los cultivos.",
-        "tema_doc": "clima",
-        "urgente": true,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-20T16:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "da93cf78-b99c-441f-8370-d6acde347c06",
-          "slug": "anticipan-lluvias-de-100-mm-heladas-y-picos-de-45-c-en-las-32fdec",
-          "url": "https://www.diariolacampaña.com.ar/n/anticipan-lluvias-de-100-mm-heladas-y-picos-de-45-c-en-las-32fdec",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18044149319664241",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "id": "101271341650483_1768292395301757",
-          "fotos": 6
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_a411b3a741c4_portada.jpg"
-    },
     {
       "id": "80a3a6cc379e",
       "cuando": "2026-11-20T17:30-03:00",
@@ -30759,51 +30773,16 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_ed874c9c8480_portada.jpg"
-    }
-  ],
-  "pendientes": [
+    },
     {
       "id": "941cfa24b12d",
-      "rep": {
-        "id": "941cfa24b12d",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/tomas-gortari-esta-cumpliendo-el-sueno-que-imagino-andando-en-bicicleta-con-un-singular-financiamiento-privado-esta-reinventando-todo-el-tambo-familiar-en-henderson-que-tendra-galpones-ordeno-rotat/",
-        "canonical_url": "https://bichosdecampo.com/tomas-gortari-esta-cumpliendo-el-sueno-que-imagino-andando-en-bicicleta-con-un-singular-financiamiento-privado-esta-reinventando-todo-el-tambo-familiar-en-henderson-que-tendra-galpones-ordeno-rotat",
-        "titulo": "Tomás Gortari está cumpliendo el sueño que imaginó andando en bicicleta: Con un singular financiamiento privado está reinventando todo el tambo familiar en Henderson, que tendrá galpones, ordeño rotativo y hasta biodigestores",
-        "titulo_norm": "tomas gortari esta cumpliendo el sueno que imagino andando en bicicleta con un singular financiamiento privado esta reinventando todo el tambo familiar en henderson que tendra galpones ordeno rotativo y hasta biodigestores",
-        "descripcion": "En un momento en el que buena parte de las discusiones sobre el sector lechero giran en torno a los costos, la rentabilidad y las dificultades para acceder al financiamiento, Tomás Gortari decidió avanzar en una innovadora inversión. En Henderson, a poco de Pehuajó, encabeza junto a su familia un ambicioso proceso de transformación de […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-12.56.47-PM-2.jpeg",
-        "autor": "Elida Thiery",
-        "publicado": "2026-11-28T12:55-03:00",
-        "capturado": "2026-11-28T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "192a6903b1ff0ffc",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "941cfa24b12d",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/tomas-gortari-esta-cumpliendo-el-sueno-que-imagino-andando-en-bicicleta-con-un-singular-financiamiento-privado-esta-reinventando-todo-el-tambo-familiar-en-henderson-que-tendra-galpones-ordeno-rotat/",
-          "canonical_url": "https://bichosdecampo.com/tomas-gortari-esta-cumpliendo-el-sueno-que-imagino-andando-en-bicicleta-con-un-singular-financiamiento-privado-esta-reinventando-todo-el-tambo-familiar-en-henderson-que-tendra-galpones-ordeno-rotat",
-          "titulo": "Tomás Gortari está cumpliendo el sueño que imaginó andando en bicicleta: Con un singular financiamiento privado está reinventando todo el tambo familiar en Henderson, que tendrá galpones, ordeño rotativo y hasta biodigestores",
-          "titulo_norm": "tomas gortari esta cumpliendo el sueno que imagino andando en bicicleta con un singular financiamiento privado esta reinventando todo el tambo familiar en henderson que tendra galpones ordeno rotativo y hasta biodigestores",
-          "descripcion": "En un momento en el que buena parte de las discusiones sobre el sector lechero giran en torno a los costos, la rentabilidad y las dificultades para acceder al financiamiento, Tomás Gortari decidió avanzar en una innovadora inversión. En Henderson, a poco de Pehuajó, encabeza junto a su familia un ambicioso proceso de transformación de […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-12.56.47-PM-2.jpeg",
-          "autor": "Elida Thiery",
-          "publicado": "2026-11-28T12:55-03:00",
-          "capturado": "2026-11-28T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "192a6903b1ff0ffc",
-          "localidad_medio": ""
-        }
-      ],
+      "cuando": "2026-11-28T16:30-03:00",
+      "titulo_original": "Tomás Gortari está cumpliendo el sueño que imaginó andando en bicicleta: Con un singular financiamiento privado está reinventando todo el tambo familiar en Henderson, que tendrá galpones, ordeño rotativo y hasta biodigestores",
+      "descripcion": "En un momento en el que buena parte de las discusiones sobre el sector lechero giran en torno a los costos, la rentabilidad y las dificultades para acceder al financiamiento, Tomás Gortari decidió avanzar en una innovadora inversión. En Henderson, a poco de Pehuajó, encabeza junto a su familia un am",
+      "fuente": "Bichos de Campo",
+      "url": "https://bichosdecampo.com/tomas-gortari-esta-cumpliendo-el-sueno-que-imagino-andando-en-bicicleta-con-un-singular-financiamiento-privado-esta-reinventando-todo-el-tambo-familiar-en-henderson-que-tendra-galpones-ordeno-rotat/",
+      "titular": "Inversión millonaria reconvierte el tambo familiar San Leonardo en Henderson",
+      "volanta": "Ganadería",
       "score": {
         "conversacion": 18,
         "historia_concreta": 19,
@@ -30828,7 +30807,98 @@
         "suceso": false,
         "empresa_agro": false
       },
-      "cuando": "2026-11-28T14:01-03:00"
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-11-28T16:30:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "d3e07b29-340f-4ed2-9a83-294686f0fcbd",
+          "slug": "una-tambo-de-henderson-impulsa-una-historica-reconversion-con-efc0ca",
+          "url": "https://www.diariolacampaña.com.ar/n/una-tambo-de-henderson-impulsa-una-historica-reconversion-con-efc0ca",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18444254404177529",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_941cfa24b12d_portada.jpg"
+    }
+  ],
+  "pendientes": [
+    {
+      "id": "d1f8353d71ec",
+      "rep": {
+        "id": "d1f8353d71ec",
+        "fuente": "Agrositio",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
+        "url": "https://www.agrositio.com.ar/canal-agrositio/30-online/249553-mario-navarro-el-climatologo-que-pasa-con-el-nino-y-cuando-va-a-llover-bien.html",
+        "canonical_url": "https://agrositio.com.ar/canal-agrositio/30-online/249553-mario-navarro-el-climatologo-que-pasa-con-el-nino-y-cuando-va-a-llover-bien.html",
+        "titulo": "Mario Navarro el climatólogo: ¿qué pasa con el Niño y cuando va a llover bien?",
+        "titulo_norm": "mario navarro el climatologo que pasa con el nino y cuando va a llover bien",
+        "descripcion": "Todo el año conversando sobre El Niño. Muchas expectativas para la siembra de gruesa. Zonas en donde llovió mucho y otras con faltantes. Una demanda que se va haciendo creciente. Lo entrevistamos al climatólogo Mario Navarro, explicándonos que el fenómeno del Niño se manifestará con lluvias irregulares y eventos extremos desde mediados de diciembre y enero. Afectando principalmente la zona núcleo y el norte argentino. Prevén pérdidas agrícolas y un ciclo con altibajos hasta mayo...",
+        "imagen_url": "https://agrotv.agrositio.com/placas/oxX1BUb07p4.jpg",
+        "autor": "info@agrositio.com (Canal Agrositio)",
+        "publicado": "2026-11-28T15:55-03:00",
+        "capturado": "2026-11-28T16:30-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "bacfd0210d0a5b75",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "d1f8353d71ec",
+          "fuente": "Agrositio",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
+          "url": "https://www.agrositio.com.ar/canal-agrositio/30-online/249553-mario-navarro-el-climatologo-que-pasa-con-el-nino-y-cuando-va-a-llover-bien.html",
+          "canonical_url": "https://agrositio.com.ar/canal-agrositio/30-online/249553-mario-navarro-el-climatologo-que-pasa-con-el-nino-y-cuando-va-a-llover-bien.html",
+          "titulo": "Mario Navarro el climatólogo: ¿qué pasa con el Niño y cuando va a llover bien?",
+          "titulo_norm": "mario navarro el climatologo que pasa con el nino y cuando va a llover bien",
+          "descripcion": "Todo el año conversando sobre El Niño. Muchas expectativas para la siembra de gruesa. Zonas en donde llovió mucho y otras con faltantes. Una demanda que se va haciendo creciente. Lo entrevistamos al climatólogo Mario Navarro, explicándonos que el fenómeno del Niño se manifestará con lluvias irregulares y eventos extremos desde mediados de diciembre y enero. Afectando principalmente la zona núcleo y el norte argentino. Prevén pérdidas agrícolas y un ciclo con altibajos hasta mayo...",
+          "imagen_url": "https://agrotv.agrositio.com/placas/oxX1BUb07p4.jpg",
+          "autor": "info@agrositio.com (Canal Agrositio)",
+          "publicado": "2026-11-28T15:55-03:00",
+          "capturado": "2026-11-28T16:30-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "bacfd0210d0a5b75",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 5,
+        "cercania_pba": 15,
+        "interes_productores": 12,
+        "impacto_economico": 7,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 61,
+        "commercial_score": 40,
+        "subtema": "agro",
+        "tema": "clima",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Interesa por el pronóstico de lluvias para la campaña gruesa, aunque es una entrevista general.",
+        "tema_doc": "clima",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": true,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-11-28T16:30-03:00"
     },
     {
       "id": "a68dc24ce502",
@@ -30970,8 +31040,7 @@
         "de_zona": true,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false,
-        "con_video": true
+        "empresa_agro": false
       },
       "cuando": "2026-11-28T10:10-03:00"
     },
@@ -31832,8 +31901,8 @@
       "cuando": "2026-11-27T07:00-03:00"
     }
   ],
-  "actualizado": "2026-11-28T14:42:15-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-11-28T16:36:56-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-11-20T18:00:00-03:00": {
       "bloque": "viral",
@@ -37472,7 +37541,9 @@
     "a68dc24ce502": "2026-11-28T10:10",
     "c8abb57fc113": "2026-11-28T10:10",
     "9fa2f672bf06": "2026-11-28T12:05",
-    "941cfa24b12d": "2026-11-28T14:01"
+    "941cfa24b12d": "2026-11-28T14:01",
+    "d1f8353d71ec": "2026-11-28T16:30",
+    "28198732b7fe": "2026-11-28T10:10"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
