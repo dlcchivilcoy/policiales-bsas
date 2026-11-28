@@ -920,6 +920,14 @@ def publicar_album_facebook(jpgs: list, mensaje: str) -> dict:
     return {"id": str((r.json() or {}).get("id") or ""), "fotos": len(ids)}
 
 
+def fb_resumen() -> str:
+    """28/11/2026 (el editor: «sacá carruseles y dejá foto con link o reel con link»). Cómo sale el resumen en
+    Facebook: «foto» (de fábrica: la primera diapositiva con el texto y el link a la sección), «reel» (el
+    video del resumen con link) o «album» (lo de antes, el carrusel de fotos)."""
+    v = (os.environ.get("NAC_FB_RESUMEN") or "foto").strip().lower()
+    return v if v in ("foto", "reel", "album") else "foto"
+
+
 def carrusel_facebook() -> bool:
     """NAC_CARRUSEL_FB=0: el carrusel de las 22 sale solo en Instagram."""
     return (os.environ.get("NAC_CARRUSEL_FB") or "1").strip() != "0"
@@ -1032,7 +1040,15 @@ def carrusel(mem: dict, publicar: bool, carpeta: Path, ahora: datetime, elegidas
     res = _resultado(publicar_carrusel, jpgs, caption, ahora.strftime("%Y%m%d"), False)
     res["piezas"] = [u for u, _ in elegidas]
     if carrusel_facebook():
-        res["facebook"] = _resultado(publicar_album_facebook, jpgs, texto_album_facebook(titulares, ahora))
+        texto_fb = texto_album_facebook(titulares, ahora)
+        if fb_resumen() == "album":
+            res["facebook"] = _resultado(publicar_album_facebook, jpgs, texto_fb)
+        elif fb_resumen() == "reel":
+            mp4, _portada = video_del_resumen(jpgs, carpeta / f"resumen_{ahora:%Y%m%d}.mp4", ahora)
+            pieza_fb = {"descripcion_tiktok": texto_fb, "video": {"duracion": SEG_POR_PLACA_RESUMEN * 10, "alto": 1920}}
+            res["facebook"] = _resultado(PUB.publicar_facebook, pieza_fb, mp4)
+        else:
+            res["facebook"] = _resultado(publicar_foto_facebook, Path(jpgs[0]), texto_fb)
     mem["carruseles"][dia] = res
     return res
 

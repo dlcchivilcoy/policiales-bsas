@@ -1170,6 +1170,9 @@ _noche = [dict(nota_cat("El Gobierno anunció una baja de retenciones al trigo y
 llamadas.clear()
 _album = []
 PA.publicar_album_facebook = lambda jpgs, msg: _album.append((len(jpgs), msg)) or {"id": "album", "fotos": len(jpgs)}
+_foto_fb = []
+_o_foto = PA.publicar_foto_facebook
+PA.publicar_foto_facebook = lambda jpg, msg: _foto_fb.append((str(jpg), msg)) or {"id": "foto"}
 inf_c = PA.pasada(True, redactar=redactar_lam, notas=_noche, notas_variedad=[], agenda=True,
                   leer_pagina=lambda u: SIN)
 _c = inf_c.get("carrusel") or {}
@@ -1185,9 +1188,10 @@ chequear("agenda 22: lo nuevo de la noche también queda como nota en la web",
 chequear("agenda 22: las de la web de las 4 que no son generales (viral, mundo, serie) no van al carrusel",
          not any(t in " ".join(e["titular"] for e in inf_c.get("elegidas_carrusel") or [])
                  for t in ("perro", "Elecciones", "Mafalda")))
-chequear("agenda 22: el mismo carrusel sale como álbum en Facebook, con el link a la sección",
-         _album and _album[0][0] == 6 and PA.SECCION_WEB in _album[0][1]
-         and (_c.get("facebook") or {}).get("estado") == "ok")
+chequear("agenda 22 (28/11/2026): en Facebook, sin álbum: UNA foto con el link a la sección",
+         not _album and len(_foto_fb) == 1 and _foto_fb[0][0].endswith("carrusel_01.jpg")
+         and PA.SECCION_WEB in _foto_fb[0][1] and (_c.get("facebook") or {}).get("estado") == "ok")
+PA.publicar_foto_facebook = _o_foto
 chequear("agenda 22: ni Short ni reels", not any(l[0] == "youtube" for l in llamadas))
 chequear("carrusel: el texto numera hasta 10",
          "🔟 Diez" in PA.caption_carrusel([f"T{i}" for i in range(9)] + ["Diez"], _lun(22)))
