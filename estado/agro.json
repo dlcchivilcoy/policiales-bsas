@@ -22455,6 +22455,94 @@
       "urgente": false,
       "potencial_carrusel": 3,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "77b269c298b81b6c": {
+      "conversacion": 5,
+      "historia_concreta": 10,
+      "cercania_pba": 8,
+      "interes_productores": 9,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 45,
+      "commercial_score": 38,
+      "subtema": "empresas",
+      "tema": "laboratorio cdv",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una empresa nacional grande que invierte, pero queda lejos y no toca de cerca el día a día del productor de Chivilcoy.",
+      "tema_doc": "sanidad",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        48,
+        41
+      ]
+    },
+    "d7c0b40c39609539": {
+      "conversacion": 18,
+      "historia_concreta": 15,
+      "cercania_pba": 15,
+      "interes_productores": 15,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 80,
+      "commercial_score": 75,
+      "subtema": "agro",
+      "tema": "clima extremo",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "El clima extremo y los pronósticos de la Bolsa de Cereales interesan y preocupan directamente a todos los productores de la zona.",
+      "tema_doc": "clima",
+      "urgente": true,
+      "potencial_carrusel": 7,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "1db0288d825229c0": {
+      "conversacion": 6,
+      "historia_concreta": 12,
+      "cercania_pba": 0,
+      "interes_productores": 5,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 35,
+      "commercial_score": 30,
+      "subtema": "empresas",
+      "tema": "zozzoli sa",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Inversión importante en Corrientes pero sin impacto directo ni cercanía para el público de Chivilcoy y la región.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "586a53a517ae37b5": {
+      "conversacion": 11,
+      "historia_concreta": 15,
+      "cercania_pba": 2,
+      "interes_productores": 11,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 53,
+      "commercial_score": 50,
+      "subtema": "agro",
+      "tema": "historia de vida",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una buena historia humana de un productor grande en el norte, pero queda lejos geográficamente de nuestra zona.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        58,
+        48
+      ]
     }
   },
   "indice": {
@@ -23966,7 +24054,11 @@
       "https://presentenoticias.com/noticias/2026/11/28/23481-el-senado-convirtio-en-ley-el-proyecto-de-vandalismo-rural-habra-penas-de-hasta-10-anos-de-prision": "2026-11-28",
       "https://agrositio.com.ar/canal-agrositio/30-online/249553-mario-navarro-el-climatologo-que-pasa-con-el-nino-y-cuando-va-a-llover-bien.html": "2026-11-28",
       "https://agrositio.com.ar/noticia/249551-la-liquidacion-de-divisas-del-agro-del-2027-seria-la-segunda-mas-alta-de-la-historia-argentina.html": "2026-11-28",
-      "https://bichosdecampo.com/se-abre-un-compas-de-espera-en-el-mercado-internacional-de-fertilizantes-nitrogenados-con-una-nueva-licitacion-en-india": "2026-11-28"
+      "https://bichosdecampo.com/se-abre-un-compas-de-espera-en-el-mercado-internacional-de-fertilizantes-nitrogenados-con-una-nueva-licitacion-en-india": "2026-11-28",
+      "https://bichosdecampo.com/persiguiendo-el-sueno-de-fabricar-500-millones-de-vacunas-veterinarias-al-ano-cdv-acelera-el-paso-con-su-tercera-planta-industrial-creemos-que-la-prevencion-es-la-mejor-herramienta": "2026-11-28",
+      "https://lanacion.com.ar/economia/campo/el-nino-del-calor-agobiante-a-las-heladas-advierten-sobre-fenomenos-extremos-nid28112026": "2026-11-28",
+      "https://lanacion.com.ar/economia/campo/inversion-de-us20-millones-una-empresa-familiar-inauguro-una-fabrica-para-procesar-500-toneladas-nid28112026": "2026-11-28",
+      "https://lanacion.com.ar/economia/campo/despego-como-piloto-aposto-todo-a-una-empresa-de-pulverizacion-y-a-los-73-anos-maneja-una-potencia-nid28112026": "2026-11-28"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 17 noviembre 2026": "2026-11-17",
@@ -25476,7 +25568,11 @@
       "el senado convirtio en ley el proyecto de vandalismo rural habra penas de hasta 10 anos de prision": "2026-11-28",
       "mario navarro el climatologo que pasa con el nino y cuando va a llover bien": "2026-11-28",
       "el agro aportaria us 39 298 mill en 2027 y lograria la segunda mayor liquidacion de la historia": "2026-11-28",
-      "se abre un compas de espera en el mercado internacional de fertilizantes nitrogenados con una nueva licitacion en india": "2026-11-28"
+      "se abre un compas de espera en el mercado internacional de fertilizantes nitrogenados con una nueva licitacion en india": "2026-11-28",
+      "persiguiendo el sueno de fabricar 500 millones de vacunas veterinarias al ano cdv acelera el paso con su tercera planta industrial creemos que la prevencion es la mejor herramienta": "2026-11-28",
+      "el nino del calor agobiante a las heladas advierten sobre fenomenos extremos": "2026-11-28",
+      "inversion de us 20 millones una empresa familiar inauguro una fabrica para procesar 500 toneladas diarias de madera y vender al mundo": "2026-11-28",
+      "despego como piloto aposto todo a una empresa de pulverizacion y a los 73 anos maneja una potencia con miles de hectareas": "2026-11-28"
     },
     "hash": {
       "d217b96fd9226847": "2026-11-17",
@@ -26986,69 +27082,14 @@
       "d2360ca105380e8c": "2026-11-28",
       "bacfd0210d0a5b75": "2026-11-28",
       "9ebb0d0272713291": "2026-11-28",
-      "82eeb9629159f66e": "2026-11-28"
+      "82eeb9629159f66e": "2026-11-28",
+      "77b269c298b81b6c": "2026-11-28",
+      "d7c0b40c39609539": "2026-11-28",
+      "1db0288d825229c0": "2026-11-28",
+      "586a53a517ae37b5": "2026-11-28"
     }
   },
   "elegidas": [
-    {
-      "id": "80a3a6cc379e",
-      "cuando": "2026-11-20T17:30-03:00",
-      "titulo_original": "“Vamos a salir adelante”: Plantium busca su reestructuración y se presentó en concurso de acreedores",
-      "descripcion": "La firma publicó un comunicado en sus redes donde ratificó que no cerró y que sigue operando, pero que tuvo que encarar una “decisión dolorosa” con el fin de “preservar la continuidad”.",
-      "fuente": "Infocampo",
-      "url": "https://www.infocampo.com.ar/vamos-a-salir-adelante-plantium-busca-su-reestructuracion-y-se-presento-en-concurso-de-acreedores/",
-      "titular": "Plantium se presentó en concurso preventivo para reestructurar su deuda",
-      "volanta": "AgTech",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 11,
-        "cercania_pba": 10,
-        "interes_productores": 11,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 61,
-        "commercial_score": 45,
-        "subtema": "maquinaria",
-        "tema": "plantium",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "La crisis de una empresa nacional de tecnología agrícola conocida preocupa a contratistas y usuarios.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          59,
-          62
-        ],
-        "de_zona": false,
-        "policial_rural": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-20T17:30:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "287b45a8-c6c7-4059-8f63-0c56380a66ba",
-          "slug": "plantium-se-presento-en-concurso-preventivo-y-busca-5a6c75",
-          "url": "https://www.diariolacampaña.com.ar/n/plantium-se-presento-en-concurso-preventivo-y-busca-5a6c75",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18201054544344968",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "id": "101271341650483_1768360271961636",
-          "fotos": 6
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_80a3a6cc379e_portada.jpg"
-    },
     {
       "id": "b775144dbe84",
       "cuando": "2026-11-20T18:04-03:00",
@@ -30829,76 +30870,119 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_941cfa24b12d_portada.jpg"
-    }
-  ],
-  "pendientes": [
+    },
     {
-      "id": "d1f8353d71ec",
-      "rep": {
-        "id": "d1f8353d71ec",
-        "fuente": "Agrositio",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-        "url": "https://www.agrositio.com.ar/canal-agrositio/30-online/249553-mario-navarro-el-climatologo-que-pasa-con-el-nino-y-cuando-va-a-llover-bien.html",
-        "canonical_url": "https://agrositio.com.ar/canal-agrositio/30-online/249553-mario-navarro-el-climatologo-que-pasa-con-el-nino-y-cuando-va-a-llover-bien.html",
-        "titulo": "Mario Navarro el climatólogo: ¿qué pasa con el Niño y cuando va a llover bien?",
-        "titulo_norm": "mario navarro el climatologo que pasa con el nino y cuando va a llover bien",
-        "descripcion": "Todo el año conversando sobre El Niño. Muchas expectativas para la siembra de gruesa. Zonas en donde llovió mucho y otras con faltantes. Una demanda que se va haciendo creciente. Lo entrevistamos al climatólogo Mario Navarro, explicándonos que el fenómeno del Niño se manifestará con lluvias irregulares y eventos extremos desde mediados de diciembre y enero. Afectando principalmente la zona núcleo y el norte argentino. Prevén pérdidas agrícolas y un ciclo con altibajos hasta mayo...",
-        "imagen_url": "https://agrotv.agrositio.com/placas/oxX1BUb07p4.jpg",
-        "autor": "info@agrositio.com (Canal Agrositio)",
-        "publicado": "2026-11-28T15:55-03:00",
-        "capturado": "2026-11-28T16:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "bacfd0210d0a5b75",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "d1f8353d71ec",
-          "fuente": "Agrositio",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-          "url": "https://www.agrositio.com.ar/canal-agrositio/30-online/249553-mario-navarro-el-climatologo-que-pasa-con-el-nino-y-cuando-va-a-llover-bien.html",
-          "canonical_url": "https://agrositio.com.ar/canal-agrositio/30-online/249553-mario-navarro-el-climatologo-que-pasa-con-el-nino-y-cuando-va-a-llover-bien.html",
-          "titulo": "Mario Navarro el climatólogo: ¿qué pasa con el Niño y cuando va a llover bien?",
-          "titulo_norm": "mario navarro el climatologo que pasa con el nino y cuando va a llover bien",
-          "descripcion": "Todo el año conversando sobre El Niño. Muchas expectativas para la siembra de gruesa. Zonas en donde llovió mucho y otras con faltantes. Una demanda que se va haciendo creciente. Lo entrevistamos al climatólogo Mario Navarro, explicándonos que el fenómeno del Niño se manifestará con lluvias irregulares y eventos extremos desde mediados de diciembre y enero. Afectando principalmente la zona núcleo y el norte argentino. Prevén pérdidas agrícolas y un ciclo con altibajos hasta mayo...",
-          "imagen_url": "https://agrotv.agrositio.com/placas/oxX1BUb07p4.jpg",
-          "autor": "info@agrositio.com (Canal Agrositio)",
-          "publicado": "2026-11-28T15:55-03:00",
-          "capturado": "2026-11-28T16:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "bacfd0210d0a5b75",
-          "localidad_medio": ""
-        }
-      ],
+      "id": "66eeb4682b64",
+      "cuando": "2026-11-28T17:45-03:00",
+      "titulo_original": "El Niño: del calor agobiante a las heladas, advierten sobre fenómenos extremos",
+      "descripcion": "La Bolsa de Cereales de Buenos Aires anticipó lluvias abundantes en sectores del centro y el norte de la región pampeana durante los próximos días",
+      "fuente": "LA NACION Campo",
+      "url": "https://www.lanacion.com.ar/economia/campo/el-nino-del-calor-agobiante-a-las-heladas-advierten-sobre-fenomenos-extremos-nid28112026/",
+      "titular": "Alerta climática por lluvias de hasta 150 milímetros y heladas",
+      "volanta": "Clima",
       "score": {
-        "conversacion": 15,
-        "historia_concreta": 5,
+        "conversacion": 18,
+        "historia_concreta": 15,
         "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 7,
+        "interes_productores": 15,
+        "impacto_economico": 8,
         "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 61,
-        "commercial_score": 40,
+        "potencial_reel": 4,
+        "ai_score": 80,
+        "commercial_score": 75,
         "subtema": "agro",
-        "tema": "clima",
+        "tema": "clima extremo",
         "ambito": "argentina",
         "sensible": false,
-        "explicacion": "Interesa por el pronóstico de lluvias para la campaña gruesa, aunque es una entrevista general.",
+        "explicacion": "El clima extremo y los pronósticos de la Bolsa de Cereales interesan y preocupan directamente a todos los productores de la zona.",
         "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 6,
+        "urgente": true,
+        "potencial_carrusel": 7,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": true,
+        "de_zona": false,
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false
       },
-      "cuando": "2026-11-28T16:30-03:00"
+      "apta": false,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-11-28T17:45:00-03:00"
+    }
+  ],
+  "pendientes": [
+    {
+      "id": "8fc545fb5b2c",
+      "rep": {
+        "id": "8fc545fb5b2c",
+        "fuente": "LA NACION Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
+        "url": "https://www.lanacion.com.ar/economia/campo/despego-como-piloto-aposto-todo-a-una-empresa-de-pulverizacion-y-a-los-73-anos-maneja-una-potencia-nid28112026/",
+        "canonical_url": "https://lanacion.com.ar/economia/campo/despego-como-piloto-aposto-todo-a-una-empresa-de-pulverizacion-y-a-los-73-anos-maneja-una-potencia-nid28112026",
+        "titulo": "Despegó como piloto, apostó todo a una empresa de pulverización y a los 73 años maneja una potencia con miles de hectáreas",
+        "titulo_norm": "despego como piloto aposto todo a una empresa de pulverizacion y a los 73 anos maneja una potencia con miles de hectareas",
+        "descripcion": "En el norte, Santiago Seiler lleva adelante un planteo productivo con agricultura, cría y un feedlot",
+        "imagen_url": "https://resizer.glanacion.com/resizer/v2/GAUB7FBN2FAHROHP4KGVRVBXDU.JPG?auth=5a9ccb24177d65fc93253b5edb7fa2a860f3f04a4da4b7bacf017697e0af83ac&smart=true",
+        "autor": "Carlos Marin Moreno",
+        "publicado": "2026-11-28T16:41-03:00",
+        "capturado": "2026-11-28T17:45-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "586a53a517ae37b5",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "8fc545fb5b2c",
+          "fuente": "LA NACION Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
+          "url": "https://www.lanacion.com.ar/economia/campo/despego-como-piloto-aposto-todo-a-una-empresa-de-pulverizacion-y-a-los-73-anos-maneja-una-potencia-nid28112026/",
+          "canonical_url": "https://lanacion.com.ar/economia/campo/despego-como-piloto-aposto-todo-a-una-empresa-de-pulverizacion-y-a-los-73-anos-maneja-una-potencia-nid28112026",
+          "titulo": "Despegó como piloto, apostó todo a una empresa de pulverización y a los 73 años maneja una potencia con miles de hectáreas",
+          "titulo_norm": "despego como piloto aposto todo a una empresa de pulverizacion y a los 73 anos maneja una potencia con miles de hectareas",
+          "descripcion": "En el norte, Santiago Seiler lleva adelante un planteo productivo con agricultura, cría y un feedlot",
+          "imagen_url": "https://resizer.glanacion.com/resizer/v2/GAUB7FBN2FAHROHP4KGVRVBXDU.JPG?auth=5a9ccb24177d65fc93253b5edb7fa2a860f3f04a4da4b7bacf017697e0af83ac&smart=true",
+          "autor": "Carlos Marin Moreno",
+          "publicado": "2026-11-28T16:41-03:00",
+          "capturado": "2026-11-28T17:45-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "586a53a517ae37b5",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 11,
+        "historia_concreta": 15,
+        "cercania_pba": 2,
+        "interes_productores": 11,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 53,
+        "commercial_score": 50,
+        "subtema": "agro",
+        "tema": "historia de vida",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Es una buena historia humana de un productor grande en el norte, pero queda lejos geográficamente de nuestra zona.",
+        "tema_doc": "campana",
+        "urgente": false,
+        "potencial_carrusel": 4,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          58,
+          48
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-11-28T17:45-03:00"
     },
     {
       "id": "a68dc24ce502",
@@ -31401,146 +31485,6 @@
       "cuando": "2026-11-27T17:45-03:00"
     },
     {
-      "id": "e7731a4aa6b0",
-      "rep": {
-        "id": "e7731a4aa6b0",
-        "fuente": "Infocampo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.infocampo.com.ar/feed/",
-        "url": "https://www.infocampo.com.ar/la-crisis-de-pauny-sigue-sin-una-salida-propia-negocian-con-dos-potenciales-inversores/",
-        "canonical_url": "https://infocampo.com.ar/la-crisis-de-pauny-sigue-sin-una-salida-propia-negocian-con-dos-potenciales-inversores",
-        "titulo": "La crisis de Pauny sigue: sin una salida propia, negocian con dos potenciales inversores",
-        "titulo_norm": "la crisis de pauny sigue sin una salida propia negocian con dos potenciales inversores",
-        "descripcion": "Este viernes hubo una nueva audiencia en Las Varillas sin resultado positivo. Pauny no cumplió con la posibilidad que había deslizado de empezar a pagar las quincenas adeudadas. Los trabajadores ya recurren a medidas judiciales.",
-        "imagen_url": "",
-        "autor": "Favio Re",
-        "publicado": "2026-11-27T16:26-03:00",
-        "capturado": "2026-11-27T16:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "77dd40c3c404c007",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "e7731a4aa6b0",
-          "fuente": "Infocampo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.infocampo.com.ar/feed/",
-          "url": "https://www.infocampo.com.ar/la-crisis-de-pauny-sigue-sin-una-salida-propia-negocian-con-dos-potenciales-inversores/",
-          "canonical_url": "https://infocampo.com.ar/la-crisis-de-pauny-sigue-sin-una-salida-propia-negocian-con-dos-potenciales-inversores",
-          "titulo": "La crisis de Pauny sigue: sin una salida propia, negocian con dos potenciales inversores",
-          "titulo_norm": "la crisis de pauny sigue sin una salida propia negocian con dos potenciales inversores",
-          "descripcion": "Este viernes hubo una nueva audiencia en Las Varillas sin resultado positivo. Pauny no cumplió con la posibilidad que había deslizado de empezar a pagar las quincenas adeudadas. Los trabajadores ya recurren a medidas judiciales.",
-          "imagen_url": "",
-          "autor": "Favio Re",
-          "publicado": "2026-11-27T16:26-03:00",
-          "capturado": "2026-11-27T16:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "77dd40c3c404c007",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 18,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 78,
-        "commercial_score": 75,
-        "subtema": "empresas",
-        "tema": "pauny",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Grave crisis en una emblemática fábrica de tractores que preocupa a todo el sector metalmecánico rural.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-11-27T16:30-03:00"
-    },
-    {
-      "id": "9606da9d3036",
-      "rep": {
-        "id": "9606da9d3036",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/mensajes-preocupantes-para-los-productores-argentinos-llegan-desde-europa-alla-creen-que-la-unica-plataforma-habilitada-es-visec-y-avisan-que-si-argentina-no-es-considerada-de-riesgo-bajo-es-por/",
-        "canonical_url": "https://bichosdecampo.com/mensajes-preocupantes-para-los-productores-argentinos-llegan-desde-europa-alla-creen-que-la-unica-plataforma-habilitada-es-visec-y-avisan-que-si-argentina-no-es-considerada-de-riesgo-bajo-es-por",
-        "titulo": "Mensajes preocupantes para los productores argentinos llegan desde Europa: Alla creen que la única plataforma habilitada es Visec y avisan que si Argentina no es considerada de “riesgo bajo” es por una posible contaminación con la soja HB4",
-        "titulo_norm": "mensajes preocupantes para los productores argentinos llegan desde europa alla creen que la unica plataforma habilitada es visec y avisan que si argentina no es considerada de riesgo bajo es por una posible contaminacion con la soja hb4",
-        "descripcion": "La Sociedad Rural Argentina (SRA) convocó este viernes a la mañana a un interesante seminario virtual para analizar las posibles consecuencias de la política antideforestación de la Unión Europa (UE), que se pondrá en práctica desde enero de 2027. El bloque exige a sus proveedores de materias primas, entre ellos la Argentina, que certifique que […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/11/jorge-de-saja.jpg",
-        "autor": "Matias Longoni",
-        "publicado": "2026-11-27T12:11-03:00",
-        "capturado": "2026-11-27T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "305391bda549ab0f",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "9606da9d3036",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/mensajes-preocupantes-para-los-productores-argentinos-llegan-desde-europa-alla-creen-que-la-unica-plataforma-habilitada-es-visec-y-avisan-que-si-argentina-no-es-considerada-de-riesgo-bajo-es-por/",
-          "canonical_url": "https://bichosdecampo.com/mensajes-preocupantes-para-los-productores-argentinos-llegan-desde-europa-alla-creen-que-la-unica-plataforma-habilitada-es-visec-y-avisan-que-si-argentina-no-es-considerada-de-riesgo-bajo-es-por",
-          "titulo": "Mensajes preocupantes para los productores argentinos llegan desde Europa: Alla creen que la única plataforma habilitada es Visec y avisan que si Argentina no es considerada de “riesgo bajo” es por una posible contaminación con la soja HB4",
-          "titulo_norm": "mensajes preocupantes para los productores argentinos llegan desde europa alla creen que la unica plataforma habilitada es visec y avisan que si argentina no es considerada de riesgo bajo es por una posible contaminacion con la soja hb4",
-          "descripcion": "La Sociedad Rural Argentina (SRA) convocó este viernes a la mañana a un interesante seminario virtual para analizar las posibles consecuencias de la política antideforestación de la Unión Europa (UE), que se pondrá en práctica desde enero de 2027. El bloque exige a sus proveedores de materias primas, entre ellos la Argentina, que certifique que […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/11/jorge-de-saja.jpg",
-          "autor": "Matias Longoni",
-          "publicado": "2026-11-27T12:11-03:00",
-          "capturado": "2026-11-27T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "305391bda549ab0f",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 11,
-        "historia_concreta": 8,
-        "cercania_pba": 12,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 57,
-        "commercial_score": 52,
-        "subtema": "agro",
-        "tema": "soja hb4",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Exigencias de Europa y temor por la soja HB4, afecta a exportadores y productores.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          59,
-          57
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-11-27T14:01-03:00"
-    },
-    {
       "id": "f2538abd7eaa",
       "rep": {
         "id": "f2538abd7eaa",
@@ -31683,78 +31627,6 @@
         "empresa_agro": false
       },
       "cuando": "2026-11-27T10:10-03:00"
-    },
-    {
-      "id": "204d9c1a0a38",
-      "rep": {
-        "id": "204d9c1a0a38",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/tiene-47-anos-alejandra-gribaldo-la-mujer-detras-de-una-investigacion-clave-en-un-gigante-de-las-nid27112026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/tiene-47-anos-alejandra-gribaldo-la-mujer-detras-de-una-investigacion-clave-en-un-gigante-de-las-nid27112026",
-        "titulo": "Tiene 47 años: Alejandra Gribaldo, la mujer detrás de una investigación clave en un gigante de las cervezas",
-        "titulo_norm": "tiene 47 anos alejandra gribaldo la mujer detras de una investigacion clave en un gigante de las cervezas",
-        "descripcion": "Es ingeniera agrónoma y dirige el área de mejoramiento genético de cebada e Investigación y Desarrollo de Cervecería y Maltería Quilmes en Tres Arroyos, donde lidera un equipo que tarda hasta doce años en lograr cada nueva variedad del cultivo",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/IWNI3GNIQNAYZFLE54D3MK2YN4.jpeg?auth=2e91ef9be738d93eb9fee852e439585f996421c4f4b623384f2b47a5671dddac&smart=true",
-        "autor": "Belkis Martínez",
-        "publicado": "2026-11-27T06:30-03:00",
-        "capturado": "2026-11-27T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "7e3e56bcd54d2a13",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "204d9c1a0a38",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/tiene-47-anos-alejandra-gribaldo-la-mujer-detras-de-una-investigacion-clave-en-un-gigante-de-las-nid27112026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/tiene-47-anos-alejandra-gribaldo-la-mujer-detras-de-una-investigacion-clave-en-un-gigante-de-las-nid27112026",
-          "titulo": "Tiene 47 años: Alejandra Gribaldo, la mujer detrás de una investigación clave en un gigante de las cervezas",
-          "titulo_norm": "tiene 47 anos alejandra gribaldo la mujer detras de una investigacion clave en un gigante de las cervezas",
-          "descripcion": "Es ingeniera agrónoma y dirige el área de mejoramiento genético de cebada e Investigación y Desarrollo de Cervecería y Maltería Quilmes en Tres Arroyos, donde lidera un equipo que tarda hasta doce años en lograr cada nueva variedad del cultivo",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/IWNI3GNIQNAYZFLE54D3MK2YN4.jpeg?auth=2e91ef9be738d93eb9fee852e439585f996421c4f4b623384f2b47a5671dddac&smart=true",
-          "autor": "Belkis Martínez",
-          "publicado": "2026-11-27T06:30-03:00",
-          "capturado": "2026-11-27T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "7e3e56bcd54d2a13",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 15,
-        "cercania_pba": 10,
-        "interes_productores": 11,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 60,
-        "commercial_score": 55,
-        "subtema": "empresas",
-        "tema": "cebada quilmes",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Historia de vida y desarrollo de una investigadora en una maltería conocida.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          59,
-          61
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-11-27T07:00-03:00"
     },
     {
       "id": "387cdf643769",
@@ -31901,7 +31773,7 @@
       "cuando": "2026-11-27T07:00-03:00"
     }
   ],
-  "actualizado": "2026-11-28T17:10:40-03:00",
+  "actualizado": "2026-11-28T17:49:07-03:00",
   "tema_ultimo": "grafito",
   "historias": {
     "2026-11-20T18:00:00-03:00": {
@@ -37550,7 +37422,10 @@
     "9fa2f672bf06": "2026-11-28T12:05",
     "941cfa24b12d": "2026-11-28T14:01",
     "d1f8353d71ec": "2026-11-28T16:30",
-    "28198732b7fe": "2026-11-28T10:10"
+    "28198732b7fe": "2026-11-28T10:10",
+    "66eeb4682b64": "2026-11-28T17:45",
+    "8fc545fb5b2c": "2026-11-28T17:45",
+    "84caf8f28da6": "2026-11-28T17:45"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
