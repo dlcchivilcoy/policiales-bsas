@@ -19859,6 +19859,74 @@
       "urgente": true,
       "potencial_carrusel": 4,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "32fd22c04be26a46": {
+      "conversacion": 10,
+      "historia_concreta": 14,
+      "cercania_pba": 10,
+      "interes_productores": 8,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 55,
+      "commercial_score": 45,
+      "subtema": "agro",
+      "tema": "inta",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una historia local sobre una científica premiada, pero a la gente del campo le queda algo lejos.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        51,
+        58
+      ]
+    },
+    "2525c32201580085": {
+      "conversacion": 15,
+      "historia_concreta": 10,
+      "cercania_pba": 15,
+      "interes_productores": 15,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 69,
+      "commercial_score": 55,
+      "subtema": "ganaderia",
+      "tema": "engorde",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Toca el bolsillo directo del ganadero de la zona con las cuentas finas del negocio.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "2373430179f317a3": {
+      "conversacion": 8,
+      "historia_concreta": 4,
+      "cercania_pba": 8,
+      "interes_productores": 8,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 42,
+      "commercial_score": 28,
+      "subtema": "mercados",
+      "tema": "retenciones",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Mucha plata y estimaciones macroeconómicas, pero al productor local no le cambia el día a día.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        52,
+        30
+      ]
     }
   },
   "indice": {
@@ -21226,7 +21294,12 @@
       "https://bichosdecampo.com/una-inedita-experiencia-de-monitoreo-del-riego-se-realiza-en-salta-con-apoyo-de-los-productores-en-cafayate-se-miden-50-perforaciones-cada-seis-meses-para-analizar-la-cantidad-y-la-calidad-del-agua": "2026-11-29",
       "https://tn.com.ar/campo/2026/11/29/zafra-2026-mas-cana-molida-que-en-2025-y-una-produccion-que-combina-azucar-y-bioetanol": "2026-11-29",
       "https://tn.com.ar/campo/2026/11/29/va-a-ser-un-ano-bueno-pero-no-extraordinario-el-trigo-de-la-zona-nucleo-arranca-con-buenos-rindes": "2026-11-29",
-      "https://latrochadigital.com.ar/2026/11/29/hay-tres-imputados-por-la-intoxicacion-fatal-de-pirovano": "2026-11-29"
+      "https://latrochadigital.com.ar/2026/11/29/hay-tres-imputados-por-la-intoxicacion-fatal-de-pirovano": "2026-11-29",
+      "https://infocampo.com.ar/dolar-blue-dolar-hoy-dolar-mep-en-cordoba-29-noviembre-2026": "2026-11-29",
+      "https://infocampo.com.ar/de-la-carne-a-pasto-a-un-huevo-protector-luciana-la-cientifica-del-inta-premiada-por-alimentar-el-futuro": "2026-11-29",
+      "https://lanacion.com.ar/economia/campo/dejo-de-ser-rentable-el-engorde-la-cuenta-que-hay-que-hacer-por-cada-kilo-ganado-nid29112026": "2026-11-29",
+      "https://clarin.com/rural/pleno-ano-electoral-campo-podria-realizar-segundo-mayor-aporte-dolares-historia_0_GlYwO4bOfV.html": "2026-11-29",
+      "https://noticiaslasflores.com.ar/interes-general/el-senado-convirtio-en-ley-al-proyecto-de-vandalismo-rural": "2026-11-29"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 18 noviembre 2026": "2026-11-18",
@@ -22592,7 +22665,12 @@
       "una inedita experiencia de monitoreo del riego se realiza en salta con apoyo de los productores en cafayate se miden 50 perforaciones cada seis meses para analizar la cantidad y la calidad del agua": "2026-11-29",
       "zafra 2026 mas cana molida que en 2025 y una produccion que combina azucar y bioetanol": "2026-11-29",
       "va a ser un ano bueno pero no extraordinario el trigo de la zona nucleo arranca con buenos rindes": "2026-11-29",
-      "hay tres imputados por la intoxicacion fatal de pirovano": "2026-11-29"
+      "hay tres imputados por la intoxicacion fatal de pirovano": "2026-11-29",
+      "dolar blue a cuanto cotizan hoy en cordoba 29 noviembre 2026": "2026-11-29",
+      "de la carne a pasto a un huevo protector luciana la cientifica del inta premiada por alimentar el futuro": "2026-11-29",
+      "dejo de ser rentable el engorde la cuenta que hay que hacer por cada kilo ganado": "2026-11-29",
+      "en pleno ano electoral el campo podria realizar el segundo mayor aporte de dolares de la historia": "2026-11-29",
+      "el senado convirtio en ley al proyecto de vandalismo rural": "2026-11-29"
     },
     "hash": {
       "6afcf50bd36cf5e8": "2026-11-18",
@@ -23958,65 +24036,15 @@
       "801d43dfb5b6e2c6": "2026-11-29",
       "d165432081010c7b": "2026-11-29",
       "fe750bf61a214f3c": "2026-11-29",
-      "a41f6abc64cd1f1d": "2026-11-29"
+      "a41f6abc64cd1f1d": "2026-11-29",
+      "9b18f0547aeaa495": "2026-11-29",
+      "32fd22c04be26a46": "2026-11-29",
+      "2525c32201580085": "2026-11-29",
+      "2373430179f317a3": "2026-11-29",
+      "e304c114d481a2f0": "2026-11-29"
     }
   },
   "elegidas": [
-    {
-      "id": "d6a24e7d4459",
-      "cuando": "2026-11-21T10:03-03:00",
-      "titulo_original": "El Niño, lluvias y erosión: el doble cultivo puede reducir un 73% la pérdida de suelo según el INTA",
-      "descripcion": "En años Niño, la pérdida de suelo por erosión hídrica puede aumentar un 46 %. Un estudio del Instituto de Suelos del INTA estimó que, con lluvias como las de El Niño 1997/98, considerado muy fuerte, la pérdida de suelo en Buenos Aires alcanzaría los 66 millones de toneladas anuales, frente a 45 mill",
-      "fuente": "Agrositio",
-      "url": "https://www.agrositio.com.ar/noticia/249432-en-anos-nino-la-perdida-de-suelo-por-erosion-hidrica-puede-aumentar-un-46-.html",
-      "titular": "El Niño erosiona 66 millones de toneladas de suelo en Buenos Aires",
-      "volanta": "Suelos",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 10,
-        "cercania_pba": 20,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 76,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "erosión y lluvias",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Trata sobre el impacto de El Niño y la pérdida de suelo en Buenos Aires, algo que le importa y preocupa directamente al productor local.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-21T10:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "5683d8bc-96f6-4a95-8427-133d226ed977",
-          "slug": "el-nino-en-buenos-aires-inta-advierte-una-erosion-de-hasta-66-daeaac",
-          "url": "https://www.diariolacampaña.com.ar/n/el-nino-en-buenos-aires-inta-advierte-una-erosion-de-hasta-66-daeaac",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18096315395669742",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "id": "101271341650483_1769112988553031",
-          "fotos": 6
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_d6a24e7d4459_portada.jpg"
-    },
     {
       "id": "7c11025879c7",
       "cuando": "2026-11-21T11:33-03:00",
@@ -27586,51 +27614,16 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_ef3c808786e6_portada.jpg"
-    }
-  ],
-  "pendientes": [
+    },
     {
       "id": "bde3168167f9",
-      "rep": {
-        "id": "bde3168167f9",
-        "fuente": "TN Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-        "url": "https://tn.com.ar/campo/2026/11/29/va-a-ser-un-ano-bueno-pero-no-extraordinario-el-trigo-de-la-zona-nucleo-arranca-con-buenos-rindes/",
-        "canonical_url": "https://tn.com.ar/campo/2026/11/29/va-a-ser-un-ano-bueno-pero-no-extraordinario-el-trigo-de-la-zona-nucleo-arranca-con-buenos-rindes",
-        "titulo": "“Va a ser un año bueno, pero no extraordinario”: el trigo de la zona núcleo arranca con buenos rindes",
-        "titulo_norm": "va a ser un ano bueno pero no extraordinario el trigo de la zona nucleo arranca con buenos rindes",
-        "descripcion": "",
-        "imagen_url": "https://tn.com.ar/resizer/v2/N6LTQT5P5JA4BHQ7UQE7HD7DEE.jpg?auth=5faa27f824a5536cf8b1539afa08d9533733f56947177af06dcc65aff2c110b4",
-        "autor": "",
-        "publicado": "2026-11-29T07:05-03:00",
-        "capturado": "2026-11-29T08:55-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "fe750bf61a214f3c",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "bde3168167f9",
-          "fuente": "TN Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-          "url": "https://tn.com.ar/campo/2026/11/29/va-a-ser-un-ano-bueno-pero-no-extraordinario-el-trigo-de-la-zona-nucleo-arranca-con-buenos-rindes/",
-          "canonical_url": "https://tn.com.ar/campo/2026/11/29/va-a-ser-un-ano-bueno-pero-no-extraordinario-el-trigo-de-la-zona-nucleo-arranca-con-buenos-rindes",
-          "titulo": "“Va a ser un año bueno, pero no extraordinario”: el trigo de la zona núcleo arranca con buenos rindes",
-          "titulo_norm": "va a ser un ano bueno pero no extraordinario el trigo de la zona nucleo arranca con buenos rindes",
-          "descripcion": "",
-          "imagen_url": "https://tn.com.ar/resizer/v2/N6LTQT5P5JA4BHQ7UQE7HD7DEE.jpg?auth=5faa27f824a5536cf8b1539afa08d9533733f56947177af06dcc65aff2c110b4",
-          "autor": "",
-          "publicado": "2026-11-29T07:05-03:00",
-          "capturado": "2026-11-29T08:55-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "fe750bf61a214f3c",
-          "localidad_medio": ""
-        }
-      ],
+      "cuando": "2026-11-29T10:10-03:00",
+      "titulo_original": "“Va a ser un año bueno, pero no extraordinario”: el trigo de la zona núcleo arranca con buenos rindes",
+      "descripcion": "",
+      "fuente": "TN Campo",
+      "url": "https://tn.com.ar/campo/2026/11/29/va-a-ser-un-ano-bueno-pero-no-extraordinario-el-trigo-de-la-zona-nucleo-arranca-con-buenos-rindes/",
+      "titular": "Trigo en zona núcleo: arranca la cosecha con rindes superiores al promedio",
+      "volanta": "Agricultura",
       "score": {
         "conversacion": 12,
         "historia_concreta": 10,
@@ -27655,7 +27648,102 @@
         "suceso": false,
         "empresa_agro": false
       },
-      "cuando": "2026-11-29T08:55-03:00"
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-11-29T10:10:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "f73dee44-9418-4fb8-8998-7e8ab14436d9",
+          "slug": "arranco-la-cosecha-de-trigo-en-la-zona-nucleo-con-rindes-cab4cd",
+          "url": "https://www.diariolacampaña.com.ar/n/arranco-la-cosecha-de-trigo-en-la-zona-nucleo-con-rindes-cab4cd",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "17984057994168095",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bde3168167f9_portada.jpg"
+    }
+  ],
+  "pendientes": [
+    {
+      "id": "014715ac2c77",
+      "rep": {
+        "id": "014715ac2c77",
+        "fuente": "Infocampo",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.infocampo.com.ar/feed/",
+        "url": "https://www.infocampo.com.ar/de-la-carne-a-pasto-a-un-huevo-protector-luciana-la-cientifica-del-inta-premiada-por-alimentar-el-futuro/",
+        "canonical_url": "https://infocampo.com.ar/de-la-carne-a-pasto-a-un-huevo-protector-luciana-la-cientifica-del-inta-premiada-por-alimentar-el-futuro",
+        "titulo": "De la carne a pasto a un huevo “protector”: Luciana, la científica del INTA premiada por “alimentar el futuro”",
+        "titulo_norm": "de la carne a pasto a un huevo protector luciana la cientifica del inta premiada por alimentar el futuro",
+        "descripcion": "Luciana Rossetti forma parte del Instituto de Tecnología de Alimentos del INTA y trabajó en carne, lácteos y pecanes. Integra el proyecto OvoProtect, premiado entre 135 proyectos, y contó a Infocampo qué hace falta para que llegue al mercado.",
+        "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/11/Equipo-OvoProtect-INCUINTA-BIONNOVO-1-scaled.jpg",
+        "autor": "Manuela Herzel",
+        "publicado": "2026-11-29T09:58-03:00",
+        "capturado": "2026-11-29T10:10-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "32fd22c04be26a46",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "014715ac2c77",
+          "fuente": "Infocampo",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.infocampo.com.ar/feed/",
+          "url": "https://www.infocampo.com.ar/de-la-carne-a-pasto-a-un-huevo-protector-luciana-la-cientifica-del-inta-premiada-por-alimentar-el-futuro/",
+          "canonical_url": "https://infocampo.com.ar/de-la-carne-a-pasto-a-un-huevo-protector-luciana-la-cientifica-del-inta-premiada-por-alimentar-el-futuro",
+          "titulo": "De la carne a pasto a un huevo “protector”: Luciana, la científica del INTA premiada por “alimentar el futuro”",
+          "titulo_norm": "de la carne a pasto a un huevo protector luciana la cientifica del inta premiada por alimentar el futuro",
+          "descripcion": "Luciana Rossetti forma parte del Instituto de Tecnología de Alimentos del INTA y trabajó en carne, lácteos y pecanes. Integra el proyecto OvoProtect, premiado entre 135 proyectos, y contó a Infocampo qué hace falta para que llegue al mercado.",
+          "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/11/Equipo-OvoProtect-INCUINTA-BIONNOVO-1-scaled.jpg",
+          "autor": "Manuela Herzel",
+          "publicado": "2026-11-29T09:58-03:00",
+          "capturado": "2026-11-29T10:10-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "32fd22c04be26a46",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 10,
+        "historia_concreta": 14,
+        "cercania_pba": 10,
+        "interes_productores": 8,
+        "impacto_economico": 5,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 55,
+        "commercial_score": 45,
+        "subtema": "agro",
+        "tema": "inta",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Es una historia local sobre una científica premiada, pero a la gente del campo le queda algo lejos.",
+        "tema_doc": "tecnologia",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          51,
+          58
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": true
+      },
+      "cuando": "2026-11-29T10:10-03:00"
     },
     {
       "id": "8fc545fb5b2c",
@@ -27874,30 +27962,9 @@
       "cuando": "2026-11-28T07:00-03:00"
     }
   ],
-  "actualizado": "2026-11-29T09:32:23-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-11-29T10:15:36-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
-    "2026-11-21T10:00:00-03:00": {
-      "bloque": "viral",
-      "items": [
-        {
-          "titular": "Girasol: Rosario será sede del remate del primer lote en marzo",
-          "url": "https://www.lacapital.com.ar/agro/rosario-sera-sede-del-remate-del-primer-lote-girasol-la-nueva-campana-n10293153.html",
-          "fuente": "La Capital",
-          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-11-21_1000_viral/viral.mp4",
-          "duracion": 22.0,
-          "con": "foto"
-        }
-      ],
-      "publicado": {
-        "instagram_prueba": {
-          "id": "17913571623581331"
-        },
-        "facebook": {
-          "id": "1174229871693394"
-        }
-      }
-    },
     "2026-11-21T10:20:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -33577,7 +33644,10 @@
     "8fc545fb5b2c": "2026-11-28T17:45",
     "84caf8f28da6": "2026-11-28T17:45",
     "ef3c808786e6": "2026-11-29T08:55",
-    "bde3168167f9": "2026-11-29T08:55"
+    "bde3168167f9": "2026-11-29T08:55",
+    "a38e8e46e5e1": "2026-11-29T10:10",
+    "014715ac2c77": "2026-11-29T10:10",
+    "781eb858ab62": "2026-11-29T10:10"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
