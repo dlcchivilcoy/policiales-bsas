@@ -19735,6 +19735,130 @@
       "urgente": false,
       "potencial_carrusel": 2,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "cc4c98b00ffb7360": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 5,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 31,
+      "commercial_score": 30,
+      "subtema": "mercados",
+      "tema": "liquidación de divisas",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es una proyección macroeconómica nacional que no le cambia el día a día al productor de la zona.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "f1371b2d293eb4bd": {
+      "conversacion": 6,
+      "historia_concreta": 9,
+      "cercania_pba": 5,
+      "interes_productores": 6,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 37,
+      "commercial_score": 32,
+      "subtema": "agro",
+      "tema": "plantas invasoras",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Toca un tema conocido en campos y pueblos pero queda a mitad de camino porque la prohibición es de Uruguay.",
+      "tema_doc": "sanidad",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        49,
+        26
+      ]
+    },
+    "801d43dfb5b6e2c6": {
+      "conversacion": 3,
+      "historia_concreta": 12,
+      "cercania_pba": 5,
+      "interes_productores": 6,
+      "impacto_economico": 3,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 36,
+      "commercial_score": 25,
+      "subtema": "agro",
+      "tema": "riego",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una experiencia interesante de monitoreo pero pasa demasiado lejos, en Salta.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "d165432081010c7b": {
+      "conversacion": 2,
+      "historia_concreta": 5,
+      "cercania_pba": 0,
+      "interes_productores": 2,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 20,
+      "commercial_score": 20,
+      "subtema": "agro",
+      "tema": "caña de azúcar",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "La producción azucarera del norte no le interesa al productor de Chivilcoy y la zona.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "fe750bf61a214f3c": {
+      "conversacion": 12,
+      "historia_concreta": 10,
+      "cercania_pba": 15,
+      "interes_productores": 15,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 67,
+      "commercial_score": 60,
+      "subtema": "agro",
+      "tema": "trigo",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Habla del arranque del trigo en la zona núcleo, algo que interesa directamente al productor local.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "a41f6abc64cd1f1d": {
+      "conversacion": 25,
+      "historia_concreta": 20,
+      "cercania_pba": 20,
+      "interes_productores": 15,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 91,
+      "commercial_score": 40,
+      "subtema": "agro",
+      "tema": "intoxicación y agroquímicos",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un hecho policial y judicial grave de la zona sobre uso de agroquímicos que genera fuerte impacto y conversación.",
+      "tema_doc": "sanidad",
+      "urgente": true,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -21093,7 +21217,16 @@
       "https://infocampo.com.ar/clima-hoy-en-la-plata-el-pronostico-del-tiempo-para-este-29-noviembre-2026": "2026-11-29",
       "https://infocampo.com.ar/clima-hoy-en-mar-del-plata-el-pronostico-del-tiempo-para-este-29-noviembre-2026": "2026-11-29",
       "https://infocampo.com.ar/clima-hoy-en-misiones-el-pronostico-del-tiempo-para-este-29-noviembre-2026": "2026-11-29",
-      "https://infocampo.com.ar/clima-hoy-en-buenos-aires-el-pronostico-del-tiempo-para-este-29-noviembre-2026": "2026-11-29"
+      "https://infocampo.com.ar/clima-hoy-en-buenos-aires-el-pronostico-del-tiempo-para-este-29-noviembre-2026": "2026-11-29",
+      "https://infocampo.com.ar/clima-hoy-en-mendoza-el-pronostico-del-tiempo-para-este-29-noviembre-2026": "2026-11-29",
+      "https://infocampo.com.ar/clima-hoy-en-tucuman-el-pronostico-del-tiempo-para-este-29-noviembre-2026": "2026-11-29",
+      "https://infocampo.com.ar/un-alivio-para-milei-en-el-ano-electoral-2027-tendria-la-2-mayor-liquidacion-de-divisas-de-la-historia": "2026-11-29",
+      "https://infocampo.com.ar/dolar-blue-hoy-a-cuanto-cotiza-el-29-noviembre-2026": "2026-11-29",
+      "https://bichosdecampo.com/de-raiz-mientras-uruguay-prohibe-cuatro-plantas-invasoras-que-tambien-se-cultivan-en-argentina-aca-hay-dos-miradas-sobre-lo-que-deberia-hacerse": "2026-11-29",
+      "https://bichosdecampo.com/una-inedita-experiencia-de-monitoreo-del-riego-se-realiza-en-salta-con-apoyo-de-los-productores-en-cafayate-se-miden-50-perforaciones-cada-seis-meses-para-analizar-la-cantidad-y-la-calidad-del-agua": "2026-11-29",
+      "https://tn.com.ar/campo/2026/11/29/zafra-2026-mas-cana-molida-que-en-2025-y-una-produccion-que-combina-azucar-y-bioetanol": "2026-11-29",
+      "https://tn.com.ar/campo/2026/11/29/va-a-ser-un-ano-bueno-pero-no-extraordinario-el-trigo-de-la-zona-nucleo-arranca-con-buenos-rindes": "2026-11-29",
+      "https://latrochadigital.com.ar/2026/11/29/hay-tres-imputados-por-la-intoxicacion-fatal-de-pirovano": "2026-11-29"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 18 noviembre 2026": "2026-11-18",
@@ -22450,7 +22583,16 @@
       "clima hoy en la plata el pronostico del tiempo para este 29 noviembre 2026": "2026-11-29",
       "clima hoy en mar del plata el pronostico del tiempo para este 29 noviembre 2026": "2026-11-29",
       "clima hoy en misiones el pronostico del tiempo para este 29 noviembre 2026": "2026-11-29",
-      "clima hoy en buenos aires el pronostico del tiempo para este 29 noviembre 2026": "2026-11-29"
+      "clima hoy en buenos aires el pronostico del tiempo para este 29 noviembre 2026": "2026-11-29",
+      "clima hoy en mendoza el pronostico del tiempo para este 29 noviembre 2026": "2026-11-29",
+      "clima hoy en tucuman el pronostico del tiempo para este 29 noviembre 2026": "2026-11-29",
+      "un alivio para milei en el ano electoral 2027 tendria la 2 mayor liquidacion de divisas de la historia": "2026-11-29",
+      "dolar blue hoy a cuanto cotiza el 29 noviembre 2026": "2026-11-29",
+      "de raiz mientras uruguay prohibe cuatro plantas invasoras que tambien se cultivan en argentina aca hay dos miradas sobre lo que deberia hacerse": "2026-11-29",
+      "una inedita experiencia de monitoreo del riego se realiza en salta con apoyo de los productores en cafayate se miden 50 perforaciones cada seis meses para analizar la cantidad y la calidad del agua": "2026-11-29",
+      "zafra 2026 mas cana molida que en 2025 y una produccion que combina azucar y bioetanol": "2026-11-29",
+      "va a ser un ano bueno pero no extraordinario el trigo de la zona nucleo arranca con buenos rindes": "2026-11-29",
+      "hay tres imputados por la intoxicacion fatal de pirovano": "2026-11-29"
     },
     "hash": {
       "6afcf50bd36cf5e8": "2026-11-18",
@@ -23807,7 +23949,16 @@
       "297db79fa01ae477": "2026-11-29",
       "7d69d064c2716a6b": "2026-11-29",
       "a02fbee9ad656c09": "2026-11-29",
-      "5f1bb9fcab5d69af": "2026-11-29"
+      "5f1bb9fcab5d69af": "2026-11-29",
+      "ff7e5f13010f3b6f": "2026-11-29",
+      "f383abf89fc396e4": "2026-11-29",
+      "cc4c98b00ffb7360": "2026-11-29",
+      "24289c7ed9278c77": "2026-11-29",
+      "f1371b2d293eb4bd": "2026-11-29",
+      "801d43dfb5b6e2c6": "2026-11-29",
+      "d165432081010c7b": "2026-11-29",
+      "fe750bf61a214f3c": "2026-11-29",
+      "a41f6abc64cd1f1d": "2026-11-29"
     }
   },
   "elegidas": [
@@ -27430,9 +27581,137 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_86cdb876c367_portada.jpg"
+    },
+    {
+      "id": "ef3c808786e6",
+      "cuando": "2026-11-29T08:55-03:00",
+      "titulo_original": "Hay tres imputados por la intoxicación fatal de Pirovano",
+      "descripcion": "La investigación por la muerte de Rosana Paola Camargo y sus dos hijos adolescentes sumó nuevos elementos. Los imputados son los propietarios del campo donde vivía la familia y un aplicador de agroquímicos. Las pericias bioquímicas detectaron niveles de monóxido de carbono en sangre de entre el 15% ",
+      "fuente": "La Trocha Digital",
+      "url": "https://www.latrochadigital.com.ar/2026/11/29/hay-tres-imputados-por-la-intoxicacion-fatal-de-pirovano/",
+      "titular": "Tres imputados por muerte y tóxicos en Pirovano",
+      "volanta": "Actualidad Rural",
+      "score": {
+        "conversacion": 25,
+        "historia_concreta": 20,
+        "cercania_pba": 20,
+        "interes_productores": 15,
+        "impacto_economico": 5,
+        "cercania_argentina": 5,
+        "potencial_reel": 1,
+        "ai_score": 91,
+        "commercial_score": 40,
+        "subtema": "agro",
+        "tema": "intoxicación y agroquímicos",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Es un hecho policial y judicial grave de la zona sobre uso de agroquímicos que genera fuerte impacto y conversación.",
+        "tema_doc": "sanidad",
+        "urgente": true,
+        "potencial_carrusel": 4,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": true,
+        "suceso": true,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-11-29T08:55:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "c2f7fa68-8f23-4291-b7e8-319560153d94",
+          "slug": "tres-imputados-por-la-muerte-de-una-familia-en-un-campo-de-282838",
+          "url": "https://www.diariolacampaña.com.ar/n/tres-imputados-por-la-muerte-de-una-familia-en-un-campo-de-282838",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18106482818416270",
+          "diapositivas": 5,
+          "colab": "si"
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        },
+        "colab_aceptada": {
+          "estado": "aceptada"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_ef3c808786e6_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "bde3168167f9",
+      "rep": {
+        "id": "bde3168167f9",
+        "fuente": "TN Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
+        "url": "https://tn.com.ar/campo/2026/11/29/va-a-ser-un-ano-bueno-pero-no-extraordinario-el-trigo-de-la-zona-nucleo-arranca-con-buenos-rindes/",
+        "canonical_url": "https://tn.com.ar/campo/2026/11/29/va-a-ser-un-ano-bueno-pero-no-extraordinario-el-trigo-de-la-zona-nucleo-arranca-con-buenos-rindes",
+        "titulo": "“Va a ser un año bueno, pero no extraordinario”: el trigo de la zona núcleo arranca con buenos rindes",
+        "titulo_norm": "va a ser un ano bueno pero no extraordinario el trigo de la zona nucleo arranca con buenos rindes",
+        "descripcion": "",
+        "imagen_url": "https://tn.com.ar/resizer/v2/N6LTQT5P5JA4BHQ7UQE7HD7DEE.jpg?auth=5faa27f824a5536cf8b1539afa08d9533733f56947177af06dcc65aff2c110b4",
+        "autor": "",
+        "publicado": "2026-11-29T07:05-03:00",
+        "capturado": "2026-11-29T08:55-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "fe750bf61a214f3c",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "bde3168167f9",
+          "fuente": "TN Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
+          "url": "https://tn.com.ar/campo/2026/11/29/va-a-ser-un-ano-bueno-pero-no-extraordinario-el-trigo-de-la-zona-nucleo-arranca-con-buenos-rindes/",
+          "canonical_url": "https://tn.com.ar/campo/2026/11/29/va-a-ser-un-ano-bueno-pero-no-extraordinario-el-trigo-de-la-zona-nucleo-arranca-con-buenos-rindes",
+          "titulo": "“Va a ser un año bueno, pero no extraordinario”: el trigo de la zona núcleo arranca con buenos rindes",
+          "titulo_norm": "va a ser un ano bueno pero no extraordinario el trigo de la zona nucleo arranca con buenos rindes",
+          "descripcion": "",
+          "imagen_url": "https://tn.com.ar/resizer/v2/N6LTQT5P5JA4BHQ7UQE7HD7DEE.jpg?auth=5faa27f824a5536cf8b1539afa08d9533733f56947177af06dcc65aff2c110b4",
+          "autor": "",
+          "publicado": "2026-11-29T07:05-03:00",
+          "capturado": "2026-11-29T08:55-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "fe750bf61a214f3c",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 10,
+        "cercania_pba": 15,
+        "interes_productores": 15,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 67,
+        "commercial_score": 60,
+        "subtema": "agro",
+        "tema": "trigo",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Habla del arranque del trigo en la zona núcleo, algo que interesa directamente al productor local.",
+        "tema_doc": "campana",
+        "urgente": false,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-11-29T08:55-03:00"
+    },
     {
       "id": "8fc545fb5b2c",
       "rep": {
@@ -27650,8 +27929,8 @@
       "cuando": "2026-11-28T07:00-03:00"
     }
   ],
-  "actualizado": "2026-11-29T08:17:30-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-11-29T08:59:28-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-11-21T10:00:00-03:00": {
       "bloque": "viral",
@@ -33330,7 +33609,9 @@
     "28198732b7fe": "2026-11-28T10:10",
     "66eeb4682b64": "2026-11-28T17:45",
     "8fc545fb5b2c": "2026-11-28T17:45",
-    "84caf8f28da6": "2026-11-28T17:45"
+    "84caf8f28da6": "2026-11-28T17:45",
+    "ef3c808786e6": "2026-11-29T08:55",
+    "bde3168167f9": "2026-11-29T08:55"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
