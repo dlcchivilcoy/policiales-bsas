@@ -20051,6 +20051,46 @@
       "urgente": false,
       "potencial_carrusel": 4,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "a722109df9eee73b": {
+      "conversacion": 3,
+      "historia_concreta": 2,
+      "cercania_pba": 0,
+      "interes_productores": 4,
+      "impacto_economico": 5,
+      "cercania_argentina": 3,
+      "potencial_reel": 0,
+      "ai_score": 17,
+      "commercial_score": 15,
+      "subtema": "mercados",
+      "tema": "soja",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un análisis técnico de mercado internacional que no le cambia el día a día al productor de Chivilcoy.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "f7825b74d4dd6b1f": {
+      "conversacion": 10,
+      "historia_concreta": 10,
+      "cercania_pba": 15,
+      "interes_productores": 12,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 62,
+      "commercial_score": 50,
+      "subtema": "ganaderia",
+      "tema": "inundaciones",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Da recomendaciones prácticas y directas ante inundaciones y plagas que interesan a cualquier vecino y trabajador rural de la zona.",
+      "tema_doc": "clima",
+      "urgente": true,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -21436,7 +21476,9 @@
       "https://bichosdecampo.com/el-sector-agroindustrial-argentino-sigue-trabajando-a-toda-maquina-para-poder-generar-divisas-que-luego-se-ofrecen-en-el-mercado-interno-a-precios-cuidados": "2026-11-29",
       "https://maquinac.com/2026/11/sany-presento-un-megacamion-electrico-de-240-toneladas-con-una-bateria-de-4-130-kwh": "2026-11-29",
       "https://maquinac.com/2026/11/maschio-gaspardo-presento-la-rastra-rotativa-jumbo-x8-de-8-metros": "2026-11-29",
-      "https://maquinac.com/2026/11/case-ih-concreto-una-operacion-one-shot-record-en-argentina": "2026-11-29"
+      "https://maquinac.com/2026/11/case-ih-concreto-una-operacion-one-shot-record-en-argentina": "2026-11-29",
+      "https://bichosdecampo.com/revancha-el-peso-relativo-de-la-harina-en-el-valor-integrado-de-la-soja-con-destino-industrial-recupero-protagonismo": "2026-11-29",
+      "https://noticiasagropecuarias.com/2026/11/29/el-renatre-deja-recomendaciones-para-prevenir-riesgos-ante-los-efectos-de-el-nino": "2026-11-29"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 18 noviembre 2026": "2026-11-18",
@@ -22820,7 +22862,9 @@
       "parece joda las divisas generadas por la exportacion de cereales y oleaginosas ya no alcanzan para cubrir la demanda de dolares a precios cuidados": "2026-11-29",
       "sany presento un megacamion electrico de 240 toneladas con una bateria de 4 130 kwh": "2026-11-29",
       "maschio gaspardo presento la rastra rotativa jumbo x8 de 8 metros": "2026-11-29",
-      "case ih concreto una operacion one shot record en argentina": "2026-11-29"
+      "case ih concreto una operacion one shot record en argentina": "2026-11-29",
+      "revancha el peso relativo de la harina en el valor integrado de la soja con destino industrial recupero protagonismo": "2026-11-29",
+      "el renatre deja recomendaciones para prevenir riesgos ante los efectos de el nino": "2026-11-29"
     },
     "hash": {
       "6afcf50bd36cf5e8": "2026-11-18",
@@ -24204,7 +24248,9 @@
       "123af23efcf7be09": "2026-11-29",
       "550fd814063e1dc0": "2026-11-29",
       "bcf40a5cbe2f260f": "2026-11-29",
-      "bbbff021b346ae5e": "2026-11-29"
+      "bbbff021b346ae5e": "2026-11-29",
+      "a722109df9eee73b": "2026-11-29",
+      "f7825b74d4dd6b1f": "2026-11-29"
     }
   },
   "elegidas": [
@@ -27738,6 +27784,62 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_6ce848863932_portada.jpg"
+    },
+    {
+      "id": "d9c90d7be996",
+      "cuando": "2026-11-29T16:30-03:00",
+      "titulo_original": "El RENATRE deja recomendaciones para prevenir riesgos ante los efectos de “El Niño”",
+      "descripcion": "Las inundaciones alteran los ecosistemas y pueden provocar el desplazamiento de animales silvestres hacia viviendas, galpones y zonas de actividad humana (NAP) Ante las intensas precipitaciones e inundaciones asociadas al...",
+      "fuente": "Noticias AgroPecuarias",
+      "url": "https://www.noticiasagropecuarias.com/2026/11/29/el-renatre-deja-recomendaciones-para-prevenir-riesgos-ante-los-efectos-de-el-nino/",
+      "titular": "El RENATRE emite medidas preventivas ante las inundaciones rurales",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 10,
+        "historia_concreta": 10,
+        "cercania_pba": 15,
+        "interes_productores": 12,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 62,
+        "commercial_score": 50,
+        "subtema": "ganaderia",
+        "tema": "inundaciones",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Da recomendaciones prácticas y directas ante inundaciones y plagas que interesan a cualquier vecino y trabajador rural de la zona.",
+        "tema_doc": "clima",
+        "urgente": true,
+        "potencial_carrusel": 8,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-11-29T16:30:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "1c23706e-636d-4da9-8075-b2a4aaae90a3",
+          "slug": "el-renatre-difunde-medidas-preventivas-para-trabajadores-7fe0a7",
+          "url": "https://www.diariolacampaña.com.ar/n/el-renatre-difunde-medidas-preventivas-para-trabajadores-7fe0a7",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18124419884051594",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_d9c90d7be996_portada.jpg"
     }
   ],
   "pendientes": [
@@ -27958,8 +28060,8 @@
       "cuando": "2026-11-28T07:00-03:00"
     }
   ],
-  "actualizado": "2026-11-29T14:41:31-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-11-29T16:34:40-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-11-21T18:00:00-03:00": {
       "bloque": "viral",
@@ -33666,7 +33768,8 @@
     "014715ac2c77": "2026-11-29T10:10",
     "781eb858ab62": "2026-11-29T10:10",
     "6ce848863932": "2026-11-29T12:05",
-    "2b9a18bfe9f0": "2026-11-29T14:01"
+    "2b9a18bfe9f0": "2026-11-29T14:01",
+    "d9c90d7be996": "2026-11-29T16:30"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
