@@ -19971,6 +19971,86 @@
         56,
         50
       ]
+    },
+    "123af23efcf7be09": {
+      "conversacion": 10,
+      "historia_concreta": 5,
+      "cercania_pba": 5,
+      "interes_productores": 5,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 39,
+      "commercial_score": 30,
+      "subtema": "mercados",
+      "tema": "divisas",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un análisis macroeconómico sobre divisas que no le cambia el día a día al productor de la zona.",
+      "tema_doc": "dolar",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "550fd814063e1dc0": {
+      "conversacion": 5,
+      "historia_concreta": 4,
+      "cercania_pba": 0,
+      "interes_productores": 2,
+      "impacto_economico": 5,
+      "cercania_argentina": 1,
+      "potencial_reel": 3,
+      "ai_score": 20,
+      "commercial_score": 10,
+      "subtema": "maquinaria",
+      "tema": "camión eléctrico",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Es una novedad de camiones mineros gigantes en China, lejano para el productor de Chivilcoy.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "bcf40a5cbe2f260f": {
+      "conversacion": 5,
+      "historia_concreta": 6,
+      "cercania_pba": 2,
+      "interes_productores": 6,
+      "impacto_economico": 4,
+      "cercania_argentina": 3,
+      "potencial_reel": 2,
+      "ai_score": 28,
+      "commercial_score": 25,
+      "subtema": "maquinaria",
+      "tema": "rastra rotativa",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Lanzamiento internacional de maquinaria pesada que no impacta directamente en los tractores medianos de la zona.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "bbbff021b346ae5e": {
+      "conversacion": 15,
+      "historia_concreta": 15,
+      "cercania_pba": 10,
+      "interes_productores": 10,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 66,
+      "commercial_score": 60,
+      "subtema": "maquinaria",
+      "tema": "case ih",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una venta gigante de 18 máquinas en una sola operación a una empresa local, llama la atención por el volumen.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -21352,7 +21432,11 @@
       "https://infocampo.com.ar/precio-de-la-soja-hoy-29-noviembre-2026": "2026-11-29",
       "https://infocampo.com.ar/precio-del-sorgo-hoy-29-noviembre-2026": "2026-11-29",
       "https://bichosdecampo.com/la-crisis-yerbatera-contada-por-gustavo-hein-precios-inferiores-a-los-costos-consumo-debilitado-un-gobierno-que-desarmo-las-herramientas-de-regulacion-y-promovio-las-importaciones": "2026-11-29",
-      "https://lanacion.com.ar/economia/campo/a-los-83-anos-jose-benito-beno-bustingorri-repasa-una-vida-a-pleno-lo-mas-grande-de-una-empresa-nid29112026": "2026-11-29"
+      "https://lanacion.com.ar/economia/campo/a-los-83-anos-jose-benito-beno-bustingorri-repasa-una-vida-a-pleno-lo-mas-grande-de-una-empresa-nid29112026": "2026-11-29",
+      "https://bichosdecampo.com/el-sector-agroindustrial-argentino-sigue-trabajando-a-toda-maquina-para-poder-generar-divisas-que-luego-se-ofrecen-en-el-mercado-interno-a-precios-cuidados": "2026-11-29",
+      "https://maquinac.com/2026/11/sany-presento-un-megacamion-electrico-de-240-toneladas-con-una-bateria-de-4-130-kwh": "2026-11-29",
+      "https://maquinac.com/2026/11/maschio-gaspardo-presento-la-rastra-rotativa-jumbo-x8-de-8-metros": "2026-11-29",
+      "https://maquinac.com/2026/11/case-ih-concreto-una-operacion-one-shot-record-en-argentina": "2026-11-29"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 18 noviembre 2026": "2026-11-18",
@@ -22732,7 +22816,11 @@
       "precio de la soja en rosario hoy 29 noviembre 2026": "2026-11-29",
       "precio del sorgo en rosario hoy 29 noviembre 2026": "2026-11-29",
       "la crisis yerbatera contada por gustavo hein precios inferiores a los costos consumo debilitado un gobierno que desarmo las herramientas de regulacion y promovio las importaciones": "2026-11-29",
-      "a los 83 anos jose benito beno bustingorri repasa una vida a pleno lo mas grande de una empresa familiar es la unidad": "2026-11-29"
+      "a los 83 anos jose benito beno bustingorri repasa una vida a pleno lo mas grande de una empresa familiar es la unidad": "2026-11-29",
+      "parece joda las divisas generadas por la exportacion de cereales y oleaginosas ya no alcanzan para cubrir la demanda de dolares a precios cuidados": "2026-11-29",
+      "sany presento un megacamion electrico de 240 toneladas con una bateria de 4 130 kwh": "2026-11-29",
+      "maschio gaspardo presento la rastra rotativa jumbo x8 de 8 metros": "2026-11-29",
+      "case ih concreto una operacion one shot record en argentina": "2026-11-29"
     },
     "hash": {
       "6afcf50bd36cf5e8": "2026-11-18",
@@ -24112,7 +24200,11 @@
       "fa366510f1a5d901": "2026-11-29",
       "1c9287d941c957d2": "2026-11-29",
       "f2759ae9f1d94672": "2026-11-29",
-      "1b62eb718a93fea6": "2026-11-29"
+      "1b62eb718a93fea6": "2026-11-29",
+      "123af23efcf7be09": "2026-11-29",
+      "550fd814063e1dc0": "2026-11-29",
+      "bcf40a5cbe2f260f": "2026-11-29",
+      "bbbff021b346ae5e": "2026-11-29"
     }
   },
   "elegidas": [
@@ -27650,78 +27742,6 @@
   ],
   "pendientes": [
     {
-      "id": "014715ac2c77",
-      "rep": {
-        "id": "014715ac2c77",
-        "fuente": "Infocampo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.infocampo.com.ar/feed/",
-        "url": "https://www.infocampo.com.ar/de-la-carne-a-pasto-a-un-huevo-protector-luciana-la-cientifica-del-inta-premiada-por-alimentar-el-futuro/",
-        "canonical_url": "https://infocampo.com.ar/de-la-carne-a-pasto-a-un-huevo-protector-luciana-la-cientifica-del-inta-premiada-por-alimentar-el-futuro",
-        "titulo": "De la carne a pasto a un huevo “protector”: Luciana, la científica del INTA premiada por “alimentar el futuro”",
-        "titulo_norm": "de la carne a pasto a un huevo protector luciana la cientifica del inta premiada por alimentar el futuro",
-        "descripcion": "Luciana Rossetti forma parte del Instituto de Tecnología de Alimentos del INTA y trabajó en carne, lácteos y pecanes. Integra el proyecto OvoProtect, premiado entre 135 proyectos, y contó a Infocampo qué hace falta para que llegue al mercado.",
-        "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/11/Equipo-OvoProtect-INCUINTA-BIONNOVO-1-scaled.jpg",
-        "autor": "Manuela Herzel",
-        "publicado": "2026-11-29T09:58-03:00",
-        "capturado": "2026-11-29T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "32fd22c04be26a46",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "014715ac2c77",
-          "fuente": "Infocampo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.infocampo.com.ar/feed/",
-          "url": "https://www.infocampo.com.ar/de-la-carne-a-pasto-a-un-huevo-protector-luciana-la-cientifica-del-inta-premiada-por-alimentar-el-futuro/",
-          "canonical_url": "https://infocampo.com.ar/de-la-carne-a-pasto-a-un-huevo-protector-luciana-la-cientifica-del-inta-premiada-por-alimentar-el-futuro",
-          "titulo": "De la carne a pasto a un huevo “protector”: Luciana, la científica del INTA premiada por “alimentar el futuro”",
-          "titulo_norm": "de la carne a pasto a un huevo protector luciana la cientifica del inta premiada por alimentar el futuro",
-          "descripcion": "Luciana Rossetti forma parte del Instituto de Tecnología de Alimentos del INTA y trabajó en carne, lácteos y pecanes. Integra el proyecto OvoProtect, premiado entre 135 proyectos, y contó a Infocampo qué hace falta para que llegue al mercado.",
-          "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/11/Equipo-OvoProtect-INCUINTA-BIONNOVO-1-scaled.jpg",
-          "autor": "Manuela Herzel",
-          "publicado": "2026-11-29T09:58-03:00",
-          "capturado": "2026-11-29T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "32fd22c04be26a46",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 14,
-        "cercania_pba": 10,
-        "interes_productores": 8,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 55,
-        "commercial_score": 45,
-        "subtema": "agro",
-        "tema": "inta",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Es una historia local sobre una científica premiada, pero a la gente del campo le queda algo lejos.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          51,
-          58
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": true
-      },
-      "cuando": "2026-11-29T10:10-03:00"
-    },
-    {
       "id": "8fc545fb5b2c",
       "rep": {
         "id": "8fc545fb5b2c",
@@ -27938,7 +27958,7 @@
       "cuando": "2026-11-28T07:00-03:00"
     }
   ],
-  "actualizado": "2026-11-29T14:01:07-03:00",
+  "actualizado": "2026-11-29T14:05:50-03:00",
   "tema_ultimo": "blanco",
   "historias": {
     "2026-11-21T14:20:00-03:00": {
@@ -33638,7 +33658,8 @@
     "a38e8e46e5e1": "2026-11-29T10:10",
     "014715ac2c77": "2026-11-29T10:10",
     "781eb858ab62": "2026-11-29T10:10",
-    "6ce848863932": "2026-11-29T12:05"
+    "6ce848863932": "2026-11-29T12:05",
+    "2b9a18bfe9f0": "2026-11-29T14:01"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
