@@ -28244,53 +28244,9 @@
       "cuando": "2026-11-28T07:00-03:00"
     }
   ],
-  "actualizado": "2026-11-29T18:37:36-03:00",
+  "actualizado": "2026-11-29T19:00:22-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-11-21T18:40:00-03:00": {
-      "bloque": "viral",
-      "items": [],
-      "publicado": {
-        "omitido": "ninguna del campo trae video ni foto original usable"
-      }
-    },
-    "2026-11-21T19:00:00-03:00": {
-      "dia": "2026-11-21",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué maleza te está dando más pelea en el lote?",
-          "opciones": [],
-          "publico": "agronomos",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18126948793931339"
-            },
-            "facebook": {
-              "id": "1829553281501999"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18126948793931339"
-              },
-              "facebook": {
-                "id": "1829553281501999"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-11-21T21:30:00-03:00": {
       "dia": "2026-11-21",
       "bloque": "participa",
@@ -30719,6 +30675,43 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2026-11-29T19:00:00-03:00": {
+      "dia": "2026-11-29",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué bicho te complicó más la recorrida?",
+          "opciones": [],
+          "publico": "agronomos",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18401710714236184"
+            },
+            "facebook": {
+              "id": "2204577630158787"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18401710714236184"
+              },
+              "facebook": {
+                "id": "2204577630158787"
+              }
+            }
+          ]
+        }
       }
     }
   },
