@@ -19927,6 +19927,50 @@
         52,
         30
       ]
+    },
+    "f2759ae9f1d94672": {
+      "conversacion": 5,
+      "historia_concreta": 5,
+      "cercania_pba": 0,
+      "interes_productores": 3,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 22,
+      "commercial_score": 15,
+      "subtema": "agro",
+      "tema": "yerba mate",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un conflicto político y económico de Misiones que no afecta directamente al productor de la zona oeste bonaerense.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "1b62eb718a93fea6": {
+      "conversacion": 12,
+      "historia_concreta": 15,
+      "cercania_pba": 5,
+      "interes_productores": 10,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 53,
+      "commercial_score": 40,
+      "subtema": "ganaderia",
+      "tema": "genética bovina",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una historia de vida muy respetada en el sector ganadero sobre una familia tradicional, con buen arraigo nacional.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        56,
+        50
+      ]
     }
   },
   "indice": {
@@ -21299,7 +21343,16 @@
       "https://infocampo.com.ar/de-la-carne-a-pasto-a-un-huevo-protector-luciana-la-cientifica-del-inta-premiada-por-alimentar-el-futuro": "2026-11-29",
       "https://lanacion.com.ar/economia/campo/dejo-de-ser-rentable-el-engorde-la-cuenta-que-hay-que-hacer-por-cada-kilo-ganado-nid29112026": "2026-11-29",
       "https://clarin.com/rural/pleno-ano-electoral-campo-podria-realizar-segundo-mayor-aporte-dolares-historia_0_GlYwO4bOfV.html": "2026-11-29",
-      "https://noticiaslasflores.com.ar/interes-general/el-senado-convirtio-en-ley-al-proyecto-de-vandalismo-rural": "2026-11-29"
+      "https://noticiaslasflores.com.ar/interes-general/el-senado-convirtio-en-ley-al-proyecto-de-vandalismo-rural": "2026-11-29",
+      "https://infocampo.com.ar/dolar-blue-dolar-hoy-dolar-mep-en-mendoza-29-noviembre-2026": "2026-11-29",
+      "https://infocampo.com.ar/euro-blue-euro-hoy-euro-oficial-29-noviembre-2026": "2026-11-29",
+      "https://infocampo.com.ar/precio-del-maiz-hoy-29-noviembre-2026": "2026-11-29",
+      "https://infocampo.com.ar/precio-del-trigo-hoy-29-noviembre-2026": "2026-11-29",
+      "https://infocampo.com.ar/precio-del-girasol-hoy-29-noviembre-2026": "2026-11-29",
+      "https://infocampo.com.ar/precio-de-la-soja-hoy-29-noviembre-2026": "2026-11-29",
+      "https://infocampo.com.ar/precio-del-sorgo-hoy-29-noviembre-2026": "2026-11-29",
+      "https://bichosdecampo.com/la-crisis-yerbatera-contada-por-gustavo-hein-precios-inferiores-a-los-costos-consumo-debilitado-un-gobierno-que-desarmo-las-herramientas-de-regulacion-y-promovio-las-importaciones": "2026-11-29",
+      "https://lanacion.com.ar/economia/campo/a-los-83-anos-jose-benito-beno-bustingorri-repasa-una-vida-a-pleno-lo-mas-grande-de-una-empresa-nid29112026": "2026-11-29"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 18 noviembre 2026": "2026-11-18",
@@ -22670,7 +22723,16 @@
       "de la carne a pasto a un huevo protector luciana la cientifica del inta premiada por alimentar el futuro": "2026-11-29",
       "dejo de ser rentable el engorde la cuenta que hay que hacer por cada kilo ganado": "2026-11-29",
       "en pleno ano electoral el campo podria realizar el segundo mayor aporte de dolares de la historia": "2026-11-29",
-      "el senado convirtio en ley al proyecto de vandalismo rural": "2026-11-29"
+      "el senado convirtio en ley al proyecto de vandalismo rural": "2026-11-29",
+      "dolar blue a cuanto cotizan hoy en mendoza 29 noviembre 2026": "2026-11-29",
+      "euro blue hoy precio y cotizacion de este 29 noviembre 2026": "2026-11-29",
+      "precio del maiz en rosario hoy 29 noviembre 2026": "2026-11-29",
+      "precio del trigo en rosario hoy 29 noviembre 2026": "2026-11-29",
+      "precio del girasol en rosario hoy 29 noviembre 2026": "2026-11-29",
+      "precio de la soja en rosario hoy 29 noviembre 2026": "2026-11-29",
+      "precio del sorgo en rosario hoy 29 noviembre 2026": "2026-11-29",
+      "la crisis yerbatera contada por gustavo hein precios inferiores a los costos consumo debilitado un gobierno que desarmo las herramientas de regulacion y promovio las importaciones": "2026-11-29",
+      "a los 83 anos jose benito beno bustingorri repasa una vida a pleno lo mas grande de una empresa familiar es la unidad": "2026-11-29"
     },
     "hash": {
       "6afcf50bd36cf5e8": "2026-11-18",
@@ -24041,65 +24103,19 @@
       "32fd22c04be26a46": "2026-11-29",
       "2525c32201580085": "2026-11-29",
       "2373430179f317a3": "2026-11-29",
-      "e304c114d481a2f0": "2026-11-29"
+      "e304c114d481a2f0": "2026-11-29",
+      "736e0b49296b4743": "2026-11-29",
+      "0da1ca8f90100116": "2026-11-29",
+      "645aee16c4352917": "2026-11-29",
+      "ba9a48bfdc3fbfb2": "2026-11-29",
+      "fc6b43687a16e7e0": "2026-11-29",
+      "fa366510f1a5d901": "2026-11-29",
+      "1c9287d941c957d2": "2026-11-29",
+      "f2759ae9f1d94672": "2026-11-29",
+      "1b62eb718a93fea6": "2026-11-29"
     }
   },
   "elegidas": [
-    {
-      "id": "7c11025879c7",
-      "cuando": "2026-11-21T11:33-03:00",
-      "titulo_original": "La siembra de soja se aceleró durante la última semana y ya cubre más del 30% de las 17 millones de hectáreas proyectadas",
-      "descripcion": "",
-      "fuente": "TN Campo",
-      "url": "https://tn.com.ar/campo/2026/11/20/la-siembra-de-soja-se-acelero-durante-la-ultima-semana-y-ya-cubre-mas-del-30-de-las-17-millones-de-hectareas-proyectadas/",
-      "titular": "La siembra de soja cubre el 30,4% de las 17 millones",
-      "volanta": "Agricultura",
-      "score": {
-        "conversacion": 16,
-        "historia_concreta": 15,
-        "cercania_pba": 18,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 80,
-        "commercial_score": 70,
-        "subtema": "agro",
-        "tema": "soja",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "El ritmo de la siembra de soja afecta directamente los planes de los productores de toda la zona.",
-        "tema_doc": "campana",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-21T11:30:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "e190f2a7-d507-4a81-b12e-c27aaf39cab8",
-          "slug": "ya-se-implanto-el-30-4-de-las-17-millones-de-hectareas-b826e0",
-          "url": "https://www.diariolacampaña.com.ar/n/ya-se-implanto-el-30-4-de-las-17-millones-de-hectareas-b826e0",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18005594735796655",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "id": "101271341650483_1769196871877976",
-          "fotos": 6
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_7c11025879c7_portada.jpg"
-    },
     {
       "id": "5b3189e82a8f",
       "cuando": "2026-11-21T13:00-03:00",
@@ -27670,6 +27686,66 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bde3168167f9_portada.jpg"
+    },
+    {
+      "id": "6ce848863932",
+      "cuando": "2026-11-29T12:05-03:00",
+      "titulo_original": "A los 83 años, José Benito “Beno” Bustingorri repasa una vida a pleno: “Lo más grande de una empresa familiar es la unidad”",
+      "descripcion": "El veterinario pertenece a una familia de origen vasco que llegó a la Argentina hace más de un siglo; impulsó la inseminación artificial y la evaluación genética para mejorar la calidad de la hacienda",
+      "fuente": "LA NACION Campo",
+      "url": "https://www.lanacion.com.ar/economia/campo/a-los-83-anos-jose-benito-beno-bustingorri-repasa-una-vida-a-pleno-lo-mas-grande-de-una-empresa-nid29112026/",
+      "titular": "Legado ganadero y genética Angus en una centenaria familia rural",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 15,
+        "cercania_pba": 5,
+        "interes_productores": 10,
+        "impacto_economico": 4,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 53,
+        "commercial_score": 40,
+        "subtema": "ganaderia",
+        "tema": "genética bovina",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Es una historia de vida muy respetada en el sector ganadero sobre una familia tradicional, con buen arraigo nacional.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 4,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          56,
+          50
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-11-29T12:05:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "5273c69d-e097-4a1c-8250-ff2018db78f9",
+          "slug": "historia-de-ganaderia-y-genetica-angus-el-legado-de-la-familia-4c07bd",
+          "url": "https://www.diariolacampaña.com.ar/n/historia-de-ganaderia-y-genetica-angus-el-legado-de-la-familia-4c07bd",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18658314535007192",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_6ce848863932_portada.jpg"
     }
   ],
   "pendientes": [
@@ -27962,8 +28038,8 @@
       "cuando": "2026-11-28T07:00-03:00"
     }
   ],
-  "actualizado": "2026-11-29T11:00:26-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-11-29T12:11:04-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-11-21T14:00:00-03:00": {
       "dia": "2026-11-21",
@@ -33640,7 +33716,8 @@
     "bde3168167f9": "2026-11-29T08:55",
     "a38e8e46e5e1": "2026-11-29T10:10",
     "014715ac2c77": "2026-11-29T10:10",
-    "781eb858ab62": "2026-11-29T10:10"
+    "781eb858ab62": "2026-11-29T10:10",
+    "6ce848863932": "2026-11-29T12:05"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
