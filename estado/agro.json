@@ -20223,6 +20223,30 @@
         51,
         55
       ]
+    },
+    "3ddeab9261a6b20a": {
+      "conversacion": 10,
+      "historia_concreta": 15,
+      "cercania_pba": 10,
+      "interes_productores": 12,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 57,
+      "commercial_score": 38,
+      "subtema": "ganaderia",
+      "tema": "martin lizaso bilbao",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Adiós a una figura histórica de la ganadería y la ganadería de cabaña, de interés para el sector pero de alcance limitado para el público general.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        56,
+        58
+      ]
     }
   },
   "indice": {
@@ -21616,7 +21640,8 @@
       "https://infobae.com/sociedad/policiales/2026/11/29/un-nino-de-2-anos-murio-atropellado-por-la-camioneta-de-un-fletero-contratado-por-su-familia-en-mendoza": "2026-11-29",
       "https://agrositio.com.ar/canal-agrositio/30-online/249554-pros-contras-de-los-conflictos-geopoliticos-en-precios-y-exportaciones-de-granos-en-argentina-con-s-gavalda-globaltecnos.html": "2026-11-29",
       "https://noticiasagropecuarias.com/2026/11/29/las-heladas-y-el-granizo-complican-la-oferta-de-frutas-de-verano-y-anticipan-precios-mas-altos": "2026-11-29",
-      "https://lapostadelnoroeste.com.ar/entregaron-73-netbooks-en-lincoln-a-traves-del-programa-conectar-igualdad-bonaerense": "2026-11-29"
+      "https://lapostadelnoroeste.com.ar/entregaron-73-netbooks-en-lincoln-a-traves-del-programa-conectar-igualdad-bonaerense": "2026-11-29",
+      "https://lanacion.com.ar/economia/campo/tenia-100-anos-murio-martin-lizaso-bilbao-hacedor-de-una-epoca-en-la-ganaderia-nid29112026": "2026-11-29"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 18 noviembre 2026": "2026-11-18",
@@ -23008,7 +23033,8 @@
       "un nino de 2 anos murio atropellado por la camioneta de un fletero contratado por su familia en mendoza": "2026-11-29",
       "las guerras sostienen los precios de los granos sebastian gavalda analiza el escenario global": "2026-11-29",
       "las heladas y el granizo complican la oferta de frutas de verano y anticipan precios mas altos": "2026-11-29",
-      "entregaron 73 netbooks en lincoln a traves del programa conectar igualdad bonaerense": "2026-11-29"
+      "entregaron 73 netbooks en lincoln a traves del programa conectar igualdad bonaerense": "2026-11-29",
+      "tenia 100 anos murio martin lizaso bilbao hacedor de una epoca en la ganaderia": "2026-11-29"
     },
     "hash": {
       "6afcf50bd36cf5e8": "2026-11-18",
@@ -24400,7 +24426,8 @@
       "ea9c61cd1a1a7195": "2026-11-29",
       "a065b5956e5f7613": "2026-11-29",
       "633fc737dd882866": "2026-11-29",
-      "ccf4a39d5e6a2290": "2026-11-29"
+      "ccf4a39d5e6a2290": "2026-11-29",
+      "3ddeab9261a6b20a": "2026-11-29"
     }
   },
   "elegidas": [
@@ -28097,6 +28124,70 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_277c1455ccc4_portada.jpg"
+    },
+    {
+      "id": "7b54be873ca1",
+      "cuando": "2026-11-29T22:50-03:00",
+      "titulo_original": "Tenía 100 años: murió Martín Lizaso Bilbao, hacedor de una época en la ganadería",
+      "descripcion": "Con Angus colorado, llevó a lo más alto a su cabaña Agromelú y construyó una trayectoria en la actividad que sigue con las nuevas generaciones; tuvo una destacada participación en la Asociación Argentina de Angus y en la Sociedad Rural Argentina",
+      "fuente": "LA NACION Campo",
+      "url": "https://www.lanacion.com.ar/economia/campo/tenia-100-anos-murio-martin-lizaso-bilbao-hacedor-de-una-epoca-en-la-ganaderia-nid29112026/",
+      "titular": "Murió Martín Lizaso Bilbao, histórico hacedor del Angus colorado",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 10,
+        "historia_concreta": 15,
+        "cercania_pba": 10,
+        "interes_productores": 12,
+        "impacto_economico": 4,
+        "cercania_argentina": 5,
+        "potencial_reel": 1,
+        "ai_score": 57,
+        "commercial_score": 38,
+        "subtema": "ganaderia",
+        "tema": "martin lizaso bilbao",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Adiós a una figura histórica de la ganadería y la ganadería de cabaña, de interés para el sector pero de alcance limitado para el público general.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 4,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          56,
+          58
+        ],
+        "de_zona": false,
+        "policial_rural": true,
+        "suceso": true,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-11-29T22:50:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "29a559d5-92cb-4fad-80a8-c38ce77758c0",
+          "slug": "murio-martin-lizaso-bilbao-historico-referente-del-angus-b56d3c",
+          "url": "https://www.diariolacampaña.com.ar/n/murio-martin-lizaso-bilbao-historico-referente-del-angus-b56d3c",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18223564231358057",
+          "diapositivas": 6,
+          "colab": "si"
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        },
+        "colab_aceptada": {
+          "estado": "aceptada"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_7b54be873ca1_portada.jpg"
     }
   ],
   "pendientes": [
@@ -28171,90 +28262,11 @@
         "empresa_agro": false
       },
       "cuando": "2026-11-28T17:45-03:00"
-    },
-    {
-      "id": "a68dc24ce502",
-      "rep": {
-        "id": "a68dc24ce502",
-        "fuente": "Clarín Rural",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.clarin.com/rss/rural/",
-        "url": "https://www.clarin.com/rural/poniendo-sorgo-lugar_0_gxgDHvvYKn.html",
-        "canonical_url": "https://clarin.com/rural/poniendo-sorgo-lugar_0_gxgDHvvYKn.html",
-        "titulo": "Poniendo al sorgo en su lugar",
-        "titulo_norm": "poniendo al sorgo en su lugar",
-        "descripcion": "Hoy vale la pena averiguar cuánto puede aportar a la ración con la genética moderna, la inclusión de genes de tolerancia a herbicidas, más calidad y digestibilidad del grano fermentado, y la bendición de las moledoras/embolsadoras y los silobolsas que tenemos a mano.",
-        "imagen_url": "https://www.clarin.com/img/2026/11/27/v-xj6zL67_1200x630__1.jpg",
-        "autor": "Clarin.com - Home",
-        "publicado": "2026-11-28T05:30-03:00",
-        "capturado": "2026-11-28T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "38ca4461fb99c9a2",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "a68dc24ce502",
-          "fuente": "Clarín Rural",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.clarin.com/rss/rural/",
-          "url": "https://www.clarin.com/rural/poniendo-sorgo-lugar_0_gxgDHvvYKn.html",
-          "canonical_url": "https://clarin.com/rural/poniendo-sorgo-lugar_0_gxgDHvvYKn.html",
-          "titulo": "Poniendo al sorgo en su lugar",
-          "titulo_norm": "poniendo al sorgo en su lugar",
-          "descripcion": "Hoy vale la pena averiguar cuánto puede aportar a la ración con la genética moderna, la inclusión de genes de tolerancia a herbicidas, más calidad y digestibilidad del grano fermentado, y la bendición de las moledoras/embolsadoras y los silobolsas que tenemos a mano.",
-          "imagen_url": "https://www.clarin.com/img/2026/11/27/v-xj6zL67_1200x630__1.jpg",
-          "autor": "Clarin.com - Home",
-          "publicado": "2026-11-28T05:30-03:00",
-          "capturado": "2026-11-28T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "38ca4461fb99c9a2",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 8,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 53,
-        "commercial_score": 38,
-        "subtema": "agro",
-        "tema": "sorgo",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Nota técnica sobre sorgo que interesa para la ganadería y rotación en la zona.",
-        "tema_doc": "campana",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          52,
-          54
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-11-28T10:10-03:00"
     }
   ],
-  "actualizado": "2026-11-29T22:11:15-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-11-29T22:53:47-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
-    "2026-11-21T22:20:00-03:00": {
-      "bloque": "viral",
-      "items": [],
-      "publicado": {
-        "omitido": "ninguna del campo trae video ni foto original usable"
-      }
-    },
     "2026-11-22T10:00:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -33982,7 +33994,8 @@
     "d9c90d7be996": "2026-11-29T16:30",
     "277c1455ccc4": "2026-11-29T17:45",
     "bcb950ff426a": "2026-11-29T17:45",
-    "3f0479a2331c": "2026-11-29T21:35"
+    "3f0479a2331c": "2026-11-29T21:35",
+    "7b54be873ca1": "2026-11-29T22:50"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
