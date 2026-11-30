@@ -20575,6 +20575,94 @@
         47,
         49
       ]
+    },
+    "8f54ed6a75b8147e": {
+      "conversacion": 9,
+      "historia_concreta": 11,
+      "cercania_pba": 8,
+      "interes_productores": 10,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 50,
+      "commercial_score": 40,
+      "subtema": "agro",
+      "tema": "drones agrícolas",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Trata sobre regulaciones de drones pero ocurre en Misiones, lejos de la zona de influencia.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        48,
+        52
+      ]
+    },
+    "8c71203ebc31c305": {
+      "conversacion": 2,
+      "historia_concreta": 5,
+      "cercania_pba": 0,
+      "interes_productores": 2,
+      "impacto_economico": 2,
+      "cercania_argentina": 1,
+      "potencial_reel": 1,
+      "ai_score": 13,
+      "commercial_score": 10,
+      "subtema": "agro",
+      "tema": "etanol en perú",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Es un tema internacional sobre biocombustibles en Perú que no afecta al productor local.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "b10c183c6c4bada3": {
+      "conversacion": 4,
+      "historia_concreta": 4,
+      "cercania_pba": 8,
+      "interes_productores": 6,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 32,
+      "commercial_score": 35,
+      "subtema": "empresas",
+      "tema": "rizobacter",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un lanzamiento comercial de insumos de una empresa, sin un hecho local o dramático.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        44,
+        19
+      ]
+    },
+    "276faf57b2c6272c": {
+      "conversacion": 18,
+      "historia_concreta": 16,
+      "cercania_pba": 15,
+      "interes_productores": 14,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 79,
+      "commercial_score": 75,
+      "subtema": "ganaderia",
+      "tema": "inseguridad rural",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Reunión de productores por inseguridad rural en Lincoln, un tema muy sensible que genera conversación en la región.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -21981,7 +22069,12 @@
       "https://clarin.com/rural/cosecha-trigo-puso-quinta-exportaciones-vienen-fluidas-campana-pasada_0_waHdG7An7b.html": "2026-11-30",
       "https://tn.com.ar/campo/2026/11/30/el-precio-de-la-soja-tuvo-un-inicio-negativo-de-la-semana-en-rosario-y-en-chicago": "2026-11-30",
       "https://noticiasagropecuarias.com/2026/11/30/cdv-puso-en-marcha-su-tercera-planta-en-pilar-y-llevara-su-capacidad-a-450-millones-de-dosis-anuales": "2026-11-30",
-      "https://diarionoticiaspehuajo.com/2026-11-30/el-programa-conectar-igualdad-bonaerense-llego-a-la-escuela-n11-de-guanaco-y-tambien-a-la-escuela-agropecuaria-44050": "2026-11-30"
+      "https://diarionoticiaspehuajo.com/2026-11-30/el-programa-conectar-igualdad-bonaerense-llego-a-la-escuela-n11-de-guanaco-y-tambien-a-la-escuela-agropecuaria-44050": "2026-11-30",
+      "https://infocampo.com.ar/aplicaciones-con-drones-en-misiones-gobierno-y-empresas-ya-trabajan-para-un-marco-regulatorio-claro": "2026-11-30",
+      "https://bichosdecampo.com/las-deudas-del-senador-crece-la-preocupacion-en-todas-las-rurales-de-formosa-y-chaco-por-el-tendal-de-cheques-sin-fondos-de-las-empresas-de-francisco-paoltroni": "2026-11-30",
+      "https://clarin.com/rural/apoyo-iica-peru-impulsa-mayor-uso-etanol_0_WR0DLEquNu.html": "2026-11-30",
+      "https://clarin.com/rural/nuevos-desafios-productivos-exigen-estrategias-foliares-inteligentes_0_VFpLYAHEvv.html": "2026-11-30",
+      "https://lapostadelnoroeste.com.ar/productores-rurales-se-reuniran-manana-para-exponer-la-situacion-de-inseguridad-que-vive-el-campo": "2026-11-30"
     },
     "titulo": {
       "dolar blue hoy a cuanto cotiza el 19 noviembre 2026": "2026-11-19",
@@ -23386,7 +23479,12 @@
       "la cosecha de trigo puso quinta y las exportaciones vienen mas fluidas que las de la campana pasada": "2026-11-30",
       "el precio de la soja tuvo un inicio negativo de la semana en rosario y en chicago": "2026-11-30",
       "cdv puso en marcha su tercera planta en pilar y llevara su capacidad a 450 millones de dosis anuales": "2026-11-30",
-      "el programa conectar igualdad bonaerense llego a la escuela n 11 de guanaco y tambien a la escuela agropecuaria": "2026-11-30"
+      "el programa conectar igualdad bonaerense llego a la escuela n 11 de guanaco y tambien a la escuela agropecuaria": "2026-11-30",
+      "aplicaciones con drones en misiones gobierno y empresas ya trabajan para un marco regulatorio claro": "2026-11-30",
+      "las deudas del senador crece la preocupacion en todas las rurales de formosa y chaco por el tendal de cheques sin fondo de las empresas de francisco paoltroni": "2026-11-30",
+      "con el apoyo del iica peru impulsa un mayor uso de etanol": "2026-11-30",
+      "nuevos desafios productivos exigen estrategias foliares inteligentes": "2026-11-30",
+      "productores rurales se reuniran manana para exponer la situacion de inseguridad que vive el campo": "2026-11-30"
     },
     "hash": {
       "08f79664ceb54baf": "2026-11-19",
@@ -24791,7 +24889,12 @@
       "1ed3d7d8088033fc": "2026-11-30",
       "81cc51160685c9e1": "2026-11-30",
       "2cd664c8dc4cabc8": "2026-11-30",
-      "6b2523fee81e75a3": "2026-11-30"
+      "6b2523fee81e75a3": "2026-11-30",
+      "8f54ed6a75b8147e": "2026-11-30",
+      "c58f808122c21a00": "2026-11-30",
+      "8c71203ebc31c305": "2026-11-30",
+      "b10c183c6c4bada3": "2026-11-30",
+      "276faf57b2c6272c": "2026-11-30"
     }
   },
   "elegidas": [
@@ -28903,9 +29006,205 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bc5b0d0c4296_portada.jpg"
+    },
+    {
+      "id": "b9ece069fe63",
+      "cuando": "2026-11-30T20:30-03:00",
+      "titulo_original": "La agricultura cambió el balance del agua: las napas subieron y hay 305.000 hectáreas en riesgo",
+      "descripcion": "Un estudio del INTA detectó cómo la transformación de los sistemas agrícolas modificó el balance hídrico en el noreste pampeano, favoreciendo la recarga de los acuíferos y el avance de la salinización. ¿Qué herramientas se plantean para revertir el proceso? La entrada La agricultura cambió el balanc",
+      "fuente": "TodoAgro",
+      "url": "https://www.todoagro.com.ar/la-agricultura-cambio-el-balance-del-agua-las-napas-subieron-y-hay-305-000-hectareas-en-riesgo/",
+      "titular": "Napas altas ponen en riesgo 305.000 hectáreas en el noreste pampeano",
+      "volanta": "Agua y Suelos",
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 10,
+        "cercania_pba": 15,
+        "interes_productores": 12,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 62,
+        "commercial_score": 50,
+        "subtema": "agro",
+        "tema": "napas de agua",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Interesa por el problema de las napas altas en la región pampeana, aunque es un estudio general.",
+        "tema_doc": "clima",
+        "urgente": false,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-11-30T20:30:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "f97d61f2-fe8c-4245-89cc-bd969f2eed57",
+          "slug": "napas-altas-y-salinizacion-alerta-del-inta-para-305-000-deb36f",
+          "url": "https://www.diariolacampaña.com.ar/n/napas-altas-y-salinizacion-alerta-del-inta-para-305-000-deb36f",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18119235425611859",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_b9ece069fe63_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "fe077e65ce49",
+      "rep": {
+        "id": "fe077e65ce49",
+        "fuente": "Infocampo",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.infocampo.com.ar/feed/",
+        "url": "https://www.infocampo.com.ar/aplicaciones-con-drones-en-misiones-gobierno-y-empresas-ya-trabajan-para-un-marco-regulatorio-claro/",
+        "canonical_url": "https://infocampo.com.ar/aplicaciones-con-drones-en-misiones-gobierno-y-empresas-ya-trabajan-para-un-marco-regulatorio-claro",
+        "titulo": "Aplicaciones con drones: en Misiones, gobierno y empresas ya trabajan para un “marco regulatorio claro”",
+        "titulo_norm": "aplicaciones con drones en misiones gobierno y empresas ya trabajan para un marco regulatorio claro",
+        "descripcion": "Tras la polémica por la prohibición al uso de drones para aplicar fitosanitarios en esa provincia, representantes del Gobierno se reunieron con referentes de las empresas que comercializan esos aparatos. Buscan aunar criterios para una utilización responsable.",
+        "imagen_url": "",
+        "autor": "infocampo",
+        "publicado": "2026-11-30T18:47-03:00",
+        "capturado": "2026-11-30T20:30-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "8f54ed6a75b8147e",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "fe077e65ce49",
+          "fuente": "Infocampo",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.infocampo.com.ar/feed/",
+          "url": "https://www.infocampo.com.ar/aplicaciones-con-drones-en-misiones-gobierno-y-empresas-ya-trabajan-para-un-marco-regulatorio-claro/",
+          "canonical_url": "https://infocampo.com.ar/aplicaciones-con-drones-en-misiones-gobierno-y-empresas-ya-trabajan-para-un-marco-regulatorio-claro",
+          "titulo": "Aplicaciones con drones: en Misiones, gobierno y empresas ya trabajan para un “marco regulatorio claro”",
+          "titulo_norm": "aplicaciones con drones en misiones gobierno y empresas ya trabajan para un marco regulatorio claro",
+          "descripcion": "Tras la polémica por la prohibición al uso de drones para aplicar fitosanitarios en esa provincia, representantes del Gobierno se reunieron con referentes de las empresas que comercializan esos aparatos. Buscan aunar criterios para una utilización responsable.",
+          "imagen_url": "",
+          "autor": "infocampo",
+          "publicado": "2026-11-30T18:47-03:00",
+          "capturado": "2026-11-30T20:30-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "8f54ed6a75b8147e",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 9,
+        "historia_concreta": 11,
+        "cercania_pba": 8,
+        "interes_productores": 10,
+        "impacto_economico": 5,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 50,
+        "commercial_score": 40,
+        "subtema": "agro",
+        "tema": "drones agrícolas",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Trata sobre regulaciones de drones pero ocurre en Misiones, lejos de la zona de influencia.",
+        "tema_doc": "reglas",
+        "urgente": false,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          48,
+          52
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-11-30T20:30-03:00"
+    },
+    {
+      "id": "8eb2dbabd245",
+      "rep": {
+        "id": "8eb2dbabd245",
+        "fuente": "La Posta del Noroeste",
+        "tipo_fuente": "medio",
+        "source_url": "https://lapostadelnoroeste.com.ar/feed/",
+        "url": "https://lapostadelnoroeste.com.ar/productores-rurales-se-reuniran-manana-para-exponer-la-situacion-de-inseguridad-que-vive-el-campo/",
+        "canonical_url": "https://lapostadelnoroeste.com.ar/productores-rurales-se-reuniran-manana-para-exponer-la-situacion-de-inseguridad-que-vive-el-campo",
+        "titulo": "Productores rurales se reunirán mañana para exponer la situación de inseguridad que vive el campo",
+        "titulo_norm": "productores rurales se reuniran manana para exponer la situacion de inseguridad que vive el campo",
+        "descripcion": "INCERTIDUMBRE. La convocatoria será a las 10:00 horas en el predio de la Sociedad Rural, donde funciona el Comando de La entrada Productores rurales se reunirán mañana para exponer la situación de inseguridad que vive el campo se publicó primero en La Posta del Noroeste.",
+        "imagen_url": "",
+        "autor": "Redacción",
+        "publicado": "2026-11-30T20:10-03:00",
+        "capturado": "2026-11-30T20:30-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "276faf57b2c6272c",
+        "localidad_medio": "Lincoln"
+      },
+      "grupo": [
+        {
+          "id": "8eb2dbabd245",
+          "fuente": "La Posta del Noroeste",
+          "tipo_fuente": "medio",
+          "source_url": "https://lapostadelnoroeste.com.ar/feed/",
+          "url": "https://lapostadelnoroeste.com.ar/productores-rurales-se-reuniran-manana-para-exponer-la-situacion-de-inseguridad-que-vive-el-campo/",
+          "canonical_url": "https://lapostadelnoroeste.com.ar/productores-rurales-se-reuniran-manana-para-exponer-la-situacion-de-inseguridad-que-vive-el-campo",
+          "titulo": "Productores rurales se reunirán mañana para exponer la situación de inseguridad que vive el campo",
+          "titulo_norm": "productores rurales se reuniran manana para exponer la situacion de inseguridad que vive el campo",
+          "descripcion": "INCERTIDUMBRE. La convocatoria será a las 10:00 horas en el predio de la Sociedad Rural, donde funciona el Comando de La entrada Productores rurales se reunirán mañana para exponer la situación de inseguridad que vive el campo se publicó primero en La Posta del Noroeste.",
+          "imagen_url": "",
+          "autor": "Redacción",
+          "publicado": "2026-11-30T20:10-03:00",
+          "capturado": "2026-11-30T20:30-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "276faf57b2c6272c",
+          "localidad_medio": "Lincoln"
+        }
+      ],
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 16,
+        "cercania_pba": 15,
+        "interes_productores": 14,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 79,
+        "commercial_score": 75,
+        "subtema": "ganaderia",
+        "tema": "inseguridad rural",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Reunión de productores por inseguridad rural en Lincoln, un tema muy sensible que genera conversación en la región.",
+        "tema_doc": "reglas",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-11-30T20:30-03:00"
+    },
     {
       "id": "ee0ee74d6358",
       "rep": {
@@ -29140,74 +29439,6 @@
         "empresa_agro": false
       },
       "cuando": "2026-11-30T19:40-03:00"
-    },
-    {
-      "id": "4f9485f132b1",
-      "rep": {
-        "id": "4f9485f132b1",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/el-pronostico-del-smn-anticipa-que-ahora-si-pueden-esperarse-lluvias-superiores-a-las-normales-en-gran-parte-de-las-regiones-productivas/",
-        "canonical_url": "https://bichosdecampo.com/el-pronostico-del-smn-anticipa-que-ahora-si-pueden-esperarse-lluvias-superiores-a-las-normales-en-gran-parte-de-las-regiones-productivas",
-        "titulo": "El pronóstico del SMN anticipa que (ahora sí) pueden esperarse lluvias superiores a las normales en gran parte de las regiones productivas",
-        "titulo_norm": "el pronostico del smn anticipa que ahora si pueden esperarse lluvias superiores a las normales en gran parte de las regiones productivas",
-        "descripcion": "Hasta el momento, el fenómeno ENSO “El Niño” no tuvo un efecto considerable en la mayor parte de las regiones productivas argentinas (de hecho, algunas están bastante cortas de humedad). Sin embargo, el pronóstico de largo plazo sigue mostrando alta probabilidad de lluvias abundantes sobre gran parte del centro y norte del territorio argentino. El […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/11/mapa-7.png",
-        "autor": "Valor Soja",
-        "publicado": "2026-11-30T18:19-03:00",
-        "capturado": "2026-11-30T18:35-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "b71e8f89a0f741fc",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "4f9485f132b1",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/el-pronostico-del-smn-anticipa-que-ahora-si-pueden-esperarse-lluvias-superiores-a-las-normales-en-gran-parte-de-las-regiones-productivas/",
-          "canonical_url": "https://bichosdecampo.com/el-pronostico-del-smn-anticipa-que-ahora-si-pueden-esperarse-lluvias-superiores-a-las-normales-en-gran-parte-de-las-regiones-productivas",
-          "titulo": "El pronóstico del SMN anticipa que (ahora sí) pueden esperarse lluvias superiores a las normales en gran parte de las regiones productivas",
-          "titulo_norm": "el pronostico del smn anticipa que ahora si pueden esperarse lluvias superiores a las normales en gran parte de las regiones productivas",
-          "descripcion": "Hasta el momento, el fenómeno ENSO “El Niño” no tuvo un efecto considerable en la mayor parte de las regiones productivas argentinas (de hecho, algunas están bastante cortas de humedad). Sin embargo, el pronóstico de largo plazo sigue mostrando alta probabilidad de lluvias abundantes sobre gran parte del centro y norte del territorio argentino. El […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/11/mapa-7.png",
-          "autor": "Valor Soja",
-          "publicado": "2026-11-30T18:19-03:00",
-          "capturado": "2026-11-30T18:35-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "b71e8f89a0f741fc",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 74,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "lluvias",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "A los productores de la zona les importa mucho el pronóstico de lluvias para la campaña.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-11-30T18:35-03:00"
     },
     {
       "id": "85daf03f7aa5",
@@ -30398,74 +30629,6 @@
       "cuando": "2026-11-30T14:01-03:00"
     },
     {
-      "id": "b9ece069fe63",
-      "rep": {
-        "id": "b9ece069fe63",
-        "fuente": "TodoAgro",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.todoagro.com.ar/feed/",
-        "url": "https://www.todoagro.com.ar/la-agricultura-cambio-el-balance-del-agua-las-napas-subieron-y-hay-305-000-hectareas-en-riesgo/",
-        "canonical_url": "https://todoagro.com.ar/la-agricultura-cambio-el-balance-del-agua-las-napas-subieron-y-hay-305-000-hectareas-en-riesgo",
-        "titulo": "La agricultura cambió el balance del agua: las napas subieron y hay 305.000 hectáreas en riesgo",
-        "titulo_norm": "la agricultura cambio el balance del agua las napas subieron y hay 305 000 hectareas en riesgo",
-        "descripcion": "Un estudio del INTA detectó cómo la transformación de los sistemas agrícolas modificó el balance hídrico en el noreste pampeano, favoreciendo la recarga de los acuíferos y el avance de la salinización. ¿Qué herramientas se plantean para revertir el proceso? La entrada La agricultura cambió el balance del agua: las napas subieron y hay 305.000 hectáreas en riesgo pertenece a Todo Agro.",
-        "imagen_url": "",
-        "autor": "TodoAgro",
-        "publicado": "2026-11-30T11:26-03:00",
-        "capturado": "2026-11-30T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "fd778a45db789a0c",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "b9ece069fe63",
-          "fuente": "TodoAgro",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.todoagro.com.ar/feed/",
-          "url": "https://www.todoagro.com.ar/la-agricultura-cambio-el-balance-del-agua-las-napas-subieron-y-hay-305-000-hectareas-en-riesgo/",
-          "canonical_url": "https://todoagro.com.ar/la-agricultura-cambio-el-balance-del-agua-las-napas-subieron-y-hay-305-000-hectareas-en-riesgo",
-          "titulo": "La agricultura cambió el balance del agua: las napas subieron y hay 305.000 hectáreas en riesgo",
-          "titulo_norm": "la agricultura cambio el balance del agua las napas subieron y hay 305 000 hectareas en riesgo",
-          "descripcion": "Un estudio del INTA detectó cómo la transformación de los sistemas agrícolas modificó el balance hídrico en el noreste pampeano, favoreciendo la recarga de los acuíferos y el avance de la salinización. ¿Qué herramientas se plantean para revertir el proceso? La entrada La agricultura cambió el balance del agua: las napas subieron y hay 305.000 hectáreas en riesgo pertenece a Todo Agro.",
-          "imagen_url": "",
-          "autor": "TodoAgro",
-          "publicado": "2026-11-30T11:26-03:00",
-          "capturado": "2026-11-30T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "fd778a45db789a0c",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 62,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "napas de agua",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Interesa por el problema de las napas altas en la región pampeana, aunque es un estudio general.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-11-30T12:05-03:00"
-    },
-    {
       "id": "259c47fefe22",
       "rep": {
         "id": "259c47fefe22",
@@ -31341,8 +31504,8 @@
       "cuando": "2026-11-30T08:55-03:00"
     }
   ],
-  "actualizado": "2026-11-30T19:46:55-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-11-30T20:36:19-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-11-22T21:30:00-03:00": {
       "dia": "2026-11-22",
@@ -37216,7 +37379,9 @@
     "161f8b35d96c": "2026-11-30T19:40",
     "ee0ee74d6358": "2026-11-30T19:40",
     "5f52483e6e00": "2026-11-30T19:40",
-    "591b275b3c73": "2026-11-30T19:40"
+    "591b275b3c73": "2026-11-30T19:40",
+    "8eb2dbabd245": "2026-11-30T20:30",
+    "fe077e65ce49": "2026-11-30T20:30"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
