@@ -22481,61 +22481,6 @@
   },
   "elegidas": [
     {
-      "id": "d31101abc09f",
-      "cuando": "2026-11-22T09:30-03:00",
-      "titulo_original": "“Es una pasión”: el estudiante que rescata vacas de las islas, entre sus clases en la escuela y tareas del campo",
-      "descripcion": "",
-      "fuente": "TN Campo",
-      "url": "https://tn.com.ar/campo/2026/11/22/es-una-pasion-el-estudiante-que-rescata-vacas-de-las-islas-entre-sus-clases-en-la-escuela-y-tareas-del-campo/",
-      "titular": "Rescatan vacas en islas del norte de la provincia de Buenos Aires",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 20,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 5,
-        "ai_score": 84,
-        "commercial_score": 75,
-        "subtema": "ganaderia",
-        "tema": "rescate de hacienda",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Historia humana excelente de un estudiante rescatando vacas en las islas. Ideal para emocionar y compartir.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-22T08:30:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "190f4a8f-5508-426f-9786-70ed510ac67d",
-          "slug": "rescatan-vacas-en-islas-del-norte-de-la-provincia-de-buenos-5ba0e3",
-          "url": "https://www.diariolacampaña.com.ar/n/rescatan-vacas-en-islas-del-norte-de-la-provincia-de-buenos-5ba0e3",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18134243813491784",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "id": "101271341650483_1770261301771533",
-          "fotos": 5
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_d31101abc09f_portada.jpg"
-    },
-    {
       "id": "d3b731e70fd7",
       "cuando": "2026-11-22T10:01-03:00",
       "titulo_original": "El Niño y La Niña: un estudio argentino descubrió patrones de recurrencia y planteó una hipótesis hasta 2030",
@@ -26582,7 +26527,7 @@
       "cuando": "2026-11-30T08:55-03:00"
     }
   ],
-  "actualizado": "2026-11-30T09:00:46-03:00",
+  "actualizado": "2026-11-30T09:31:44-03:00",
   "tema_ultimo": "grafito",
   "historias": {
     "2026-11-22T10:00:00-03:00": {
@@ -29068,6 +29013,27 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2026-11-30T09:30:00-03:00": {
+      "bloque": "viral",
+      "items": [
+        {
+          "titular": "Murió a los 100 años Martín Lizaso, histórico referente del Angus",
+          "url": "https://www.clarin.com/rural/gracias-100-murio-martin-lizaso-referente-marco-epoca-ganaderia-argentina_0_mfMCXOy0Kd.html",
+          "fuente": "Clarín",
+          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-11-30_0930_viral/viral.mp4",
+          "duracion": 22.0,
+          "con": "foto"
+        }
+      ],
+      "publicado": {
+        "instagram": {
+          "id": "18134987191908354"
+        },
+        "facebook": {
+          "omitido": "el Facebook de agro ya tiene 6 posteos en 24 h (tope 6, 2 reservados para lo propio)"
+        }
       }
     }
   },
@@ -32455,6 +32421,7 @@
     "https://elciudadanoweb.com/murio-de-un-paro-cardiaco-un-trabajador-que-habia-sido-despedido-horas-antes-de-gentec-plantium-en-villa-constitucion/": "2026-11-29T13:20-03:00",
     "https://www.0223.com.ar/nota/2026-11-29-10-26-51-crisis-en-plantium-110-trabajadores-de-santa-fe-recibieron-telegramas-de-despido-en-medio-de-protestas": "2026-11-29T14:40-03:00",
     "https://www.lacapital.com.ar/agro/el-inta-convierte-residuos-porcinos-un-insumo-la-agricultura-n10294160.html": "2026-11-29T17:10-03:00",
-    "https://tn.com.ar/sociedad/2026/11/29/compro-una-estancia-ganadera-de-15000-hectareas-en-santa-cruz-21-anos-despues-la-dono-para-convertirla-en-un-area-protegida/": "2026-11-29T22:10-03:00"
+    "https://tn.com.ar/sociedad/2026/11/29/compro-una-estancia-ganadera-de-15000-hectareas-en-santa-cruz-21-anos-despues-la-dono-para-convertirla-en-un-area-protegida/": "2026-11-29T22:10-03:00",
+    "https://www.clarin.com/rural/gracias-100-murio-martin-lizaso-referente-marco-epoca-ganaderia-argentina_0_mfMCXOy0Kd.html": "2026-11-30T09:30-03:00"
   }
 }
