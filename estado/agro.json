@@ -20199,6 +20199,30 @@
       "urgente": false,
       "potencial_carrusel": 4,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "ccf4a39d5e6a2290": {
+      "conversacion": 9,
+      "historia_concreta": 14,
+      "cercania_pba": 15,
+      "interes_productores": 6,
+      "impacto_economico": 2,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 54,
+      "commercial_score": 28,
+      "subtema": "empresas",
+      "tema": "escuela agraria",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Involucra a una escuela agraria de la región pero el foco es educativo y no estrictamente productivo.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        51,
+        55
+      ]
     }
   },
   "indice": {
@@ -21591,7 +21615,8 @@
       "https://bichosdecampo.com/senador-piramidal-como-fue-que-los-ganaderos-de-formosa-pasaron-de-admirar-al-senador-francsco-paoltroni-a-denunciarlo-por-estafas-y-asociacion-ilicita": "2026-11-29",
       "https://infobae.com/sociedad/policiales/2026/11/29/un-nino-de-2-anos-murio-atropellado-por-la-camioneta-de-un-fletero-contratado-por-su-familia-en-mendoza": "2026-11-29",
       "https://agrositio.com.ar/canal-agrositio/30-online/249554-pros-contras-de-los-conflictos-geopoliticos-en-precios-y-exportaciones-de-granos-en-argentina-con-s-gavalda-globaltecnos.html": "2026-11-29",
-      "https://noticiasagropecuarias.com/2026/11/29/las-heladas-y-el-granizo-complican-la-oferta-de-frutas-de-verano-y-anticipan-precios-mas-altos": "2026-11-29"
+      "https://noticiasagropecuarias.com/2026/11/29/las-heladas-y-el-granizo-complican-la-oferta-de-frutas-de-verano-y-anticipan-precios-mas-altos": "2026-11-29",
+      "https://lapostadelnoroeste.com.ar/entregaron-73-netbooks-en-lincoln-a-traves-del-programa-conectar-igualdad-bonaerense": "2026-11-29"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 18 noviembre 2026": "2026-11-18",
@@ -22982,7 +23007,8 @@
       "senador piramidal como fue que los ganaderos de formosa pasaron de admirar al senador francisco paoltroni a denunciarlo por estafas y asociacion ilicita": "2026-11-29",
       "un nino de 2 anos murio atropellado por la camioneta de un fletero contratado por su familia en mendoza": "2026-11-29",
       "las guerras sostienen los precios de los granos sebastian gavalda analiza el escenario global": "2026-11-29",
-      "las heladas y el granizo complican la oferta de frutas de verano y anticipan precios mas altos": "2026-11-29"
+      "las heladas y el granizo complican la oferta de frutas de verano y anticipan precios mas altos": "2026-11-29",
+      "entregaron 73 netbooks en lincoln a traves del programa conectar igualdad bonaerense": "2026-11-29"
     },
     "hash": {
       "6afcf50bd36cf5e8": "2026-11-18",
@@ -24373,7 +24399,8 @@
       "9d0ee0122a18f201": "2026-11-29",
       "ea9c61cd1a1a7195": "2026-11-29",
       "a065b5956e5f7613": "2026-11-29",
-      "633fc737dd882866": "2026-11-29"
+      "633fc737dd882866": "2026-11-29",
+      "ccf4a39d5e6a2290": "2026-11-29"
     }
   },
   "elegidas": [
@@ -28218,46 +28245,9 @@
       "cuando": "2026-11-28T10:10-03:00"
     }
   ],
-  "actualizado": "2026-11-29T20:55:24-03:00",
+  "actualizado": "2026-11-29T21:39:20-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-11-21T21:30:00-03:00": {
-      "dia": "2026-11-21",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cómo están los caminos para salir a la ruta?",
-          "opciones": [],
-          "publico": "transporte",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "17979758613160940"
-            },
-            "facebook": {
-              "id": "2134821764063854"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "17979758613160940"
-              },
-              "facebook": {
-                "id": "2134821764063854"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-11-21T22:00:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -33950,7 +33940,8 @@
     "2b9a18bfe9f0": "2026-11-29T14:01",
     "d9c90d7be996": "2026-11-29T16:30",
     "277c1455ccc4": "2026-11-29T17:45",
-    "bcb950ff426a": "2026-11-29T17:45"
+    "bcb950ff426a": "2026-11-29T17:45",
+    "3f0479a2331c": "2026-11-29T21:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
