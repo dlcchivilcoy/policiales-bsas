@@ -24090,60 +24090,6 @@
   },
   "elegidas": [
     {
-      "id": "417e40a93915",
-      "cuando": "2026-11-23T13:00-03:00",
-      "titulo_original": "La Sociedad Rural rechazó las nuevas exigencias laborales de la provincia de Buenos Aires",
-      "descripcion": "",
-      "fuente": "TN Campo",
-      "url": "https://tn.com.ar/campo/2026/11/23/la-sociedad-rural-rechazo-las-nuevas-exigencias-laborales-de-la-provincia-de-buenos-aires/",
-      "titular": "La Sociedad Rural rechazó la nueva exigencia laboral bonaerense",
-      "volanta": "Empresas",
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 12,
-        "cercania_pba": 20,
-        "interes_productores": 15,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 85,
-        "commercial_score": 75,
-        "subtema": "agro",
-        "tema": "exigencias laborales",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Pega directo en los productores y contratistas bonaerenses; genera debate seguro en cualquier mesa de campo.",
-        "tema_doc": "reglas",
-        "urgente": true,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-23T13:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "476d1f4d-e50a-4ec6-a8d2-ce3732be78e9",
-          "slug": "la-sociedad-rural-rechazo-el-nuevo-regimen-laboral-de-la-c2b22c",
-          "url": "https://www.diariolacampaña.com.ar/n/la-sociedad-rural-rechazo-el-nuevo-regimen-laboral-de-la-c2b22c",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18217797025362194",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_417e40a93915_portada.jpg"
-    },
-    {
       "id": "d7a736f70072",
       "cuando": "2026-11-23T17:30-03:00",
       "titulo_original": "Tiene 83 años: el veterinario que lleva más de seis décadas con la ganadería y fue pionero en incorporar una revolucionaria tecnología",
@@ -31015,7 +30961,7 @@
       "cuando": "2026-11-30T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-01T12:11:48-03:00",
+  "actualizado": "2026-12-01T13:22:02-03:00",
   "tema_ultimo": "blanco",
   "historias": {
     "2026-11-23T14:00:00-03:00": {
@@ -33562,6 +33508,27 @@
               }
             }
           ]
+        }
+      }
+    },
+    "2026-12-01T13:20:00-03:00": {
+      "bloque": "viral",
+      "items": [
+        {
+          "titular": "Torturaron diez horas a un productor en Santo Tomé",
+          "url": "https://www.lanacion.com.ar/economia/campo/maniataron-y-torturaron-durante-diez-horas-a-un-productor-y-medico-en-su-campo-nid01122026/",
+          "fuente": "La Nación",
+          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-12-01_1320_viral/viral.mp4",
+          "duracion": 22.0,
+          "con": "foto"
+        }
+      ],
+      "publicado": {
+        "instagram": {
+          "id": "18218828263317978"
+        },
+        "facebook": {
+          "omitido": "el Facebook de agro ya tiene 6 posteos en 24 h (tope 6, 2 reservados para lo propio)"
         }
       }
     }
@@ -37144,6 +37111,7 @@
     "https://www.infopico.com/2026/11/30/kroneberger-respaldo-la-ley-contra-el-vandalismo-rural-y-destaco-su-impacto-en-la-pampa/": "2026-11-30T20:55-03:00",
     "https://hoydia.com.ar/ambiente/un-estudio-vincula-el-cambio-de-cultivos-con-el-ascenso-de-napas-y-la-salinizacion-de-suelos/": "2026-11-30T22:10-03:00",
     "https://tn.com.ar/campo/2026/11/30/el-precio-de-la-soja-tuvo-un-inicio-negativo-de-la-semana-en-rosario-y-en-chicago/": "2026-12-01T07:40-03:00",
-    "https://www.lanacion.com.ar/economia/campo/la-agroexportacion-ingreso-us1976-millones-en-noviembre-subio-161-interanual-pero-cayo-un-31-frente-nid01122026/": "2026-12-01T09:30-03:00"
+    "https://www.lanacion.com.ar/economia/campo/la-agroexportacion-ingreso-us1976-millones-en-noviembre-subio-161-interanual-pero-cayo-un-31-frente-nid01122026/": "2026-12-01T09:30-03:00",
+    "https://www.lanacion.com.ar/economia/campo/maniataron-y-torturaron-durante-diez-horas-a-un-productor-y-medico-en-su-campo-nid01122026/": "2026-12-01T13:20-03:00"
   }
 }
