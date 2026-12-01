@@ -457,6 +457,36 @@
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "dia": "2026-12-01",
+      "tema": "soja_campana",
+      "cuando": "2026-12-01T19:20-03:00",
+      "publicado": {
+        "facebook": {
+          "omitido": "el Facebook de agro ya tiene 6 posteos en 24 h (tope 6)"
+        },
+        "instagram": {
+          "id": "18109639124623388",
+          "portada": "propia",
+          "colab": "si"
+        },
+        "historia_instagram": {
+          "id": "18118310218861165"
+        },
+        "historia_facebook": {
+          "fallo": "FalloRed: Facebook (historia: subir el video): HTTP 500 — {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"unknown error\\\"}}\"}}"
+        },
+        "colab_aceptada": {
+          "estado": "aceptada"
+        },
+        "colab": {
+          "estado": "aceptada"
+        }
+      },
+      "redes": [
+        "instagram"
+      ]
     }
   ],
   "banco_usados": {
@@ -469,7 +499,7 @@
     "bv_maquinaria_01.mp4": "2026-11-23T11:10-03:00",
     "bv_trigo_02.mp4": "2026-11-24T11:10-03:00",
     "bv_cosecha_03.mp4": "2026-12-01T11:25-03:00",
-    "bv_cosecha_04.mp4": "2026-11-26T11:25-03:00",
+    "bv_cosecha_04.mp4": "2026-12-01T19:20-03:00",
     "bv_trigo_03.mp4": "2026-11-28T11:25-03:00",
     "bv_cosecha_05.mp4": "2026-11-28T11:25-03:00",
     "bv_cosecha_06.mp4": "2026-11-28T18:52-03:00",
