@@ -20731,6 +20731,46 @@
       "urgente": true,
       "potencial_carrusel": 6,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "03c10d6b5c9be82e": {
+      "conversacion": 5,
+      "historia_concreta": 5,
+      "cercania_pba": 0,
+      "interes_productores": 5,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 25,
+      "commercial_score": 10,
+      "subtema": "ganaderia",
+      "tema": "carne vacuna",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un comunicado gremial internacional que no afecta directamente el bolsillo del productor de Chivilcoy.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "ddc24a53122f97d7": {
+      "conversacion": 2,
+      "historia_concreta": 5,
+      "cercania_pba": 0,
+      "interes_productores": 2,
+      "impacto_economico": 3,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 17,
+      "commercial_score": 5,
+      "subtema": "agro",
+      "tema": "bananos formosa",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Pasa en Formosa y es una economía regional muy lejana para los productores de la zona de Chivilcoy.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -22158,7 +22198,9 @@
       "https://lanacion.com.ar/economia/campo/escaner-automatizacion-y-us10-millones-la-forestal-de-las-marias-aumentara-un-50-su-produccion-nid01122026": "2026-12-01",
       "https://agfundernews.com/calyx-raises-10m-to-give-poultry-integrators-an-ai-view-of-the-whole-flock": "2026-12-01",
       "https://clarin.com/rural/viene-mega-remate-10000-cabezas-cerrar-ano-ganadero_0_TYD1TDQhmC.html": "2026-12-01",
-      "https://tn.com.ar/campo/2026/12/01/roban-a-caballo-en-tierra-de-nadie-productores-del-norte-bonaerense-reclaman-mas-patrullajes-nocturnos": "2026-12-01"
+      "https://tn.com.ar/campo/2026/12/01/roban-a-caballo-en-tierra-de-nadie-productores-del-norte-bonaerense-reclaman-mas-patrullajes-nocturnos": "2026-12-01",
+      "https://bichosdecampo.com/los-devoran-los-de-afuera-cra-y-sra-dejaron-de-lado-sus-disputas-internas-y-salieron-juntas-a-defender-la-carne-brasilena-ante-los-dichos-de-macron": "2026-12-01",
+      "https://bichosdecampo.com/triste-aniversario-los-bananeros-de-formosa-ya-cumplieron-un-ano-esperando-una-respuesta-oficial-ante-la-crisis-terminal-de-su-actividad": "2026-12-01"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 20 noviembre 2026": "2026-11-20",
@@ -23584,7 +23626,9 @@
       "invierte us 10 millones la forestal de las marias aumentara un 50 su produccion mensual de madera": "2026-12-01",
       "calyx raises 10m to give poultry integrators an ai view of the whole flock": "2026-12-01",
       "se viene un mega remate de 10 000 cabezas para cerrar el ano ganadero": "2026-12-01",
-      "roban a caballo en tierra de nadie productores del norte bonaerense reclaman mas patrullajes nocturnos": "2026-12-01"
+      "roban a caballo en tierra de nadie productores del norte bonaerense reclaman mas patrullajes nocturnos": "2026-12-01",
+      "los devoran los de afuera cra y sra dejaron de lado sus disputas internas y salieron juntas a defender la carne brasilena ante los dichos de macron": "2026-12-01",
+      "triste aniversario los bananeros de formosa ya cumplieron un ano esperando una respuesta oficial ante la crisis terminal de su actividad": "2026-12-01"
     },
     "hash": {
       "fb4c451c224101cd": "2026-11-20",
@@ -25010,7 +25054,9 @@
       "7a7c6fc60ba713ba": "2026-12-01",
       "f93ce3a01d8de96b": "2026-12-01",
       "7c6713a82d5d8ec0": "2026-12-01",
-      "04bd22fed42e3ea8": "2026-12-01"
+      "04bd22fed42e3ea8": "2026-12-01",
+      "03c10d6b5c9be82e": "2026-12-01",
+      "ddc24a53122f97d7": "2026-12-01"
     }
   },
   "elegidas": [
@@ -29561,6 +29607,66 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_9c7359fd7ca9_portada.jpg"
+    },
+    {
+      "id": "399e4a54fc67",
+      "cuando": "2026-12-01T18:35-03:00",
+      "titulo_original": "Trigo: manchas y roya del tallo anticipan posibles pérdidas de rinde en la cosecha",
+      "descripcion": "Durante la Jornada DONMARIOMAS, la fitopatóloga Lucrecia Couretot, analizó cómo el clima extremo moldeó el complejo sanitario del trigo y adelantó una marcada brecha de kilos entre lotes tratados y testigos. Desde el INTA Marcos Juárez también señalaron recomendaciones.",
+      "fuente": "Infocampo",
+      "url": "https://www.infocampo.com.ar/trigo-manchas-y-roya-del-tallo-anticipan-posibles-perdidas-de-rinde-en-la-cosecha/",
+      "titular": "Trigo: manchas y roya del tallo amenazan el rinde",
+      "volanta": "Agricultura",
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 13,
+        "cercania_pba": 12,
+        "interes_productores": 14,
+        "impacto_economico": 7,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 68,
+        "commercial_score": 58,
+        "subtema": "agro",
+        "tema": "trigo",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Alerta sobre enfermedades en trigo que interesa a los productores en plena campaña.",
+        "tema_doc": "sanidad",
+        "urgente": false,
+        "potencial_carrusel": 8,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          57,
+          80
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-01T18:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "2e56bf81-9dbd-4125-8dba-bf2208d696c6",
+          "slug": "trigo-manchas-y-roya-del-tallo-amenazan-el-rinde-de-la-cosecha-33e76b",
+          "url": "https://www.diariolacampaña.com.ar/n/trigo-manchas-y-roya-del-tallo-amenazan-el-rinde-de-la-cosecha-33e76b",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18002129255829605",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_399e4a54fc67_portada.jpg"
     }
   ],
   "pendientes": [
@@ -30061,78 +30167,6 @@
       "cuando": "2026-12-01T16:30-03:00"
     },
     {
-      "id": "399e4a54fc67",
-      "rep": {
-        "id": "399e4a54fc67",
-        "fuente": "Infocampo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.infocampo.com.ar/feed/",
-        "url": "https://www.infocampo.com.ar/trigo-manchas-y-roya-del-tallo-anticipan-posibles-perdidas-de-rinde-en-la-cosecha/",
-        "canonical_url": "https://infocampo.com.ar/trigo-manchas-y-roya-del-tallo-anticipan-posibles-perdidas-de-rinde-en-la-cosecha",
-        "titulo": "Trigo: manchas y roya del tallo anticipan posibles pérdidas de rinde en la cosecha",
-        "titulo_norm": "trigo manchas y roya del tallo anticipan posibles perdidas de rinde en la cosecha",
-        "descripcion": "Durante la Jornada DONMARIOMAS, la fitopatóloga Lucrecia Couretot, analizó cómo el clima extremo moldeó el complejo sanitario del trigo y adelantó una marcada brecha de kilos entre lotes tratados y testigos. Desde el INTA Marcos Juárez también señalaron recomendaciones.",
-        "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-3.59.26-PM.jpeg",
-        "autor": "Lucas Mich",
-        "publicado": "2026-12-01T13:46-03:00",
-        "capturado": "2026-12-01T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "21740960de3901d8",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "399e4a54fc67",
-          "fuente": "Infocampo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.infocampo.com.ar/feed/",
-          "url": "https://www.infocampo.com.ar/trigo-manchas-y-roya-del-tallo-anticipan-posibles-perdidas-de-rinde-en-la-cosecha/",
-          "canonical_url": "https://infocampo.com.ar/trigo-manchas-y-roya-del-tallo-anticipan-posibles-perdidas-de-rinde-en-la-cosecha",
-          "titulo": "Trigo: manchas y roya del tallo anticipan posibles pérdidas de rinde en la cosecha",
-          "titulo_norm": "trigo manchas y roya del tallo anticipan posibles perdidas de rinde en la cosecha",
-          "descripcion": "Durante la Jornada DONMARIOMAS, la fitopatóloga Lucrecia Couretot, analizó cómo el clima extremo moldeó el complejo sanitario del trigo y adelantó una marcada brecha de kilos entre lotes tratados y testigos. Desde el INTA Marcos Juárez también señalaron recomendaciones.",
-          "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-3.59.26-PM.jpeg",
-          "autor": "Lucas Mich",
-          "publicado": "2026-12-01T13:46-03:00",
-          "capturado": "2026-12-01T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "21740960de3901d8",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 13,
-        "cercania_pba": 12,
-        "interes_productores": 14,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 68,
-        "commercial_score": 58,
-        "subtema": "agro",
-        "tema": "trigo",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Alerta sobre enfermedades en trigo que interesa a los productores en plena campaña.",
-        "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          57,
-          80
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-01T14:01-03:00"
-    },
-    {
       "id": "9a21138fb631",
       "rep": {
         "id": "9a21138fb631",
@@ -30268,165 +30302,6 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-01T14:01-03:00"
-    },
-    {
-      "id": "9effa7ba9f59",
-      "rep": {
-        "id": "9effa7ba9f59",
-        "fuente": "TN Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-        "url": "https://tn.com.ar/campo/2026/12/01/ganaderos-del-norte-del-pais-advirtieron-sobre-un-incumplimiento-de-los-pagos-y-pidieron-una-solucion-urgente/",
-        "canonical_url": "https://tn.com.ar/campo/2026/12/01/ganaderos-del-norte-del-pais-advirtieron-sobre-un-incumplimiento-de-los-pagos-y-pidieron-una-solucion-urgente",
-        "titulo": "Ganaderos del norte del país advirtieron sobre un incumplimiento de los pagos y pidieron una solución urgente",
-        "titulo_norm": "ganaderos del norte del pais advirtieron sobre un incumplimiento de los pagos y pidieron una solucion urgente",
-        "descripcion": "",
-        "imagen_url": "https://tn.com.ar/resizer/v2/BC4RUY5SXFFLVJ6J7IOCTXMTWI.png?auth=9031c4d84b3b5a10e9191e20f2aa6a2aefd542bee894120537e7aa65dde13976",
-        "autor": "",
-        "publicado": "2026-12-01T13:55-03:00",
-        "capturado": "2026-12-01T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "18d9580610ba548b",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "9effa7ba9f59",
-          "fuente": "TN Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-          "url": "https://tn.com.ar/campo/2026/12/01/ganaderos-del-norte-del-pais-advirtieron-sobre-un-incumplimiento-de-los-pagos-y-pidieron-una-solucion-urgente/",
-          "canonical_url": "https://tn.com.ar/campo/2026/12/01/ganaderos-del-norte-del-pais-advirtieron-sobre-un-incumplimiento-de-los-pagos-y-pidieron-una-solucion-urgente",
-          "titulo": "Ganaderos del norte del país advirtieron sobre un incumplimiento de los pagos y pidieron una solución urgente",
-          "titulo_norm": "ganaderos del norte del pais advirtieron sobre un incumplimiento de los pagos y pidieron una solucion urgente",
-          "descripcion": "",
-          "imagen_url": "https://tn.com.ar/resizer/v2/BC4RUY5SXFFLVJ6J7IOCTXMTWI.png?auth=9031c4d84b3b5a10e9191e20f2aa6a2aefd542bee894120537e7aa65dde13976",
-          "autor": "",
-          "publicado": "2026-12-01T13:55-03:00",
-          "capturado": "2026-12-01T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "18d9580610ba548b",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 10,
-        "cercania_pba": 8,
-        "interes_productores": 11,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 55,
-        "commercial_score": 42,
-        "subtema": "ganaderia",
-        "tema": "pagos",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Reclamo de ganaderos del norte por incumplimiento de pagos, sin gran desarrollo en la fuente.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          50,
-          59
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-01T14:01-03:00"
-    },
-    {
-      "id": "d3c39c7b770e",
-      "rep": {
-        "id": "d3c39c7b770e",
-        "fuente": "Infobae Policiales",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.infobae.com/arc/outboundfeeds/rss/category/sociedad/policiales/?outputType=xml",
-        "url": "https://www.infobae.com/sociedad/policiales/2026/12/01/sedaron-a-los-peones-y-lo-torturaron-durante-10-horas-la-pesadilla-que-vivio-un-medico-de-corrientes-al-ser-asaltado-en-su-chacra/",
-        "canonical_url": "https://infobae.com/sociedad/policiales/2026/12/01/sedaron-a-los-peones-y-lo-torturaron-durante-10-horas-la-pesadilla-que-vivio-un-medico-de-corrientes-al-ser-asaltado-en-su-chacra",
-        "titulo": "Sedaron a los peones y lo torturaron durante 10 horas: la pesadilla que vivió un médico de Corrientes al ser asaltado en su chacra",
-        "titulo_norm": "sedaron a los peones y lo torturaron durante 10 horas la pesadilla que vivio un medico de corrientes al ser asaltado en su chacra",
-        "descripcion": "Ocurrió el último sábado en un establecimiento rural ubicado en las afueras de Santo Tomé. Los delincuentes continúan prófugos y son buscados intensamente",
-        "imagen_url": "https://www.infobae.com/resizer/v2/U7M2UZF3NBCFDADAFH767XFHHQ.jpeg?auth=7caee9c9ac543c1bf12fbe1a0e4243f312b8116f0c4d7aed59201a3fe3df19d4&smart=true",
-        "autor": "",
-        "publicado": "2026-12-01T13:43-03:00",
-        "capturado": "2026-12-01T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "f3392585cdbe6b05",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "09300a2d0beb",
-          "fuente": "TN Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-          "url": "https://tn.com.ar/campo/2026/12/01/asaltaron-y-tuvieron-10-horas-cautivo-a-un-productor-de-82-anos-en-corrientes/",
-          "canonical_url": "https://tn.com.ar/campo/2026/12/01/asaltaron-y-tuvieron-10-horas-cautivo-a-un-productor-de-82-anos-en-corrientes",
-          "titulo": "Asaltaron y tuvieron 10 horas cautivo a un productor de 82 años en Corrientes",
-          "titulo_norm": "asaltaron y tuvieron 10 horas cautivo a un productor de 82 anos en corrientes",
-          "descripcion": "",
-          "imagen_url": "https://tn.com.ar/resizer/v2/ESFJ67OO3RHURDJDYS2UFGU4E4.jpg?auth=534d5a47f7bc3f3b34de8a78e92bdb47ca5210b02bb7a3ebb69debb5823cf7df",
-          "autor": "",
-          "publicado": "2026-12-01T12:20-03:00",
-          "capturado": "2026-12-01T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "f7eec235edf7c603",
-          "localidad_medio": ""
-        },
-        {
-          "id": "d3c39c7b770e",
-          "fuente": "Infobae Policiales",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.infobae.com/arc/outboundfeeds/rss/category/sociedad/policiales/?outputType=xml",
-          "url": "https://www.infobae.com/sociedad/policiales/2026/12/01/sedaron-a-los-peones-y-lo-torturaron-durante-10-horas-la-pesadilla-que-vivio-un-medico-de-corrientes-al-ser-asaltado-en-su-chacra/",
-          "canonical_url": "https://infobae.com/sociedad/policiales/2026/12/01/sedaron-a-los-peones-y-lo-torturaron-durante-10-horas-la-pesadilla-que-vivio-un-medico-de-corrientes-al-ser-asaltado-en-su-chacra",
-          "titulo": "Sedaron a los peones y lo torturaron durante 10 horas: la pesadilla que vivió un médico de Corrientes al ser asaltado en su chacra",
-          "titulo_norm": "sedaron a los peones y lo torturaron durante 10 horas la pesadilla que vivio un medico de corrientes al ser asaltado en su chacra",
-          "descripcion": "Ocurrió el último sábado en un establecimiento rural ubicado en las afueras de Santo Tomé. Los delincuentes continúan prófugos y son buscados intensamente",
-          "imagen_url": "https://www.infobae.com/resizer/v2/U7M2UZF3NBCFDADAFH767XFHHQ.jpeg?auth=7caee9c9ac543c1bf12fbe1a0e4243f312b8116f0c4d7aed59201a3fe3df19d4&smart=true",
-          "autor": "",
-          "publicado": "2026-12-01T13:43-03:00",
-          "capturado": "2026-12-01T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "f3392585cdbe6b05",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 20,
-        "cercania_pba": 5,
-        "interes_productores": 10,
-        "impacto_economico": 2,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 65,
-        "commercial_score": 35,
-        "subtema": "ganaderia",
-        "tema": "inseguridad rural",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Es un violento asalto en zona rural que genera mucha indignación y conversación, aunque ocurrió lejos en Corrientes.",
-        "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 2,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": true,
-        "suceso": true,
         "empresa_agro": false
       },
       "cuando": "2026-12-01T14:01-03:00"
@@ -32875,51 +32750,9 @@
       "cuando": "2026-11-30T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-01T18:12:28-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-01T18:43:02-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
-    "2026-11-23T18:20:00-03:00": {
-      "bloque": "viral",
-      "items": [
-        {
-          "titular": "Granos y derivados aportarán US$6000 millones hasta fin de año",
-          "url": "https://www.lanacion.com.ar/economia/campo/historicamente-muy-bueno-esperan-que-la-agroindustria-aporte-otros-us6000-millones-hasta-fin-de-ano-nid23112026/",
-          "fuente": "La Nación",
-          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-11-23_1820_viral/viral.mp4",
-          "duracion": 22.0,
-          "con": "foto"
-        }
-      ],
-      "publicado": {
-        "instagram_prueba": {
-          "id": "17882739069632788"
-        },
-        "facebook": {
-          "omitido": "el Facebook de agro ya tiene 4 posteos en 24 h (tope 6, 2 reservados para lo propio)"
-        }
-      }
-    },
-    "2026-11-23T18:40:00-03:00": {
-      "bloque": "viral",
-      "items": [
-        {
-          "titular": "El ternero supera su promedio histórico y los feedlots registran alta ocupación",
-          "url": "https://www.clarin.com/rural/numeros-negocio-ganadero-ternero-sigue-encima-promedio-historico_0_wIT8Nh33rZ.html",
-          "fuente": "Clarín",
-          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-11-23_1840_viral/viral.mp4",
-          "duracion": 22.0,
-          "con": "foto"
-        }
-      ],
-      "publicado": {
-        "instagram_prueba": {
-          "id": "18112740575225548"
-        },
-        "facebook": {
-          "omitido": "el Facebook de agro ya tiene 4 posteos en 24 h (tope 6, 2 reservados para lo propio)"
-        }
-      }
-    },
     "2026-11-23T19:00:00-03:00": {
       "dia": "2026-11-23",
       "bloque": "participa",
