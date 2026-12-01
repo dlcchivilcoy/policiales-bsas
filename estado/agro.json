@@ -20947,6 +20947,46 @@
       "urgente": false,
       "potencial_carrusel": 3,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "f0c241ee964876b8": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 5,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 28,
+      "commercial_score": 30,
+      "subtema": "ganaderia",
+      "tema": "cadena carnes",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un encuentro institucional de la industria sin impacto directo ni anclaje local para los productores de Chivilcoy.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "39afaba02bd040b8": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 10,
+      "interes_productores": 6,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 35,
+      "commercial_score": 35,
+      "subtema": "mercados",
+      "tema": "cosecha trigo",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Balance general y declaraciones institucionales sobre retenciones; carece de una historia concreta o cercanía zonal.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -22385,7 +22425,10 @@
       "https://tn.com.ar/campo/2026/12/01/con-el-nino-volvio-la-lluvia-al-campo-hasta-136-mm-en-cordoba-y-mas-de-60-en-santa-fe": "2026-12-01",
       "https://noticiasagropecuarias.com/2026/12/01/el-mejoramiento-genetico-de-las-pasturas-puede-aumentar-16-la-produccion-de-forraje": "2026-12-01",
       "https://noticiasagropecuarias.com/2026/12/01/el-credito-bancario-al-agro-alcanzo-un-record-de-17-689-mill-dol": "2026-12-01",
-      "https://lapostadelnoroeste.com.ar/fue-identificado-un-segundo-sujeto-por-un-intento-de-robo-en-un-campo-del-cuartel-v": "2026-12-01"
+      "https://lapostadelnoroeste.com.ar/fue-identificado-un-segundo-sujeto-por-un-intento-de-robo-en-un-campo-del-cuartel-v": "2026-12-01",
+      "https://lanacion.com.ar/economia/campo/area-de-prevencion-confirmaron-un-brote-de-gripe-aviar-en-la-provincia-de-buenos-aires-nid01122026": "2026-12-01",
+      "https://lacapital.com.ar/agro/boom-ganadero-la-cadena-la-carne-busca-el-equilibrio-n10294649.html": "2026-12-01",
+      "https://noticiasagropecuarias.com/2026/12/01/marra-fue-un-ano-record-para-la-produccion-y-las-perspectivas-para-la-proxima-cosecha-son-muy-buenas": "2026-12-01"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 20 noviembre 2026": "2026-11-20",
@@ -23822,7 +23865,10 @@
       "con el nino volvio la lluvia al campo hasta 136 mm en cordoba y mas de 60 en santa fe": "2026-12-01",
       "el mejoramiento genetico de las pasturas puede aumentar 16 la produccion de forraje": "2026-12-01",
       "el credito bancario al agro alcanzo un record de 17 689 mill dol": "2026-12-01",
-      "fue identificado un segundo sujeto por un intento de robo en un campo del cuartel v": "2026-12-01"
+      "fue identificado un segundo sujeto por un intento de robo en un campo del cuartel v": "2026-12-01",
+      "area de prevencion confirmaron un brote de gripe aviar en la provincia de buenos aires": "2026-12-01",
+      "boom ganadero la cadena de la carne busca el equilibrio": "2026-12-01",
+      "marra fue un ano record para la produccion y las perspectivas para la proxima cosecha son muy buenas": "2026-12-01"
     },
     "hash": {
       "fb4c451c224101cd": "2026-11-20",
@@ -25259,7 +25305,10 @@
       "c6c9e5ff1796c94b": "2026-12-01",
       "333134e9b0d83a2d": "2026-12-01",
       "e1469b8c0100da90": "2026-12-01",
-      "991d19e2e00468da": "2026-12-01"
+      "991d19e2e00468da": "2026-12-01",
+      "c725067a013edad2": "2026-12-01",
+      "f0c241ee964876b8": "2026-12-01",
+      "39afaba02bd040b8": "2026-12-01"
     }
   },
   "elegidas": [
@@ -29926,67 +29975,32 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_ef967654e0ce_portada.jpg"
-    }
-  ],
-  "pendientes": [
+    },
     {
-      "id": "3326b46d9c8b",
-      "rep": {
-        "id": "3326b46d9c8b",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/bienvenidos-a-la-inmobiliaria-inta-ya-son-por-lo-menos-cinco-los-campos-experimentales-que-seran-desafectados-y-hay-presiones-para-que-se-sumen-mas-a-esa-lista/",
-        "canonical_url": "https://bichosdecampo.com/bienvenidos-a-la-inmobiliaria-inta-ya-son-por-lo-menos-cinco-los-campos-experimentales-que-seran-desafectados-y-hay-presiones-para-que-se-sumen-mas-a-esa-lista",
-        "titulo": "Bienvenidos a la Inmobiliaria INTA: Ya son por lo menos cinco los campos experimentales que serán “desafectados” y hay presiones para que se sumen más a esa lista",
-        "titulo_norm": "bienvenidos a la inmobiliaria inta ya son por lo menos cinco los campos experimentales que seran desafectados y hay presiones para que se sumen mas a esa lista",
-        "descripcion": "Ya son al menos cinco los campos experimentales que ofrecerá al mercado de tierras el Instituto Nacional de Tecnología Agropecuaria (INTA) en los próximos meses, pues pasaron el aval más difícil, que es el del propio Consejo Directivo de ese organismo tecnológico, que recomendó su desafectación para dejarlos en manos de la Agencia de Administración […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/inta-colorado.webp",
-        "autor": "Matias Longoni",
-        "publicado": "2026-12-01T19:10-03:00",
-        "capturado": "2026-12-01T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "e81d20bb8fc94725",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "3326b46d9c8b",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/bienvenidos-a-la-inmobiliaria-inta-ya-son-por-lo-menos-cinco-los-campos-experimentales-que-seran-desafectados-y-hay-presiones-para-que-se-sumen-mas-a-esa-lista/",
-          "canonical_url": "https://bichosdecampo.com/bienvenidos-a-la-inmobiliaria-inta-ya-son-por-lo-menos-cinco-los-campos-experimentales-que-seran-desafectados-y-hay-presiones-para-que-se-sumen-mas-a-esa-lista",
-          "titulo": "Bienvenidos a la Inmobiliaria INTA: Ya son por lo menos cinco los campos experimentales que serán “desafectados” y hay presiones para que se sumen más a esa lista",
-          "titulo_norm": "bienvenidos a la inmobiliaria inta ya son por lo menos cinco los campos experimentales que seran desafectados y hay presiones para que se sumen mas a esa lista",
-          "descripcion": "Ya son al menos cinco los campos experimentales que ofrecerá al mercado de tierras el Instituto Nacional de Tecnología Agropecuaria (INTA) en los próximos meses, pues pasaron el aval más difícil, que es el del propio Consejo Directivo de ese organismo tecnológico, que recomendó su desafectación para dejarlos en manos de la Agencia de Administración […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/inta-colorado.webp",
-          "autor": "Matias Longoni",
-          "publicado": "2026-12-01T19:10-03:00",
-          "capturado": "2026-12-01T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "e81d20bb8fc94725",
-          "localidad_medio": ""
-        }
-      ],
+      "id": "7d465163c138",
+      "cuando": "2026-12-01T20:30-03:00",
+      "titulo_original": "¿Adiós a la bolsa por kilos?: una empresa busca cambiar la forma de vender semillas de soja",
+      "descripcion": "DONMARIO ya prueba con su red de multiplicadores un esquema de comercialización por número de semillas, similar al que se utiliza en maíz. El objetivo es ganar precisión en la siembra y optimizar los costos de implantación.",
+      "fuente": "Infocampo",
+      "url": "https://www.infocampo.com.ar/chau-a-la-bolsa-por-kilos-una-semillera-busca-cambiar-la-forma-de-vender-semillas-de-soja/",
+      "titular": "Soja: DONMARIO prueba vender por cantidad de semillas para mejorar la siembra",
+      "volanta": "Agricultura",
       "score": {
-        "conversacion": 18,
-        "historia_concreta": 15,
-        "cercania_pba": 10,
+        "conversacion": 12,
+        "historia_concreta": 12,
+        "cercania_pba": 15,
         "interes_productores": 12,
-        "impacto_economico": 8,
+        "impacto_economico": 6,
         "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 69,
-        "commercial_score": 60,
+        "potencial_reel": 2,
+        "ai_score": 64,
+        "commercial_score": 50,
         "subtema": "agro",
-        "tema": "inta",
+        "tema": "semillas de soja",
         "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "La venta de campos experimentales del INTA genera fuerte debate y preocupación en el sector.",
-        "tema_doc": "reglas",
+        "sensible": false,
+        "explicacion": "Cambia la forma de venta de semillas y le interesa al productor de soja.",
+        "tema_doc": "tecnologia",
         "urgente": false,
         "potencial_carrusel": 6,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
@@ -29995,144 +30009,31 @@
         "suceso": false,
         "empresa_agro": false
       },
-      "cuando": "2026-12-01T19:40-03:00"
-    },
-    {
-      "id": "84fb18fc0520",
-      "rep": {
-        "id": "84fb18fc0520",
-        "fuente": "TN Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-        "url": "https://tn.com.ar/campo/2026/12/01/con-el-nino-volvio-la-lluvia-al-campo-hasta-136-mm-en-cordoba-y-mas-de-60-en-santa-fe/",
-        "canonical_url": "https://tn.com.ar/campo/2026/12/01/con-el-nino-volvio-la-lluvia-al-campo-hasta-136-mm-en-cordoba-y-mas-de-60-en-santa-fe",
-        "titulo": "Con el Niño, volvió la lluvia al campo: hasta 136 mm en Córdoba y más de 60 en Santa Fe",
-        "titulo_norm": "con el nino volvio la lluvia al campo hasta 136 mm en cordoba y mas de 60 en santa fe",
-        "descripcion": "",
-        "imagen_url": "https://tn.com.ar/resizer/v2/UBBUNZ2UI5A3DKBQWRJNHIEU3U.jpg?auth=75318a32ad4d1a1dd7b843a27790402215f580043c10bc59e2e98005b146c043",
-        "autor": "",
-        "publicado": "2026-12-01T18:52-03:00",
-        "capturado": "2026-12-01T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "c6c9e5ff1796c94b",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "84fb18fc0520",
-          "fuente": "TN Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-          "url": "https://tn.com.ar/campo/2026/12/01/con-el-nino-volvio-la-lluvia-al-campo-hasta-136-mm-en-cordoba-y-mas-de-60-en-santa-fe/",
-          "canonical_url": "https://tn.com.ar/campo/2026/12/01/con-el-nino-volvio-la-lluvia-al-campo-hasta-136-mm-en-cordoba-y-mas-de-60-en-santa-fe",
-          "titulo": "Con el Niño, volvió la lluvia al campo: hasta 136 mm en Córdoba y más de 60 en Santa Fe",
-          "titulo_norm": "con el nino volvio la lluvia al campo hasta 136 mm en cordoba y mas de 60 en santa fe",
-          "descripcion": "",
-          "imagen_url": "https://tn.com.ar/resizer/v2/UBBUNZ2UI5A3DKBQWRJNHIEU3U.jpg?auth=75318a32ad4d1a1dd7b843a27790402215f580043c10bc59e2e98005b146c043",
-          "autor": "",
-          "publicado": "2026-12-01T18:52-03:00",
-          "capturado": "2026-12-01T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "c6c9e5ff1796c94b",
-          "localidad_medio": ""
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-01T20:30:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "177cf507-dd8c-4655-acb6-9618d6e65752",
+          "slug": "soja-donmario-proyecta-vender-por-cantidad-de-semillas-como-en-f2c819",
+          "url": "https://www.diariolacampaña.com.ar/n/soja-donmario-proyecta-vender-por-cantidad-de-semillas-como-en-f2c819",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18080580980775074",
+          "diapositivas": 5
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
         }
-      ],
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 15,
-        "cercania_pba": 5,
-        "interes_productores": 15,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 73,
-        "commercial_score": 70,
-        "subtema": "agro",
-        "tema": "lluvias",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Las lluvias del fenómeno de El Niño generan alto interés, aunque los milimetrajes fuertes fueron en Córdoba y Santa Fe.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
       },
-      "cuando": "2026-12-01T19:40-03:00"
-    },
-    {
-      "id": "e25d31590807",
-      "rep": {
-        "id": "e25d31590807",
-        "fuente": "La Posta del Noroeste",
-        "tipo_fuente": "medio",
-        "source_url": "https://lapostadelnoroeste.com.ar/feed/",
-        "url": "https://lapostadelnoroeste.com.ar/fue-identificado-un-segundo-sujeto-por-un-intento-de-robo-en-un-campo-del-cuartel-v/",
-        "canonical_url": "https://lapostadelnoroeste.com.ar/fue-identificado-un-segundo-sujeto-por-un-intento-de-robo-en-un-campo-del-cuartel-v",
-        "titulo": "Fue identificado un segundo sujeto por un intento de robo en un campo del Cuartel V",
-        "titulo_norm": "fue identificado un segundo sujeto por un intento de robo en un campo del cuartel v",
-        "descripcion": "TENTATIVA. El pasado viernes, un productor advirtió la presencia de dos individuos en su establecimiento rural. Tras llamar a la La entrada Fue identificado un segundo sujeto por un intento de robo en un campo del Cuartel V se publicó primero en La Posta del Noroeste.",
-        "imagen_url": "",
-        "autor": "Redacción",
-        "publicado": "2026-12-01T19:03-03:00",
-        "capturado": "2026-12-01T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "991d19e2e00468da",
-        "localidad_medio": "Lincoln"
-      },
-      "grupo": [
-        {
-          "id": "e25d31590807",
-          "fuente": "La Posta del Noroeste",
-          "tipo_fuente": "medio",
-          "source_url": "https://lapostadelnoroeste.com.ar/feed/",
-          "url": "https://lapostadelnoroeste.com.ar/fue-identificado-un-segundo-sujeto-por-un-intento-de-robo-en-un-campo-del-cuartel-v/",
-          "canonical_url": "https://lapostadelnoroeste.com.ar/fue-identificado-un-segundo-sujeto-por-un-intento-de-robo-en-un-campo-del-cuartel-v",
-          "titulo": "Fue identificado un segundo sujeto por un intento de robo en un campo del Cuartel V",
-          "titulo_norm": "fue identificado un segundo sujeto por un intento de robo en un campo del cuartel v",
-          "descripcion": "TENTATIVA. El pasado viernes, un productor advirtió la presencia de dos individuos en su establecimiento rural. Tras llamar a la La entrada Fue identificado un segundo sujeto por un intento de robo en un campo del Cuartel V se publicó primero en La Posta del Noroeste.",
-          "imagen_url": "",
-          "autor": "Redacción",
-          "publicado": "2026-12-01T19:03-03:00",
-          "capturado": "2026-12-01T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "991d19e2e00468da",
-          "localidad_medio": "Lincoln"
-        }
-      ],
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 20,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 85,
-        "commercial_score": 65,
-        "subtema": "agro",
-        "tema": "inseguridad rural",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Identifican a un ladrón en un campo de la zona (Lincoln), toca de cerca a los productores vecinos y genera indignación.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 3,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": true,
-        "suceso": true,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-01T19:40-03:00"
-    },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_7d465163c138_portada.jpg"
+    }
+  ],
+  "pendientes": [
     {
       "id": "35e63dcddb9f",
       "rep": {
@@ -30342,74 +30243,6 @@
           53,
           45
         ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-01T16:30-03:00"
-    },
-    {
-      "id": "d119cfbc60ca",
-      "rep": {
-        "id": "d119cfbc60ca",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/un-papel-para-detectar-glifosato-en-la-miel-una-cooperativa-santafesina-desarrollara-un-test-rapido-y-de-bajo-costo-para-controlar-la-calidad-de-ese-producto/",
-        "canonical_url": "https://bichosdecampo.com/un-papel-para-detectar-glifosato-en-la-miel-una-cooperativa-santafesina-desarrollara-un-test-rapido-y-de-bajo-costo-para-controlar-la-calidad-de-ese-producto",
-        "titulo": "Un papel para detectar glifosato en la miel: Una cooperativa santafesina desarrollará un test rápido y de bajo costo para controlar la calidad de ese producto",
-        "titulo_norm": "un papel para detectar glifosato en la miel una cooperativa santafesina desarrollara un test rapido y de bajo costo para controlar la calidad de ese producto",
-        "descripcion": "Con el objetivo de detectar problemas de calidad en la miel y evitar inconvenientes comerciales, la Cooperativa de Provisión Apícola Cosar, de Santa Fe, impulsará junto a investigadores de la Universidad Nacional del Litoral (UNL) el desarrollo de dos herramientas portátiles que permitirían a los productores realizar controles preventivos. La iniciativa, que fue seleccionada para […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/1793968522216.jpeg",
-        "autor": "Bichos de campo",
-        "publicado": "2026-12-01T14:25-03:00",
-        "capturado": "2026-12-01T16:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "1338d02c4ef73aff",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "d119cfbc60ca",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/un-papel-para-detectar-glifosato-en-la-miel-una-cooperativa-santafesina-desarrollara-un-test-rapido-y-de-bajo-costo-para-controlar-la-calidad-de-ese-producto/",
-          "canonical_url": "https://bichosdecampo.com/un-papel-para-detectar-glifosato-en-la-miel-una-cooperativa-santafesina-desarrollara-un-test-rapido-y-de-bajo-costo-para-controlar-la-calidad-de-ese-producto",
-          "titulo": "Un papel para detectar glifosato en la miel: Una cooperativa santafesina desarrollará un test rápido y de bajo costo para controlar la calidad de ese producto",
-          "titulo_norm": "un papel para detectar glifosato en la miel una cooperativa santafesina desarrollara un test rapido y de bajo costo para controlar la calidad de ese producto",
-          "descripcion": "Con el objetivo de detectar problemas de calidad en la miel y evitar inconvenientes comerciales, la Cooperativa de Provisión Apícola Cosar, de Santa Fe, impulsará junto a investigadores de la Universidad Nacional del Litoral (UNL) el desarrollo de dos herramientas portátiles que permitirían a los productores realizar controles preventivos. La iniciativa, que fue seleccionada para […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/1793968522216.jpeg",
-          "autor": "Bichos de campo",
-          "publicado": "2026-12-01T14:25-03:00",
-          "capturado": "2026-12-01T16:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "1338d02c4ef73aff",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 16,
-        "cercania_pba": 10,
-        "interes_productores": 10,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 63,
-        "commercial_score": 50,
-        "subtema": "agtech",
-        "tema": "miel y glifosato",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Desarrollo tecnológico interesante de una cooperativa vecina en Santa Fe.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
@@ -30988,74 +30821,6 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-01T12:05-03:00"
-    },
-    {
-      "id": "7d465163c138",
-      "rep": {
-        "id": "7d465163c138",
-        "fuente": "Infocampo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.infocampo.com.ar/feed/",
-        "url": "https://www.infocampo.com.ar/chau-a-la-bolsa-por-kilos-una-semillera-busca-cambiar-la-forma-de-vender-semillas-de-soja/",
-        "canonical_url": "https://infocampo.com.ar/chau-a-la-bolsa-por-kilos-una-semillera-busca-cambiar-la-forma-de-vender-semillas-de-soja",
-        "titulo": "¿Adiós a la bolsa por kilos?: una empresa busca cambiar la forma de vender semillas de soja",
-        "titulo_norm": "adios a la bolsa por kilos una empresa busca cambiar la forma de vender semillas de soja",
-        "descripcion": "DONMARIO ya prueba con su red de multiplicadores un esquema de comercialización por número de semillas, similar al que se utiliza en maíz. El objetivo es ganar precisión en la siembra y optimizar los costos de implantación.",
-        "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/11/Patricio-munilla.jpeg",
-        "autor": "Lucas Mich",
-        "publicado": "2026-12-01T09:56-03:00",
-        "capturado": "2026-12-01T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "fa0e9e8a64d60408",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "7d465163c138",
-          "fuente": "Infocampo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.infocampo.com.ar/feed/",
-          "url": "https://www.infocampo.com.ar/chau-a-la-bolsa-por-kilos-una-semillera-busca-cambiar-la-forma-de-vender-semillas-de-soja/",
-          "canonical_url": "https://infocampo.com.ar/chau-a-la-bolsa-por-kilos-una-semillera-busca-cambiar-la-forma-de-vender-semillas-de-soja",
-          "titulo": "¿Adiós a la bolsa por kilos?: una empresa busca cambiar la forma de vender semillas de soja",
-          "titulo_norm": "adios a la bolsa por kilos una empresa busca cambiar la forma de vender semillas de soja",
-          "descripcion": "DONMARIO ya prueba con su red de multiplicadores un esquema de comercialización por número de semillas, similar al que se utiliza en maíz. El objetivo es ganar precisión en la siembra y optimizar los costos de implantación.",
-          "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/11/Patricio-munilla.jpeg",
-          "autor": "Lucas Mich",
-          "publicado": "2026-12-01T09:56-03:00",
-          "capturado": "2026-12-01T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "fa0e9e8a64d60408",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 64,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "semillas de soja",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Cambia la forma de venta de semillas y le interesa al productor de soja.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-01T10:10-03:00"
     },
     {
       "id": "43c4b7183bd5",
@@ -33145,8 +32910,8 @@
       "cuando": "2026-11-30T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-01T19:47:17-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-01T20:36:47-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-11-23T21:30:00-03:00": {
       "dia": "2026-11-23",
