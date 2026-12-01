@@ -32750,46 +32750,9 @@
       "cuando": "2026-11-30T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-01T18:43:02-03:00",
+  "actualizado": "2026-12-01T19:00:24-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-11-23T19:00:00-03:00": {
-      "dia": "2026-11-23",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cómo arrancó la entrada de hacienda?",
-          "opciones": [],
-          "publico": "consignatarios",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18140034955640063"
-            },
-            "facebook": {
-              "id": "1437411438096818"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18140034955640063"
-              },
-              "facebook": {
-                "id": "1437411438096818"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-11-23T21:30:00-03:00": {
       "dia": "2026-11-23",
       "bloque": "participa",
@@ -35262,6 +35225,43 @@
         },
         "facebook": {
           "omitido": "el Facebook de agro ya tiene 6 posteos en 24 h (tope 6, 2 reservados para lo propio)"
+        }
+      }
+    },
+    "2026-12-01T19:00:00-03:00": {
+      "dia": "2026-12-01",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué categoría se está pidiendo más?",
+          "opciones": [],
+          "publico": "consignatarios",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18214494712367304"
+            },
+            "facebook": {
+              "id": "1616716400222313"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18214494712367304"
+              },
+              "facebook": {
+                "id": "1616716400222313"
+              }
+            }
+          ]
         }
       }
     }
