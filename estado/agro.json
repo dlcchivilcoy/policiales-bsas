@@ -20631,6 +20631,70 @@
       "urgente": true,
       "potencial_carrusel": 6,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "add2853d987ff506": {
+      "conversacion": 18,
+      "historia_concreta": 15,
+      "cercania_pba": 15,
+      "interes_productores": 14,
+      "impacto_economico": 9,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 79,
+      "commercial_score": 75,
+      "subtema": "mercados",
+      "tema": "trigo",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Los precios altos del trigo por la demanda de Brasil interesan directamente al productor local que está cosechando.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 7,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "fa55987fafc743e2": {
+      "conversacion": 12,
+      "historia_concreta": 14,
+      "cercania_pba": 15,
+      "interes_productores": 12,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 68,
+      "commercial_score": 60,
+      "subtema": "ganaderia",
+      "tema": "visec",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Los lotes certificados para exportación marcan el paso de nuevas exigencias que terminan afectando a toda la cadena ganadera.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "a1e6fc1f19f60979": {
+      "conversacion": 8,
+      "historia_concreta": 6,
+      "cercania_pba": 8,
+      "interes_productores": 8,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 41,
+      "commercial_score": 35,
+      "subtema": "empresas",
+      "tema": "biocombustibles",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un avance legislativo nacional sobre biocombustibles, pero al ser solo un dictamen de comisión le falta concreción para el productor.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        53,
+        27
+      ]
     }
   },
   "indice": {
@@ -22044,7 +22108,10 @@
       "https://lanacion.com.ar/economia/campo/ganaderia/demanda-selectiva-y-precios-en-baja-en-el-mercado-agroganadero-de-canuelas-nid02122026": "2026-12-02",
       "https://argentina.gob.ar/noticias/las-exportaciones-pesqueras-alcanzaron-record-en-los-primeros-10-meses-del-ano-con-un-0": "2026-12-02",
       "https://agroempresario.com/publicacion/124420/federico-sturzenegger-impulsa-nuevas-garantias-crediticias": "2026-12-02",
-      "https://noticiasagropecuarias.com/2026/12/02/nuevas-lluvias-abundantes-en-el-norte-y-escasas-en-el-centro-y-sur": "2026-12-02"
+      "https://noticiasagropecuarias.com/2026/12/02/nuevas-lluvias-abundantes-en-el-norte-y-escasas-en-el-centro-y-sur": "2026-12-02",
+      "https://bichosdecampo.com/comenzo-muy-temprano-el-mercado-de-trigo-de-calidad-y-los-precios-que-se-estan-convalidando-son-zarpados": "2026-12-02",
+      "https://lanacion.com.ar/economia/campo/cuenta-regresiva-para-la-ue-en-el-mercado-agroganadero-de-canuelas-debutaron-los-lotes-apto-visec-nid02122026": "2026-12-02",
+      "https://tn.com.ar/campo/2026/12/02/diputados-aprobo-el-dictamen-para-debatir-una-nueva-ley-de-biocombustibles": "2026-12-02"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 21 noviembre 2026": "2026-11-21",
@@ -23456,7 +23523,10 @@
       "demanda selectiva y precios en baja en el mercado agroganadero de canuelas": "2026-12-02",
       "las exportaciones pesqueras alcanzaron record en los primeros 10 meses del ano con un total de usd2 002 millones": "2026-12-02",
       "federico sturzenegger impulsa nuevas garantias crediticias": "2026-12-02",
-      "nuevas lluvias abundantes en el norte y escasas en el centro y sur": "2026-12-02"
+      "nuevas lluvias abundantes en el norte y escasas en el centro y sur": "2026-12-02",
+      "comenzo muy temprano el mercado de trigo de calidad y los precios que se estan convalidando son zarpados": "2026-12-02",
+      "cuenta regresiva para la ue en el mercado agroganadero de canuelas debutaron los lotes apto visec": "2026-12-02",
+      "diputados aprobo el dictamen para debatir una nueva ley de biocombustibles": "2026-12-02"
     },
     "hash": {
       "273a930f1e1c3547": "2026-11-21",
@@ -24868,7 +24938,10 @@
       "437313339b184914": "2026-12-02",
       "f195a3638e23f08d": "2026-12-02",
       "a1957e2bde3f4058": "2026-12-02",
-      "9238409818e04497": "2026-12-02"
+      "9238409818e04497": "2026-12-02",
+      "add2853d987ff506": "2026-12-02",
+      "fa55987fafc743e2": "2026-12-02",
+      "a1e6fc1f19f60979": "2026-12-02"
     }
   },
   "elegidas": [
@@ -29815,9 +29888,137 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_90f6bfafed89_portada.jpg"
+    },
+    {
+      "id": "5241f5e64d6d",
+      "cuando": "2026-12-02T18:35-03:00",
+      "titulo_original": "Comenzó muy temprano el mercado de trigo de calidad y los precios que se están convalidando, ¡son zarpados!",
+      "descripcion": "Este miércoles, el valor promedio negociado por el trigo pan con entrega en el norte del Gran Rosario se ubica en 301.040 $/tonelada, pero se trata de una referencia general que no deja ver un negocio espectacular que empezó bien temprano debido al “incendio” registrado en Brasil. Con una campaña ar",
+      "fuente": "Bichos de Campo",
+      "url": "https://bichosdecampo.com/comenzo-muy-temprano-el-mercado-de-trigo-de-calidad-y-los-precios-que-se-estan-convalidando-son-zarpados/",
+      "titular": "El trigo de calidad registra precios altos por baja oferta brasileña",
+      "volanta": "Mercados",
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 15,
+        "cercania_pba": 15,
+        "interes_productores": 14,
+        "impacto_economico": 9,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 79,
+        "commercial_score": 75,
+        "subtema": "mercados",
+        "tema": "trigo",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Los precios altos del trigo por la demanda de Brasil interesan directamente al productor local que está cosechando.",
+        "tema_doc": "precios",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": true,
+        "suceso": true,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-02T18:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "cd5ef1c6-f5f0-47ca-8e93-bd85254e809c",
+          "slug": "el-trigo-de-calidad-registra-precios-elevados-por-la-alta-c36bcf",
+          "url": "https://www.diariolacampaña.com.ar/n/el-trigo-de-calidad-registra-precios-elevados-por-la-alta-c36bcf",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "17968707060218593",
+          "diapositivas": 5,
+          "colab": "si"
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        },
+        "colab_aceptada": {
+          "estado": "aceptada"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_5241f5e64d6d_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "a3494b0e0147",
+      "rep": {
+        "id": "a3494b0e0147",
+        "fuente": "LA NACION Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
+        "url": "https://www.lanacion.com.ar/economia/campo/cuenta-regresiva-para-la-ue-en-el-mercado-agroganadero-de-canuelas-debutaron-los-lotes-apto-visec-nid02122026/",
+        "canonical_url": "https://lanacion.com.ar/economia/campo/cuenta-regresiva-para-la-ue-en-el-mercado-agroganadero-de-canuelas-debutaron-los-lotes-apto-visec-nid02122026",
+        "titulo": "Cuenta regresiva para la UE: en el Mercado Agroganadero de Cañuelas debutaron los lotes “Apto Visec”",
+        "titulo_norm": "cuenta regresiva para la ue en el mercado agroganadero de canuelas debutaron los lotes apto visec",
+        "descripcion": "Con más de 1000 cabezas por pantalla en una subasta de exportación, la jornada en el MAG mostró una operatoria distinta en medio de las exigencias antideforestación que entrarán en vigor para vender al bloque europeo",
+        "imagen_url": "https://resizer.glanacion.com/resizer/v2/5T2D555BDZBETDCX7CNU6S5EGM.jpeg?auth=17a5e10e1b3cbd2f10ec3fdbdcf20f7b3b3339c8e18721539f7057fb41fab88c&smart=true",
+        "autor": "Belkis Martínez",
+        "publicado": "2026-12-02T17:55-03:00",
+        "capturado": "2026-12-02T18:35-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "fa55987fafc743e2",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "a3494b0e0147",
+          "fuente": "LA NACION Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
+          "url": "https://www.lanacion.com.ar/economia/campo/cuenta-regresiva-para-la-ue-en-el-mercado-agroganadero-de-canuelas-debutaron-los-lotes-apto-visec-nid02122026/",
+          "canonical_url": "https://lanacion.com.ar/economia/campo/cuenta-regresiva-para-la-ue-en-el-mercado-agroganadero-de-canuelas-debutaron-los-lotes-apto-visec-nid02122026",
+          "titulo": "Cuenta regresiva para la UE: en el Mercado Agroganadero de Cañuelas debutaron los lotes “Apto Visec”",
+          "titulo_norm": "cuenta regresiva para la ue en el mercado agroganadero de canuelas debutaron los lotes apto visec",
+          "descripcion": "Con más de 1000 cabezas por pantalla en una subasta de exportación, la jornada en el MAG mostró una operatoria distinta en medio de las exigencias antideforestación que entrarán en vigor para vender al bloque europeo",
+          "imagen_url": "https://resizer.glanacion.com/resizer/v2/5T2D555BDZBETDCX7CNU6S5EGM.jpeg?auth=17a5e10e1b3cbd2f10ec3fdbdcf20f7b3b3339c8e18721539f7057fb41fab88c&smart=true",
+          "autor": "Belkis Martínez",
+          "publicado": "2026-12-02T17:55-03:00",
+          "capturado": "2026-12-02T18:35-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "fa55987fafc743e2",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 14,
+        "cercania_pba": 15,
+        "interes_productores": 12,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 68,
+        "commercial_score": 60,
+        "subtema": "ganaderia",
+        "tema": "visec",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Los lotes certificados para exportación marcan el paso de nuevas exigencias que terminan afectando a toda la cadena ganadera.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-02T18:35-03:00"
+    },
     {
       "id": "1179f3490a7d",
       "rep": {
@@ -32782,23 +32983,9 @@
       "cuando": "2026-12-01T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-02T18:11:53-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-02T18:41:12-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
-    "2026-11-24T18:20:00-03:00": {
-      "bloque": "viral",
-      "items": [],
-      "publicado": {
-        "omitido": "el guion no la dio por apta (La noticia trata sobre un deportista de fútbol de fama internacional y su vida personal, temática ajena al sector agropecuario, agroindustrial y AgTech.)"
-      }
-    },
-    "2026-11-24T18:40:00-03:00": {
-      "bloque": "viral",
-      "items": [],
-      "publicado": {
-        "omitido": "el guion no la dio por apta (La noticia trata sobre la vida personal y las vacaciones de un deportista extranjero y no aporta información relevante para el sector agropecuario, la tecnología agrícola ni la economía regional de Ar)"
-      }
-    },
     "2026-11-24T19:00:00-03:00": {
       "dia": "2026-11-24",
       "bloque": "participa",
@@ -39028,7 +39215,10 @@
     "bce73ce1991b": "2026-12-02T17:45",
     "20670375f565": "2026-12-02T17:45",
     "90f6bfafed89": "2026-12-02T17:45",
-    "1179f3490a7d": "2026-12-02T17:45"
+    "1179f3490a7d": "2026-12-02T17:45",
+    "5241f5e64d6d": "2026-12-02T18:35",
+    "a3494b0e0147": "2026-12-02T18:35",
+    "c46b212be052": "2026-12-02T18:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
