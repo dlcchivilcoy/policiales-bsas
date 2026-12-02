@@ -23191,64 +23191,6 @@
   },
   "elegidas": [
     {
-      "id": "6c124d14aef5",
-      "cuando": "2026-11-24T09:30-03:00",
-      "titulo_original": "La soja vuelve a ganar terreno en Chicago: mayo supera los USD 12,40 por bushel.",
-      "descripcion": "Los precios de la oleaginosa registran subas en la rueda del martes, con el mercado atento a dos factores centrales: la continuidad de las compras chinas a Estados Unidos y el potencial productivo de Sudamérica....",
-      "fuente": "Agrositio",
-      "url": "https://www.agrositio.com.ar/noticia/249465-la-soja-vuelve-a-ganar-terreno-en-chicago-mayo-supera-los-usd-1240-por-bushel.html",
-      "titular": "Soja en Chicago: la cotización sube y mayo supera los USD 12,40",
-      "volanta": "Mercados",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 5,
-        "cercania_pba": 10,
-        "interes_productores": 14,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 60,
-        "commercial_score": 55,
-        "subtema": "mercados",
-        "tema": "soja chicago",
-        "ambito": "internacional",
-        "sensible": true,
-        "explicacion": "El precio de la soja en Chicago siempre importa para saber cómo viene la mano con los granos.",
-        "tema_doc": "precios",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          63,
-          57
-        ],
-        "de_zona": false,
-        "policial_rural": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-24T08:30:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "1cbf4570-ae74-41b4-acc4-03584e57c52f",
-          "slug": "la-soja-avanza-en-chicago-y-mayo-supera-los-usd-12-40-por-785fe8",
-          "url": "https://www.diariolacampaña.com.ar/n/la-soja-avanza-en-chicago-y-mayo-supera-los-usd-12-40-por-785fe8",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18092052479705195",
-          "diapositivas": 7
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_6c124d14aef5_portada.jpg"
-    },
-    {
       "id": "ed8b2db2708d",
       "cuando": "2026-11-24T11:33-03:00",
       "titulo_original": "Maíz tardío: cómo ajustar el manejo para mejorar los rindes",
@@ -29869,7 +29811,7 @@
       "cuando": "2026-12-01T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-02T08:59:38-03:00",
+  "actualizado": "2026-12-02T09:31:40-03:00",
   "tema_ultimo": "blanco",
   "historias": {
     "2026-11-24T10:00:00-03:00": {
@@ -32424,6 +32366,27 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2026-12-02T09:30:00-03:00": {
+      "bloque": "viral",
+      "items": [
+        {
+          "titular": "Extraditan a Argentina a un cuatrero brasileño por ataque a prefectos",
+          "url": "https://www.clarin.com/policiales/extraditan-argentina-cuatrero-brasileno-sembraba-terror-costas-rio-uruguay_0_4d2uGIwpAd.html",
+          "fuente": "Clarín",
+          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-12-02_0930_viral/viral.mp4",
+          "duracion": 22.0,
+          "con": "foto"
+        }
+      ],
+      "publicado": {
+        "instagram": {
+          "id": "17995885725081033"
+        },
+        "facebook": {
+          "omitido": "el Facebook de agro ya tiene 5 posteos en 24 h (tope 6, 2 reservados para lo propio)"
+        }
       }
     }
   },
@@ -36145,6 +36108,7 @@
     "https://www.lanacion.com.ar/economia/campo/el-nino-las-claves-para-producir-soja-en-un-ano-con-el-clima-como-protagonista-nid01122026/": "2026-12-01T18:10-03:00",
     "https://www.clarin.com/rural/buenos-aires-confirmo-caso-influenza-aviar-aves-traspatio-esteban-echeverria_0_K10AdQdyF7.html": "2026-12-01T19:05-03:00",
     "https://www.diariodemocracia.com/ciudad/junin/348776-la-sociedad-rural-de-junin-reeligio-a-hernan-guibe": "2026-12-01T20:55-03:00",
-    "https://www.lanacion.com.ar/sociedad/compraron-11400-hectareas-en-corrientes-y-lograron-el-nacimiento-del-yaguarete-tras-medio-siglo-de-nid01122026/": "2026-12-01T22:10-03:00"
+    "https://www.lanacion.com.ar/sociedad/compraron-11400-hectareas-en-corrientes-y-lograron-el-nacimiento-del-yaguarete-tras-medio-siglo-de-nid01122026/": "2026-12-01T22:10-03:00",
+    "https://www.clarin.com/policiales/extraditan-argentina-cuatrero-brasileno-sembraba-terror-costas-rio-uruguay_0_4d2uGIwpAd.html": "2026-12-02T09:30-03:00"
   }
 }
