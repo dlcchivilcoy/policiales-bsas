@@ -20507,6 +20507,130 @@
       "urgente": false,
       "potencial_carrusel": 0,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "b7e9af09f9cb138f": {
+      "conversacion": 8,
+      "historia_concreta": 4,
+      "cercania_pba": 5,
+      "interes_productores": 7,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 35,
+      "commercial_score": 35,
+      "subtema": "ganaderia",
+      "tema": "genética bovina",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una charla técnica general de INTA Rafaela, le falta un caso local o una aplicación directa a la zona.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        40,
+        28
+      ]
+    },
+    "fdcc5a9af33e3ed9": {
+      "conversacion": 18,
+      "historia_concreta": 16,
+      "cercania_pba": 10,
+      "interes_productores": 14,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 73,
+      "commercial_score": 65,
+      "subtema": "ganaderia",
+      "tema": "cruce lácteo-carne",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Muestra un caso concreto de un tambo que mejoró los tiempos de venta, muy útil para los tamberos de la zona.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "474f7c39f5b8379f": {
+      "conversacion": 15,
+      "historia_concreta": 12,
+      "cercania_pba": 10,
+      "interes_productores": 12,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 62,
+      "commercial_score": 50,
+      "subtema": "ganaderia",
+      "tema": "reposición tambos",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Toca un problema real y preocupante de los tambos con datos precisos sobre reposición.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "f195a3638e23f08d": {
+      "conversacion": 2,
+      "historia_concreta": 4,
+      "cercania_pba": 0,
+      "interes_productores": 2,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 18,
+      "commercial_score": 10,
+      "subtema": "mercados",
+      "tema": "exportaciones pesqueras",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es una estadística oficial de pesca que no le cambia nada al productor de la cuenca lechera o agrícola.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "a1957e2bde3f4058": {
+      "conversacion": 15,
+      "historia_concreta": 10,
+      "cercania_pba": 15,
+      "interes_productores": 12,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 67,
+      "commercial_score": 70,
+      "subtema": "maquinaria",
+      "tema": "créditos maquinaria",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Anuncia nuevas garantías prendarias para financiar maquinaria, algo que interesa directamente al contratista y productor.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 7,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "9238409818e04497": {
+      "conversacion": 22,
+      "historia_concreta": 15,
+      "cercania_pba": 15,
+      "interes_productores": 15,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 84,
+      "commercial_score": 75,
+      "subtema": "agro",
+      "tema": "clima lluvias",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Pronóstico clave sobre lluvias y alerta de heladas que preocupa inmediatamente al productor zonal.",
+      "tema_doc": "clima",
+      "urgente": true,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -21912,7 +22036,15 @@
       "https://argentina.gob.ar/noticias/productos-veterinarios-los-tiempos-de-carencia-una-clave-para-la-inocuidad-alimentaria": "2026-12-02",
       "https://casaresonline.com.ar/siete-decadas-junto-al-campo-la-sociedad-rural-de-carlos-casares-celebro-sus-70-anos-en-una-emotiva-velada": "2026-12-02",
       "https://noticiasyasj.com.ar/albardon-inscripciones-jardines-de-cosecha-miercoles-9-diciembre-la-laja-villa-evita": "2026-12-02",
-      "https://noticiasyasj.com.ar/25-de-mayo-caucete-granizo-martes-estiman-perdidas-hasta-30-por-ciento-fincas-denuncias-10-dias": "2026-12-02"
+      "https://noticiasyasj.com.ar/25-de-mayo-caucete-granizo-martes-estiman-perdidas-hasta-30-por-ciento-fincas-denuncias-10-dias": "2026-12-02",
+      "https://agrositio.com.ar/noticia/249616-la-genetica-y-la-seleccion-seran-claves-para-producir-terneros-que-valgan-mas-en-el-mercado.html": "2026-12-02",
+      "https://agrositio.com.ar/noticia/249615-un-tambo-mostro-como-convirtio-el-excedente-de-hembras-en-una-nueva-oportunidad-de-negocio.html": "2026-12-02",
+      "https://agrositio.com.ar/noticia/249614-la-falta-de-vaquillonas-y-la-mortalidad-de-terneros-dos-desafios-que-condicionan-el-crecimiento-de-los-tambos.html": "2026-12-02",
+      "https://bichosdecampo.com/las-deudas-del-senador-los-productores-afectados-por-francisco-paoltroni-narran-el-drama-diario-de-esperar-lo-que-les-corresponde": "2026-12-02",
+      "https://lanacion.com.ar/economia/campo/ganaderia/demanda-selectiva-y-precios-en-baja-en-el-mercado-agroganadero-de-canuelas-nid02122026": "2026-12-02",
+      "https://argentina.gob.ar/noticias/las-exportaciones-pesqueras-alcanzaron-record-en-los-primeros-10-meses-del-ano-con-un-0": "2026-12-02",
+      "https://agroempresario.com/publicacion/124420/federico-sturzenegger-impulsa-nuevas-garantias-crediticias": "2026-12-02",
+      "https://noticiasagropecuarias.com/2026/12/02/nuevas-lluvias-abundantes-en-el-norte-y-escasas-en-el-centro-y-sur": "2026-12-02"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 21 noviembre 2026": "2026-11-21",
@@ -23316,7 +23448,15 @@
       "productos veterinarios los tiempos de carencia una clave para la inocuidad alimentaria": "2026-12-02",
       "siete decadas junto al campo la sociedad rural de carlos casares celebro sus 70 anos en una emotiva velada": "2026-12-02",
       "albardon las inscripciones a los jardines de cosecha abren el miercoles 9 de diciembre en la laja y villa evita": "2026-12-02",
-      "25 de mayo y caucete tras el granizo del martes estiman perdidas de hasta 30 en algunas fincas y piden denunciar en 10 dias": "2026-12-02"
+      "25 de mayo y caucete tras el granizo del martes estiman perdidas de hasta 30 en algunas fincas y piden denunciar en 10 dias": "2026-12-02",
+      "la genetica y la seleccion seran claves para producir terneros que valgan mas en el mercado": "2026-12-02",
+      "un tambo mostro como convirtio el excedente de hembras en una nueva oportunidad de negocio": "2026-12-02",
+      "la falta de vaquillonas y la mortalidad de terneros dos desafios que condicionan el crecimiento de los tambos": "2026-12-02",
+      "las deudas del senador los productores afectados por francisco paoltroni narran el drama diario de esperar lo que les corresponde": "2026-12-02",
+      "demanda selectiva y precios en baja en el mercado agroganadero de canuelas": "2026-12-02",
+      "las exportaciones pesqueras alcanzaron record en los primeros 10 meses del ano con un total de usd2 002 millones": "2026-12-02",
+      "federico sturzenegger impulsa nuevas garantias crediticias": "2026-12-02",
+      "nuevas lluvias abundantes en el norte y escasas en el centro y sur": "2026-12-02"
     },
     "hash": {
       "273a930f1e1c3547": "2026-11-21",
@@ -24720,65 +24860,18 @@
       "637d031df37d9531": "2026-12-02",
       "83dcfa86684688c3": "2026-12-02",
       "4bffd7e62ce93eda": "2026-12-02",
-      "0caf60b03136ad12": "2026-12-02"
+      "0caf60b03136ad12": "2026-12-02",
+      "b7e9af09f9cb138f": "2026-12-02",
+      "fdcc5a9af33e3ed9": "2026-12-02",
+      "474f7c39f5b8379f": "2026-12-02",
+      "5b2089053ebe9f3e": "2026-12-02",
+      "437313339b184914": "2026-12-02",
+      "f195a3638e23f08d": "2026-12-02",
+      "a1957e2bde3f4058": "2026-12-02",
+      "9238409818e04497": "2026-12-02"
     }
   },
   "elegidas": [
-    {
-      "id": "71792102001c",
-      "cuando": "2026-11-24T17:30-03:00",
-      "titulo_original": "Los feedlots estiran el engorde hasta los 200 días para frenar las pérdidas y anticipan un 2027 más frío para la invernada",
-      "descripcion": "Los corrales mantienen una ocupación del 72% y más de 2 millones de cabezas, pero la ecuación económica sigue bajo presión: los engordadores pierden unos $60.000 por animal y buscan sumar kilos para mejorar los resultados. Se prevé una demanda de terneros más moderada para el próximo año. La entrada",
-      "fuente": "TodoAgro",
-      "url": "https://www.todoagro.com.ar/los-feedlots-estiran-el-engorde-hasta-los-200-dias-para-frenar-las-perdidas-y-anticipan-un-2027-mas-frio-para-la-invernada/",
-      "titular": "Feedlots estiran el engorde a 200 días por pérdidas de $60.000",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 12,
-        "cercania_pba": 10,
-        "interes_productores": 13,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 67,
-        "commercial_score": 60,
-        "subtema": "ganaderia",
-        "tema": "feedlots",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Toca de lleno el bolsillo del criador y engordador de la zona por las pérdidas en los corrales.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-24T17:30:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "c91844fc-9f45-4226-9300-96fd8190b491",
-          "slug": "feedlots-estiran-el-engorde-a-200-dias-para-amortiguar-perdidas-29a295",
-          "url": "https://www.diariolacampaña.com.ar/n/feedlots-estiran-el-engorde-a-200-dias-para-amortiguar-perdidas-29a295",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18221993020355142",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_71792102001c_portada.jpg"
-    },
     {
       "id": "633245719677",
       "cuando": "2026-11-24T19:32-03:00",
@@ -29627,51 +29720,16 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_b15ed00793c1_portada.jpg"
-    }
-  ],
-  "pendientes": [
+    },
     {
       "id": "3a553711327d",
-      "rep": {
-        "id": "3a553711327d",
-        "fuente": "Agrositio",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-        "url": "https://www.agrositio.com.ar/noticia/249613-precipitaciones-abundantes-sobre-el-norte-del-area-agricola-y-registros-moderados-a-escasos-sobre-el-centro-y-el-sur.html",
-        "canonical_url": "https://agrositio.com.ar/noticia/249613-precipitaciones-abundantes-sobre-el-norte-del-area-agricola-y-registros-moderados-a-escasos-sobre-el-centro-y-el-sur.html",
-        "titulo": "Lluvias desparejas, heladas y calor de más de 40°C: el pronóstico para el área agrícola",
-        "titulo_norm": "lluvias desparejas heladas y calor de mas de 40 c el pronostico para el area agricola",
-        "descripcion": "Precipitaciones abundantes sobre el norte del área agrícola y registros moderados a escasos sobre el centro y el sur. Según el informe de la Bolsa de Cereales, al comienzo de la perspectiva, se completará el paso de un frente de tormenta, que hizo su entrada en los días previos, produciendo precipitaciones de variada intensidad sobre el norte del área agrícola, con focos de tormentas sobre el centro del NOA, el este de la Región del Chaco y el norte de la Mesopotamia, y causando aportes moderados, con posibles eventos de granizo sobre Cuyo, mientras que la mayor parte del centro y el sur de su extensión, que recibieron aportes al inicio del proceso, observarán aportes moderados a escasos.....",
-        "imagen_url": "https:/imagenesweb/contenidos/h_249613_76034467.jpg",
-        "autor": "info@agrositio.com (Agrositio)",
-        "publicado": "2026-12-02T15:28-03:00",
-        "capturado": "2026-12-02T16:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "ad2bf7b2fd82b488",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "3a553711327d",
-          "fuente": "Agrositio",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-          "url": "https://www.agrositio.com.ar/noticia/249613-precipitaciones-abundantes-sobre-el-norte-del-area-agricola-y-registros-moderados-a-escasos-sobre-el-centro-y-el-sur.html",
-          "canonical_url": "https://agrositio.com.ar/noticia/249613-precipitaciones-abundantes-sobre-el-norte-del-area-agricola-y-registros-moderados-a-escasos-sobre-el-centro-y-el-sur.html",
-          "titulo": "Lluvias desparejas, heladas y calor de más de 40°C: el pronóstico para el área agrícola",
-          "titulo_norm": "lluvias desparejas heladas y calor de mas de 40 c el pronostico para el area agricola",
-          "descripcion": "Precipitaciones abundantes sobre el norte del área agrícola y registros moderados a escasos sobre el centro y el sur. Según el informe de la Bolsa de Cereales, al comienzo de la perspectiva, se completará el paso de un frente de tormenta, que hizo su entrada en los días previos, produciendo precipitaciones de variada intensidad sobre el norte del área agrícola, con focos de tormentas sobre el centro del NOA, el este de la Región del Chaco y el norte de la Mesopotamia, y causando aportes moderados, con posibles eventos de granizo sobre Cuyo, mientras que la mayor parte del centro y el sur de su extensión, que recibieron aportes al inicio del proceso, observarán aportes moderados a escasos.....",
-          "imagen_url": "https:/imagenesweb/contenidos/h_249613_76034467.jpg",
-          "autor": "info@agrositio.com (Agrositio)",
-          "publicado": "2026-12-02T15:28-03:00",
-          "capturado": "2026-12-02T16:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "ad2bf7b2fd82b488",
-          "localidad_medio": ""
-        }
-      ],
+      "cuando": "2026-12-02T17:45-03:00",
+      "titulo_original": "Lluvias desparejas, heladas y calor de más de 40°C: el pronóstico para el área agrícola",
+      "descripcion": "Precipitaciones abundantes sobre el norte del área agrícola y registros moderados a escasos sobre el centro y el sur. Según el informe de la Bolsa de Cereales, al comienzo de la perspectiva, se completará el paso de un frente de tormenta, que hizo su entrada en los días previos, produciendo precipit",
+      "fuente": "Agrositio",
+      "url": "https://www.agrositio.com.ar/noticia/249613-precipitaciones-abundantes-sobre-el-norte-del-area-agricola-y-registros-moderados-a-escasos-sobre-el-centro-y-el-sur.html",
+      "titular": "Lluvias dispares, riesgo de heladas y temperaturas mayores a 40°C",
+      "volanta": "Clima",
       "score": {
         "conversacion": 20,
         "historia_concreta": 12,
@@ -29696,7 +29754,137 @@
         "suceso": false,
         "empresa_agro": false
       },
-      "cuando": "2026-12-02T16:30-03:00"
+      "apta": false,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-02T17:45:00-03:00"
+    },
+    {
+      "id": "90f6bfafed89",
+      "cuando": "2026-12-02T17:45-03:00",
+      "titulo_original": "Federico Sturzenegger impulsa nuevas garantías crediticias",
+      "descripcion": "El ministro anticipó la creación de un registro de garantías prendarias para facilitar el financiamiento de maquinaria agrícola y vehículos",
+      "fuente": "Agroempresario",
+      "url": "https://agroempresario.com/publicacion/124420/federico-sturzenegger-impulsa-nuevas-garantias-crediticias/",
+      "titular": "Gobierno impulsa un registro de garantías prendarias para maquinaria agrícola",
+      "volanta": "Maquinaria",
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 10,
+        "cercania_pba": 15,
+        "interes_productores": 12,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 67,
+        "commercial_score": 70,
+        "subtema": "maquinaria",
+        "tema": "créditos maquinaria",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Anuncia nuevas garantías prendarias para financiar maquinaria, algo que interesa directamente al contratista y productor.",
+        "tema_doc": "costos",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-02T17:45:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "7d9a1424-6840-4e3c-9d05-afdcc63f0d57",
+          "slug": "impulsan-un-registro-de-garantias-prendarias-para-facilitar-1c4c88",
+          "url": "https://www.diariolacampaña.com.ar/n/impulsan-un-registro-de-garantias-prendarias-para-facilitar-1c4c88",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18353989972282411",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_90f6bfafed89_portada.jpg"
+    }
+  ],
+  "pendientes": [
+    {
+      "id": "1179f3490a7d",
+      "rep": {
+        "id": "1179f3490a7d",
+        "fuente": "Agrositio",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
+        "url": "https://www.agrositio.com.ar/noticia/249614-la-falta-de-vaquillonas-y-la-mortalidad-de-terneros-dos-desafios-que-condicionan-el-crecimiento-de-los-tambos.html",
+        "canonical_url": "https://agrositio.com.ar/noticia/249614-la-falta-de-vaquillonas-y-la-mortalidad-de-terneros-dos-desafios-que-condicionan-el-crecimiento-de-los-tambos.html",
+        "titulo": "La falta de vaquillonas y la mortalidad de terneros, dos desafíos que condicionan el crecimiento de los tambos",
+        "titulo_norm": "la falta de vaquillonas y la mortalidad de terneros dos desafios que condicionan el crecimiento de los tambos",
+        "descripcion": "Durante una jornada sobre Beef on Dairy realizada en INTA Rafaela, Marcelo Signorini y Nicolás Welschen analizaron la dinámica de los rodeos lecheros y señalaron los principales factores que condicionan la reposición de hembras. Un relevamiento sobre 80 establecimientos mostró que casi el 40% no genera suficientes vaquillonas para reponer sus descartes.",
+        "imagen_url": "https:/imagenesweb/contenidos/h_249614_39313901.jpg",
+        "autor": "info@agrositio.com (Agrositio)",
+        "publicado": "2026-12-02T16:39-03:00",
+        "capturado": "2026-12-02T17:45-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "474f7c39f5b8379f",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "1179f3490a7d",
+          "fuente": "Agrositio",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
+          "url": "https://www.agrositio.com.ar/noticia/249614-la-falta-de-vaquillonas-y-la-mortalidad-de-terneros-dos-desafios-que-condicionan-el-crecimiento-de-los-tambos.html",
+          "canonical_url": "https://agrositio.com.ar/noticia/249614-la-falta-de-vaquillonas-y-la-mortalidad-de-terneros-dos-desafios-que-condicionan-el-crecimiento-de-los-tambos.html",
+          "titulo": "La falta de vaquillonas y la mortalidad de terneros, dos desafíos que condicionan el crecimiento de los tambos",
+          "titulo_norm": "la falta de vaquillonas y la mortalidad de terneros dos desafios que condicionan el crecimiento de los tambos",
+          "descripcion": "Durante una jornada sobre Beef on Dairy realizada en INTA Rafaela, Marcelo Signorini y Nicolás Welschen analizaron la dinámica de los rodeos lecheros y señalaron los principales factores que condicionan la reposición de hembras. Un relevamiento sobre 80 establecimientos mostró que casi el 40% no genera suficientes vaquillonas para reponer sus descartes.",
+          "imagen_url": "https:/imagenesweb/contenidos/h_249614_39313901.jpg",
+          "autor": "info@agrositio.com (Agrositio)",
+          "publicado": "2026-12-02T16:39-03:00",
+          "capturado": "2026-12-02T17:45-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "474f7c39f5b8379f",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 12,
+        "cercania_pba": 10,
+        "interes_productores": 12,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 62,
+        "commercial_score": 50,
+        "subtema": "ganaderia",
+        "tema": "reposición tambos",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Toca un problema real y preocupante de los tambos con datos precisos sobre reposición.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-02T17:45-03:00"
     },
     {
       "id": "70c2f7d9d345",
@@ -29971,74 +30159,6 @@
           48,
           54
         ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-02T16:30-03:00"
-    },
-    {
-      "id": "034a4531b145",
-      "rep": {
-        "id": "034a4531b145",
-        "fuente": "Agroempresario",
-        "tipo_fuente": "medio",
-        "source_url": "https://agroempresario.com/news-sitemap.xml/",
-        "url": "https://agroempresario.com/publicacion/124411/agua-para-el-ganado-como-funciona-el-sistema-de-tanques-en-bateria/",
-        "canonical_url": "https://agroempresario.com/publicacion/124411/agua-para-el-ganado-como-funciona-el-sistema-de-tanques-en-bateria",
-        "titulo": "Agua para el ganado: cómo funciona el sistema de tanques en batería",
-        "titulo_norm": "agua para el ganado como funciona el sistema de tanques en bateria",
-        "descripcion": "Una empresa de La Pampa desarrolló un sistema de tanques interconectados que permite almacenar hasta 100.000 litros para abastecer al rodeo",
-        "imagen_url": "https://cdn.agroempresario.com/images/posts/48e2141f9232c123db8c0e050156239e06ef80152f473e91_840.jpg",
-        "autor": "",
-        "publicado": "2026-12-02T12:00-03:00",
-        "capturado": "2026-12-02T16:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "a41afe30ac539f39",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "034a4531b145",
-          "fuente": "Agroempresario",
-          "tipo_fuente": "medio",
-          "source_url": "https://agroempresario.com/news-sitemap.xml/",
-          "url": "https://agroempresario.com/publicacion/124411/agua-para-el-ganado-como-funciona-el-sistema-de-tanques-en-bateria/",
-          "canonical_url": "https://agroempresario.com/publicacion/124411/agua-para-el-ganado-como-funciona-el-sistema-de-tanques-en-bateria",
-          "titulo": "Agua para el ganado: cómo funciona el sistema de tanques en batería",
-          "titulo_norm": "agua para el ganado como funciona el sistema de tanques en bateria",
-          "descripcion": "Una empresa de La Pampa desarrolló un sistema de tanques interconectados que permite almacenar hasta 100.000 litros para abastecer al rodeo",
-          "imagen_url": "https://cdn.agroempresario.com/images/posts/48e2141f9232c123db8c0e050156239e06ef80152f473e91_840.jpg",
-          "autor": "",
-          "publicado": "2026-12-02T12:00-03:00",
-          "capturado": "2026-12-02T16:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "a41afe30ac539f39",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 14,
-        "cercania_pba": 5,
-        "interes_productores": 14,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 63,
-        "commercial_score": 65,
-        "subtema": "maquinaria",
-        "tema": "tanques agua ganadería",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Muestra un sistema práctico de tanques para agua que interesa al ganadero.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
@@ -32662,8 +32782,8 @@
       "cuando": "2026-12-01T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-02T17:11:40-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-02T17:51:44-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-11-24T18:00:00-03:00": {
       "bloque": "viral",
@@ -38904,7 +39024,11 @@
     "57e50466501c": "2026-12-02T16:30",
     "0985f66b5a9f": "2026-12-02T16:30",
     "8c5474a08b4a": "2026-12-02T16:30",
-    "9d901c667840": "2026-12-02T16:30"
+    "9d901c667840": "2026-12-02T16:30",
+    "bce73ce1991b": "2026-12-02T17:45",
+    "20670375f565": "2026-12-02T17:45",
+    "90f6bfafed89": "2026-12-02T17:45",
+    "1179f3490a7d": "2026-12-02T17:45"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
