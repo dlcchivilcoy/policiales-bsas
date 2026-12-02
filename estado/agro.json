@@ -23876,61 +23876,6 @@
   },
   "elegidas": [
     {
-      "id": "abf5f3434aef",
-      "cuando": "2026-11-24T13:00-03:00",
-      "titulo_original": "Granizo y una fuerte tormenta afectaron el centro del país: maíces quebrados y lotes bajo agua en plena campaña",
-      "descripcion": "",
-      "fuente": "TN Campo",
-      "url": "https://tn.com.ar/campo/2026/11/24/granizo-y-una-fuerte-tormenta-afectaron-el-centro-del-pais-maices-quebrados-y-lotes-bajo-agua-en-plena-campana/",
-      "titular": "Temporal y granizo dañan maíces en Córdoba y San Luis",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 25,
-        "historia_concreta": 18,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 10,
-        "cercania_argentina": 5,
-        "potencial_reel": 5,
-        "ai_score": 93,
-        "commercial_score": 75,
-        "subtema": "agro",
-        "tema": "granizo y tormenta",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Temporal con granizo en plena campaña que afecta directamente los maíces y lotes de la región.",
-        "tema_doc": "clima",
-        "urgente": true,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-24T13:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "c6ef16f1-7fbc-449c-ab67-e4a1c9908d14",
-          "slug": "temporal-granizo-y-anegamientos-golpean-lotes-de-maiz-en-7632c7",
-          "url": "https://www.diariolacampaña.com.ar/n/temporal-granizo-y-anegamientos-golpean-lotes-de-maiz-en-7632c7",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18118638872150349",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_abf5f3434aef_portada.jpg"
-    },
-    {
       "id": "21fa48517cfe",
       "cuando": "2026-11-24T14:30-03:00",
       "titulo_original": "De una empresa francesa a un grupo argentino: una histórica fábrica láctea santafesina cambió de dueño y evitó el cierre",
@@ -30910,7 +30855,7 @@
       "cuando": "2026-12-01T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-02T12:21:56-03:00",
+  "actualizado": "2026-12-02T13:23:24-03:00",
   "tema_ultimo": "blanco",
   "historias": {
     "2026-11-24T14:00:00-03:00": {
@@ -33475,6 +33420,27 @@
               }
             }
           ]
+        }
+      }
+    },
+    "2026-12-02T13:20:00-03:00": {
+      "bloque": "viral",
+      "items": [
+        {
+          "titular": "Trigo santafesino avanza y arranca la soja tardía",
+          "url": "https://www.ellitoral.com/campolitoral/cosechadetrigo-trigo-sojatemprana-sojatardia-sanjusto-sanmartin-generalobligado-campanagruesa-maiztemprano-girasol-castellanos-bolsadecomerciodesantafe-sistemadeestimacionesagricolas_0_3hWJRJGCzJ.html",
+          "fuente": "El Litoral",
+          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-12-02_1320_viral/viral.mp4",
+          "duracion": 22.0,
+          "con": "foto"
+        }
+      ],
+      "publicado": {
+        "instagram": {
+          "id": "18128907680320877"
+        },
+        "facebook": {
+          "omitido": "el Facebook de agro ya tiene 4 posteos en 24 h (tope 6, 2 reservados para lo propio)"
         }
       }
     }
@@ -37216,6 +37182,7 @@
     "https://www.diariodemocracia.com/ciudad/junin/348776-la-sociedad-rural-de-junin-reeligio-a-hernan-guibe": "2026-12-01T20:55-03:00",
     "https://www.lanacion.com.ar/sociedad/compraron-11400-hectareas-en-corrientes-y-lograron-el-nacimiento-del-yaguarete-tras-medio-siglo-de-nid01122026/": "2026-12-01T22:10-03:00",
     "https://www.clarin.com/policiales/extraditan-argentina-cuatrero-brasileno-sembraba-terror-costas-rio-uruguay_0_4d2uGIwpAd.html": "2026-12-02T09:30-03:00",
-    "https://www.infobae.com/sociedad/2026/12/01/tucuman-hallaron-cuatro-condores-andinos-muertos-e-investigan-un-envenenamiento-deliberado/": "2026-12-02T10:50-03:00"
+    "https://www.infobae.com/sociedad/2026/12/01/tucuman-hallaron-cuatro-condores-andinos-muertos-e-investigan-un-envenenamiento-deliberado/": "2026-12-02T10:50-03:00",
+    "https://www.ellitoral.com/campolitoral/cosechadetrigo-trigo-sojatemprana-sojatardia-sanjusto-sanmartin-generalobligado-campanagruesa-maiztemprano-girasol-castellanos-bolsadecomerciodesantafe-sistemadeestimacionesagricolas_0_3hWJRJGCzJ.html": "2026-12-02T13:20-03:00"
   }
 }
