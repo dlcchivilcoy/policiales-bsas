@@ -20987,6 +20987,30 @@
       "urgente": false,
       "potencial_carrusel": 4,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "2b5cf1be416b4f77": {
+      "conversacion": 10,
+      "historia_concreta": 9,
+      "cercania_pba": 10,
+      "interes_productores": 10,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 53,
+      "commercial_score": 40,
+      "subtema": "mercados",
+      "tema": "trigo",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un dato macroeconómico de exportación de trigo que le importa al sector pero carece de una historia local.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        53,
+        53
+      ]
     }
   },
   "indice": {
@@ -22428,7 +22452,8 @@
       "https://lapostadelnoroeste.com.ar/fue-identificado-un-segundo-sujeto-por-un-intento-de-robo-en-un-campo-del-cuartel-v": "2026-12-01",
       "https://lanacion.com.ar/economia/campo/area-de-prevencion-confirmaron-un-brote-de-gripe-aviar-en-la-provincia-de-buenos-aires-nid01122026": "2026-12-01",
       "https://lacapital.com.ar/agro/boom-ganadero-la-cadena-la-carne-busca-el-equilibrio-n10294649.html": "2026-12-01",
-      "https://noticiasagropecuarias.com/2026/12/01/marra-fue-un-ano-record-para-la-produccion-y-las-perspectivas-para-la-proxima-cosecha-son-muy-buenas": "2026-12-01"
+      "https://noticiasagropecuarias.com/2026/12/01/marra-fue-un-ano-record-para-la-produccion-y-las-perspectivas-para-la-proxima-cosecha-son-muy-buenas": "2026-12-01",
+      "https://bichosdecampo.com/comenzo-formalmente-la-campana-comercial-de-trigo-argentino-2026-27-con-un-pase-monumental": "2026-12-01"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 20 noviembre 2026": "2026-11-20",
@@ -23868,7 +23893,8 @@
       "fue identificado un segundo sujeto por un intento de robo en un campo del cuartel v": "2026-12-01",
       "area de prevencion confirmaron un brote de gripe aviar en la provincia de buenos aires": "2026-12-01",
       "boom ganadero la cadena de la carne busca el equilibrio": "2026-12-01",
-      "marra fue un ano record para la produccion y las perspectivas para la proxima cosecha son muy buenas": "2026-12-01"
+      "marra fue un ano record para la produccion y las perspectivas para la proxima cosecha son muy buenas": "2026-12-01",
+      "comenzo formalmente la campana comercial de trigo argentino 2026 27 con un pase monumental": "2026-12-01"
     },
     "hash": {
       "fb4c451c224101cd": "2026-11-20",
@@ -25308,7 +25334,8 @@
       "991d19e2e00468da": "2026-12-01",
       "c725067a013edad2": "2026-12-01",
       "f0c241ee964876b8": "2026-12-01",
-      "39afaba02bd040b8": "2026-12-01"
+      "39afaba02bd040b8": "2026-12-01",
+      "2b5cf1be416b4f77": "2026-12-01"
     }
   },
   "elegidas": [
@@ -30031,9 +30058,141 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_7d465163c138_portada.jpg"
+    },
+    {
+      "id": "bd887a7d44c6",
+      "cuando": "2026-12-01T21:35-03:00",
+      "titulo_original": "Cuando el río avanza, los costos también: El INTA le puso números a la evacuación de la hacienda en zona de islas y mostró que anticiparse evita pérdidas de peso y sobrecostos logísticos",
+      "descripcion": "En medio de la creciente del río Paraná, que en distintas localidades entrerrianas ya superó los niveles de evacuación, especialistas de la Estación Experimental Agropecuaria (EEA) Paraná del INTA pusieron números al costo que supone para los ganaderos isleños retirar su hacienda hacia tierra firme.",
+      "fuente": "Bichos de Campo",
+      "url": "https://bichosdecampo.com/cuando-el-rio-avanza-los-costos-tambien-el-inta-le-puso-numeros-a-la-evacuacion-de-la-hacienda-en-zona-de-islas-y-mostro-que-anticiparse-evita-perdidas-de-peso-y-sobrecostos-logisticos/",
+      "titular": "Hacienda: evacuar islas del Paraná exige 18 viajes y 12 personas",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 11,
+        "historia_concreta": 15,
+        "cercania_pba": 8,
+        "interes_productores": 9,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 58,
+        "commercial_score": 35,
+        "subtema": "ganaderia",
+        "tema": "hacienda",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Muestra con números concretos el costo de evacuar hacienda por crecidas, útil para ganaderos pero lejos de la zona.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          51,
+          63
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-01T21:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "81a974e2-27ed-4049-b62f-2dc1c1c1a3bb",
+          "slug": "el-inta-puso-numeros-a-la-evacuacion-de-hacienda-en-las-islas-9256fb",
+          "url": "https://www.diariolacampaña.com.ar/n/el-inta-puso-numeros-a-la-evacuacion-de-hacienda-en-las-islas-9256fb",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18041970710891064",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bd887a7d44c6_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "35667964fa89",
+      "rep": {
+        "id": "35667964fa89",
+        "fuente": "Bichos de Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://bichosdecampo.com/feed/",
+        "url": "https://bichosdecampo.com/comenzo-formalmente-la-campana-comercial-de-trigo-argentino-2026-27-con-un-pase-monumental/",
+        "canonical_url": "https://bichosdecampo.com/comenzo-formalmente-la-campana-comercial-de-trigo-argentino-2026-27-con-un-pase-monumental",
+        "titulo": "Comenzó formalmente la campaña comercial de trigo argentino 2026/27 con un “pase” monumental",
+        "titulo_norm": "comenzo formalmente la campana comercial de trigo argentino 2026 27 con un pase monumental",
+        "descripcion": "Este martes comenzó formalmente la campaña comercial de trigo argentino 2026/27 con embarques (DJVE) registrados hasta el momento por 1,90 millones de toneladas, de los cuales 1,10 millones corresponden a envíos del presente mes de diciembre. La nota destacada es que se declaró un récord histórico de embarques en el ciclo 2025/26: un volumen nada […]",
+        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/djve.png",
+        "autor": "Valor Soja",
+        "publicado": "2026-12-01T20:32-03:00",
+        "capturado": "2026-12-01T21:35-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "2b5cf1be416b4f77",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "35667964fa89",
+          "fuente": "Bichos de Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://bichosdecampo.com/feed/",
+          "url": "https://bichosdecampo.com/comenzo-formalmente-la-campana-comercial-de-trigo-argentino-2026-27-con-un-pase-monumental/",
+          "canonical_url": "https://bichosdecampo.com/comenzo-formalmente-la-campana-comercial-de-trigo-argentino-2026-27-con-un-pase-monumental",
+          "titulo": "Comenzó formalmente la campaña comercial de trigo argentino 2026/27 con un “pase” monumental",
+          "titulo_norm": "comenzo formalmente la campana comercial de trigo argentino 2026 27 con un pase monumental",
+          "descripcion": "Este martes comenzó formalmente la campaña comercial de trigo argentino 2026/27 con embarques (DJVE) registrados hasta el momento por 1,90 millones de toneladas, de los cuales 1,10 millones corresponden a envíos del presente mes de diciembre. La nota destacada es que se declaró un récord histórico de embarques en el ciclo 2025/26: un volumen nada […]",
+          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/djve.png",
+          "autor": "Valor Soja",
+          "publicado": "2026-12-01T20:32-03:00",
+          "capturado": "2026-12-01T21:35-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "2b5cf1be416b4f77",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 10,
+        "historia_concreta": 9,
+        "cercania_pba": 10,
+        "interes_productores": 10,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 1,
+        "ai_score": 53,
+        "commercial_score": 40,
+        "subtema": "mercados",
+        "tema": "trigo",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Es un dato macroeconómico de exportación de trigo que le importa al sector pero carece de una historia local.",
+        "tema_doc": "precios",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          53,
+          53
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-01T21:35-03:00"
+    },
     {
       "id": "35e63dcddb9f",
       "rep": {
@@ -30393,78 +30552,6 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-01T16:30-03:00"
-    },
-    {
-      "id": "9a21138fb631",
-      "rep": {
-        "id": "9a21138fb631",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/cayo-un-record-que-llevaba-27-anos-intacto-la-argentina-supero-durante-dos-meses-consecutivos-el-maximo-historico-de-importacion-de-carne-porcina-y-este-ano-ya-gasto-casi-160-millones-de-dolares/",
-        "canonical_url": "https://bichosdecampo.com/cayo-un-record-que-llevaba-27-anos-intacto-la-argentina-supero-durante-dos-meses-consecutivos-el-maximo-historico-de-importacion-de-carne-porcina-y-este-ano-ya-gasto-casi-160-millones-de-dolares",
-        "titulo": "Cayó un récord que llevaba 27 años intacto: Argentina superó durante dos meses consecutivos el máximo histórico de importación de carne porcina y este año ya gastó casi 160 millones de dólares",
-        "titulo_norm": "cayo un record que llevaba 27 anos intacto argentina supero durante dos meses consecutivos el maximo historico de importacion de carne porcina y este ano ya gasto casi 160 millones de dolares",
-        "descripcion": "Luego de la escalada del enfrentamiento entre Javier Milei y su par brasileño, Luiz Inácio Lula da Silva, las relaciones diplomáticas entre Argentina y Brasil atraviesan unos de sus momentos más críticos. Sobrada evidencia del enojo dieron en el país vecino, que retiró su embajador en Argentina luego de los dichos de Milei contra Lula […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/importaciones_carne_porcina_2026.png",
-        "autor": "Lucas Torsiglieri",
-        "publicado": "2026-12-01T13:26-03:00",
-        "capturado": "2026-12-01T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "36327bf43d5c90bc",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "9a21138fb631",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/cayo-un-record-que-llevaba-27-anos-intacto-la-argentina-supero-durante-dos-meses-consecutivos-el-maximo-historico-de-importacion-de-carne-porcina-y-este-ano-ya-gasto-casi-160-millones-de-dolares/",
-          "canonical_url": "https://bichosdecampo.com/cayo-un-record-que-llevaba-27-anos-intacto-la-argentina-supero-durante-dos-meses-consecutivos-el-maximo-historico-de-importacion-de-carne-porcina-y-este-ano-ya-gasto-casi-160-millones-de-dolares",
-          "titulo": "Cayó un récord que llevaba 27 años intacto: Argentina superó durante dos meses consecutivos el máximo histórico de importación de carne porcina y este año ya gastó casi 160 millones de dólares",
-          "titulo_norm": "cayo un record que llevaba 27 anos intacto argentina supero durante dos meses consecutivos el maximo historico de importacion de carne porcina y este ano ya gasto casi 160 millones de dolares",
-          "descripcion": "Luego de la escalada del enfrentamiento entre Javier Milei y su par brasileño, Luiz Inácio Lula da Silva, las relaciones diplomáticas entre Argentina y Brasil atraviesan unos de sus momentos más críticos. Sobrada evidencia del enojo dieron en el país vecino, que retiró su embajador en Argentina luego de los dichos de Milei contra Lula […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/importaciones_carne_porcina_2026.png",
-          "autor": "Lucas Torsiglieri",
-          "publicado": "2026-12-01T13:26-03:00",
-          "capturado": "2026-12-01T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "36327bf43d5c90bc",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 11,
-        "cercania_pba": 10,
-        "interes_productores": 9,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 60,
-        "commercial_score": 50,
-        "subtema": "ganaderia",
-        "tema": "porcinos",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Récord de importación de carne porcina que preocupa a los productores del sector.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          56,
-          62
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-01T14:01-03:00"
     },
     {
       "id": "aef42a1aa7e1",
@@ -32622,78 +32709,6 @@
       "cuando": "2026-11-30T10:10-03:00"
     },
     {
-      "id": "bd887a7d44c6",
-      "rep": {
-        "id": "bd887a7d44c6",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/cuando-el-rio-avanza-los-costos-tambien-el-inta-le-puso-numeros-a-la-evacuacion-de-la-hacienda-en-zona-de-islas-y-mostro-que-anticiparse-evita-perdidas-de-peso-y-sobrecostos-logisticos/",
-        "canonical_url": "https://bichosdecampo.com/cuando-el-rio-avanza-los-costos-tambien-el-inta-le-puso-numeros-a-la-evacuacion-de-la-hacienda-en-zona-de-islas-y-mostro-que-anticiparse-evita-perdidas-de-peso-y-sobrecostos-logisticos",
-        "titulo": "Cuando el río avanza, los costos también: El INTA le puso números a la evacuación de la hacienda en zona de islas y mostró que anticiparse evita pérdidas de peso y sobrecostos logísticos",
-        "titulo_norm": "cuando el rio avanza los costos tambien el inta le puso numeros a la evacuacion de la hacienda en zona de islas y mostro que anticiparse evita perdidas de peso y sobrecostos logisticos",
-        "descripcion": "En medio de la creciente del río Paraná, que en distintas localidades entrerrianas ya superó los niveles de evacuación, especialistas de la Estación Experimental Agropecuaria (EEA) Paraná del INTA pusieron números al costo que supone para los ganaderos isleños retirar su hacienda hacia tierra firme. A partir del relevamiento de tres establecimientos productivos, los técnicos […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/11/a_img_8904.jpg",
-        "autor": "Bichos de campo",
-        "publicado": "2026-11-30T09:16-03:00",
-        "capturado": "2026-11-30T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "1c99d66b362a7d96",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "bd887a7d44c6",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/cuando-el-rio-avanza-los-costos-tambien-el-inta-le-puso-numeros-a-la-evacuacion-de-la-hacienda-en-zona-de-islas-y-mostro-que-anticiparse-evita-perdidas-de-peso-y-sobrecostos-logisticos/",
-          "canonical_url": "https://bichosdecampo.com/cuando-el-rio-avanza-los-costos-tambien-el-inta-le-puso-numeros-a-la-evacuacion-de-la-hacienda-en-zona-de-islas-y-mostro-que-anticiparse-evita-perdidas-de-peso-y-sobrecostos-logisticos",
-          "titulo": "Cuando el río avanza, los costos también: El INTA le puso números a la evacuación de la hacienda en zona de islas y mostró que anticiparse evita pérdidas de peso y sobrecostos logísticos",
-          "titulo_norm": "cuando el rio avanza los costos tambien el inta le puso numeros a la evacuacion de la hacienda en zona de islas y mostro que anticiparse evita perdidas de peso y sobrecostos logisticos",
-          "descripcion": "En medio de la creciente del río Paraná, que en distintas localidades entrerrianas ya superó los niveles de evacuación, especialistas de la Estación Experimental Agropecuaria (EEA) Paraná del INTA pusieron números al costo que supone para los ganaderos isleños retirar su hacienda hacia tierra firme. A partir del relevamiento de tres establecimientos productivos, los técnicos […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/11/a_img_8904.jpg",
-          "autor": "Bichos de campo",
-          "publicado": "2026-11-30T09:16-03:00",
-          "capturado": "2026-11-30T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "1c99d66b362a7d96",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 11,
-        "historia_concreta": 15,
-        "cercania_pba": 8,
-        "interes_productores": 9,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 58,
-        "commercial_score": 35,
-        "subtema": "ganaderia",
-        "tema": "hacienda",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Muestra con números concretos el costo de evacuar hacienda por crecidas, útil para ganaderos pero lejos de la zona.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          51,
-          63
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-11-30T10:10-03:00"
-    },
-    {
       "id": "34ce4bfcf617",
       "rep": {
         "id": "34ce4bfcf617",
@@ -32836,120 +32851,11 @@
         "empresa_agro": false
       },
       "cuando": "2026-11-30T10:10-03:00"
-    },
-    {
-      "id": "2a256118f1f4",
-      "rep": {
-        "id": "2a256118f1f4",
-        "fuente": "TN Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-        "url": "https://tn.com.ar/campo/2026/11/30/advierten-que-trasladar-granos-en-camion-es-mucho-mas-caro-en-argentina-que-en-estados-unidos-y-en-brasil/",
-        "canonical_url": "https://tn.com.ar/campo/2026/11/30/advierten-que-trasladar-granos-en-camion-es-mucho-mas-caro-en-argentina-que-en-estados-unidos-y-en-brasil",
-        "titulo": "Advierten que trasladar granos en camión es mucho más caro en Argentina que en Estados Unidos y en Brasil",
-        "titulo_norm": "advierten que trasladar granos en camion es mucho mas caro en argentina que en estados unidos y en brasil",
-        "descripcion": "",
-        "imagen_url": "https://tn.com.ar/resizer/v2/MAIQYNYIEBDJZPAREVPVK2P7KA.jpg?auth=5fa74ae69b2f7cc09d9c62492a92654ea65e1fe11232559ce0060ff861981666",
-        "autor": "",
-        "publicado": "2026-11-30T07:00-03:00",
-        "capturado": "2026-11-30T08:55-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "54c9c86624c8ed9b",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "2a256118f1f4",
-          "fuente": "TN Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-          "url": "https://tn.com.ar/campo/2026/11/30/advierten-que-trasladar-granos-en-camion-es-mucho-mas-caro-en-argentina-que-en-estados-unidos-y-en-brasil/",
-          "canonical_url": "https://tn.com.ar/campo/2026/11/30/advierten-que-trasladar-granos-en-camion-es-mucho-mas-caro-en-argentina-que-en-estados-unidos-y-en-brasil",
-          "titulo": "Advierten que trasladar granos en camión es mucho más caro en Argentina que en Estados Unidos y en Brasil",
-          "titulo_norm": "advierten que trasladar granos en camion es mucho mas caro en argentina que en estados unidos y en brasil",
-          "descripcion": "",
-          "imagen_url": "https://tn.com.ar/resizer/v2/MAIQYNYIEBDJZPAREVPVK2P7KA.jpg?auth=5fa74ae69b2f7cc09d9c62492a92654ea65e1fe11232559ce0060ff861981666",
-          "autor": "",
-          "publicado": "2026-11-30T07:00-03:00",
-          "capturado": "2026-11-30T08:55-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "54c9c86624c8ed9b",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 6,
-        "cercania_pba": 10,
-        "interes_productores": 11,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 52,
-        "commercial_score": 48,
-        "subtema": "agro",
-        "tema": "fletes",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Toca un problema constante del productor como el costo del transporte, pero es un informe general.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          57,
-          45
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-11-30T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-01T20:56:45-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-01T21:41:18-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
-    "2026-11-23T21:30:00-03:00": {
-      "dia": "2026-11-23",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué consulta más el productor por el mostrador?",
-          "opciones": [],
-          "publico": "acopios",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18003215733043972"
-            },
-            "facebook": {
-              "id": "41499480599696300"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18003215733043972"
-              },
-              "facebook": {
-                "id": "41499480599696300"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-11-23T22:00:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -38978,7 +38884,8 @@
     "84fb18fc0520": "2026-12-01T19:40",
     "3326b46d9c8b": "2026-12-01T19:40",
     "cd46f9361cc0": "2026-12-01T19:40",
-    "bb95d1ae9f0a": "2026-12-01T19:40"
+    "bb95d1ae9f0a": "2026-12-01T19:40",
+    "35667964fa89": "2026-12-01T21:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
