@@ -21011,6 +21011,26 @@
         53,
         53
       ]
+    },
+    "ccc40dbd8473ff78": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 8,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 30,
+      "commercial_score": 30,
+      "subtema": "ganaderia",
+      "tema": "terneros",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un tema técnico clásico de cría que interesa a los ganaderos, pero es muy general y no tiene una historia concreta ni lugar específico.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -22453,7 +22473,8 @@
       "https://lanacion.com.ar/economia/campo/area-de-prevencion-confirmaron-un-brote-de-gripe-aviar-en-la-provincia-de-buenos-aires-nid01122026": "2026-12-01",
       "https://lacapital.com.ar/agro/boom-ganadero-la-cadena-la-carne-busca-el-equilibrio-n10294649.html": "2026-12-01",
       "https://noticiasagropecuarias.com/2026/12/01/marra-fue-un-ano-record-para-la-produccion-y-las-perspectivas-para-la-proxima-cosecha-son-muy-buenas": "2026-12-01",
-      "https://bichosdecampo.com/comenzo-formalmente-la-campana-comercial-de-trigo-argentino-2026-27-con-un-pase-monumental": "2026-12-01"
+      "https://bichosdecampo.com/comenzo-formalmente-la-campana-comercial-de-trigo-argentino-2026-27-con-un-pase-monumental": "2026-12-01",
+      "https://clarin.com/rural/pierden-terneros_0_tSW4lxTgaM.html": "2026-12-01"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 20 noviembre 2026": "2026-11-20",
@@ -23894,7 +23915,8 @@
       "area de prevencion confirmaron un brote de gripe aviar en la provincia de buenos aires": "2026-12-01",
       "boom ganadero la cadena de la carne busca el equilibrio": "2026-12-01",
       "marra fue un ano record para la produccion y las perspectivas para la proxima cosecha son muy buenas": "2026-12-01",
-      "comenzo formalmente la campana comercial de trigo argentino 2026 27 con un pase monumental": "2026-12-01"
+      "comenzo formalmente la campana comercial de trigo argentino 2026 27 con un pase monumental": "2026-12-01",
+      "donde se pierden los terneros": "2026-12-01"
     },
     "hash": {
       "fb4c451c224101cd": "2026-11-20",
@@ -25335,7 +25357,8 @@
       "c725067a013edad2": "2026-12-01",
       "f0c241ee964876b8": "2026-12-01",
       "39afaba02bd040b8": "2026-12-01",
-      "2b5cf1be416b4f77": "2026-12-01"
+      "2b5cf1be416b4f77": "2026-12-01",
+      "ccc40dbd8473ff78": "2026-12-01"
     }
   },
   "elegidas": [
@@ -30118,6 +30141,66 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bd887a7d44c6_portada.jpg"
+    },
+    {
+      "id": "640320cb9984",
+      "cuando": "2026-12-01T22:50-03:00",
+      "titulo_original": "El INTA analiza desprenderse de un campo de más de 1.800 hectáreas en el este bonaerense",
+      "descripcion": "Se trata de Colonia Ferrari, que originalmente fue una colonia de vacaciones de la Fundación Eva Perón.Afirman que se podría destinar los fondos a restaurar las instalaciones de Colonia Ortiz Basualdo, otro campo del INTA en la misma zona.",
+      "fuente": "Clarín Rural",
+      "url": "https://www.clarin.com/rural/inta-analiza-desprenderse-campo-1800-hectareas-bonaerense_0_MAFBt28z3I.html",
+      "titular": "El INTA analiza desprenderse de Colonia Ferrari en Buenos Aires",
+      "volanta": "Institucional",
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 14,
+        "cercania_pba": 12,
+        "interes_productores": 9,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 63,
+        "commercial_score": 45,
+        "subtema": "empresas",
+        "tema": "inta",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Venta de tierras del INTA en la costa bonaerense, tema institucional lejano.",
+        "tema_doc": "reglas",
+        "urgente": false,
+        "potencial_carrusel": 4,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          59,
+          69
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-01T22:50:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "3d3c69b1-afc6-412c-b05c-21624ae7de12",
+          "slug": "el-inta-analiza-vender-colonia-ferrari-un-campo-de-mas-de-1-800-af3a6b",
+          "url": "https://www.diariolacampaña.com.ar/n/el-inta-analiza-vender-colonia-ferrari-un-campo-de-mas-de-1-800-af3a6b",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "17908905927356043",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_640320cb9984_portada.jpg"
     }
   ],
   "pendientes": [
@@ -30401,78 +30484,6 @@
         "dobles": [
           53,
           45
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-01T16:30-03:00"
-    },
-    {
-      "id": "640320cb9984",
-      "rep": {
-        "id": "640320cb9984",
-        "fuente": "Clarín Rural",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.clarin.com/rss/rural/",
-        "url": "https://www.clarin.com/rural/inta-analiza-desprenderse-campo-1800-hectareas-bonaerense_0_MAFBt28z3I.html",
-        "canonical_url": "https://clarin.com/rural/inta-analiza-desprenderse-campo-1800-hectareas-bonaerense_0_MAFBt28z3I.html",
-        "titulo": "El INTA analiza desprenderse de un campo de más de 1.800 hectáreas en el este bonaerense",
-        "titulo_norm": "el inta analiza desprenderse de un campo de mas de 1 800 hectareas en el este bonaerense",
-        "descripcion": "Se trata de Colonia Ferrari, que originalmente fue una colonia de vacaciones de la Fundación Eva Perón.Afirman que se podría destinar los fondos a restaurar las instalaciones de Colonia Ortiz Basualdo, otro campo del INTA en la misma zona.",
-        "imagen_url": "https://www.clarin.com/img/2026/12/01/Nzi9fsxW1_1200x630__1.jpg",
-        "autor": "Clarin.com - Home",
-        "publicado": "2026-12-01T13:44-03:00",
-        "capturado": "2026-12-01T16:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "972454bb1ead8361",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "640320cb9984",
-          "fuente": "Clarín Rural",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.clarin.com/rss/rural/",
-          "url": "https://www.clarin.com/rural/inta-analiza-desprenderse-campo-1800-hectareas-bonaerense_0_MAFBt28z3I.html",
-          "canonical_url": "https://clarin.com/rural/inta-analiza-desprenderse-campo-1800-hectareas-bonaerense_0_MAFBt28z3I.html",
-          "titulo": "El INTA analiza desprenderse de un campo de más de 1.800 hectáreas en el este bonaerense",
-          "titulo_norm": "el inta analiza desprenderse de un campo de mas de 1 800 hectareas en el este bonaerense",
-          "descripcion": "Se trata de Colonia Ferrari, que originalmente fue una colonia de vacaciones de la Fundación Eva Perón.Afirman que se podría destinar los fondos a restaurar las instalaciones de Colonia Ortiz Basualdo, otro campo del INTA en la misma zona.",
-          "imagen_url": "https://www.clarin.com/img/2026/12/01/Nzi9fsxW1_1200x630__1.jpg",
-          "autor": "Clarin.com - Home",
-          "publicado": "2026-12-01T13:44-03:00",
-          "capturado": "2026-12-01T16:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "972454bb1ead8361",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 14,
-        "cercania_pba": 12,
-        "interes_productores": 9,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 63,
-        "commercial_score": 45,
-        "subtema": "empresas",
-        "tema": "inta",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Venta de tierras del INTA en la costa bonaerense, tema institucional lejano.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          59,
-          69
         ],
         "de_zona": false,
         "policial_rural": false,
@@ -31342,214 +31353,6 @@
       "cuando": "2026-11-30T19:40-03:00"
     },
     {
-      "id": "161f8b35d96c",
-      "rep": {
-        "id": "161f8b35d96c",
-        "fuente": "Noticias AgroPecuarias",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.noticiasagropecuarias.com/feed/",
-        "url": "https://www.noticiasagropecuarias.com/2026/11/30/cdv-puso-en-marcha-su-tercera-planta-en-pilar-y-llevara-su-capacidad-a-450-millones-de-dosis-anuales/",
-        "canonical_url": "https://noticiasagropecuarias.com/2026/11/30/cdv-puso-en-marcha-su-tercera-planta-en-pilar-y-llevara-su-capacidad-a-450-millones-de-dosis-anuales",
-        "titulo": "CDV puso en marcha su tercera planta en Pilar y llevará su capacidad a 450 millones de dosis anuales",
-        "titulo_norm": "cdv puso en marcha su tercera planta en pilar y llevara su capacidad a 450 millones de dosis anuales",
-        "descripcion": "Con una inversión de 100 mill/dol, alcanzará a cuadruplicar su producción. (NAP) El laboratorio argentino CDV inició las actividades productivas en su nueva Planta 3 del Parque Industrial Pilar, una instalación...",
-        "imagen_url": "https://www.noticiasagropecuarias.com/wp-content/uploads/2026/11/cdv-3ra-plantab.jpg",
-        "autor": "Gabriel Quaizel",
-        "publicado": "2026-11-30T19:15-03:00",
-        "capturado": "2026-11-30T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "2cd664c8dc4cabc8",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "161f8b35d96c",
-          "fuente": "Noticias AgroPecuarias",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.noticiasagropecuarias.com/feed/",
-          "url": "https://www.noticiasagropecuarias.com/2026/11/30/cdv-puso-en-marcha-su-tercera-planta-en-pilar-y-llevara-su-capacidad-a-450-millones-de-dosis-anuales/",
-          "canonical_url": "https://noticiasagropecuarias.com/2026/11/30/cdv-puso-en-marcha-su-tercera-planta-en-pilar-y-llevara-su-capacidad-a-450-millones-de-dosis-anuales",
-          "titulo": "CDV puso en marcha su tercera planta en Pilar y llevará su capacidad a 450 millones de dosis anuales",
-          "titulo_norm": "cdv puso en marcha su tercera planta en pilar y llevara su capacidad a 450 millones de dosis anuales",
-          "descripcion": "Con una inversión de 100 mill/dol, alcanzará a cuadruplicar su producción. (NAP) El laboratorio argentino CDV inició las actividades productivas en su nueva Planta 3 del Parque Industrial Pilar, una instalación...",
-          "imagen_url": "https://www.noticiasagropecuarias.com/wp-content/uploads/2026/11/cdv-3ra-plantab.jpg",
-          "autor": "Gabriel Quaizel",
-          "publicado": "2026-11-30T19:15-03:00",
-          "capturado": "2026-11-30T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "2cd664c8dc4cabc8",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 7,
-        "historia_concreta": 15,
-        "cercania_pba": 10,
-        "interes_productores": 9,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 56,
-        "commercial_score": 60,
-        "subtema": "empresas",
-        "tema": "laboratorio cdv",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Inversión millonaria de un laboratorio en Pilar para fabricar vacunas, relevante para la sanidad ganadera aunque quede algo lejos.",
-        "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          50,
-          62
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-11-30T19:40-03:00"
-    },
-    {
-      "id": "c9d60187834a",
-      "rep": {
-        "id": "c9d60187834a",
-        "fuente": "Agrositio",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-        "url": "https://www.agrositio.com.ar/canal-agrositio/clinica-de-granos/249586-despues-del-trigo-el-maiz-local-es-el-mas-castigado-con-lorena-d-angelo-clinica-de-granos.html",
-        "canonical_url": "https://agrositio.com.ar/canal-agrositio/clinica-de-granos/249586-despues-del-trigo-el-maiz-local-es-el-mas-castigado-con-lorena-d-angelo-clinica-de-granos.html",
-        "titulo": "Después del trigo, el maíz local es el mas castigado; con Lorena D´ Angelo - Clínica de Granos",
-        "titulo_norm": "despues del trigo el maiz local es el mas castigado con lorena d angelo clinica de granos",
-        "descripcion": "Mientras que los precios del cereal en el mercado de Chicago tuvieron una semana con saldo positivo, en nuestro país el precio disponible y el futuro no paran de bajar. Mucho grano en existencia y buen desarrollo de los cultivos tempranos 26/27 impactan en los precios ¿podrá subir en el futuro?.....",
-        "imagen_url": "https://agrotv.agrositio.com/placas/16e1dI2zUig.jpg",
-        "autor": "info@agrositio.com (Lorena D´ Angelo  (AZ Group))",
-        "publicado": "2026-11-30T17:18-03:00",
-        "capturado": "2026-11-30T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "a80009b857658958",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "c9d60187834a",
-          "fuente": "Agrositio",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-          "url": "https://www.agrositio.com.ar/canal-agrositio/clinica-de-granos/249586-despues-del-trigo-el-maiz-local-es-el-mas-castigado-con-lorena-d-angelo-clinica-de-granos.html",
-          "canonical_url": "https://agrositio.com.ar/canal-agrositio/clinica-de-granos/249586-despues-del-trigo-el-maiz-local-es-el-mas-castigado-con-lorena-d-angelo-clinica-de-granos.html",
-          "titulo": "Después del trigo, el maíz local es el mas castigado; con Lorena D´ Angelo - Clínica de Granos",
-          "titulo_norm": "despues del trigo el maiz local es el mas castigado con lorena d angelo clinica de granos",
-          "descripcion": "Mientras que los precios del cereal en el mercado de Chicago tuvieron una semana con saldo positivo, en nuestro país el precio disponible y el futuro no paran de bajar. Mucho grano en existencia y buen desarrollo de los cultivos tempranos 26/27 impactan en los precios ¿podrá subir en el futuro?.....",
-          "imagen_url": "https://agrotv.agrositio.com/placas/16e1dI2zUig.jpg",
-          "autor": "info@agrositio.com (Lorena D´ Angelo  (AZ Group))",
-          "publicado": "2026-11-30T17:18-03:00",
-          "capturado": "2026-11-30T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "a80009b857658958",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 72,
-        "commercial_score": 55,
-        "subtema": "mercados",
-        "tema": "maíz",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "La caída del precio del maíz local preocupa de inmediato al productor de la región.",
-        "tema_doc": "precios",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-11-30T17:45-03:00"
-    },
-    {
-      "id": "d43e16a96c99",
-      "rep": {
-        "id": "d43e16a96c99",
-        "fuente": "Agrositio",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-        "url": "https://www.agrositio.com.ar/canal-agrositio/clinica-de-granos/249585-el-trigo-castigado-por-la-cosecha-con-lorena-d-angelo-clinica-de-granos.html",
-        "canonical_url": "https://agrositio.com.ar/canal-agrositio/clinica-de-granos/249585-el-trigo-castigado-por-la-cosecha-con-lorena-d-angelo-clinica-de-granos.html",
-        "titulo": "El trigo castigado por la cosecha; con Lorena D´ Angelo - Clínica de Granos",
-        "titulo_norm": "el trigo castigado por la cosecha con lorena d angelo clinica de granos",
-        "descripcion": "Los precios del cereal volvieron a registrar una semana de bajas al sumarse la presión externa y el avance de la cosecha local. Sin embargo, no vender hoy da oportunidades de mejores precios en el futuro, pero hay que cerrar algo de negocios....",
-        "imagen_url": "https://agrotv.agrositio.com/placas/fYNQuJiMk6w.jpg",
-        "autor": "info@agrositio.com (Lorena D´ Angelo  (AZ Group))",
-        "publicado": "2026-11-30T17:14-03:00",
-        "capturado": "2026-11-30T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "a1a54a6e57afccca",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "d43e16a96c99",
-          "fuente": "Agrositio",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-          "url": "https://www.agrositio.com.ar/canal-agrositio/clinica-de-granos/249585-el-trigo-castigado-por-la-cosecha-con-lorena-d-angelo-clinica-de-granos.html",
-          "canonical_url": "https://agrositio.com.ar/canal-agrositio/clinica-de-granos/249585-el-trigo-castigado-por-la-cosecha-con-lorena-d-angelo-clinica-de-granos.html",
-          "titulo": "El trigo castigado por la cosecha; con Lorena D´ Angelo - Clínica de Granos",
-          "titulo_norm": "el trigo castigado por la cosecha con lorena d angelo clinica de granos",
-          "descripcion": "Los precios del cereal volvieron a registrar una semana de bajas al sumarse la presión externa y el avance de la cosecha local. Sin embargo, no vender hoy da oportunidades de mejores precios en el futuro, pero hay que cerrar algo de negocios....",
-          "imagen_url": "https://agrotv.agrositio.com/placas/fYNQuJiMk6w.jpg",
-          "autor": "info@agrositio.com (Lorena D´ Angelo  (AZ Group))",
-          "publicado": "2026-11-30T17:14-03:00",
-          "capturado": "2026-11-30T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "a1a54a6e57afccca",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 72,
-        "commercial_score": 55,
-        "subtema": "mercados",
-        "tema": "trigo",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "El precio del trigo castigado por la cosecha afecta directamente el bolsillo del productor zonal.",
-        "tema_doc": "precios",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-11-30T17:45-03:00"
-    },
-    {
       "id": "3684aafcc053",
       "rep": {
         "id": "3684aafcc053",
@@ -31893,74 +31696,6 @@
         "tema_doc": "precios",
         "urgente": false,
         "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-11-30T16:30-03:00"
-    },
-    {
-      "id": "fba80f2ea000",
-      "rep": {
-        "id": "fba80f2ea000",
-        "fuente": "Clarín Rural",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.clarin.com/rss/rural/",
-        "url": "https://www.clarin.com/rural/agudiza-crisis-principal-fabrica-nacional-tractores-advierten-pauny-retiro-propuesta-pago-salarios-atrasados-reactivacion-planta_0_7nn8hsKXrr.html",
-        "canonical_url": "https://clarin.com/rural/agudiza-crisis-principal-fabrica-nacional-tractores-advierten-pauny-retiro-propuesta-pago-salarios-atrasados-reactivacion-planta_0_7nn8hsKXrr.html",
-        "titulo": "Se agudiza la crisis en la principal fábrica nacional de tractores: advierten que Pauny retiró la propuesta de pago de salarios atrasados y de reactivación de la planta",
-        "titulo_norm": "se agudiza la crisis en la principal fabrica nacional de tractores advierten que pauny retiro la propuesta de pago de salarios atrasados y de reactivacion de la planta",
-        "descripcion": "La Unión Obrera Metalúrgica (UOM) aseguró que la empresa desistió de su oferta, presentada una semana atrás, por no contar con los fondos necesarios.Los empleados continuarán con la ocupación de la planta de Las Varillas, en Córdoba. La próxima audiencia es este jueves.",
-        "imagen_url": "https://www.clarin.com/img/2026/11/05/ve2iX7s1u_1200x630__1.jpg",
-        "autor": "Clarin.com - Home",
-        "publicado": "2026-11-30T11:53-03:00",
-        "capturado": "2026-11-30T16:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "b9922aff4b899163",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "fba80f2ea000",
-          "fuente": "Clarín Rural",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.clarin.com/rss/rural/",
-          "url": "https://www.clarin.com/rural/agudiza-crisis-principal-fabrica-nacional-tractores-advierten-pauny-retiro-propuesta-pago-salarios-atrasados-reactivacion-planta_0_7nn8hsKXrr.html",
-          "canonical_url": "https://clarin.com/rural/agudiza-crisis-principal-fabrica-nacional-tractores-advierten-pauny-retiro-propuesta-pago-salarios-atrasados-reactivacion-planta_0_7nn8hsKXrr.html",
-          "titulo": "Se agudiza la crisis en la principal fábrica nacional de tractores: advierten que Pauny retiró la propuesta de pago de salarios atrasados y de reactivación de la planta",
-          "titulo_norm": "se agudiza la crisis en la principal fabrica nacional de tractores advierten que pauny retiro la propuesta de pago de salarios atrasados y de reactivacion de la planta",
-          "descripcion": "La Unión Obrera Metalúrgica (UOM) aseguró que la empresa desistió de su oferta, presentada una semana atrás, por no contar con los fondos necesarios.Los empleados continuarán con la ocupación de la planta de Las Varillas, en Córdoba. La próxima audiencia es este jueves.",
-          "imagen_url": "https://www.clarin.com/img/2026/11/05/ve2iX7s1u_1200x630__1.jpg",
-          "autor": "Clarin.com - Home",
-          "publicado": "2026-11-30T11:53-03:00",
-          "capturado": "2026-11-30T16:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "b9922aff4b899163",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 18,
-        "cercania_pba": 5,
-        "interes_productores": 12,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 67,
-        "commercial_score": 45,
-        "subtema": "empresas",
-        "tema": "pauny",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Es una empresa clave de tractores con conflicto grave, aunque pasa en Córdoba.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 4,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
@@ -32563,306 +32298,11 @@
         "empresa_agro": false
       },
       "cuando": "2026-11-30T12:05-03:00"
-    },
-    {
-      "id": "35b054ca6932",
-      "rep": {
-        "id": "35b054ca6932",
-        "fuente": "TodoAgro",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.todoagro.com.ar/feed/",
-        "url": "https://www.todoagro.com.ar/fuerte-derrumbe-en-santa-fe-la-maquinaria-agricola-se-desplomo-454-en-septiembre/",
-        "canonical_url": "https://todoagro.com.ar/fuerte-derrumbe-en-santa-fe-la-maquinaria-agricola-se-desplomo-454-en-septiembre",
-        "titulo": "Fuerte derrumbe en Santa Fe: la maquinaria agrícola se desplomó 45,4% en septiembre",
-        "titulo_norm": "fuerte derrumbe en santa fe la maquinaria agricola se desplomo 45 4 en septiembre",
-        "descripcion": "La producción fabril acumuló una baja del 3,4% en los primeros nueve meses de 2026, según la Federación Industrial de Santa Fe. La fabricación de maquinaria agropecuaria fue la actividad que más incidió en el retroceso provincial. La entrada Fuerte derrumbe en Santa Fe: la maquinaria agrícola se desplomó 45,4% en septiembre pertenece a Todo Agro.",
-        "imagen_url": "",
-        "autor": "TodoAgro",
-        "publicado": "2026-11-30T09:52-03:00",
-        "capturado": "2026-11-30T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "a830e2a08312e6d1",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "35b054ca6932",
-          "fuente": "TodoAgro",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.todoagro.com.ar/feed/",
-          "url": "https://www.todoagro.com.ar/fuerte-derrumbe-en-santa-fe-la-maquinaria-agricola-se-desplomo-454-en-septiembre/",
-          "canonical_url": "https://todoagro.com.ar/fuerte-derrumbe-en-santa-fe-la-maquinaria-agricola-se-desplomo-454-en-septiembre",
-          "titulo": "Fuerte derrumbe en Santa Fe: la maquinaria agrícola se desplomó 45,4% en septiembre",
-          "titulo_norm": "fuerte derrumbe en santa fe la maquinaria agricola se desplomo 45 4 en septiembre",
-          "descripcion": "La producción fabril acumuló una baja del 3,4% en los primeros nueve meses de 2026, según la Federación Industrial de Santa Fe. La fabricación de maquinaria agropecuaria fue la actividad que más incidió en el retroceso provincial. La entrada Fuerte derrumbe en Santa Fe: la maquinaria agrícola se desplomó 45,4% en septiembre pertenece a Todo Agro.",
-          "imagen_url": "",
-          "autor": "TodoAgro",
-          "publicado": "2026-11-30T09:52-03:00",
-          "capturado": "2026-11-30T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "a830e2a08312e6d1",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 13,
-        "historia_concreta": 14,
-        "cercania_pba": 8,
-        "interes_productores": 11,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 61,
-        "commercial_score": 48,
-        "subtema": "maquinaria",
-        "tema": "maquinaria agrícola",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Muestra una caída fuerte en la fabricación de maquinaria pero pasa en Santa Fe y es un dato estadístico provincial.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          55,
-          67
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-11-30T10:10-03:00"
-    },
-    {
-      "id": "3ea34dd2df1b",
-      "rep": {
-        "id": "3ea34dd2df1b",
-        "fuente": "Agrositio",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-        "url": "https://www.agrositio.com.ar/noticia/249555-mercados-agricolas-fuerte-recuperacion-de-la-soja-y-maximo-mensual-para-el-maiz.html",
-        "canonical_url": "https://agrositio.com.ar/noticia/249555-mercados-agricolas-fuerte-recuperacion-de-la-soja-y-maximo-mensual-para-el-maiz.html",
-        "titulo": "Mercados agrícolas: fuerte recuperación de la soja y máximo mensual para el maíz",
-        "titulo_norm": "mercados agricolas fuerte recuperacion de la soja y maximo mensual para el maiz",
-        "descripcion": "Los mercados agrícolas cerraron la semana con subas generalizadas, en una rueda reducida por el feriado de Acción de Gracias en Estados Unidos. La recuperación de las acciones tecnológicas también favorece el escenario financiero internacional....",
-        "imagen_url": "https:/imagenesweb/contenidos/h_249555_32208669.jpg",
-        "autor": "info@agrositio.com (Esteban Moscariello)",
-        "publicado": "2026-11-30T09:13-03:00",
-        "capturado": "2026-11-30T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "e8a863e466b60934",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "3ea34dd2df1b",
-          "fuente": "Agrositio",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-          "url": "https://www.agrositio.com.ar/noticia/249555-mercados-agricolas-fuerte-recuperacion-de-la-soja-y-maximo-mensual-para-el-maiz.html",
-          "canonical_url": "https://agrositio.com.ar/noticia/249555-mercados-agricolas-fuerte-recuperacion-de-la-soja-y-maximo-mensual-para-el-maiz.html",
-          "titulo": "Mercados agrícolas: fuerte recuperación de la soja y máximo mensual para el maíz",
-          "titulo_norm": "mercados agricolas fuerte recuperacion de la soja y maximo mensual para el maiz",
-          "descripcion": "Los mercados agrícolas cerraron la semana con subas generalizadas, en una rueda reducida por el feriado de Acción de Gracias en Estados Unidos. La recuperación de las acciones tecnológicas también favorece el escenario financiero internacional....",
-          "imagen_url": "https:/imagenesweb/contenidos/h_249555_32208669.jpg",
-          "autor": "info@agrositio.com (Esteban Moscariello)",
-          "publicado": "2026-11-30T09:13-03:00",
-          "capturado": "2026-11-30T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "e8a863e466b60934",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 9,
-        "historia_concreta": 9,
-        "cercania_pba": 10,
-        "interes_productores": 14,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 0,
-        "ai_score": 55,
-        "commercial_score": 48,
-        "subtema": "mercados",
-        "tema": "granos",
-        "ambito": "internacional",
-        "sensible": true,
-        "explicacion": "Cierre de mercados con subas en soja y maíz, información clave y diaria que miran todos los productores.",
-        "tema_doc": "precios",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          58,
-          53
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-11-30T10:10-03:00"
-    },
-    {
-      "id": "34ce4bfcf617",
-      "rep": {
-        "id": "34ce4bfcf617",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/empresas-agropecuarias-en-los-ultimos-12-meses-subieron-un-187-en-dolares-los-costos-indirectos-nid30112026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/empresas-agropecuarias-en-los-ultimos-12-meses-subieron-un-187-en-dolares-los-costos-indirectos-nid30112026",
-        "titulo": "Empresas agropecuarias: en los últimos 12 meses subieron un 18,7% en dólares los costos indirectos",
-        "titulo_norm": "empresas agropecuarias en los ultimos 12 meses subieron un 18 7 en dolares los costos indirectos",
-        "descripcion": "Según un reporte, se ubicaron por encima del incremento de los granos",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/OFZSO73N6FBTZEIETH3MTF4KRI.jpg?auth=44299fca0b66e6f2a9e2eb4ea4d89c65a41e3338c5b71185f4607df65afbf9c5&smart=true",
-        "autor": "",
-        "publicado": "2026-11-30T10:02-03:00",
-        "capturado": "2026-11-30T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "c4f117bb0d87ed09",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "34ce4bfcf617",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/empresas-agropecuarias-en-los-ultimos-12-meses-subieron-un-187-en-dolares-los-costos-indirectos-nid30112026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/empresas-agropecuarias-en-los-ultimos-12-meses-subieron-un-187-en-dolares-los-costos-indirectos-nid30112026",
-          "titulo": "Empresas agropecuarias: en los últimos 12 meses subieron un 18,7% en dólares los costos indirectos",
-          "titulo_norm": "empresas agropecuarias en los ultimos 12 meses subieron un 18 7 en dolares los costos indirectos",
-          "descripcion": "Según un reporte, se ubicaron por encima del incremento de los granos",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/OFZSO73N6FBTZEIETH3MTF4KRI.jpg?auth=44299fca0b66e6f2a9e2eb4ea4d89c65a41e3338c5b71185f4607df65afbf9c5&smart=true",
-          "autor": "",
-          "publicado": "2026-11-30T10:02-03:00",
-          "capturado": "2026-11-30T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "c4f117bb0d87ed09",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 8,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 54,
-        "commercial_score": 42,
-        "subtema": "agro",
-        "tema": "costos",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Los costos indirectos subieron en dólares y preocupan a los productores locales, aunque es un informe general.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          50,
-          58
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-11-30T10:10-03:00"
-    },
-    {
-      "id": "5a9a8dd7a4ee",
-      "rep": {
-        "id": "5a9a8dd7a4ee",
-        "fuente": "Agroempresario",
-        "tipo_fuente": "medio",
-        "source_url": "https://agroempresario.com/news-sitemap.xml/",
-        "url": "https://agroempresario.com/publicacion/124281/reposicion-de-vaquillonas-la-clave-para-hacer-crecer-el-tambo/",
-        "canonical_url": "https://agroempresario.com/publicacion/124281/reposicion-de-vaquillonas-la-clave-para-hacer-crecer-el-tambo",
-        "titulo": "Reposición de vaquillonas: la clave para hacer crecer el tambo",
-        "titulo_norm": "reposicion de vaquillonas la clave para hacer crecer el tambo",
-        "descripcion": "El INTA Rafaela destaca que producir los propios reemplazos permite evaluar si un establecimiento puede sostener su rodeo, expandirse o necesita comprar animales",
-        "imagen_url": "https://cdn.agroempresario.com/images/posts/7ed5fdf464c5920b3e82161b62ddd1450a221d2cac9cada6_840.jpg",
-        "autor": "",
-        "publicado": "2026-11-30T07:00-03:00",
-        "capturado": "2026-11-30T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "38c5cf560d7cf8ee",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "5a9a8dd7a4ee",
-          "fuente": "Agroempresario",
-          "tipo_fuente": "medio",
-          "source_url": "https://agroempresario.com/news-sitemap.xml/",
-          "url": "https://agroempresario.com/publicacion/124281/reposicion-de-vaquillonas-la-clave-para-hacer-crecer-el-tambo/",
-          "canonical_url": "https://agroempresario.com/publicacion/124281/reposicion-de-vaquillonas-la-clave-para-hacer-crecer-el-tambo",
-          "titulo": "Reposición de vaquillonas: la clave para hacer crecer el tambo",
-          "titulo_norm": "reposicion de vaquillonas la clave para hacer crecer el tambo",
-          "descripcion": "El INTA Rafaela destaca que producir los propios reemplazos permite evaluar si un establecimiento puede sostener su rodeo, expandirse o necesita comprar animales",
-          "imagen_url": "https://cdn.agroempresario.com/images/posts/7ed5fdf464c5920b3e82161b62ddd1450a221d2cac9cada6_840.jpg",
-          "autor": "",
-          "publicado": "2026-11-30T07:00-03:00",
-          "capturado": "2026-11-30T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "38c5cf560d7cf8ee",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 8,
-        "historia_concreta": 10,
-        "cercania_pba": 8,
-        "interes_productores": 11,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 50,
-        "commercial_score": 38,
-        "subtema": "ganaderia",
-        "tema": "tambo",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Consejos técnicos del INTA sobre reposición en tambos, de interés para tamberos de la zona pero muy técnico.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          42,
-          57
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-11-30T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-01T22:11:38-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-01T22:55:06-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
-    "2026-11-23T22:20:00-03:00": {
-      "bloque": "viral",
-      "items": [],
-      "publicado": {
-        "omitido": "ninguna del campo trae video ni foto original usable"
-      }
-    },
     "2026-11-24T10:00:00-03:00": {
       "bloque": "viral",
       "items": [
