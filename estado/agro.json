@@ -22819,6 +22819,74 @@
         57,
         41
       ]
+    },
+    "5a9fa197441762b7": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 0,
+      "interes_productores": 2,
+      "impacto_economico": 2,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 16,
+      "commercial_score": 10,
+      "subtema": "mercados",
+      "tema": "yerba mate",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es una columna de opinión política sobre dichos de Sergio Massa en Misiones que no afecta al productor de Chivilcoy.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "c8680cdd864c290e": {
+      "conversacion": 7,
+      "historia_concreta": 5,
+      "cercania_pba": 10,
+      "interes_productores": 11,
+      "impacto_economico": 10,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 49,
+      "commercial_score": 40,
+      "subtema": "agro",
+      "tema": "trigo",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Informa sobre el récord de ingresos por exportación de trigo según la Bolsa de Cereales, dato nacional de impacto general.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        44,
+        53
+      ]
+    },
+    "f85ba565ea2511d5": {
+      "conversacion": 8,
+      "historia_concreta": 12,
+      "cercania_pba": 0,
+      "interes_productores": 5,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 36,
+      "commercial_score": 20,
+      "subtema": "empresas",
+      "tema": "algodonera avellaneda",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Trata sobre la quiebra y adjudicación de activos de una gran empresa algodonera, un hecho judicial relevante pero lejos de la zona.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        43,
+        30
+      ]
     }
   },
   "indice": {
@@ -24342,7 +24410,10 @@
       "https://bichosdecampo.com/la-otra-cara-de-la-zafra-record-en-tucuman-pequenos-caneros-denuncian-que-los-ingenios-priorizaron-su-propia-produccion-y-dejaron-hasta-un-15-de-la-cana-sin-cosechar": "2026-12-03",
       "https://lanacion.com.ar/economia/campo/se-va-de-la-argentina-la-multinacional-inglesa-finlays-vendio-su-productora-de-te-a-un-gigante-de-nid03122026": "2026-12-03",
       "https://clarin.com/rural/principal-empresa-nacional-tractores-deriva-hace-mes-produccion-paralizada-fabrica-sigue-tomada-trabajadores_0_K1dwJWSMO3.html": "2026-12-03",
-      "https://tn.com.ar/campo/2026/12/03/un-toro-se-metio-en-una-escuela-de-una-isla-frente-a-rosario-y-no-hubo-clases": "2026-12-03"
+      "https://tn.com.ar/campo/2026/12/03/un-toro-se-metio-en-una-escuela-de-una-isla-frente-a-rosario-y-no-hubo-clases": "2026-12-03",
+      "https://bichosdecampo.com/educando-a-sergio-massa-para-hacer-campana-con-la-crisis-yerbatera-que-es-realmente-grave-es-necesario-estudiar-bien-la-situacion-y-no-tirar-cualquier-cifra-a-la-bartola": "2026-12-03",
+      "https://lanacion.com.ar/economia/campo/la-nueva-cosecha-de-trigo-sera-la-de-mayor-ingreso-de-dolares-de-la-historia-nid03122026": "2026-12-03",
+      "https://tn.com.ar/campo/2026/12/03/quiebra-de-algodonera-avellaneda-la-justicia-adjudico-2-desmotadoras-y-un-activo-en-formosa": "2026-12-03"
     },
     "titulo": {
       "dolar blue hoy a cuanto cotiza el 22 noviembre 2026": "2026-11-22",
@@ -25864,7 +25935,10 @@
       "la otra cara de la zafra record en tucuman pequenos caneros denuncian que los ingenios priorizaron su propia produccion y dejaron hasta un 15 de la cana sin cosechar": "2026-12-03",
       "se va de la argentina la multinacional inglesa finlays vendio su productora de te a un gigante de sri lanka": "2026-12-03",
       "pauny a la deriva aseguran que hay negociaciones para vender la empresa": "2026-12-03",
-      "un toro se metio en una escuela de una isla frente a rosario y no hubo clases": "2026-12-03"
+      "un toro se metio en una escuela de una isla frente a rosario y no hubo clases": "2026-12-03",
+      "educando a sergio massa para hacer campana con la crisis yerbatera que es realmente grave es necesario estudiar bien la situacion y no tirar cualquier cifra a la bartola": "2026-12-03",
+      "la nueva cosecha de trigo sera la de mayor ingreso de dolares de la historia": "2026-12-03",
+      "quiebra de algodonera avellaneda la justicia adjudico 2 desmotadoras y un activo en formosa": "2026-12-03"
     },
     "hash": {
       "6d4bf8feab6ea443": "2026-11-22",
@@ -27386,66 +27460,13 @@
       "eccb46debe270e21": "2026-12-03",
       "90e61c89090d99f0": "2026-12-03",
       "60599dda5fde3fd7": "2026-12-03",
-      "2ba0f661766483e8": "2026-12-03"
+      "2ba0f661766483e8": "2026-12-03",
+      "5a9fa197441762b7": "2026-12-03",
+      "c8680cdd864c290e": "2026-12-03",
+      "f85ba565ea2511d5": "2026-12-03"
     }
   },
   "elegidas": [
-    {
-      "id": "976723efc959",
-      "cuando": "2026-11-25T20:20-03:00",
-      "titulo_original": "DENUNCIAN LA QUEMA DE ENVASES DE AGROQUÍMICOS EN EL BASURAL DE URDAMPILLETA",
-      "descripcion": "El Colectivo Tierra Viva Bolívar denunció la quema de residuos, entre ellos envases de agroquímicos,... La entrada DENUNCIAN LA QUEMA DE ENVASES DE AGROQUÍMICOS EN EL BASURAL DE URDAMPILLETA se publicó primero en Q<>B.",
-      "fuente": "Qué Pasa En Bolívar",
-      "url": "https://quepasaenbolivar.com.ar/denuncian-la-quema-de-envases-de-agroquimicos-en-el-basural-de-urdampilleta/",
-      "titular": "Denuncian quema de envases de agroquímicos en basural de Urdampilleta",
-      "volanta": "Medio Ambiente",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 18,
-        "cercania_pba": 20,
-        "interes_productores": 10,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 78,
-        "commercial_score": 45,
-        "subtema": "agro",
-        "tema": "agroquímicos urdampilleta",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Denuncia vecinal puntual sobre quema de envases de agroquímicos en un pueblo vecino (Bolívar).",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-25T20:20:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "807f7984-4e50-4649-b03f-44f9c7011fdf",
-          "slug": "denuncian-quema-de-envases-de-agroquimicos-en-un-basural-de-93fe9a",
-          "url": "https://www.diariolacampaña.com.ar/n/denuncian-quema-de-envases-de-agroquimicos-en-un-basural-de-93fe9a",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18110649980577807",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_976723efc959_portada.jpg"
-    },
     {
       "id": "33247c2b3237",
       "cuando": "2026-11-25T21:35-03:00",
@@ -32396,6 +32417,62 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_f1b460c63f93_portada.jpg"
+    },
+    {
+      "id": "6a39327a105c",
+      "cuando": "2026-12-03T20:30-03:00",
+      "titulo_original": "“No aclaran nada”: un grupo de productores demandaron a un municipio para saber en qué gasta lo recaudado",
+      "descripcion": "Según los cálculos de una presentación judicial, en los primeros nueve meses de 2026 en Carlos Tejedor quedó sin aplicar a los caminos rurales el 52,7% de los recursos destinados al servicio; también cuestionan el cobro por las guías de traslado de hacienda",
+      "fuente": "LA NACION Campo",
+      "url": "https://www.lanacion.com.ar/economia/campo/no-aclaran-nada-un-grupo-de-productores-demandaron-a-un-municipio-para-saber-en-que-gasta-lo-nid03122026/",
+      "titular": "Productores de Carlos Tejedor demandan al municipio por tasa vial",
+      "volanta": "Impuestos y Tasas",
+      "score": {
+        "conversacion": 22,
+        "historia_concreta": 18,
+        "cercania_pba": 20,
+        "interes_productores": 15,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 91,
+        "commercial_score": 70,
+        "subtema": "agro",
+        "tema": "tasas viales",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Productores demandan a un municipio bonaerense vecino por no usar la plata de caminos rurales.",
+        "tema_doc": "reglas",
+        "urgente": false,
+        "potencial_carrusel": 8,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-03T20:30:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "991346a8-e19d-43b2-854b-51f1795b6c32",
+          "slug": "demandan-a-un-municipio-bonaerense-por-retener-fondos-600495",
+          "url": "https://www.diariolacampaña.com.ar/n/demandan-a-un-municipio-bonaerense-por-retener-fondos-600495",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18093664427252556",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_6a39327a105c_portada.jpg"
     }
   ],
   "pendientes": [
@@ -32803,74 +32880,6 @@
         "tema_doc": "sanidad",
         "urgente": false,
         "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-03T17:45-03:00"
-    },
-    {
-      "id": "6a39327a105c",
-      "rep": {
-        "id": "6a39327a105c",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/no-aclaran-nada-un-grupo-de-productores-demandaron-a-un-municipio-para-saber-en-que-gasta-lo-nid03122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/no-aclaran-nada-un-grupo-de-productores-demandaron-a-un-municipio-para-saber-en-que-gasta-lo-nid03122026",
-        "titulo": "“No aclaran nada”: un grupo de productores demandaron a un municipio para saber en qué gasta lo recaudado",
-        "titulo_norm": "no aclaran nada un grupo de productores demandaron a un municipio para saber en que gasta lo recaudado",
-        "descripcion": "Según los cálculos de una presentación judicial, en los primeros nueve meses de 2026 en Carlos Tejedor quedó sin aplicar a los caminos rurales el 52,7% de los recursos destinados al servicio; también cuestionan el cobro por las guías de traslado de hacienda",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/EG5VXIFWFBHJHNWSELJWKMDUBE.jpeg?auth=e41e4fa030a1cd1c8a1c59cb05806b37779295110f28f4b3f117515294d48da0&smart=true",
-        "autor": "Belkis Martínez",
-        "publicado": "2026-12-03T17:13-03:00",
-        "capturado": "2026-12-03T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "414cfb7e74cbf61b",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "6a39327a105c",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/no-aclaran-nada-un-grupo-de-productores-demandaron-a-un-municipio-para-saber-en-que-gasta-lo-nid03122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/no-aclaran-nada-un-grupo-de-productores-demandaron-a-un-municipio-para-saber-en-que-gasta-lo-nid03122026",
-          "titulo": "“No aclaran nada”: un grupo de productores demandaron a un municipio para saber en qué gasta lo recaudado",
-          "titulo_norm": "no aclaran nada un grupo de productores demandaron a un municipio para saber en que gasta lo recaudado",
-          "descripcion": "Según los cálculos de una presentación judicial, en los primeros nueve meses de 2026 en Carlos Tejedor quedó sin aplicar a los caminos rurales el 52,7% de los recursos destinados al servicio; también cuestionan el cobro por las guías de traslado de hacienda",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/EG5VXIFWFBHJHNWSELJWKMDUBE.jpeg?auth=e41e4fa030a1cd1c8a1c59cb05806b37779295110f28f4b3f117515294d48da0&smart=true",
-          "autor": "Belkis Martínez",
-          "publicado": "2026-12-03T17:13-03:00",
-          "capturado": "2026-12-03T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "414cfb7e74cbf61b",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 18,
-        "cercania_pba": 20,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 91,
-        "commercial_score": 70,
-        "subtema": "agro",
-        "tema": "tasas viales",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Productores demandan a un municipio bonaerense vecino por no usar la plata de caminos rurales.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 8,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
@@ -36448,8 +36457,8 @@
       "cuando": "2026-12-02T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-03T19:46:03-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-03T20:34:32-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-11-25T20:55:00-03:00": {
       "bloque": "viral",
@@ -42876,7 +42885,8 @@
     "ee777b4b4bb8": "2026-12-03T18:35",
     "4a200e674fc7": "2026-12-03T19:40",
     "372209eecec0": "2026-12-03T19:40",
-    "d8630f9f52ef": "2026-12-03T19:40"
+    "d8630f9f52ef": "2026-12-03T19:40",
+    "16ddd56f6571": "2026-12-03T20:30"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
