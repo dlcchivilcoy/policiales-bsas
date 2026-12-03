@@ -22727,6 +22727,98 @@
       "urgente": false,
       "potencial_carrusel": 6,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "0d85421129525ba3": {
+      "conversacion": 9,
+      "historia_concreta": 5,
+      "cercania_pba": 10,
+      "interes_productores": 12,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 48,
+      "commercial_score": 40,
+      "subtema": "mercados",
+      "tema": "maíz",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Mide el precio del maíz local que interesa en la zona, pero es un análisis de mercado general.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        54,
+        43
+      ]
+    },
+    "eccb46debe270e21": {
+      "conversacion": 12,
+      "historia_concreta": 14,
+      "cercania_pba": 0,
+      "interes_productores": 6,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 44,
+      "commercial_score": 30,
+      "subtema": "agro",
+      "tema": "caña de azúcar",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un conflicto concreto de productores pero pasa en Tucumán, muy lejos de nuestra zona.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        48,
+        39
+      ]
+    },
+    "90e61c89090d99f0": {
+      "conversacion": 8,
+      "historia_concreta": 14,
+      "cercania_pba": 0,
+      "interes_productores": 4,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 37,
+      "commercial_score": 25,
+      "subtema": "empresas",
+      "tema": "finlays",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Venta de empresa tealera en Misiones; no afecta ni es conocido por el productor cerealero de la zona.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "2ba0f661766483e8": {
+      "conversacion": 16,
+      "historia_concreta": 16,
+      "cercania_pba": 2,
+      "interes_productores": 4,
+      "impacto_economico": 1,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 48,
+      "commercial_score": 32,
+      "subtema": "ganaderia",
+      "tema": "toro suelto",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una anécdota color insólita que genera gracia y charla, aunque no es estrictamente técnica.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 1,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        57,
+        41
+      ]
     }
   },
   "indice": {
@@ -24245,7 +24337,12 @@
       "https://maquinac.com/2026/12/los-patentamientos-de-maquinaria-cayeron-156-en-noviembre": "2026-12-03",
       "https://agroempresario.com/publicacion/124478/parque-industrial-de-iglesia-800-hectareas-en-rodeo": "2026-12-03",
       "https://noticiasagropecuarias.com/2026/12/03/la-bolsa-de-buenos-aires-subio-su-estimacion-de-produccion-de-trigo": "2026-12-03",
-      "https://noticiasagropecuarias.com/2026/12/03/el-costo-del-flete-exige-mas-soja-maiz-y-trigo-que-el-promedio-de-5-anos": "2026-12-03"
+      "https://noticiasagropecuarias.com/2026/12/03/el-costo-del-flete-exige-mas-soja-maiz-y-trigo-que-el-promedio-de-5-anos": "2026-12-03",
+      "https://bichosdecampo.com/el-precio-del-maiz-empezo-a-pegar-la-vuelta-ante-la-evidencia-de-que-ucrania-tiro-la-toalla": "2026-12-03",
+      "https://bichosdecampo.com/la-otra-cara-de-la-zafra-record-en-tucuman-pequenos-caneros-denuncian-que-los-ingenios-priorizaron-su-propia-produccion-y-dejaron-hasta-un-15-de-la-cana-sin-cosechar": "2026-12-03",
+      "https://lanacion.com.ar/economia/campo/se-va-de-la-argentina-la-multinacional-inglesa-finlays-vendio-su-productora-de-te-a-un-gigante-de-nid03122026": "2026-12-03",
+      "https://clarin.com/rural/principal-empresa-nacional-tractores-deriva-hace-mes-produccion-paralizada-fabrica-sigue-tomada-trabajadores_0_K1dwJWSMO3.html": "2026-12-03",
+      "https://tn.com.ar/campo/2026/12/03/un-toro-se-metio-en-una-escuela-de-una-isla-frente-a-rosario-y-no-hubo-clases": "2026-12-03"
     },
     "titulo": {
       "dolar blue hoy a cuanto cotiza el 22 noviembre 2026": "2026-11-22",
@@ -25762,7 +25859,12 @@
       "los patentamientos de maquinaria cayeron 15 6 en noviembre": "2026-12-03",
       "parque industrial de iglesia 800 hectareas en rodeo": "2026-12-03",
       "la bolsa de buenos aires subio su estimacion de produccion de trigo": "2026-12-03",
-      "el costo del flete exige mas soja maiz y trigo que el promedio de 5 anos": "2026-12-03"
+      "el costo del flete exige mas soja maiz y trigo que el promedio de 5 anos": "2026-12-03",
+      "el precio del maiz empezo a pegar la vuelta ante la evidencia de que ucrania tiro la toalla": "2026-12-03",
+      "la otra cara de la zafra record en tucuman pequenos caneros denuncian que los ingenios priorizaron su propia produccion y dejaron hasta un 15 de la cana sin cosechar": "2026-12-03",
+      "se va de la argentina la multinacional inglesa finlays vendio su productora de te a un gigante de sri lanka": "2026-12-03",
+      "pauny a la deriva aseguran que hay negociaciones para vender la empresa": "2026-12-03",
+      "un toro se metio en una escuela de una isla frente a rosario y no hubo clases": "2026-12-03"
     },
     "hash": {
       "6d4bf8feab6ea443": "2026-11-22",
@@ -27279,7 +27381,12 @@
       "08e33c58e1836eba": "2026-12-03",
       "1ed7d597a62489c6": "2026-12-03",
       "01cc072c65da2047": "2026-12-03",
-      "131cf32c5571226f": "2026-12-03"
+      "131cf32c5571226f": "2026-12-03",
+      "0d85421129525ba3": "2026-12-03",
+      "eccb46debe270e21": "2026-12-03",
+      "90e61c89090d99f0": "2026-12-03",
+      "60599dda5fde3fd7": "2026-12-03",
+      "2ba0f661766483e8": "2026-12-03"
     }
   },
   "elegidas": [
@@ -32233,6 +32340,62 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bac35c36d4ca_portada.jpg"
+    },
+    {
+      "id": "f1b460c63f93",
+      "cuando": "2026-12-03T19:40-03:00",
+      "titulo_original": "El Mercado AgroGanadero de Cañuelas cerró su décimo remate de exportación y superó las 16.000 cabezas",
+      "descripcion": "La operatoria por kilo gancho y retiro directo desde el campo sumó alrededor de 16.000 animales ofrecidos en el año, con novillos alcanzando hasta $8.150 en noviembre",
+      "fuente": "Agro Bonaerense",
+      "url": "https://agrobonaerense.com.ar/nota/4338/el-mercado-agroganadero-de-canuelas-cerro-su-decimo-remate-de-exportacion-y-supero-las-16-000-cabezas",
+      "titular": "Cañuelas cerró su remate exportador con dieciséis mil cabezas",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 14,
+        "historia_concreta": 12,
+        "cercania_pba": 15,
+        "interes_productores": 13,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 70,
+        "commercial_score": 55,
+        "subtema": "ganaderia",
+        "tema": "cañuelas",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Cierre de remates y precios de exportación en Cañuelas de referencia para ganaderos.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-03T19:40:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "c1e52cf7-55c6-41d0-a7d4-e05681f55eeb",
+          "slug": "el-mercado-agroganadero-cerro-el-ano-con-dieciseis-mil-cabezas-f1b460",
+          "url": "https://www.diariolacampaña.com.ar/n/el-mercado-agroganadero-cerro-el-ano-con-dieciseis-mil-cabezas-f1b460",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18240121345325574",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_f1b460c63f93_portada.jpg"
     }
   ],
   "pendientes": [
@@ -34457,74 +34620,6 @@
       "cuando": "2026-12-03T10:10-03:00"
     },
     {
-      "id": "f1b460c63f93",
-      "rep": {
-        "id": "f1b460c63f93",
-        "fuente": "Agro Bonaerense",
-        "tipo_fuente": "medio",
-        "source_url": "https://agrobonaerense.com.ar/rss",
-        "url": "https://agrobonaerense.com.ar/nota/4338/el-mercado-agroganadero-de-canuelas-cerro-su-decimo-remate-de-exportacion-y-supero-las-16-000-cabezas",
-        "canonical_url": "https://agrobonaerense.com.ar/nota/4338/el-mercado-agroganadero-de-canuelas-cerro-su-decimo-remate-de-exportacion-y-supero-las-16-000-cabezas",
-        "titulo": "El Mercado AgroGanadero de Cañuelas cerró su décimo remate de exportación y superó las 16.000 cabezas",
-        "titulo_norm": "el mercado agroganadero de canuelas cerro su decimo remate de exportacion y supero las 16 000 cabezas",
-        "descripcion": "La operatoria por kilo gancho y retiro directo desde el campo sumó alrededor de 16.000 animales ofrecidos en el año, con novillos alcanzando hasta $8.150 en noviembre",
-        "imagen_url": "http://agrobonaerense.com.ar/uploads/noticias/5/2026/12/20261203085823_20230611150535-11-06-2023-el-mercado-agroganadero-de-caniuelas.jpg",
-        "autor": "agrobonaerenseweb@gmail.com (Agro Bonaerense)",
-        "publicado": "2026-12-03T08:55-03:00",
-        "capturado": "2026-12-03T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "72acf960d7f037f9",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "f1b460c63f93",
-          "fuente": "Agro Bonaerense",
-          "tipo_fuente": "medio",
-          "source_url": "https://agrobonaerense.com.ar/rss",
-          "url": "https://agrobonaerense.com.ar/nota/4338/el-mercado-agroganadero-de-canuelas-cerro-su-decimo-remate-de-exportacion-y-supero-las-16-000-cabezas",
-          "canonical_url": "https://agrobonaerense.com.ar/nota/4338/el-mercado-agroganadero-de-canuelas-cerro-su-decimo-remate-de-exportacion-y-supero-las-16-000-cabezas",
-          "titulo": "El Mercado AgroGanadero de Cañuelas cerró su décimo remate de exportación y superó las 16.000 cabezas",
-          "titulo_norm": "el mercado agroganadero de canuelas cerro su decimo remate de exportacion y supero las 16 000 cabezas",
-          "descripcion": "La operatoria por kilo gancho y retiro directo desde el campo sumó alrededor de 16.000 animales ofrecidos en el año, con novillos alcanzando hasta $8.150 en noviembre",
-          "imagen_url": "http://agrobonaerense.com.ar/uploads/noticias/5/2026/12/20261203085823_20230611150535-11-06-2023-el-mercado-agroganadero-de-caniuelas.jpg",
-          "autor": "agrobonaerenseweb@gmail.com (Agro Bonaerense)",
-          "publicado": "2026-12-03T08:55-03:00",
-          "capturado": "2026-12-03T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "72acf960d7f037f9",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 13,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 70,
-        "commercial_score": 55,
-        "subtema": "ganaderia",
-        "tema": "cañuelas",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Cierre de remates y precios de exportación en Cañuelas de referencia para ganaderos.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-03T10:10-03:00"
-    },
-    {
       "id": "3375e4f3b120",
       "rep": {
         "id": "3375e4f3b120",
@@ -35929,75 +36024,6 @@
       "cuando": "2026-12-02T12:05-03:00"
     },
     {
-      "id": "658551948627",
-      "rep": {
-        "id": "658551948627",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/fueron-a-comprar-asado-se-les-ocurrio-una-idea-y-pusieron-la-primera-maquina-expendedora-de-carne-nid02122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/fueron-a-comprar-asado-se-les-ocurrio-una-idea-y-pusieron-la-primera-maquina-expendedora-de-carne-nid02122026",
-        "titulo": "Fueron a comprar asado, se les ocurrió una idea y pusieron la primera máquina expendedora de carne del país",
-        "titulo_norm": "fueron a comprar asado se les ocurrio una idea y pusieron la primera maquina expendedora de carne del pais",
-        "descripcion": "Se encuentra en Córdoba, funciona las 24 horas y se paga con QR",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/VJBDERVTJZBTRJK5CZ3DT2A6KE.jpeg?auth=0f9ac1231f6734b638cc5a73df1723dfaf07a798698890318fc9c85998bc40e6&smart=true",
-        "autor": "Gabriela Origlia",
-        "publicado": "2026-12-02T11:35-03:00",
-        "capturado": "2026-12-02T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "90e3945584320edc",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "658551948627",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/fueron-a-comprar-asado-se-les-ocurrio-una-idea-y-pusieron-la-primera-maquina-expendedora-de-carne-nid02122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/fueron-a-comprar-asado-se-les-ocurrio-una-idea-y-pusieron-la-primera-maquina-expendedora-de-carne-nid02122026",
-          "titulo": "Fueron a comprar asado, se les ocurrió una idea y pusieron la primera máquina expendedora de carne del país",
-          "titulo_norm": "fueron a comprar asado se les ocurrio una idea y pusieron la primera maquina expendedora de carne del pais",
-          "descripcion": "Se encuentra en Córdoba, funciona las 24 horas y se paga con QR",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/VJBDERVTJZBTRJK5CZ3DT2A6KE.jpeg?auth=0f9ac1231f6734b638cc5a73df1723dfaf07a798698890318fc9c85998bc40e6&smart=true",
-          "autor": "Gabriela Origlia",
-          "publicado": "2026-12-02T11:35-03:00",
-          "capturado": "2026-12-02T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "90e3945584320edc",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 18,
-        "cercania_pba": 5,
-        "interes_productores": 8,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 5,
-        "ai_score": 65,
-        "commercial_score": 75,
-        "subtema": "empresas",
-        "tema": "carne",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Nota color muy comentada y compartida por la máquina expendedora en Córdoba.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "con_video": true
-      },
-      "cuando": "2026-12-02T12:05-03:00"
-    },
-    {
       "id": "2414436a162e",
       "rep": {
         "id": "2414436a162e",
@@ -36420,234 +36446,11 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-02T08:55-03:00"
-    },
-    {
-      "id": "93965a9da7e0",
-      "rep": {
-        "id": "93965a9da7e0",
-        "fuente": "Agrositio",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-        "url": "https://www.agrositio.com.ar/noticia/249601-credito-al-agro-niveles-historicos-de-financiamiento-con-creciente-protagonismo-del-dolar.html",
-        "canonical_url": "https://agrositio.com.ar/noticia/249601-credito-al-agro-niveles-historicos-de-financiamiento-con-creciente-protagonismo-del-dolar.html",
-        "titulo": "Crédito al agro: Niveles históricos de financiamiento, con creciente protagonismo del dólar",
-        "titulo_norm": "credito al agro niveles historicos de financiamiento con creciente protagonismo del dolar",
-        "descripcion": "El financiamiento bancario al sector agropecuario alcanzó los $17,8 billones en septiembre de 2026, el segundo registro más alto desde 2002. Mientras el crédito al conjunto del sector privado creció apenas 3,3% real interanual, los préstamos al agro aumentaron 15,9%, impulsados principalmente por el financiamiento en dólares. La expansión presenta diferencias entre actividades y provincias, y convive con un deterioro de los indicadores de mora....",
-        "imagen_url": "https:/imagenesweb/contenidos/h_249601_65544592.jpg",
-        "autor": "info@agrositio.com (Agrositio)",
-        "publicado": "2026-12-01T16:29-03:00",
-        "capturado": "2026-12-02T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "8564357e8de71ea5",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "93965a9da7e0",
-          "fuente": "Agrositio",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-          "url": "https://www.agrositio.com.ar/noticia/249601-credito-al-agro-niveles-historicos-de-financiamiento-con-creciente-protagonismo-del-dolar.html",
-          "canonical_url": "https://agrositio.com.ar/noticia/249601-credito-al-agro-niveles-historicos-de-financiamiento-con-creciente-protagonismo-del-dolar.html",
-          "titulo": "Crédito al agro: Niveles históricos de financiamiento, con creciente protagonismo del dólar",
-          "titulo_norm": "credito al agro niveles historicos de financiamiento con creciente protagonismo del dolar",
-          "descripcion": "El financiamiento bancario al sector agropecuario alcanzó los $17,8 billones en septiembre de 2026, el segundo registro más alto desde 2002. Mientras el crédito al conjunto del sector privado creció apenas 3,3% real interanual, los préstamos al agro aumentaron 15,9%, impulsados principalmente por el financiamiento en dólares. La expansión presenta diferencias entre actividades y provincias, y convive con un deterioro de los indicadores de mora....",
-          "imagen_url": "https:/imagenesweb/contenidos/h_249601_65544592.jpg",
-          "autor": "info@agrositio.com (Agrositio)",
-          "publicado": "2026-12-01T16:29-03:00",
-          "capturado": "2026-12-02T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "8564357e8de71ea5",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 6,
-        "cercania_pba": 12,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 0,
-        "ai_score": 57,
-        "commercial_score": 50,
-        "subtema": "mercados",
-        "tema": "crédito agro",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Informe sobre financiamiento y créditos bancarios al agro que interesa al productor para planificar.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          60,
-          56
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-02T07:00-03:00"
-    },
-    {
-      "id": "cd970692c7f8",
-      "rep": {
-        "id": "cd970692c7f8",
-        "fuente": "Agrofy News",
-        "tipo_fuente": "medio",
-        "source_url": "https://news.agrofy.com.ar/rss.xml",
-        "url": "https://news.agrofy.com.ar/noticia/217109/ingresos-fiscales-retenciones-recaudaron-casi-cuatro-veces-mas-noviembre-pese-baja-alicuotas",
-        "canonical_url": "https://news.agrofy.com.ar/noticia/217109/ingresos-fiscales-retenciones-recaudaron-casi-cuatro-veces-mas-noviembre-pese-baja-alicuotas",
-        "titulo": "Ingresos fiscales: las retenciones recaudaron casi cuatro veces más en noviembre pese a la baja de alícuotas",
-        "titulo_norm": "ingresos fiscales las retenciones recaudaron casi cuatro veces mas en noviembre pese a la baja de alicuotas",
-        "descripcion": "Según el informe mensual de la ARCA, los recursos tributarios subieron 31,4% interanual en noviembre",
-        "imagen_url": "https://news.agrofystatic.com/portadas/51256000729_dfb5a6e311_b.jpg",
-        "autor": "",
-        "publicado": "2026-12-02T06:28-03:00",
-        "capturado": "2026-12-02T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "064d668a5b978511",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "cd970692c7f8",
-          "fuente": "Agrofy News",
-          "tipo_fuente": "medio",
-          "source_url": "https://news.agrofy.com.ar/rss.xml",
-          "url": "https://news.agrofy.com.ar/noticia/217109/ingresos-fiscales-retenciones-recaudaron-casi-cuatro-veces-mas-noviembre-pese-baja-alicuotas",
-          "canonical_url": "https://news.agrofy.com.ar/noticia/217109/ingresos-fiscales-retenciones-recaudaron-casi-cuatro-veces-mas-noviembre-pese-baja-alicuotas",
-          "titulo": "Ingresos fiscales: las retenciones recaudaron casi cuatro veces más en noviembre pese a la baja de alícuotas",
-          "titulo_norm": "ingresos fiscales las retenciones recaudaron casi cuatro veces mas en noviembre pese a la baja de alicuotas",
-          "descripcion": "Según el informe mensual de la ARCA, los recursos tributarios subieron 31,4% interanual en noviembre",
-          "imagen_url": "https://news.agrofystatic.com/portadas/51256000729_dfb5a6e311_b.jpg",
-          "autor": "",
-          "publicado": "2026-12-02T06:28-03:00",
-          "capturado": "2026-12-02T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "064d668a5b978511",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 6,
-        "cercania_pba": 10,
-        "interes_productores": 11,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 0,
-        "ai_score": 52,
-        "commercial_score": 38,
-        "subtema": "mercados",
-        "tema": "retenciones arca",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Datos oficiales de recaudación fiscal y retenciones, de interés general pero informativo.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          48,
-          58
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-02T07:00-03:00"
-    },
-    {
-      "id": "d16b5147c52f",
-      "rep": {
-        "id": "d16b5147c52f",
-        "fuente": "Maquinac",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.maquinac.com/feed/",
-        "url": "https://maquinac.com/2026/12/basculas-magris-lanza-la-funcion-de-pesar-hacienda-desde-el-celular/",
-        "canonical_url": "https://maquinac.com/2026/12/basculas-magris-lanza-la-funcion-de-pesar-hacienda-desde-el-celular",
-        "titulo": "Básculas Magris lanza la función de pesar hacienda desde el celular",
-        "titulo_norm": "basculas magris lanza la funcion de pesar hacienda desde el celular",
-        "descripcion": "Incorporó el pesaje a su aplicación APM10. Permite conectar bastones lectores de caravanas electrónicas, registrar cada animal y sus kilos, sin necesidad de comprar una tablet.",
-        "imagen_url": "https://maquinac.com/wp-content/uploads/2026/12/Basculas-Magris-app-con-funcion-para-pesar-desde-el-celular-02.jpg",
-        "autor": "Jorge Freites",
-        "publicado": "2026-12-02T00:10-03:00",
-        "capturado": "2026-12-02T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "e8c0d8dfd3a16d88",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "d16b5147c52f",
-          "fuente": "Maquinac",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.maquinac.com/feed/",
-          "url": "https://maquinac.com/2026/12/basculas-magris-lanza-la-funcion-de-pesar-hacienda-desde-el-celular/",
-          "canonical_url": "https://maquinac.com/2026/12/basculas-magris-lanza-la-funcion-de-pesar-hacienda-desde-el-celular",
-          "titulo": "Básculas Magris lanza la función de pesar hacienda desde el celular",
-          "titulo_norm": "basculas magris lanza la funcion de pesar hacienda desde el celular",
-          "descripcion": "Incorporó el pesaje a su aplicación APM10. Permite conectar bastones lectores de caravanas electrónicas, registrar cada animal y sus kilos, sin necesidad de comprar una tablet.",
-          "imagen_url": "https://maquinac.com/wp-content/uploads/2026/12/Basculas-Magris-app-con-funcion-para-pesar-desde-el-celular-02.jpg",
-          "autor": "Jorge Freites",
-          "publicado": "2026-12-02T00:10-03:00",
-          "capturado": "2026-12-02T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "e8c0d8dfd3a16d88",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 14,
-        "cercania_pba": 12,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 65,
-        "commercial_score": 58,
-        "subtema": "agro",
-        "tema": "básculas magris",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Es una novedad tecnológica útil para ganaderos, pero se trata de un lanzamiento de producto.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          55,
-          74
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-02T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-03T19:05:49-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-03T19:46:03-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
-    "2026-11-25T19:40:00-03:00": {
-      "bloque": "viral",
-      "items": [],
-      "publicado": {
-        "omitido": "el guion no la dio por apta (nombra al medio de origen (TN))"
-      }
-    },
     "2026-11-25T20:55:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -43070,7 +42873,10 @@
     "3f2dbd7c8667": "2026-12-03T18:35",
     "995e462b94bb": "2026-12-03T18:35",
     "b205c73e1789": "2026-12-03T18:35",
-    "ee777b4b4bb8": "2026-12-03T18:35"
+    "ee777b4b4bb8": "2026-12-03T18:35",
+    "4a200e674fc7": "2026-12-03T19:40",
+    "372209eecec0": "2026-12-03T19:40",
+    "d8630f9f52ef": "2026-12-03T19:40"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
