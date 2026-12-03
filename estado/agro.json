@@ -20947,6 +20947,150 @@
       "urgente": false,
       "potencial_carrusel": 3,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "89674c8d53baf5d9": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 3,
+      "impacto_economico": 1,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 21,
+      "commercial_score": 10,
+      "subtema": "agro",
+      "tema": "política nacional",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una columna de análisis político general sin impacto directo ni anclaje local para el productor.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "85ceaf2ddb98432c": {
+      "conversacion": 8,
+      "historia_concreta": 10,
+      "cercania_pba": 2,
+      "interes_productores": 7,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 37,
+      "commercial_score": 25,
+      "subtema": "ganaderia",
+      "tema": "reserva natural reconquista",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Genera enojo gremial y afecta a productores por restricciones de tierras, aunque ocurre en Santa Fe.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        57,
+        17
+      ]
+    },
+    "d525a72acdd03f1e": {
+      "conversacion": 2,
+      "historia_concreta": 5,
+      "cercania_pba": 0,
+      "interes_productores": 4,
+      "impacto_economico": 3,
+      "cercania_argentina": 1,
+      "potencial_reel": 0,
+      "ai_score": 15,
+      "commercial_score": 15,
+      "subtema": "empresas",
+      "tema": "fitosanitarios",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Nota técnica y comercial de Estados Unidos sobre distribuidores de agroquímicos, muy lejana al día a día local.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "e30b388546a9ca6e": {
+      "conversacion": 2,
+      "historia_concreta": 3,
+      "cercania_pba": 0,
+      "interes_productores": 4,
+      "impacto_economico": 2,
+      "cercania_argentina": 1,
+      "potencial_reel": 0,
+      "ai_score": 12,
+      "commercial_score": 10,
+      "subtema": "agtech",
+      "tema": "digitalización",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Contenido genérico y teórico sobre venta y tecnología para canales de distribución norteamericanos.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 1,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "2f6f1563d7243139": {
+      "conversacion": 1,
+      "historia_concreta": 2,
+      "cercania_pba": 0,
+      "interes_productores": 1,
+      "impacto_economico": 1,
+      "cercania_argentina": 0,
+      "potencial_reel": 0,
+      "ai_score": 5,
+      "commercial_score": 5,
+      "subtema": "empresas",
+      "tema": "congreso eeuu",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Cobertura institucional de una conferencia gremial en Estados Unidos sin interés para la región.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "d75cbc5f38c89c8c": {
+      "conversacion": 4,
+      "historia_concreta": 6,
+      "cercania_pba": 2,
+      "interes_productores": 8,
+      "impacto_economico": 4,
+      "cercania_argentina": 2,
+      "potencial_reel": 3,
+      "ai_score": 29,
+      "commercial_score": 35,
+      "subtema": "maquinaria",
+      "tema": "pulverizadoras",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Habla de tendencias en pulverizadoras autopropulsadas, pero enfocado en el mercado norteamericano.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "b43aba5b60a4e621": {
+      "conversacion": 3,
+      "historia_concreta": 4,
+      "cercania_pba": 2,
+      "interes_productores": 7,
+      "impacto_economico": 3,
+      "cercania_argentina": 2,
+      "potencial_reel": 1,
+      "ai_score": 22,
+      "commercial_score": 30,
+      "subtema": "agro",
+      "tema": "herbicidas",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Mención genérica a nuevos fitosanitarios para el 2027 sin aplicación directa al mercado argentino.",
+      "tema_doc": "sanidad",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -22376,7 +22520,14 @@
       "https://infobae.com/sociedad/policiales/2026/12/02/la-policia-federal-desarticulo-un-criadero-de-ganado-porcino-ilegal-en-canuelas-habia-siete-victimas-de-trata": "2026-12-02",
       "https://lapostadelnoroeste.com.ar/la-justicia-le-ordeno-al-municipio-que-explique-como-administra-los-fondos-de-la-tasa-vial": "2026-12-02",
       "https://9dejulio.diariotiempodigital.com/campo/ganaderia/95964_la-sociedad-rural-present-sus-nuevas-instalaciones-en-ruta-65-y-urquiza": "2026-12-02",
-      "https://diariojunin.com/noticias/103352_el-delincuente-abatido-en-el-tiroteo-de-panamericana-haba-sido-piloto-del-tc-mouras.html": "2026-12-02"
+      "https://diariojunin.com/noticias/103352_el-delincuente-abatido-en-el-tiroteo-de-panamericana-haba-sido-piloto-del-tc-mouras.html": "2026-12-02",
+      "https://agrositio.com.ar/canal-agrositio/30-online/249621-marcos-novaro-la-politica-avanza-entre-caprichos-acuerdos-y-la-necesidad-de-dialogo-en-2027.html": "2026-12-02",
+      "https://lanacion.com.ar/economia/campo/profunda-preocupacion-enojo-de-productores-que-se-quedaron-afuera-de-la-discusion-por-un-parque-y-nid02122026": "2026-12-02",
+      "https://croplife.com/management/moving-upstream-why-some-ag-retailers-are-exploring-crop-protection-manufacturing": "2026-12-02",
+      "https://croplife.com/management/beyond-the-sale-balancing-high-tech-and-high-touch-in-ag-retail": "2026-12-02",
+      "https://croplife.com/management/ara-opens-conference-with-networking-and-keynote-address": "2026-12-02",
+      "https://croplife.com/iron/sprayers/beyond-capacity-what-todays-self-propelled-sprayers-mean-for-custom-applicators": "2026-12-02",
+      "https://croplife.com/crop-inputs/herbicides/new-herbicide-options-coming-into-the-mix": "2026-12-02"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 21 noviembre 2026": "2026-11-21",
@@ -23804,7 +23955,14 @@
       "la policia federal desarticulo un criadero de ganado porcino ilegal en canuelas habia siete victimas de trata": "2026-12-02",
       "la justicia le ordeno al municipio que explique como administra los fondos de la tasa vial": "2026-12-02",
       "la sociedad rural presento sus nuevas instalaciones en ruta 65 y urquiza": "2026-12-02",
-      "el delincuente abatido en el tiroteo de panamericana habia sido piloto del tc mouras": "2026-12-02"
+      "el delincuente abatido en el tiroteo de panamericana habia sido piloto del tc mouras": "2026-12-02",
+      "marcos novaro la politica avanza entre caprichos acuerdos y la necesidad de dialogo en 2027": "2026-12-02",
+      "profunda preocupacion enojo de productores que se quedaron afuera de la discusion por un parque y reserva de casi 130 000 hectareas": "2026-12-02",
+      "moving upstream why some ag retailers are exploring crop protection manufacturing": "2026-12-02",
+      "beyond the sale balancing high tech and high touch in ag retail": "2026-12-02",
+      "ara opens conference with networking and keynote address": "2026-12-02",
+      "beyond capacity what today s self propelled sprayers mean for custom applicators": "2026-12-02",
+      "new herbicide options coming into the mix": "2026-12-02"
     },
     "hash": {
       "273a930f1e1c3547": "2026-11-21",
@@ -25232,65 +25390,17 @@
       "a66fdab515068591": "2026-12-02",
       "9b1785ba781b60eb": "2026-12-02",
       "6167f32ee191bed9": "2026-12-02",
-      "b988b948c470428e": "2026-12-02"
+      "b988b948c470428e": "2026-12-02",
+      "89674c8d53baf5d9": "2026-12-02",
+      "85ceaf2ddb98432c": "2026-12-02",
+      "d525a72acdd03f1e": "2026-12-02",
+      "e30b388546a9ca6e": "2026-12-02",
+      "2f6f1563d7243139": "2026-12-02",
+      "d75cbc5f38c89c8c": "2026-12-02",
+      "b43aba5b60a4e621": "2026-12-02"
     }
   },
   "elegidas": [
-    {
-      "id": "3b8353aca511",
-      "cuando": "2026-11-24T21:00-03:00",
-      "titulo_original": "Importante logro en un tambo cordobés: redujeron 31 por ciento la emisión de metano",
-      "descripcion": "Lo lograron sin afectar el volumen de producción de leche y con mejoras en los sólidos. La diferencia la hizo un suplemento natural elaborado a base de compuestos bioactivos vegetales, como polifenoles y saponinas.",
-      "fuente": "Clarín Rural",
-      "url": "https://www.clarin.com/rural/importante-logro-tambo-cordobes-redujeron-31-ciento-emision-metano_0_kJackwTsos.html",
-      "titular": "Tambo cordobés bajó 31% metano con suplemento natural durante 51 días",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 14,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 62,
-        "commercial_score": 55,
-        "subtema": "ganaderia",
-        "tema": "metano en tambos",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Innovación práctica en un tambo cordobés que reduce metano sin perder leche; interesa a tamberos.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-24T21:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "8ae94af2-959b-429d-b333-e00ee442baad",
-          "slug": "tambo-cordobes-logro-reducir-31-por-ciento-de-metano-con-6e82cd",
-          "url": "https://www.diariolacampaña.com.ar/n/tambo-cordobes-logro-reducir-31-por-ciento-de-metano-con-6e82cd",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18140428096655522",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_3b8353aca511_portada.jpg"
-    },
     {
       "id": "44455eaf3c37",
       "cuando": "2026-11-24T22:30-03:00",
@@ -30296,6 +30406,62 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_8faaebe8e95c_portada.jpg"
+    },
+    {
+      "id": "70136994b4a1",
+      "cuando": "2026-12-02T21:35-03:00",
+      "titulo_original": "Siembras aéreas: claves para el éxito de los cultivos de cobertura",
+      "descripcion": "La posibilidad de adelantar la implantación de verdeos y cultivos de cobertura sobre cultivos comerciales en pie mediante siembras aéreas plantea una oportunidad clave para ganar biomasa invernal. Un equipo de investigación del INTA General Villegas analiza la necesidad de aplicar ajustes técnicos, ",
+      "fuente": "INTA",
+      "url": "https://intainforma.inta.gob.ar/siembras-aereas-claves-para-el-exito-de-los-cultivos-de-cobertura/",
+      "titular": "Siembras aéreas: claves del INTA para cultivos de cobertura",
+      "volanta": "Agricultura",
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 14,
+        "cercania_pba": 18,
+        "interes_productores": 15,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 76,
+        "commercial_score": 50,
+        "subtema": "agro",
+        "tema": "cultivos de cobertura",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Detalles técnicos sobre siembras aéreas de cobertura útiles para los productores de la zona norte bonaerense.",
+        "tema_doc": "sanidad",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-02T21:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "a69fc77f-5be1-435a-b0b6-7bfe0cf3a1e1",
+          "slug": "siembras-aereas-de-cultivos-de-cobertura-claves-tecnicas-del-07124f",
+          "url": "https://www.diariolacampaña.com.ar/n/siembras-aereas-de-cultivos-de-cobertura-claves-tecnicas-del-07124f",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18100700147124590",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_70136994b4a1_portada.jpg"
     }
   ],
   "pendientes": [
@@ -30372,74 +30538,6 @@
       "cuando": "2026-12-02T20:30-03:00"
     },
     {
-      "id": "dc07baf7ce95",
-      "rep": {
-        "id": "dc07baf7ce95",
-        "fuente": "La Posta del Noroeste",
-        "tipo_fuente": "medio",
-        "source_url": "https://lapostadelnoroeste.com.ar/feed/",
-        "url": "https://lapostadelnoroeste.com.ar/la-justicia-le-ordeno-al-municipio-que-explique-como-administra-los-fondos-de-la-tasa-vial/",
-        "canonical_url": "https://lapostadelnoroeste.com.ar/la-justicia-le-ordeno-al-municipio-que-explique-como-administra-los-fondos-de-la-tasa-vial",
-        "titulo": "La Justicia le ordenó al Municipio que explique cómo administra los fondos de la tasa vial",
-        "titulo_norm": "la justicia le ordeno al municipio que explique como administra los fondos de la tasa vial",
-        "descripcion": "RESOLUCIÓN. Tres firmas agropecuarias obtuvieron un fallo favorable del Juzgado en lo Contencioso Administrativo 1 de Junín para acceder a La entrada La Justicia le ordenó al Municipio que explique cómo administra los fondos de la tasa vial se publicó primero en La Posta del Noroeste.",
-        "imagen_url": "",
-        "autor": "Redacción",
-        "publicado": "2026-12-02T19:58-03:00",
-        "capturado": "2026-12-02T20:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "9b1785ba781b60eb",
-        "localidad_medio": "Lincoln"
-      },
-      "grupo": [
-        {
-          "id": "dc07baf7ce95",
-          "fuente": "La Posta del Noroeste",
-          "tipo_fuente": "medio",
-          "source_url": "https://lapostadelnoroeste.com.ar/feed/",
-          "url": "https://lapostadelnoroeste.com.ar/la-justicia-le-ordeno-al-municipio-que-explique-como-administra-los-fondos-de-la-tasa-vial/",
-          "canonical_url": "https://lapostadelnoroeste.com.ar/la-justicia-le-ordeno-al-municipio-que-explique-como-administra-los-fondos-de-la-tasa-vial",
-          "titulo": "La Justicia le ordenó al Municipio que explique cómo administra los fondos de la tasa vial",
-          "titulo_norm": "la justicia le ordeno al municipio que explique como administra los fondos de la tasa vial",
-          "descripcion": "RESOLUCIÓN. Tres firmas agropecuarias obtuvieron un fallo favorable del Juzgado en lo Contencioso Administrativo 1 de Junín para acceder a La entrada La Justicia le ordenó al Municipio que explique cómo administra los fondos de la tasa vial se publicó primero en La Posta del Noroeste.",
-          "imagen_url": "",
-          "autor": "Redacción",
-          "publicado": "2026-12-02T19:58-03:00",
-          "capturado": "2026-12-02T20:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "9b1785ba781b60eb",
-          "localidad_medio": "Lincoln"
-        }
-      ],
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 18,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 82,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "tasa vial",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Fallo judicial en Lincoln obliga al municipio a rendir cuentas sobre la tasa vial, muy relevante para productores.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": true,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-02T20:30-03:00"
-    },
-    {
       "id": "a2220fa50c89",
       "rep": {
         "id": "a2220fa50c89",
@@ -30508,74 +30606,6 @@
       "cuando": "2026-12-02T20:30-03:00"
     },
     {
-      "id": "d4715fdcf163",
-      "rep": {
-        "id": "d4715fdcf163",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/el-nino-en-varias-velocidades-anticipan-lluvias-escasas-en-una-region-muy-abundantes-en-otra-y-mucho-nid02122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/el-nino-en-varias-velocidades-anticipan-lluvias-escasas-en-una-region-muy-abundantes-en-otra-y-mucho-nid02122026",
-        "titulo": "El Niño, en varias velocidades: anticipan lluvias escasas en una región, muy abundantes en otra y mucho calor",
-        "titulo_norm": "el nino en varias velocidades anticipan lluvias escasas en una region muy abundantes en otra y mucho calor",
-        "descripcion": "La Bolsa de Cereales de Buenos Aires prevé precipitaciones inferiores a los 10 milímetros en el centro de la región pampeana durante los próximos días; en el norte del país se esperan tormentas intensas y un fuerte aumento de las temperaturas",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/GGLQMTGUVZEOBO5V3275XCTHSQ.png?auth=677b908d11b212383c29a6ea62d16a5635c3a7058fd539d57c1bc8f373240f7b&smart=true",
-        "autor": "",
-        "publicado": "2026-12-02T18:37-03:00",
-        "capturado": "2026-12-02T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "9613c5167211fb2b",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "d4715fdcf163",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/el-nino-en-varias-velocidades-anticipan-lluvias-escasas-en-una-region-muy-abundantes-en-otra-y-mucho-nid02122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/el-nino-en-varias-velocidades-anticipan-lluvias-escasas-en-una-region-muy-abundantes-en-otra-y-mucho-nid02122026",
-          "titulo": "El Niño, en varias velocidades: anticipan lluvias escasas en una región, muy abundantes en otra y mucho calor",
-          "titulo_norm": "el nino en varias velocidades anticipan lluvias escasas en una region muy abundantes en otra y mucho calor",
-          "descripcion": "La Bolsa de Cereales de Buenos Aires prevé precipitaciones inferiores a los 10 milímetros en el centro de la región pampeana durante los próximos días; en el norte del país se esperan tormentas intensas y un fuerte aumento de las temperaturas",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/GGLQMTGUVZEOBO5V3275XCTHSQ.png?auth=677b908d11b212383c29a6ea62d16a5635c3a7058fd539d57c1bc8f373240f7b&smart=true",
-          "autor": "",
-          "publicado": "2026-12-02T18:37-03:00",
-          "capturado": "2026-12-02T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "9613c5167211fb2b",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 77,
-        "commercial_score": 75,
-        "subtema": "agro",
-        "tema": "lluvias",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Importa al productor por el pronóstico de lluvias dispares y calor en plena campaña.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-02T19:40-03:00"
-    },
-    {
       "id": "2216a3997a58",
       "rep": {
         "id": "2216a3997a58",
@@ -30633,74 +30663,6 @@
         "sensible": false,
         "explicacion": "Monitoreo clave para maiceros, aunque la plaga siga baja en la región.",
         "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-02T19:40-03:00"
-    },
-    {
-      "id": "9fcd46cc2182",
-      "rep": {
-        "id": "9fcd46cc2182",
-        "fuente": "Clarín Rural",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.clarin.com/rss/rural/",
-        "url": "https://www.clarin.com/rural/lluvias-intensas-temperaturas-extremas-clima-primera-semana-diciembre_0_u3keNcKrkr.html",
-        "canonical_url": "https://clarin.com/rural/lluvias-intensas-temperaturas-extremas-clima-primera-semana-diciembre_0_u3keNcKrkr.html",
-        "titulo": "Lluvias intensas y temperaturas extremas: así estará el clima durante la primera semana de diciembre",
-        "titulo_norm": "lluvias intensas y temperaturas extremas asi estara el clima durante la primera semana de diciembre",
-        "descripcion": "La Bolsa de Cereales de Buenos Aires anticipó precipitaciones superiores a los 150 milímetros en sectores del NOA, el Chaco y Paraguay. En buena parte del centro y sur del área agrícola, en cambio, los aportes serán más limitados. El ingreso de aire frío provocará un descenso de las temperaturas mínimas, con riesgo de heladas localizadas",
-        "imagen_url": "https://www.clarin.com/img/2026/12/02/6Y61hv6fp_1200x630__1.jpg",
-        "autor": "Clarin.com - Home",
-        "publicado": "2026-12-02T14:39-03:00",
-        "capturado": "2026-12-02T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "e0252a3937e19ac0",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "9fcd46cc2182",
-          "fuente": "Clarín Rural",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.clarin.com/rss/rural/",
-          "url": "https://www.clarin.com/rural/lluvias-intensas-temperaturas-extremas-clima-primera-semana-diciembre_0_u3keNcKrkr.html",
-          "canonical_url": "https://clarin.com/rural/lluvias-intensas-temperaturas-extremas-clima-primera-semana-diciembre_0_u3keNcKrkr.html",
-          "titulo": "Lluvias intensas y temperaturas extremas: así estará el clima durante la primera semana de diciembre",
-          "titulo_norm": "lluvias intensas y temperaturas extremas asi estara el clima durante la primera semana de diciembre",
-          "descripcion": "La Bolsa de Cereales de Buenos Aires anticipó precipitaciones superiores a los 150 milímetros en sectores del NOA, el Chaco y Paraguay. En buena parte del centro y sur del área agrícola, en cambio, los aportes serán más limitados. El ingreso de aire frío provocará un descenso de las temperaturas mínimas, con riesgo de heladas localizadas",
-          "imagen_url": "https://www.clarin.com/img/2026/12/02/6Y61hv6fp_1200x630__1.jpg",
-          "autor": "Clarin.com - Home",
-          "publicado": "2026-12-02T14:39-03:00",
-          "capturado": "2026-12-02T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "e0252a3937e19ac0",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 12,
-        "cercania_pba": 12,
-        "interes_productores": 14,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 68,
-        "commercial_score": 65,
-        "subtema": "agro",
-        "tema": "heladas",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "El riesgo de heladas localizadas y temperaturas extremas siempre preocupa en la zona.",
-        "tema_doc": "clima",
         "urgente": false,
         "potencial_carrusel": 6,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
@@ -30839,74 +30801,6 @@
         "tema_doc": "tecnologia",
         "urgente": false,
         "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-02T16:30-03:00"
-    },
-    {
-      "id": "70136994b4a1",
-      "rep": {
-        "id": "70136994b4a1",
-        "fuente": "INTA",
-        "tipo_fuente": "oficial",
-        "source_url": "https://intainforma.inta.gob.ar/feed/",
-        "url": "https://intainforma.inta.gob.ar/siembras-aereas-claves-para-el-exito-de-los-cultivos-de-cobertura/",
-        "canonical_url": "https://intainforma.inta.gob.ar/siembras-aereas-claves-para-el-exito-de-los-cultivos-de-cobertura",
-        "titulo": "Siembras aéreas: claves para el éxito de los cultivos de cobertura",
-        "titulo_norm": "siembras aereas claves para el exito de los cultivos de cobertura",
-        "descripcion": "La posibilidad de adelantar la implantación de verdeos y cultivos de cobertura sobre cultivos comerciales en pie mediante siembras aéreas plantea una oportunidad clave para ganar biomasa invernal. Un equipo de investigación del INTA General Villegas analiza la necesidad de aplicar ajustes técnicos, asegurar la calidad de insumos y realizar un monitoreo constante según las condiciones de cada lote. La entrada Siembras aéreas: claves para el éxito de los cultivos de cobertura se publicó primero en INTA Informa.",
-        "imagen_url": "https://intainforma.inta.gob.ar/wp-content/uploads/2026/12/Seimbra-aerea-2.jpg",
-        "autor": "Cecilia Ayesta",
-        "publicado": "2026-12-02T15:05-03:00",
-        "capturado": "2026-12-02T16:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "02e9ff3e6c6e5b9a",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "70136994b4a1",
-          "fuente": "INTA",
-          "tipo_fuente": "oficial",
-          "source_url": "https://intainforma.inta.gob.ar/feed/",
-          "url": "https://intainforma.inta.gob.ar/siembras-aereas-claves-para-el-exito-de-los-cultivos-de-cobertura/",
-          "canonical_url": "https://intainforma.inta.gob.ar/siembras-aereas-claves-para-el-exito-de-los-cultivos-de-cobertura",
-          "titulo": "Siembras aéreas: claves para el éxito de los cultivos de cobertura",
-          "titulo_norm": "siembras aereas claves para el exito de los cultivos de cobertura",
-          "descripcion": "La posibilidad de adelantar la implantación de verdeos y cultivos de cobertura sobre cultivos comerciales en pie mediante siembras aéreas plantea una oportunidad clave para ganar biomasa invernal. Un equipo de investigación del INTA General Villegas analiza la necesidad de aplicar ajustes técnicos, asegurar la calidad de insumos y realizar un monitoreo constante según las condiciones de cada lote. La entrada Siembras aéreas: claves para el éxito de los cultivos de cobertura se publicó primero en INTA Informa.",
-          "imagen_url": "https://intainforma.inta.gob.ar/wp-content/uploads/2026/12/Seimbra-aerea-2.jpg",
-          "autor": "Cecilia Ayesta",
-          "publicado": "2026-12-02T15:05-03:00",
-          "capturado": "2026-12-02T16:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "02e9ff3e6c6e5b9a",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 14,
-        "cercania_pba": 18,
-        "interes_productores": 15,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 76,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "cultivos de cobertura",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Detalles técnicos sobre siembras aéreas de cobertura útiles para los productores de la zona norte bonaerense.",
-        "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 7,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
@@ -31056,75 +30950,6 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false
-      },
-      "cuando": "2026-12-02T16:30-03:00"
-    },
-    {
-      "id": "dc87815bb437",
-      "rep": {
-        "id": "dc87815bb437",
-        "fuente": "Casares Online",
-        "tipo_fuente": "medio",
-        "source_url": "https://casaresonline.com.ar/feed/",
-        "url": "https://casaresonline.com.ar/siete-decadas-junto-al-campo-la-sociedad-rural-de-carlos-casares-celebro-sus-70-anos-en-una-emotiva-velada/",
-        "canonical_url": "https://casaresonline.com.ar/siete-decadas-junto-al-campo-la-sociedad-rural-de-carlos-casares-celebro-sus-70-anos-en-una-emotiva-velada",
-        "titulo": "Siete décadas junto al campo: La Sociedad Rural de Carlos Casares celebró sus 70 años en una emotiva velada",
-        "titulo_norm": "siete decadas junto al campo la sociedad rural de carlos casares celebro sus 70 anos en una emotiva velada",
-        "descripcion": "Cerca de 200 personas, entre socios, autoridades, representantes de entidades rurales e invitados especiales, participaron el sábado por la noche de la celebración realizada en las instalaciones de la institución, ubicadas sobre la Ruta Nacional...",
-        "imagen_url": "https://casaresonline.com.ar/wp-content/uploads/2026/12/AQNK3FJ77NCDX_pQoBjYAUUb2RhUt7qw3w-XgsoLGH9v3YxZW11k-VDWDX17raudB9_9RxJ-Z8tzt-dPrgpxUMUY1hrREqr4VZJtOI8CvQ.mp4",
-        "autor": "casares",
-        "publicado": "2026-12-02T16:26-03:00",
-        "capturado": "2026-12-02T16:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "83dcfa86684688c3",
-        "localidad_medio": "Carlos Casares"
-      },
-      "grupo": [
-        {
-          "id": "dc87815bb437",
-          "fuente": "Casares Online",
-          "tipo_fuente": "medio",
-          "source_url": "https://casaresonline.com.ar/feed/",
-          "url": "https://casaresonline.com.ar/siete-decadas-junto-al-campo-la-sociedad-rural-de-carlos-casares-celebro-sus-70-anos-en-una-emotiva-velada/",
-          "canonical_url": "https://casaresonline.com.ar/siete-decadas-junto-al-campo-la-sociedad-rural-de-carlos-casares-celebro-sus-70-anos-en-una-emotiva-velada",
-          "titulo": "Siete décadas junto al campo: La Sociedad Rural de Carlos Casares celebró sus 70 años en una emotiva velada",
-          "titulo_norm": "siete decadas junto al campo la sociedad rural de carlos casares celebro sus 70 anos en una emotiva velada",
-          "descripcion": "Cerca de 200 personas, entre socios, autoridades, representantes de entidades rurales e invitados especiales, participaron el sábado por la noche de la celebración realizada en las instalaciones de la institución, ubicadas sobre la Ruta Nacional...",
-          "imagen_url": "https://casaresonline.com.ar/wp-content/uploads/2026/12/AQNK3FJ77NCDX_pQoBjYAUUb2RhUt7qw3w-XgsoLGH9v3YxZW11k-VDWDX17raudB9_9RxJ-Z8tzt-dPrgpxUMUY1hrREqr4VZJtOI8CvQ.mp4",
-          "autor": "casares",
-          "publicado": "2026-12-02T16:26-03:00",
-          "capturado": "2026-12-02T16:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "83dcfa86684688c3",
-          "localidad_medio": "Carlos Casares"
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 14,
-        "cercania_pba": 15,
-        "interes_productores": 10,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 63,
-        "commercial_score": 70,
-        "subtema": "agro",
-        "tema": "sociedad rural carlos casares",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Aniversario de la Rural en una ciudad vecina, convoca a productores de la región.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 2,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": true,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "con_video": true
       },
       "cuando": "2026-12-02T16:30-03:00"
     },
@@ -33336,177 +33161,11 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-01T12:05-03:00"
-    },
-    {
-      "id": "43c4b7183bd5",
-      "rep": {
-        "id": "43c4b7183bd5",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/diciembre-tendra-que-hacer-el-doble-el-agro-liquido-menos-de-2-000-millones-de-dolares-en-noviembre-y-debera-duplicar-esa-cifra-para-igualar-el-aporte-del-2025/",
-        "canonical_url": "https://bichosdecampo.com/diciembre-tendra-que-hacer-el-doble-el-agro-liquido-menos-de-2-000-millones-de-dolares-en-noviembre-y-debera-duplicar-esa-cifra-para-igualar-el-aporte-del-2025",
-        "titulo": "Diciembre tendrá que hacer el doble: El agro liquidó menos de 2.000 millones de dólares en noviembre y deberá duplicar esa cifra para igualar el aporte del 2025",
-        "titulo_norm": "diciembre tendra que hacer el doble el agro liquido menos de 2 000 millones de dolares en noviembre y debera duplicar esa cifra para igualar el aporte del 2025",
-        "descripcion": "De acuerdo a lo informado por el consorcio agroexportador Ciara-Cec, en noviembre las empresas del sector liquidaron 1976 millones de dólares y confirmaron la tendencia a la desaceleración que se percibe durante los últimos meses. El registro es un 30% más bajo respecto a octubre, cuando fue de 2880 millones, y que, a su vez, […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/liqiuidacion-divisas-noviembre-2026.png",
-        "autor": "Bichos de campo",
-        "publicado": "2026-12-01T08:48-03:00",
-        "capturado": "2026-12-01T08:55-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "6ce175f682c07ff8",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "43c4b7183bd5",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/diciembre-tendra-que-hacer-el-doble-el-agro-liquido-menos-de-2-000-millones-de-dolares-en-noviembre-y-debera-duplicar-esa-cifra-para-igualar-el-aporte-del-2025/",
-          "canonical_url": "https://bichosdecampo.com/diciembre-tendra-que-hacer-el-doble-el-agro-liquido-menos-de-2-000-millones-de-dolares-en-noviembre-y-debera-duplicar-esa-cifra-para-igualar-el-aporte-del-2025",
-          "titulo": "Diciembre tendrá que hacer el doble: El agro liquidó menos de 2.000 millones de dólares en noviembre y deberá duplicar esa cifra para igualar el aporte del 2025",
-          "titulo_norm": "diciembre tendra que hacer el doble el agro liquido menos de 2 000 millones de dolares en noviembre y debera duplicar esa cifra para igualar el aporte del 2025",
-          "descripcion": "De acuerdo a lo informado por el consorcio agroexportador Ciara-Cec, en noviembre las empresas del sector liquidaron 1976 millones de dólares y confirmaron la tendencia a la desaceleración que se percibe durante los últimos meses. El registro es un 30% más bajo respecto a octubre, cuando fue de 2880 millones, y que, a su vez, […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/liqiuidacion-divisas-noviembre-2026.png",
-          "autor": "Bichos de campo",
-          "publicado": "2026-12-01T08:48-03:00",
-          "capturado": "2026-12-01T08:55-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "6ce175f682c07ff8",
-          "localidad_medio": ""
-        },
-        {
-          "id": "0cb12ec5b6c7",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/la-agroexportacion-ingreso-us1976-millones-en-noviembre-subio-161-interanual-pero-cayo-un-31-frente-nid01122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/la-agroexportacion-ingreso-us1976-millones-en-noviembre-subio-161-interanual-pero-cayo-un-31-frente-nid01122026",
-          "titulo": "La agroexportación ingresó US$1976 millones en noviembre: subió 161% interanual, pero cayó un 31% frente a octubre",
-          "titulo_norm": "la agroexportacion ingreso us 1976 millones en noviembre subio 161 interanual pero cayo un 31 frente a octubre",
-          "descripcion": "En lo que va del año, las cerealeras liquidaron US$27.226 millones, una caída del 10% con respecto al acumulado de 2025",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/MEPVOC22IZCYDEABPGGBK3ICR4.jpg?auth=44e9f7c7acfc0a16998db50e7b246dade1b53f3053d9af144320908eee4abe89&smart=true",
-          "autor": "",
-          "publicado": "2026-12-01T08:11-03:00",
-          "capturado": "2026-12-01T08:55-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "611fd7352ab7677a",
-          "localidad_medio": ""
-        },
-        {
-          "id": "ed236cda180b",
-          "fuente": "TN Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-          "url": "https://tn.com.ar/campo/2026/12/01/el-campo-ingreso-divisas-por-us1976-millones-en-noviembre-y-acumula-us27226-millones-en-lo-que-va-del-ano/",
-          "canonical_url": "https://tn.com.ar/campo/2026/12/01/el-campo-ingreso-divisas-por-us1976-millones-en-noviembre-y-acumula-us27226-millones-en-lo-que-va-del-ano",
-          "titulo": "El campo ingresó divisas por US$1976 millones en noviembre y acumula US$27.226 millones en lo que va del año",
-          "titulo_norm": "el campo ingreso divisas por us 1976 millones en noviembre y acumula us 27 226 millones en lo que va del ano",
-          "descripcion": "",
-          "imagen_url": "https://tn.com.ar/resizer/v2/42Z4WEFNANDFHL2M2YWGBYJBJA.jpg?auth=ea7f829f4365a2727bc18896bfdef47265eedfa7bd8c2183e4ae474d1bddf768",
-          "autor": "",
-          "publicado": "2026-12-01T07:22-03:00",
-          "capturado": "2026-12-01T08:55-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "75bb2a9fd3f7e755",
-          "localidad_medio": ""
-        },
-        {
-          "id": "64381efa3279",
-          "fuente": "Agrofy News",
-          "tipo_fuente": "medio",
-          "source_url": "https://news.agrofy.com.ar/rss.xml",
-          "url": "https://news.agrofy.com.ar/noticia/217099/agro-liquido-us-1976-millones-noviembre-161-mas-hace-ano",
-          "canonical_url": "https://news.agrofy.com.ar/noticia/217099/agro-liquido-us-1976-millones-noviembre-161-mas-hace-ano",
-          "titulo": "El agro liquidó US$ 1.976 millones en noviembre: 161 % más que hace un año",
-          "titulo_norm": "el agro liquido us 1 976 millones en noviembre 161 mas que hace un ano",
-          "descripcion": "La industria resaltó las exportaciones realizadas por el complejo; 2027 se perfila como el segundo mejor de la historia",
-          "imagen_url": "https://news.agrofystatic.com/liquidaciones-ciara-agrofy-210724.jpg",
-          "autor": "",
-          "publicado": "2026-12-01T08:42-03:00",
-          "capturado": "2026-12-01T08:55-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "e07ced824c281830",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 11,
-        "historia_concreta": 8,
-        "cercania_pba": 10,
-        "interes_productores": 10,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 54,
-        "commercial_score": 35,
-        "subtema": "mercados",
-        "tema": "liquidación de divisas",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Informe macroeconómico sobre exportaciones sin anclaje local directo.",
-        "tema_doc": "precios",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          52,
-          57
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-01T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-02T20:56:42-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-02T21:41:16-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
-    "2026-11-24T21:30:00-03:00": {
-      "dia": "2026-11-24",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué te consulta más el que anda buscando campo?",
-          "opciones": [],
-          "publico": "inmobiliarias",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18009400673791260"
-            },
-            "facebook": {
-              "id": "1951856456180072"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18009400673791260"
-              },
-              "facebook": {
-                "id": "1951856456180072"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-11-24T22:00:00-03:00": {
       "bloque": "viral",
       "items": [
