@@ -33163,7 +33163,7 @@
       "cuando": "2026-12-01T12:05-03:00"
     }
   ],
-  "actualizado": "2026-12-02T21:41:16-03:00",
+  "actualizado": "2026-12-02T21:45:31-03:00",
   "tema_ultimo": "grafito",
   "historias": {
     "2026-11-24T22:00:00-03:00": {
@@ -35726,6 +35726,43 @@
         },
         "facebook": {
           "omitido": "el Facebook de agro ya tiene 4 posteos en 24 h (tope 6, 2 reservados para lo propio)"
+        }
+      }
+    },
+    "2026-12-02T21:45:00-03:00": {
+      "dia": "2026-12-02",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué tipo de campo consulta más la gente?",
+          "opciones": [],
+          "publico": "inmobiliarias",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18144070834619489"
+            },
+            "facebook": {
+              "id": "2141456916640628"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18144070834619489"
+              },
+              "facebook": {
+                "id": "2141456916640628"
+              }
+            }
+          ]
         }
       }
     }
