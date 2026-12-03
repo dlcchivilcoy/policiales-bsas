@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T02:31:50.000Z",
+  "actualizado": "2026-12-03T02:47:14.000Z",
   "eventos": [
     {
       "id": "policiales:https://noticiasgilenses.com.ar/preocupan-los-robos-de-herramientas-de-trabajo-en-obras-en-construccion/",
@@ -235,6 +235,30 @@
       "volanta": "Robo en O'Higgins",
       "categoria": "robo",
       "distancia_km": 71.2,
+      "radio_ok": true,
+      "plataformas": [
+        "x",
+        "tiktok"
+      ]
+    },
+    {
+      "id": "policiales:https://diarioelsalado.com.ar/2026/12/un-automovil-volco-en-el-camino-real-entre-alberti-y-pla/",
+      "origen": "policiales",
+      "tipo": "video",
+      "generado": "2026-12-03T02:47:14.000Z",
+      "titulo": "Alberti: volcó con su auto en un camino rural y resultó ileso",
+      "descripcion": "Un automovilista de 26 años volcó este martes por la tarde en la traza de tierra que vincula Alberti con la localidad de Plá. El conductor fue llevado al hospital local, donde confirmaron que no presentaba heridas.",
+      "texto_tiktok": "Un conductor de 26 años protagonizó un vuelco este martes por la tarde en el camino rural que conecta el partido de Alberti con la localidad de Plá.\n\nEl automovilista perdió el control del rodado por motivos que todavía se investigan.\n\nTras el siniestro vial, una ambulancia lo trasladó de urgencia hasta las instalaciones del Hospital Municipal de Alberti.\n\nLos profesionales de la salud examinaron al conductor y constataron que no sufrió ningún tipo de lesión.\n\nPersonal del Comando de Prevención Rural intervino en el lugar del accidente para asistir al automovilista y realizar las pericias correspondientes en el vehículo implicado.\n\n📲 Más noticias de Alberti en www.diariolacampaña.com.ar\n\n#Alberti #SiniestroVial #Policiales #BuenosAires",
+      "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_06_alberti_alberti-volc-con-su-auto-en-un.mp4",
+      "duracion_seg": 13.0,
+      "nota_url": "https://www.diariolacampaña.com.ar/n/alberti-un-conductor-volco-su-auto-en-el-camino-hacia-la-107d84",
+      "youtube_url": "https://youtube.com/shorts/lc3pOEllcco",
+      "prioridad": 5,
+      "urgente": false,
+      "localidad": "Alberti",
+      "volanta": "Siniestro vial en Alberti",
+      "categoria": "otro_policial",
+      "distancia_km": 28.1,
       "radio_ok": true,
       "plataformas": [
         "x",
