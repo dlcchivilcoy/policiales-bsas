@@ -22579,6 +22579,154 @@
       "urgente": false,
       "potencial_carrusel": 2,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "9951622d5413db6a": {
+      "conversacion": 12,
+      "historia_concreta": 15,
+      "cercania_pba": 15,
+      "interes_productores": 12,
+      "impacto_economico": 10,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 72,
+      "commercial_score": 60,
+      "subtema": "empresas",
+      "tema": "toyota hilux",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Inversión millonaria en Zárate para pick-ups, vehículo clave para el productor de la zona.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "b963dbe8b8462d18": {
+      "conversacion": 7,
+      "historia_concreta": 6,
+      "cercania_pba": 10,
+      "interes_productores": 8,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 43,
+      "commercial_score": 38,
+      "subtema": "maquinaria",
+      "tema": "patentamientos",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Informe general sobre caída de ventas de maquinaria sin impacto local directo y personalizado.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        51,
+        35
+      ]
+    },
+    "e94a4da706387093": {
+      "conversacion": 2,
+      "historia_concreta": 5,
+      "cercania_pba": 0,
+      "interes_productores": 0,
+      "impacto_economico": 0,
+      "cercania_argentina": 1,
+      "potencial_reel": 0,
+      "ai_score": 8,
+      "commercial_score": 10,
+      "subtema": "empresas",
+      "tema": "carne cultivada",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Tema internacional de carne celular en Singapur, muy alejado del productor de Chivilcoy.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "08e33c58e1836eba": {
+      "conversacion": 6,
+      "historia_concreta": 6,
+      "cercania_pba": 8,
+      "interes_productores": 8,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 40,
+      "commercial_score": 35,
+      "subtema": "maquinaria",
+      "tema": "maquinaria agrícola",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Datos generales sobre caída de patentamientos de equipos agrícolas a nivel país.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        51,
+        27
+      ]
+    },
+    "1ed7d597a62489c6": {
+      "conversacion": 2,
+      "historia_concreta": 8,
+      "cercania_pba": 0,
+      "interes_productores": 2,
+      "impacto_economico": 3,
+      "cercania_argentina": 3,
+      "potencial_reel": 2,
+      "ai_score": 20,
+      "commercial_score": 25,
+      "subtema": "empresas",
+      "tema": "parque industrial",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Noticia sobre un parque industrial en San Juan, sin relación con la zona núcleo.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "01cc072c65da2047": {
+      "conversacion": 10,
+      "historia_concreta": 12,
+      "cercania_pba": 12,
+      "interes_productores": 12,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 61,
+      "commercial_score": 50,
+      "subtema": "agro",
+      "tema": "trigo",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Ajuste de estimación de trigo y buenos rindes de cosecha que interesan al productor local.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "131cf32c5571226f": {
+      "conversacion": 14,
+      "historia_concreta": 12,
+      "cercania_pba": 15,
+      "interes_productores": 14,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 70,
+      "commercial_score": 65,
+      "subtema": "agro",
+      "tema": "fletes",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "El impacto del costo del flete preocupa directamente al bolsillo de los productores zonales.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -24090,7 +24238,14 @@
       "https://news.agrofy.com.ar/noticia/217126/la-cosecha-naranja-vale-mas-propia-fruta-antes-cargaban-12000-cajones-naranjas-semana-hoy-suerte-600": "2026-12-03",
       "https://noticiasagropecuarias.com/2026/12/03/los-matarifes-reclaman-una-revision-de-la-carga-impositiva-y-advierten-por-los-costos-del-negocio": "2026-12-03",
       "https://argentina.gob.ar/noticias/documentacion-y-claves-tener-en-cuenta-para-viajar-la-argentina-con-una-mascota": "2026-12-03",
-      "https://infogremiales.com.ar/justicia-por-beto-trabajadores-de-plantium-gentec-marcharon-en-villa-constitucion-por-el-companero-que-fallecio-en-medio-de-los-reclamos-y-demandan-respuestas-al-gobernador-pullaro": "2026-12-03"
+      "https://infogremiales.com.ar/justicia-por-beto-trabajadores-de-plantium-gentec-marcharon-en-villa-constitucion-por-el-companero-que-fallecio-en-medio-de-los-reclamos-y-demandan-respuestas-al-gobernador-pullaro": "2026-12-03",
+      "https://infocampo.com.ar/mas-de-us-1-700-millones-para-2-pick-ups-milei-celebro-la-mayor-inversion-automotriz-de-la-historia-argentina": "2026-12-03",
+      "https://lacapital.com.ar/agro/la-maquinaria-agricola-cayo-52-noviembre-n10295617.html": "2026-12-03",
+      "https://agfundernews.com/exclusive-good-meats-singapore-cultivated-meat-equipment-seized-set-for-auction": "2026-12-03",
+      "https://maquinac.com/2026/12/los-patentamientos-de-maquinaria-cayeron-156-en-noviembre": "2026-12-03",
+      "https://agroempresario.com/publicacion/124478/parque-industrial-de-iglesia-800-hectareas-en-rodeo": "2026-12-03",
+      "https://noticiasagropecuarias.com/2026/12/03/la-bolsa-de-buenos-aires-subio-su-estimacion-de-produccion-de-trigo": "2026-12-03",
+      "https://noticiasagropecuarias.com/2026/12/03/el-costo-del-flete-exige-mas-soja-maiz-y-trigo-que-el-promedio-de-5-anos": "2026-12-03"
     },
     "titulo": {
       "dolar blue hoy a cuanto cotiza el 22 noviembre 2026": "2026-11-22",
@@ -25600,7 +25755,14 @@
       "la cosecha de la naranja vale mas que la propia fruta antes cargaban 12 000 cajones de naranjas por semana y hoy con suerte 6 000": "2026-12-03",
       "los matarifes reclaman una revision de la carga impositiva y advierten por los costos del negocio": "2026-12-03",
       "documentacion y claves a tener en cuenta para viajar a la argentina con una mascota": "2026-12-03",
-      "justicia por beto trabajadores de plantium gentec marcharon en villa constitucion por el companero que fallecio en medio de los reclamos y demandan respuestas al gobernador pullaro": "2026-12-03"
+      "justicia por beto trabajadores de plantium gentec marcharon en villa constitucion por el companero que fallecio en medio de los reclamos y demandan respuestas al gobernador pullaro": "2026-12-03",
+      "mas de u s 1 700 millones para 2 pick ups milei celebro la mayor inversion automotriz de la historia argentina": "2026-12-03",
+      "la maquinaria agricola cayo 5 2 en noviembre": "2026-12-03",
+      "exclusive good meat s singapore cultivated meat assets seized set for auction": "2026-12-03",
+      "los patentamientos de maquinaria cayeron 15 6 en noviembre": "2026-12-03",
+      "parque industrial de iglesia 800 hectareas en rodeo": "2026-12-03",
+      "la bolsa de buenos aires subio su estimacion de produccion de trigo": "2026-12-03",
+      "el costo del flete exige mas soja maiz y trigo que el promedio de 5 anos": "2026-12-03"
     },
     "hash": {
       "6d4bf8feab6ea443": "2026-11-22",
@@ -27110,7 +27272,14 @@
       "abc9b20cb072f698": "2026-12-03",
       "c5bcb73d77031354": "2026-12-03",
       "f37c3544c34bb8ee": "2026-12-03",
-      "a112818b44654f22": "2026-12-03"
+      "a112818b44654f22": "2026-12-03",
+      "9951622d5413db6a": "2026-12-03",
+      "b963dbe8b8462d18": "2026-12-03",
+      "e94a4da706387093": "2026-12-03",
+      "08e33c58e1836eba": "2026-12-03",
+      "1ed7d597a62489c6": "2026-12-03",
+      "01cc072c65da2047": "2026-12-03",
+      "131cf32c5571226f": "2026-12-03"
     }
   },
   "elegidas": [
@@ -32060,9 +32229,273 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_e58fd174f65f_portada.jpg"
+    },
+    {
+      "id": "bac35c36d4ca",
+      "cuando": "2026-12-03T18:35-03:00",
+      "titulo_original": "Murió en un tiroteo en la Panamericana un expiloto de TC que había sido detenido por un intento de robo en Junín",
+      "descripcion": "Ramiro Emmanuel De Bonis, de 29 años, había sido subcampeón del TC Pista Mouras en 2021. En junio pasado fue aprehendido en nuestra ciudad, acusado de integrar una banda que intentó cometer un robo boquetero en un comercio de maquinaria agrícola. Murió durante un enfrentamiento con la Policía Bonaer",
+      "fuente": "Junín Digital",
+      "url": "https://www.junindigital.com/policiales/2026-12-3-9-6-0-murio-en-un-tiroteo-en-la-panamericana-un-expiloto-de-tc-que-habia-sido-detenido-por-un-intento-de-robo-en-junin",
+      "titular": "Murió expiloto vinculado a causa por robo en comercio agrícola",
+      "volanta": "Policiales",
+      "score": {
+        "conversacion": 22,
+        "historia_concreta": 18,
+        "cercania_pba": 15,
+        "interes_productores": 8,
+        "impacto_economico": 3,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 74,
+        "commercial_score": 30,
+        "subtema": "agro",
+        "tema": "inseguridad rural",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Hecho policial fuerte vinculado a un intento de robo previo a una maquinaria en Junín.",
+        "tema_doc": "reglas",
+        "urgente": false,
+        "potencial_carrusel": 3,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": true,
+        "policial_rural": true,
+        "suceso": true,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-03T18:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "1e201523-ee43-433c-959d-218bf7164a1c",
+          "slug": "murio-un-expiloto-de-tc-vinculado-a-causa-por-robo-en-comercio-e3bbe6",
+          "url": "https://www.diariolacampaña.com.ar/n/murio-un-expiloto-de-tc-vinculado-a-causa-por-robo-en-comercio-e3bbe6",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18078723263783293",
+          "diapositivas": 6,
+          "colab": "si"
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        },
+        "colab_aceptada": {
+          "estado": "aceptada"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bac35c36d4ca_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "dfac92d1bf26",
+      "rep": {
+        "id": "dfac92d1bf26",
+        "fuente": "Infocampo",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.infocampo.com.ar/feed/",
+        "url": "https://www.infocampo.com.ar/mas-de-us-1-700-millones-para-2-pick-ups-milei-celebro-la-mayor-inversion-automotriz-de-la-historia-argentina/",
+        "canonical_url": "https://infocampo.com.ar/mas-de-us-1-700-millones-para-2-pick-ups-milei-celebro-la-mayor-inversion-automotriz-de-la-historia-argentina",
+        "titulo": "Más de U$S 1.700 millones para 2 pick-ups: Milei celebró la mayor inversión automotriz de la historia argentina",
+        "titulo_norm": "mas de u s 1 700 millones para 2 pick ups milei celebro la mayor inversion automotriz de la historia argentina",
+        "descripcion": "El presidente visitó la planta de Toyota, en Zárate, donde se producirá la nueva Hilux. Al lado, y de la mano de un RIGI, la firma japonesa construirá otro predio fabril para fabricar la primera pick-up híbrida de Argentina.",
+        "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-16.45.17-1.jpeg",
+        "autor": "infocampo",
+        "publicado": "2026-12-03T18:04-03:00",
+        "capturado": "2026-12-03T18:35-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "9951622d5413db6a",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "dfac92d1bf26",
+          "fuente": "Infocampo",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.infocampo.com.ar/feed/",
+          "url": "https://www.infocampo.com.ar/mas-de-us-1-700-millones-para-2-pick-ups-milei-celebro-la-mayor-inversion-automotriz-de-la-historia-argentina/",
+          "canonical_url": "https://infocampo.com.ar/mas-de-us-1-700-millones-para-2-pick-ups-milei-celebro-la-mayor-inversion-automotriz-de-la-historia-argentina",
+          "titulo": "Más de U$S 1.700 millones para 2 pick-ups: Milei celebró la mayor inversión automotriz de la historia argentina",
+          "titulo_norm": "mas de u s 1 700 millones para 2 pick ups milei celebro la mayor inversion automotriz de la historia argentina",
+          "descripcion": "El presidente visitó la planta de Toyota, en Zárate, donde se producirá la nueva Hilux. Al lado, y de la mano de un RIGI, la firma japonesa construirá otro predio fabril para fabricar la primera pick-up híbrida de Argentina.",
+          "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-16.45.17-1.jpeg",
+          "autor": "infocampo",
+          "publicado": "2026-12-03T18:04-03:00",
+          "capturado": "2026-12-03T18:35-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "9951622d5413db6a",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 15,
+        "cercania_pba": 15,
+        "interes_productores": 12,
+        "impacto_economico": 10,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 72,
+        "commercial_score": 60,
+        "subtema": "empresas",
+        "tema": "toyota hilux",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Inversión millonaria en Zárate para pick-ups, vehículo clave para el productor de la zona.",
+        "tema_doc": "tecnologia",
+        "urgente": false,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-03T18:35-03:00"
+    },
+    {
+      "id": "995e462b94bb",
+      "rep": {
+        "id": "995e462b94bb",
+        "fuente": "Noticias AgroPecuarias",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.noticiasagropecuarias.com/feed/",
+        "url": "https://www.noticiasagropecuarias.com/2026/12/03/la-bolsa-de-buenos-aires-subio-su-estimacion-de-produccion-de-trigo/",
+        "canonical_url": "https://noticiasagropecuarias.com/2026/12/03/la-bolsa-de-buenos-aires-subio-su-estimacion-de-produccion-de-trigo",
+        "titulo": "La Bolsa de Buenos Aires subió su estimación de producción de trigo",
+        "titulo_norm": "la bolsa de buenos aires subio su estimacion de produccion de trigo",
+        "descripcion": "Hizo un ajuste en la superficie calculada inicialmente y, ademas, relevó buenos rendimientos con el avance de la cosecha. (NAP) La cosecha de trigo alcanzó esta semana a 37,9 %...",
+        "imagen_url": "",
+        "autor": "Gabriel Quaizel",
+        "publicado": "2026-12-03T18:28-03:00",
+        "capturado": "2026-12-03T18:35-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "01cc072c65da2047",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "995e462b94bb",
+          "fuente": "Noticias AgroPecuarias",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.noticiasagropecuarias.com/feed/",
+          "url": "https://www.noticiasagropecuarias.com/2026/12/03/la-bolsa-de-buenos-aires-subio-su-estimacion-de-produccion-de-trigo/",
+          "canonical_url": "https://noticiasagropecuarias.com/2026/12/03/la-bolsa-de-buenos-aires-subio-su-estimacion-de-produccion-de-trigo",
+          "titulo": "La Bolsa de Buenos Aires subió su estimación de producción de trigo",
+          "titulo_norm": "la bolsa de buenos aires subio su estimacion de produccion de trigo",
+          "descripcion": "Hizo un ajuste en la superficie calculada inicialmente y, ademas, relevó buenos rendimientos con el avance de la cosecha. (NAP) La cosecha de trigo alcanzó esta semana a 37,9 %...",
+          "imagen_url": "",
+          "autor": "Gabriel Quaizel",
+          "publicado": "2026-12-03T18:28-03:00",
+          "capturado": "2026-12-03T18:35-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "01cc072c65da2047",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 10,
+        "historia_concreta": 12,
+        "cercania_pba": 12,
+        "interes_productores": 12,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 61,
+        "commercial_score": 50,
+        "subtema": "agro",
+        "tema": "trigo",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Ajuste de estimación de trigo y buenos rindes de cosecha que interesan al productor local.",
+        "tema_doc": "campana",
+        "urgente": false,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-03T18:35-03:00"
+    },
+    {
+      "id": "3f2dbd7c8667",
+      "rep": {
+        "id": "3f2dbd7c8667",
+        "fuente": "Noticias AgroPecuarias",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.noticiasagropecuarias.com/feed/",
+        "url": "https://www.noticiasagropecuarias.com/2026/12/03/el-costo-del-flete-exige-mas-soja-maiz-y-trigo-que-el-promedio-de-5-anos/",
+        "canonical_url": "https://noticiasagropecuarias.com/2026/12/03/el-costo-del-flete-exige-mas-soja-maiz-y-trigo-que-el-promedio-de-5-anos",
+        "titulo": "El costo del flete exige más soja, maíz y trigo que el promedio de 5 años",
+        "titulo_norm": "el costo del flete exige mas soja maiz y trigo que el promedio de 5 anos",
+        "descripcion": "Un relevamiento de Coninagro de la relación insumo-producto encontró que hoy cubrir un traslado de 300 km demanda más grano. El maíz lidera el deterioro relativo. (NAP) Un nuevo informe...",
+        "imagen_url": "",
+        "autor": "Gabriel Quaizel",
+        "publicado": "2026-12-03T18:06-03:00",
+        "capturado": "2026-12-03T18:35-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "131cf32c5571226f",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "3f2dbd7c8667",
+          "fuente": "Noticias AgroPecuarias",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.noticiasagropecuarias.com/feed/",
+          "url": "https://www.noticiasagropecuarias.com/2026/12/03/el-costo-del-flete-exige-mas-soja-maiz-y-trigo-que-el-promedio-de-5-anos/",
+          "canonical_url": "https://noticiasagropecuarias.com/2026/12/03/el-costo-del-flete-exige-mas-soja-maiz-y-trigo-que-el-promedio-de-5-anos",
+          "titulo": "El costo del flete exige más soja, maíz y trigo que el promedio de 5 años",
+          "titulo_norm": "el costo del flete exige mas soja maiz y trigo que el promedio de 5 anos",
+          "descripcion": "Un relevamiento de Coninagro de la relación insumo-producto encontró que hoy cubrir un traslado de 300 km demanda más grano. El maíz lidera el deterioro relativo. (NAP) Un nuevo informe...",
+          "imagen_url": "",
+          "autor": "Gabriel Quaizel",
+          "publicado": "2026-12-03T18:06-03:00",
+          "capturado": "2026-12-03T18:35-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "131cf32c5571226f",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 14,
+        "historia_concreta": 12,
+        "cercania_pba": 15,
+        "interes_productores": 14,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 70,
+        "commercial_score": 65,
+        "subtema": "agro",
+        "tema": "fletes",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "El impacto del costo del flete preocupa directamente al bolsillo de los productores zonales.",
+        "tema_doc": "costos",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-03T18:35-03:00"
+    },
     {
       "id": "9257ec2647a1",
       "rep": {
@@ -34143,74 +34576,6 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-03T10:10-03:00"
-    },
-    {
-      "id": "bac35c36d4ca",
-      "rep": {
-        "id": "bac35c36d4ca",
-        "fuente": "Junín Digital",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.junindigital.com/feed/",
-        "url": "https://www.junindigital.com/policiales/2026-12-3-9-6-0-murio-en-un-tiroteo-en-la-panamericana-un-expiloto-de-tc-que-habia-sido-detenido-por-un-intento-de-robo-en-junin",
-        "canonical_url": "https://junindigital.com/policiales/2026-12-3-9-6-0-murio-en-un-tiroteo-en-la-panamericana-un-expiloto-de-tc-que-habia-sido-detenido-por-un-intento-de-robo-en-junin",
-        "titulo": "Murió en un tiroteo en la Panamericana un expiloto de TC que había sido detenido por un intento de robo en Junín",
-        "titulo_norm": "murio en un tiroteo en la panamericana un expiloto de tc que habia sido detenido por un intento de robo en junin",
-        "descripcion": "Ramiro Emmanuel De Bonis, de 29 años, había sido subcampeón del TC Pista Mouras en 2021. En junio pasado fue aprehendido en nuestra ciudad, acusado de integrar una banda que intentó cometer un robo boquetero en un comercio de maquinaria agrícola. Murió durante un enfrentamiento con la Policía Bonaerense en el partido de Tigre.",
-        "imagen_url": "https://pxbcdn.junindigital.com/junin/122026/1796303428770.webp?cw=320&ch=180",
-        "autor": "",
-        "publicado": "2026-12-03T09:16-03:00",
-        "capturado": "2026-12-03T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "91acc95a944ea114",
-        "localidad_medio": "Junin"
-      },
-      "grupo": [
-        {
-          "id": "bac35c36d4ca",
-          "fuente": "Junín Digital",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.junindigital.com/feed/",
-          "url": "https://www.junindigital.com/policiales/2026-12-3-9-6-0-murio-en-un-tiroteo-en-la-panamericana-un-expiloto-de-tc-que-habia-sido-detenido-por-un-intento-de-robo-en-junin",
-          "canonical_url": "https://junindigital.com/policiales/2026-12-3-9-6-0-murio-en-un-tiroteo-en-la-panamericana-un-expiloto-de-tc-que-habia-sido-detenido-por-un-intento-de-robo-en-junin",
-          "titulo": "Murió en un tiroteo en la Panamericana un expiloto de TC que había sido detenido por un intento de robo en Junín",
-          "titulo_norm": "murio en un tiroteo en la panamericana un expiloto de tc que habia sido detenido por un intento de robo en junin",
-          "descripcion": "Ramiro Emmanuel De Bonis, de 29 años, había sido subcampeón del TC Pista Mouras en 2021. En junio pasado fue aprehendido en nuestra ciudad, acusado de integrar una banda que intentó cometer un robo boquetero en un comercio de maquinaria agrícola. Murió durante un enfrentamiento con la Policía Bonaerense en el partido de Tigre.",
-          "imagen_url": "https://pxbcdn.junindigital.com/junin/122026/1796303428770.webp?cw=320&ch=180",
-          "autor": "",
-          "publicado": "2026-12-03T09:16-03:00",
-          "capturado": "2026-12-03T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "91acc95a944ea114",
-          "localidad_medio": "Junin"
-        }
-      ],
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 18,
-        "cercania_pba": 15,
-        "interes_productores": 8,
-        "impacto_economico": 3,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 74,
-        "commercial_score": 30,
-        "subtema": "agro",
-        "tema": "inseguridad rural",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Hecho policial fuerte vinculado a un intento de robo previo a una maquinaria en Junín.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 3,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": true,
-        "policial_rural": true,
-        "suceso": true,
         "empresa_agro": false
       },
       "cuando": "2026-12-03T10:10-03:00"
@@ -36329,30 +36694,9 @@
       "cuando": "2026-12-02T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-03T18:12:07-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-03T18:41:49-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
-    "2026-11-25T18:25:00-03:00": {
-      "bloque": "viral",
-      "items": [
-        {
-          "titular": "Temporal de 140 kilómetros por hora destruye planta de acopio",
-          "url": "https://www.lanacion.com.ar/economia/campo/no-lo-podiamos-creer-un-temporal-con-vientos-de-140-kilometros-por-hora-destrozo-una-planta-de-nid25112026/",
-          "fuente": "La Nación",
-          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-11-25_1825_viral/viral.mp4",
-          "duracion": 22.0,
-          "con": "foto"
-        }
-      ],
-      "publicado": {
-        "instagram": {
-          "id": "18034835663858627"
-        },
-        "facebook": {
-          "id": "1577437780778702"
-        }
-      }
-    },
     "2026-11-25T19:00:00-03:00": {
       "dia": "2026-11-25",
       "bloque": "participa",
@@ -42774,7 +43118,12 @@
     "ed613e95577b": "2026-12-03T17:45",
     "75dcc9089c37": "2026-12-03T17:45",
     "d0682868d86a": "2026-12-03T17:45",
-    "d73c0f093c25": "2026-12-03T17:45"
+    "d73c0f093c25": "2026-12-03T17:45",
+    "dfac92d1bf26": "2026-12-03T18:35",
+    "3f2dbd7c8667": "2026-12-03T18:35",
+    "995e462b94bb": "2026-12-03T18:35",
+    "b205c73e1789": "2026-12-03T18:35",
+    "ee777b4b4bb8": "2026-12-03T18:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
