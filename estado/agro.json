@@ -21091,6 +21091,26 @@
       "urgente": false,
       "potencial_carrusel": 2,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "2634bd70876f1eab": {
+      "conversacion": 2,
+      "historia_concreta": 2,
+      "cercania_pba": 0,
+      "interes_productores": 1,
+      "impacto_economico": 2,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 14,
+      "commercial_score": 10,
+      "subtema": "ganaderia",
+      "tema": "trucha",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un tema lejano y de nicho que no afecta al productor de la zona de Chivilcoy.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -22527,7 +22547,8 @@
       "https://croplife.com/management/beyond-the-sale-balancing-high-tech-and-high-touch-in-ag-retail": "2026-12-02",
       "https://croplife.com/management/ara-opens-conference-with-networking-and-keynote-address": "2026-12-02",
       "https://croplife.com/iron/sprayers/beyond-capacity-what-todays-self-propelled-sprayers-mean-for-custom-applicators": "2026-12-02",
-      "https://croplife.com/crop-inputs/herbicides/new-herbicide-options-coming-into-the-mix": "2026-12-02"
+      "https://croplife.com/crop-inputs/herbicides/new-herbicide-options-coming-into-the-mix": "2026-12-02",
+      "https://clarin.com/rural/trucha-proxima-frontera-productiva-argentina_0_eVvDxygg3i.html": "2026-12-02"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 21 noviembre 2026": "2026-11-21",
@@ -23962,7 +23983,8 @@
       "beyond the sale balancing high tech and high touch in ag retail": "2026-12-02",
       "ara opens conference with networking and keynote address": "2026-12-02",
       "beyond capacity what today s self propelled sprayers mean for custom applicators": "2026-12-02",
-      "new herbicide options coming into the mix": "2026-12-02"
+      "new herbicide options coming into the mix": "2026-12-02",
+      "la trucha y la proxima frontera productiva argentina": "2026-12-02"
     },
     "hash": {
       "273a930f1e1c3547": "2026-11-21",
@@ -25397,69 +25419,11 @@
       "e30b388546a9ca6e": "2026-12-02",
       "2f6f1563d7243139": "2026-12-02",
       "d75cbc5f38c89c8c": "2026-12-02",
-      "b43aba5b60a4e621": "2026-12-02"
+      "b43aba5b60a4e621": "2026-12-02",
+      "2634bd70876f1eab": "2026-12-02"
     }
   },
   "elegidas": [
-    {
-      "id": "44455eaf3c37",
-      "cuando": "2026-11-24T22:30-03:00",
-      "titulo_original": "Las exportaciones argentinas de maíz crecieron 41% en el año y superaron a Brasil",
-      "descripcion": "La comercialización del cereal mantiene un ritmo adelantado respecto del promedio histórico, aunque la caída de los precios internacionales desaceleró las ventas de los productores. En paralelo, la siembra de maíz temprano alcanza el 39,8% del área prevista",
-      "fuente": "Agroclave (La Capital)",
-      "url": "https://www.lacapital.com.ar/agro/las-exportaciones-argentinas-maiz-crecieron-41-el-ano-y-superaron-brasil-n10293964.html",
-      "titular": "Maíz: exportaciones suben 41% y superan a Brasil",
-      "volanta": "Mercados",
-      "score": {
-        "conversacion": 8,
-        "historia_concreta": 9,
-        "cercania_pba": 12,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 56,
-        "commercial_score": 52,
-        "subtema": "agro",
-        "tema": "maíz",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Datos de exportación y avance de siembra de maíz que impactan directo en la campaña local.",
-        "tema_doc": "campana",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          57,
-          56
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-24T22:30:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "2cba0c03-39a4-4058-a2c5-95f18479c9f8",
-          "slug": "maiz-exportaciones-suben-41-y-superan-a-brasil-en-una-campana-0e8ea3",
-          "url": "https://www.diariolacampaña.com.ar/n/maiz-exportaciones-suben-41-y-superan-a-brasil-en-una-campana-0e8ea3",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18159421498524667",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_44455eaf3c37_portada.jpg"
-    },
     {
       "id": "2da2d4577d56",
       "cuando": "2026-11-25T07:00-03:00",
@@ -30462,6 +30426,66 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_70136994b4a1_portada.jpg"
+    },
+    {
+      "id": "f018a1a3dc07",
+      "cuando": "2026-12-02T22:50-03:00",
+      "titulo_original": "La zafra de toros repuntó y alcanzó un máximo de cinco años",
+      "descripcion": "De acuerdo con el último relevamiento realizado por Rosgan, el mercado confirmó durante 2026 la recuperación de la inversión ganadera, con precios que superaron los 2.300 kilos de novillo y registraron una mejora interanual del 17%. Además, la firmeza del ternero permitió sostener una relación de co",
+      "fuente": "El Regional Digital",
+      "url": "https://elregionaldigital.com.ar/la-zafra-de-toros-repunto-y-alcanzo-un-maximo-de-cinco-anos/",
+      "titular": "La zafra de toros repuntó y marcó un récord de cinco años",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 11,
+        "historia_concreta": 10,
+        "cercania_pba": 12,
+        "interes_productores": 12,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 58,
+        "commercial_score": 48,
+        "subtema": "ganaderia",
+        "tema": "zafra de toros",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Informe sobre la recuperación de la inversión ganadera y precios de toros que interesa al criador.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          58,
+          60
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-02T22:50:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "acf68eb3-145a-4710-998e-91bed5905f8a",
+          "slug": "la-zafra-de-toros-repunto-en-2026-y-alcanzo-su-nivel-mas-alto-fe56a4",
+          "url": "https://www.diariolacampaña.com.ar/n/la-zafra-de-toros-repunto-en-2026-y-alcanzo-su-nivel-mas-alto-fe56a4",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "17894593434622053",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_f018a1a3dc07_portada.jpg"
     }
   ],
   "pendientes": [
@@ -30672,74 +30696,6 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-02T19:40-03:00"
-    },
-    {
-      "id": "1179f3490a7d",
-      "rep": {
-        "id": "1179f3490a7d",
-        "fuente": "Agrositio",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-        "url": "https://www.agrositio.com.ar/noticia/249614-la-falta-de-vaquillonas-y-la-mortalidad-de-terneros-dos-desafios-que-condicionan-el-crecimiento-de-los-tambos.html",
-        "canonical_url": "https://agrositio.com.ar/noticia/249614-la-falta-de-vaquillonas-y-la-mortalidad-de-terneros-dos-desafios-que-condicionan-el-crecimiento-de-los-tambos.html",
-        "titulo": "La falta de vaquillonas y la mortalidad de terneros, dos desafíos que condicionan el crecimiento de los tambos",
-        "titulo_norm": "la falta de vaquillonas y la mortalidad de terneros dos desafios que condicionan el crecimiento de los tambos",
-        "descripcion": "Durante una jornada sobre Beef on Dairy realizada en INTA Rafaela, Marcelo Signorini y Nicolás Welschen analizaron la dinámica de los rodeos lecheros y señalaron los principales factores que condicionan la reposición de hembras. Un relevamiento sobre 80 establecimientos mostró que casi el 40% no genera suficientes vaquillonas para reponer sus descartes.",
-        "imagen_url": "https:/imagenesweb/contenidos/h_249614_39313901.jpg",
-        "autor": "info@agrositio.com (Agrositio)",
-        "publicado": "2026-12-02T16:39-03:00",
-        "capturado": "2026-12-02T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "474f7c39f5b8379f",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "1179f3490a7d",
-          "fuente": "Agrositio",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-          "url": "https://www.agrositio.com.ar/noticia/249614-la-falta-de-vaquillonas-y-la-mortalidad-de-terneros-dos-desafios-que-condicionan-el-crecimiento-de-los-tambos.html",
-          "canonical_url": "https://agrositio.com.ar/noticia/249614-la-falta-de-vaquillonas-y-la-mortalidad-de-terneros-dos-desafios-que-condicionan-el-crecimiento-de-los-tambos.html",
-          "titulo": "La falta de vaquillonas y la mortalidad de terneros, dos desafíos que condicionan el crecimiento de los tambos",
-          "titulo_norm": "la falta de vaquillonas y la mortalidad de terneros dos desafios que condicionan el crecimiento de los tambos",
-          "descripcion": "Durante una jornada sobre Beef on Dairy realizada en INTA Rafaela, Marcelo Signorini y Nicolás Welschen analizaron la dinámica de los rodeos lecheros y señalaron los principales factores que condicionan la reposición de hembras. Un relevamiento sobre 80 establecimientos mostró que casi el 40% no genera suficientes vaquillonas para reponer sus descartes.",
-          "imagen_url": "https:/imagenesweb/contenidos/h_249614_39313901.jpg",
-          "autor": "info@agrositio.com (Agrositio)",
-          "publicado": "2026-12-02T16:39-03:00",
-          "capturado": "2026-12-02T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "474f7c39f5b8379f",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 12,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 62,
-        "commercial_score": 50,
-        "subtema": "ganaderia",
-        "tema": "reposición tambos",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Toca un problema real y preocupante de los tambos con datos precisos sobre reposición.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-02T17:45-03:00"
     },
     {
       "id": "70c2f7d9d345",
@@ -31731,78 +31687,6 @@
       "cuando": "2026-12-02T12:05-03:00"
     },
     {
-      "id": "f564b3069b4e",
-      "rep": {
-        "id": "f564b3069b4e",
-        "fuente": "Infocampo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.infocampo.com.ar/feed/",
-        "url": "https://www.infocampo.com.ar/de-la-siembra-directa-a-las-pasturas-marcos-el-productor-que-confia-en-que-el-boom-ganadero-va-a-seguir/",
-        "canonical_url": "https://infocampo.com.ar/de-la-siembra-directa-a-las-pasturas-marcos-el-productor-que-confia-en-que-el-boom-ganadero-va-a-seguir",
-        "titulo": "De la siembra directa a las pasturas: Marcos, el productor que confía en que “el boom ganadero va a seguir”",
-        "titulo_norm": "de la siembra directa a las pasturas marcos el productor que confia en que el boom ganadero va a seguir",
-        "descripcion": "Gustavo Duarte lleva más de 40 años de campo en Rivadavia: de la siembra directa al regreso de las pasturas. \"Una camioneta para el campo en términos de kilos de carne nunca estuvo tan barata\", señala como parámeto del momento del sector",
-        "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/12/Ganado-El-Ganado-SRL-scaled-e1796155297960.jpg",
-        "autor": "Manuela Herzel",
-        "publicado": "2026-12-02T09:51-03:00",
-        "capturado": "2026-12-02T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "50cc657f96b7e49d",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "f564b3069b4e",
-          "fuente": "Infocampo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.infocampo.com.ar/feed/",
-          "url": "https://www.infocampo.com.ar/de-la-siembra-directa-a-las-pasturas-marcos-el-productor-que-confia-en-que-el-boom-ganadero-va-a-seguir/",
-          "canonical_url": "https://infocampo.com.ar/de-la-siembra-directa-a-las-pasturas-marcos-el-productor-que-confia-en-que-el-boom-ganadero-va-a-seguir",
-          "titulo": "De la siembra directa a las pasturas: Marcos, el productor que confía en que “el boom ganadero va a seguir”",
-          "titulo_norm": "de la siembra directa a las pasturas marcos el productor que confia en que el boom ganadero va a seguir",
-          "descripcion": "Gustavo Duarte lleva más de 40 años de campo en Rivadavia: de la siembra directa al regreso de las pasturas. \"Una camioneta para el campo en términos de kilos de carne nunca estuvo tan barata\", señala como parámeto del momento del sector",
-          "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/12/Ganado-El-Ganado-SRL-scaled-e1796155297960.jpg",
-          "autor": "Manuela Herzel",
-          "publicado": "2026-12-02T09:51-03:00",
-          "capturado": "2026-12-02T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "50cc657f96b7e49d",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 12,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 62,
-        "commercial_score": 50,
-        "subtema": "ganaderia",
-        "tema": "pasturas",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Testimonio interesante de un productor pero queda lejos de la zona.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          51,
-          72
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-02T10:10-03:00"
-    },
-    {
       "id": "3fcf65f56d33",
       "rep": {
         "id": "3fcf65f56d33",
@@ -31945,78 +31829,6 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-02T10:10-03:00"
-    },
-    {
-      "id": "c81fc96db627",
-      "rep": {
-        "id": "c81fc96db627",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/insolito-la-marca-lactea-tonadita-tuvo-que-salir-a-defenderse-de-un-llamado-a-boicotear-sus-productos-por-tener-certificacion-halal-para-exportar-a-paises-musulmanes/",
-        "canonical_url": "https://bichosdecampo.com/insolito-la-marca-lactea-tonadita-tuvo-que-salir-a-defenderse-de-un-llamado-a-boicotear-sus-productos-por-tener-certificacion-halal-para-exportar-a-paises-musulmanes",
-        "titulo": "Insólito: La marca láctea Tonadita tuvo que salir a defenderse de un llamado a boicotear sus productos por tener certificación halal para exportar a países musulmanes",
-        "titulo_norm": "insolito la marca lactea tonadita tuvo que salir a defenderse de un llamado a boicotear sus productos por tener certificacion halal para exportar a paises musulmanes",
-        "descripcion": "El último tramo del año inició con turbulencia para la marca láctea La Tonadita, propiedad de la empresa cordobesa Grupo Elcor, que por estos días fue blanco de una campaña de repudio y pedidos de boicot contra sus productos en redes sociales por contar con certificación halal. La polémica cobró fuerza luego de que el […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-8.07.05-AM.jpeg",
-        "autor": "Sofia Selasco",
-        "publicado": "2026-12-02T08:18-03:00",
-        "capturado": "2026-12-02T08:55-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "ef86f37a3aa608cc",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "c81fc96db627",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/insolito-la-marca-lactea-tonadita-tuvo-que-salir-a-defenderse-de-un-llamado-a-boicotear-sus-productos-por-tener-certificacion-halal-para-exportar-a-paises-musulmanes/",
-          "canonical_url": "https://bichosdecampo.com/insolito-la-marca-lactea-tonadita-tuvo-que-salir-a-defenderse-de-un-llamado-a-boicotear-sus-productos-por-tener-certificacion-halal-para-exportar-a-paises-musulmanes",
-          "titulo": "Insólito: La marca láctea Tonadita tuvo que salir a defenderse de un llamado a boicotear sus productos por tener certificación halal para exportar a países musulmanes",
-          "titulo_norm": "insolito la marca lactea tonadita tuvo que salir a defenderse de un llamado a boicotear sus productos por tener certificacion halal para exportar a paises musulmanes",
-          "descripcion": "El último tramo del año inició con turbulencia para la marca láctea La Tonadita, propiedad de la empresa cordobesa Grupo Elcor, que por estos días fue blanco de una campaña de repudio y pedidos de boicot contra sus productos en redes sociales por contar con certificación halal. La polémica cobró fuerza luego de que el […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-8.07.05-AM.jpeg",
-          "autor": "Sofia Selasco",
-          "publicado": "2026-12-02T08:18-03:00",
-          "capturado": "2026-12-02T08:55-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "ef86f37a3aa608cc",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 13,
-        "cercania_pba": 5,
-        "interes_productores": 6,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 50,
-        "commercial_score": 45,
-        "subtema": "empresas",
-        "tema": "certificación halal",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Genera debate en redes pero no afecta directamente el bolsillo ni la operatoria del productor de Chivilcoy.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          43,
-          59
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": true
-      },
-      "cuando": "2026-12-02T08:55-03:00"
     },
     {
       "id": "86dbd9bcb0ef",
@@ -32438,78 +32250,6 @@
         "dobles": [
           55,
           74
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-02T07:00-03:00"
-    },
-    {
-      "id": "f018a1a3dc07",
-      "rep": {
-        "id": "f018a1a3dc07",
-        "fuente": "El Regional Digital",
-        "tipo_fuente": "medio",
-        "source_url": "https://elregionaldigital.com.ar/feed/",
-        "url": "https://elregionaldigital.com.ar/la-zafra-de-toros-repunto-y-alcanzo-un-maximo-de-cinco-anos/",
-        "canonical_url": "https://elregionaldigital.com.ar/la-zafra-de-toros-repunto-y-alcanzo-un-maximo-de-cinco-anos",
-        "titulo": "La zafra de toros repuntó y alcanzó un máximo de cinco años",
-        "titulo_norm": "la zafra de toros repunto y alcanzo un maximo de cinco anos",
-        "descripcion": "De acuerdo con el último relevamiento realizado por Rosgan, el mercado confirmó durante 2026 la recuperación de la inversión ganadera, con precios que superaron los 2.300 kilos de novillo y registraron una mejora interanual del 17%. Además, la firmeza del ternero permitió sostener una relación de compra dentro de los parámetros históricos. De acuerdo con",
-        "imagen_url": "",
-        "autor": "ciri340043",
-        "publicado": "2026-12-02T00:05-03:00",
-        "capturado": "2026-12-02T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "b0c1c73db0404b57",
-        "localidad_medio": "9 de Julio"
-      },
-      "grupo": [
-        {
-          "id": "f018a1a3dc07",
-          "fuente": "El Regional Digital",
-          "tipo_fuente": "medio",
-          "source_url": "https://elregionaldigital.com.ar/feed/",
-          "url": "https://elregionaldigital.com.ar/la-zafra-de-toros-repunto-y-alcanzo-un-maximo-de-cinco-anos/",
-          "canonical_url": "https://elregionaldigital.com.ar/la-zafra-de-toros-repunto-y-alcanzo-un-maximo-de-cinco-anos",
-          "titulo": "La zafra de toros repuntó y alcanzó un máximo de cinco años",
-          "titulo_norm": "la zafra de toros repunto y alcanzo un maximo de cinco anos",
-          "descripcion": "De acuerdo con el último relevamiento realizado por Rosgan, el mercado confirmó durante 2026 la recuperación de la inversión ganadera, con precios que superaron los 2.300 kilos de novillo y registraron una mejora interanual del 17%. Además, la firmeza del ternero permitió sostener una relación de compra dentro de los parámetros históricos. De acuerdo con",
-          "imagen_url": "",
-          "autor": "ciri340043",
-          "publicado": "2026-12-02T00:05-03:00",
-          "capturado": "2026-12-02T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "b0c1c73db0404b57",
-          "localidad_medio": "9 de Julio"
-        }
-      ],
-      "score": {
-        "conversacion": 11,
-        "historia_concreta": 10,
-        "cercania_pba": 12,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 58,
-        "commercial_score": 48,
-        "subtema": "ganaderia",
-        "tema": "zafra de toros",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Informe sobre la recuperación de la inversión ganadera y precios de toros que interesa al criador.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          58,
-          60
         ],
         "de_zona": false,
         "policial_rural": false,
@@ -33163,16 +32903,9 @@
       "cuando": "2026-12-01T12:05-03:00"
     }
   ],
-  "actualizado": "2026-12-02T22:12:07-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-02T22:55:10-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
-    "2026-11-24T22:20:00-03:00": {
-      "bloque": "viral",
-      "items": [],
-      "publicado": {
-        "omitido": "el guion no la dio por apta (calca 24 palabras seguidas del original (nota_web))"
-      }
-    },
     "2026-11-25T10:00:00-03:00": {
       "bloque": "viral",
       "items": [
