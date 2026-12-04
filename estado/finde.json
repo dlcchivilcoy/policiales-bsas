@@ -127,10 +127,36 @@
           "miniatura": "propia"
         }
       }
+    },
+    {
+      "fecha": "2026-12-05",
+      "dia": "sabado",
+      "clave": "cloacas",
+      "estado": "generado",
+      "carpeta": "salida_finde/2026-12-05_cloacas",
+      "duracion": 48.5,
+      "voz": [
+        "sin voz (a pedido)"
+      ],
+      "cuando": "2026-12-04T20:02-03:00"
+    },
+    {
+      "fecha": "2026-12-06",
+      "dia": "domingo",
+      "clave": "soja_peor",
+      "estado": "generado",
+      "carpeta": "salida_finde/2026-12-06_soja_peor",
+      "duracion": 44.8,
+      "voz": [
+        "sin voz (a pedido)"
+      ],
+      "cuando": "2026-12-04T20:04-03:00"
     }
   ],
   "plan": {
     "2026-11-29": "tierra",
-    "2026-11-28": "gas_red"
+    "2026-11-28": "gas_red",
+    "2026-12-05": "cloacas",
+    "2026-12-06": "soja_peor"
   }
 }
