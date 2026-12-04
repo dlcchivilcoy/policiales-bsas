@@ -24403,6 +24403,74 @@
       "urgente": false,
       "potencial_carrusel": 6,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "f953623adc124b27": {
+      "conversacion": 5,
+      "historia_concreta": 4,
+      "cercania_pba": 8,
+      "interes_productores": 7,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 35,
+      "commercial_score": 38,
+      "subtema": "agro",
+      "tema": "colza",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una nota de tendencia sobre un cultivo alternativo que interesa a pocos productores de la zona.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        40,
+        30
+      ]
+    },
+    "159fd18097391b7d": {
+      "conversacion": 12,
+      "historia_concreta": 14,
+      "cercania_pba": 15,
+      "interes_productores": 12,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 66,
+      "commercial_score": 50,
+      "subtema": "agro",
+      "tema": "caminos rurales",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Trata sobre caminos rurales en Junín, partido vecino, lo cual interesa a los productores que sacan la producción por la zona.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "885c1cc1be13f7d8": {
+      "conversacion": 4,
+      "historia_concreta": 5,
+      "cercania_pba": 8,
+      "interes_productores": 6,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 35,
+      "commercial_score": 30,
+      "subtema": "agro",
+      "tema": "girasol",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Informa sobre la siembra y cosecha de girasol pero centrada en el NEA, lejos de nuestra zona.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        40,
+        30
+      ]
     }
   },
   "indice": {
@@ -26010,7 +26078,11 @@
       "https://agroempresario.com/publicacion/124491/caminos-rurales-de-olavarria-licitan-3-788-millones": "2026-12-04",
       "https://agroempresario.com/publicacion/124499/ignacio-lupion-impulsa-inversiones-europeas-en-salta": "2026-12-04",
       "https://noticiasagropecuarias.com/2026/12/04/avanzan-las-siembras-de-maiz-y-sorgo-con-focos-puntuales-de-falta-de-humedad": "2026-12-04",
-      "https://lamarcadelincoln.com.ar/la-justicia-ordeno-a-lincoln-explicar-como-administra-los-fondos-de-la-tasa-vial": "2026-12-04"
+      "https://lamarcadelincoln.com.ar/la-justicia-ordeno-a-lincoln-explicar-como-administra-los-fondos-de-la-tasa-vial": "2026-12-04",
+      "https://lanacion.com.ar/economia/campo/cierre-de-semana-con-altibajos-en-el-mercado-agroganadero-de-canuelas-nid04122026": "2026-12-04",
+      "https://lanacion.com.ar/economia/campo/apuesta-en-alza-la-colza-ya-supera-las-130000-hectareas-y-gana-terreno-como-negocio-nid04122026": "2026-12-04",
+      "https://agroempresario.com/publicacion/124502/caminos-rurales-de-junin-mantenimiento-sobre-1-800-kilometros-en-2026": "2026-12-04",
+      "https://noticiasagropecuarias.com/2026/12/04/girasol-se-termina-la-siembra-y-se-acerca-del-inicio-de-la-cosecha": "2026-12-04"
     },
     "titulo": {
       "clima hoy en tucuman el pronostico del tiempo para este 23 noviembre 2026": "2026-11-23",
@@ -27616,7 +27688,11 @@
       "caminos rurales de olavarria licitan 3 788 millones": "2026-12-04",
       "ignacio lupion impulsa inversiones europeas en salta": "2026-12-04",
       "avanzan las siembras de maiz y sorgo con focos puntuales de falta de humedad": "2026-12-04",
-      "la justicia ordeno a lincoln explicar como administra los fondos de la tasa vial": "2026-12-04"
+      "la justicia ordeno a lincoln explicar como administra los fondos de la tasa vial": "2026-12-04",
+      "cierre de semana con altibajos en el mercado agroganadero de canuelas": "2026-12-04",
+      "apuesta en alza la colza ya supera las 130 000 hectareas y gana terreno como negocio": "2026-12-04",
+      "caminos rurales de junin mantenimiento sobre 1 800 kilometros en 2026": "2026-12-04",
+      "girasol se termina la siembra y se acerca el inicio de la cosecha": "2026-12-04"
     },
     "hash": {
       "3411f7569ec0eadd": "2026-11-23",
@@ -29222,105 +29298,14 @@
       "a6a8ac500e2ba3d5": "2026-12-04",
       "7dc9845656a7b82d": "2026-12-04",
       "ba518fb5a378059c": "2026-12-04",
-      "8454d929dd1b4b37": "2026-12-04"
+      "8454d929dd1b4b37": "2026-12-04",
+      "7b7d3d3a128eaaae": "2026-12-04",
+      "f953623adc124b27": "2026-12-04",
+      "159fd18097391b7d": "2026-12-04",
+      "885c1cc1be13f7d8": "2026-12-04"
     }
   },
   "elegidas": [
-    {
-      "id": "dc0cef6253f2",
-      "cuando": "2026-11-26T17:45-03:00",
-      "titulo_original": "Un 20% de las empresas agropecuarias están “con problemas o en problemas”",
-      "descripcion": "Según la consultora Zorraquín + Meneses, se trata de establecimientos donde las causas de su situación van desde una deuda de arrastre, falta de escala hasta daño climático",
-      "fuente": "LA NACION Campo",
-      "url": "https://www.lanacion.com.ar/economia/campo/un-20-de-las-empresas-agropecuarias-estan-con-problemas-o-en-problemas-nid26112026/",
-      "titular": "Alerta en el campo: 20% de las empresas agropecuarias afronta problemas financieros",
-      "volanta": "Empresas",
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 8,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 64,
-        "commercial_score": 60,
-        "subtema": "empresas",
-        "tema": "crisis agropecuaria",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Informe sobre la situación financiera de las empresas agropecuarias que genera debate y preocupación entre productores.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": false,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-26T17:45:00-03:00"
-    },
-    {
-      "id": "7838fd41277a",
-      "cuando": "2026-11-26T17:45-03:00",
-      "titulo_original": "El Río Colorado se desborda y crece la tensión en La Pampa: Piden declarar la emergencia hídrica y acusan a la provincia de “inacción, desidia e inoperancia” ante los pozos petroleros inundados",
-      "descripcion": "La Cuenca del Río Colorado, al sur de La Pampa y en el límite con la Patagonia, atraviesa un período de importantes crecidas, no tanto provocadas por las lluvias sino por el acelerado deshielo de la Cordillera, que en este año Niño tan intenso acumuló mucha nieve y ahora genera problemas aguas abajo",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/el-rio-colorado-se-desborda-y-crece-la-tension-en-la-pampa-piden-declarar-la-emergencia-hidrica-y-acusan-a-la-provincia-de-inaccion-desidia-e-inoperancia-ante-los-pozos-petroleros/",
-      "titular": "Río Colorado: crecida y alerta por pozos petroleros inundados",
-      "volanta": "Clima y Ambiente",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 18,
-        "cercania_pba": 5,
-        "interes_productores": 8,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 62,
-        "commercial_score": 40,
-        "subtema": "agro",
-        "tema": "desborde río colorado",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Desborde del Río Colorado y emergencia hídrica en La Pampa con pozos petroleros inundados.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-26T17:45:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "966f38d3-ec9b-403f-a407-60e2574c7282",
-          "slug": "crecida-del-rio-colorado-en-la-pampa-alerta-por-pozos-f7bce4",
-          "url": "https://www.diariolacampaña.com.ar/n/crecida-del-rio-colorado-en-la-pampa-alerta-por-pozos-f7bce4",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18401440672202745",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_7838fd41277a_portada.jpg"
-    },
     {
       "id": "37a8f5631fe6",
       "cuando": "2026-11-26T19:00-03:00",
@@ -34081,9 +34066,133 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_5d9489e0bddd_portada.jpg"
+    },
+    {
+      "id": "642c288d34bc",
+      "cuando": "2026-12-04T17:45-03:00",
+      "titulo_original": "Relación Insumo-Producto: Pagar un flete cuesta más soja, maíz y trigo que el promedio de cinco años",
+      "descripcion": "CONINAGRO analizó el poder de compra de siete productos clave de la producción agropecuaria en Argentina: soja, maíz, trigo, ternero, novillito, leche y yerba. Este indicador mide la capacidad de estos productos para adquirir una amplia gama de insumos, costos e inversiones del sector, que incluyen ",
+      "fuente": "Agrositio",
+      "url": "https://www.agrositio.com.ar/noticia/249661-relacion-insumo-producto-pagar-un-flete-cuesta-mas-soja-maiz-y-trigo-que-el-promedio-de-cinco-anos.html",
+      "titular": "Soja, maíz y trigo: pagar el flete exige más cosecha",
+      "volanta": "Mercados",
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 10,
+        "cercania_pba": 15,
+        "interes_productores": 14,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 70,
+        "commercial_score": 60,
+        "subtema": "mercados",
+        "tema": "fletes",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Los costos de fletes e insumos afectan directamente el bolsillo de cualquier productor de Chivilcoy y la región.",
+        "tema_doc": "costos",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": true
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-04T17:45:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "0aa3c834-f412-42da-88f9-b0cc42c11743",
+          "slug": "el-costo-del-flete-exige-mas-soja-maiz-y-trigo-que-el-promedio-8a3ce7",
+          "url": "https://www.diariolacampaña.com.ar/n/el-costo-del-flete-exige-mas-soja-maiz-y-trigo-que-el-promedio-8a3ce7",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18135958990607698",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_642c288d34bc_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "11f5ceed9126",
+      "rep": {
+        "id": "11f5ceed9126",
+        "fuente": "Agroempresario",
+        "tipo_fuente": "medio",
+        "source_url": "https://agroempresario.com/news-sitemap.xml/",
+        "url": "https://agroempresario.com/publicacion/124502/caminos-rurales-de-junin-mantenimiento-sobre-1-800-kilometros-en-2026/",
+        "canonical_url": "https://agroempresario.com/publicacion/124502/caminos-rurales-de-junin-mantenimiento-sobre-1-800-kilometros-en-2026",
+        "titulo": "Caminos rurales de Junín: mantenimiento sobre 1.800 kilómetros en 2026",
+        "titulo_norm": "caminos rurales de junin mantenimiento sobre 1 800 kilometros en 2026",
+        "descripcion": "El Municipio mantendrá la gestión mixta de la red vial rural y anticipó ajustes en el esquema de trabajo para 2027",
+        "imagen_url": "https://cdn.agroempresario.com/images/posts/23d5c6780532e67bca889bc9bbc93f3c50e510b0abe4db66_840.jpg",
+        "autor": "",
+        "publicado": "2026-12-04T14:00-03:00",
+        "capturado": "2026-12-04T17:45-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "159fd18097391b7d",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "11f5ceed9126",
+          "fuente": "Agroempresario",
+          "tipo_fuente": "medio",
+          "source_url": "https://agroempresario.com/news-sitemap.xml/",
+          "url": "https://agroempresario.com/publicacion/124502/caminos-rurales-de-junin-mantenimiento-sobre-1-800-kilometros-en-2026/",
+          "canonical_url": "https://agroempresario.com/publicacion/124502/caminos-rurales-de-junin-mantenimiento-sobre-1-800-kilometros-en-2026",
+          "titulo": "Caminos rurales de Junín: mantenimiento sobre 1.800 kilómetros en 2026",
+          "titulo_norm": "caminos rurales de junin mantenimiento sobre 1 800 kilometros en 2026",
+          "descripcion": "El Municipio mantendrá la gestión mixta de la red vial rural y anticipó ajustes en el esquema de trabajo para 2027",
+          "imagen_url": "https://cdn.agroempresario.com/images/posts/23d5c6780532e67bca889bc9bbc93f3c50e510b0abe4db66_840.jpg",
+          "autor": "",
+          "publicado": "2026-12-04T14:00-03:00",
+          "capturado": "2026-12-04T17:45-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "159fd18097391b7d",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 14,
+        "cercania_pba": 15,
+        "interes_productores": 12,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 66,
+        "commercial_score": 50,
+        "subtema": "agro",
+        "tema": "caminos rurales",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Trata sobre caminos rurales en Junín, partido vecino, lo cual interesa a los productores que sacan la producción por la zona.",
+        "tema_doc": "costos",
+        "urgente": false,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": true,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-04T17:45-03:00"
+    },
     {
       "id": "4c3998b57735",
       "rep": {
@@ -34293,74 +34402,6 @@
       "cuando": "2026-12-04T16:30-03:00"
     },
     {
-      "id": "ea97ec1b3dd1",
-      "rep": {
-        "id": "ea97ec1b3dd1",
-        "fuente": "Agroempresario",
-        "tipo_fuente": "medio",
-        "source_url": "https://agroempresario.com/news-sitemap.xml/",
-        "url": "https://agroempresario.com/publicacion/124480/las-camelias-compro-fepasa-y-amplia-su-escala-avicola/",
-        "canonical_url": "https://agroempresario.com/publicacion/124480/las-camelias-compro-fepasa-y-amplia-su-escala-avicola",
-        "titulo": "Las Camelias compró Fepasa y amplía su escala avícola",
-        "titulo_norm": "las camelias compro fepasa y amplia su escala avicola",
-        "descripcion": "La operación incorpora 19,4 millones de aves faenadas entre enero y octubre y eleva al 13% la participación del grupo en el mercado nacional",
-        "imagen_url": "https://cdn.agroempresario.com/images/posts/68ff6568850aa90922019fd8e264566003bd59e70c5e3630_840.jpg",
-        "autor": "",
-        "publicado": "2026-12-04T13:00-03:00",
-        "capturado": "2026-12-04T16:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "800caae689744303",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "ea97ec1b3dd1",
-          "fuente": "Agroempresario",
-          "tipo_fuente": "medio",
-          "source_url": "https://agroempresario.com/news-sitemap.xml/",
-          "url": "https://agroempresario.com/publicacion/124480/las-camelias-compro-fepasa-y-amplia-su-escala-avicola/",
-          "canonical_url": "https://agroempresario.com/publicacion/124480/las-camelias-compro-fepasa-y-amplia-su-escala-avicola",
-          "titulo": "Las Camelias compró Fepasa y amplía su escala avícola",
-          "titulo_norm": "las camelias compro fepasa y amplia su escala avicola",
-          "descripcion": "La operación incorpora 19,4 millones de aves faenadas entre enero y octubre y eleva al 13% la participación del grupo en el mercado nacional",
-          "imagen_url": "https://cdn.agroempresario.com/images/posts/68ff6568850aa90922019fd8e264566003bd59e70c5e3630_840.jpg",
-          "autor": "",
-          "publicado": "2026-12-04T13:00-03:00",
-          "capturado": "2026-12-04T16:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "800caae689744303",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 15,
-        "cercania_pba": 10,
-        "interes_productores": 10,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 62,
-        "commercial_score": 70,
-        "subtema": "empresas",
-        "tema": "las camelias",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Una gran fusión en el sector avícola nacional, de interés para la industria pero sin impacto directo local inmediato.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": true
-      },
-      "cuando": "2026-12-04T16:30-03:00"
-    },
-    {
       "id": "b9cd3a0681c3",
       "rep": {
         "id": "b9cd3a0681c3",
@@ -34495,74 +34536,6 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-04T16:30-03:00"
-    },
-    {
-      "id": "642c288d34bc",
-      "rep": {
-        "id": "642c288d34bc",
-        "fuente": "Agrositio",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-        "url": "https://www.agrositio.com.ar/noticia/249661-relacion-insumo-producto-pagar-un-flete-cuesta-mas-soja-maiz-y-trigo-que-el-promedio-de-cinco-anos.html",
-        "canonical_url": "https://agrositio.com.ar/noticia/249661-relacion-insumo-producto-pagar-un-flete-cuesta-mas-soja-maiz-y-trigo-que-el-promedio-de-cinco-anos.html",
-        "titulo": "Relación Insumo-Producto: Pagar un flete cuesta más soja, maíz y trigo que el promedio de cinco años",
-        "titulo_norm": "relacion insumo producto pagar un flete cuesta mas soja maiz y trigo que el promedio de cinco anos",
-        "descripcion": "CONINAGRO analizó el poder de compra de siete productos clave de la producción agropecuaria en Argentina: soja, maíz, trigo, ternero, novillito, leche y yerba. Este indicador mide la capacidad de estos productos para adquirir una amplia gama de insumos, costos e inversiones del sector, que incluyen herbicidas, fletes, maquinaria y otras 20 variables analizadas....",
-        "imagen_url": "https:/imagenesweb/contenidos/h_249661_50006392.jpg",
-        "autor": "info@agrositio.com (Agrositio)",
-        "publicado": "2026-12-04T13:49-03:00",
-        "capturado": "2026-12-04T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "fbbb96e3e8b404fc",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "642c288d34bc",
-          "fuente": "Agrositio",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-          "url": "https://www.agrositio.com.ar/noticia/249661-relacion-insumo-producto-pagar-un-flete-cuesta-mas-soja-maiz-y-trigo-que-el-promedio-de-cinco-anos.html",
-          "canonical_url": "https://agrositio.com.ar/noticia/249661-relacion-insumo-producto-pagar-un-flete-cuesta-mas-soja-maiz-y-trigo-que-el-promedio-de-cinco-anos.html",
-          "titulo": "Relación Insumo-Producto: Pagar un flete cuesta más soja, maíz y trigo que el promedio de cinco años",
-          "titulo_norm": "relacion insumo producto pagar un flete cuesta mas soja maiz y trigo que el promedio de cinco anos",
-          "descripcion": "CONINAGRO analizó el poder de compra de siete productos clave de la producción agropecuaria en Argentina: soja, maíz, trigo, ternero, novillito, leche y yerba. Este indicador mide la capacidad de estos productos para adquirir una amplia gama de insumos, costos e inversiones del sector, que incluyen herbicidas, fletes, maquinaria y otras 20 variables analizadas....",
-          "imagen_url": "https:/imagenesweb/contenidos/h_249661_50006392.jpg",
-          "autor": "info@agrositio.com (Agrositio)",
-          "publicado": "2026-12-04T13:49-03:00",
-          "capturado": "2026-12-04T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "fbbb96e3e8b404fc",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 70,
-        "commercial_score": 60,
-        "subtema": "mercados",
-        "tema": "fletes",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Los costos de fletes e insumos afectan directamente el bolsillo de cualquier productor de Chivilcoy y la región.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": true
-      },
-      "cuando": "2026-12-04T14:01-03:00"
     },
     {
       "id": "5a8c23f878a7",
@@ -34828,74 +34801,6 @@
         "tema_doc": "sanidad",
         "urgente": false,
         "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-04T14:01-03:00"
-    },
-    {
-      "id": "eaf49e197551",
-      "rep": {
-        "id": "eaf49e197551",
-        "fuente": "Bolsa de Comercio de Rosario",
-        "tipo_fuente": "oficial",
-        "source_url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal",
-        "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/mercado-de-17",
-        "canonical_url": "https://bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/mercado-de-17",
-        "titulo": "Mercado de reproductores: Una zafra de toros que confirma la recuperación de la cría",
-        "titulo_norm": "mercado de reproductores una zafra de toros que confirma la recuperacion de la cria",
-        "descripcion": "Tal como se anticipaba al inicio de la temporada de venta de reproductores, 2026 se perfila como un año de relativa firmeza, tanto en volúmenes comercializados como en valores.",
-        "imagen_url": "https://www.bcr.com.ar/sites/default/files/styles/cover_open_graph/public/rosgan_portadab_3.png?itok=JuOVzHs5",
-        "autor": "",
-        "publicado": "2026-12-03T09:00-03:00",
-        "capturado": "2026-12-04T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "5904d0fa93c4f9cc",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "eaf49e197551",
-          "fuente": "Bolsa de Comercio de Rosario",
-          "tipo_fuente": "oficial",
-          "source_url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal",
-          "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/mercado-de-17",
-          "canonical_url": "https://bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/mercado-de-17",
-          "titulo": "Mercado de reproductores: Una zafra de toros que confirma la recuperación de la cría",
-          "titulo_norm": "mercado de reproductores una zafra de toros que confirma la recuperacion de la cria",
-          "descripcion": "Tal como se anticipaba al inicio de la temporada de venta de reproductores, 2026 se perfila como un año de relativa firmeza, tanto en volúmenes comercializados como en valores.",
-          "imagen_url": "https://www.bcr.com.ar/sites/default/files/styles/cover_open_graph/public/rosgan_portadab_3.png?itok=JuOVzHs5",
-          "autor": "",
-          "publicado": "2026-12-03T09:00-03:00",
-          "capturado": "2026-12-04T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "5904d0fa93c4f9cc",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 14,
-        "cercania_pba": 15,
-        "interes_productores": 13,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 73,
-        "commercial_score": 80,
-        "subtema": "ganaderia",
-        "tema": "zafra de toros",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Balance positivo de la zafra de reproductores, un dato central para los criadores de la cuenca ganadera zonal.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 7,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
@@ -38017,8 +37922,8 @@
       "cuando": "2026-12-03T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-04T17:10:43-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-04T17:51:24-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-11-26T18:25:00-03:00": {
       "bloque": "viral",
@@ -44517,7 +44422,8 @@
     "4c3998b57735": "2026-12-04T16:30",
     "55512c40ca2e": "2026-12-04T16:30",
     "c68aec9677dc": "2026-12-04T16:30",
-    "a8842c8efb71": "2026-12-04T16:30"
+    "a8842c8efb71": "2026-12-04T16:30",
+    "11f5ceed9126": "2026-12-04T17:45"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
