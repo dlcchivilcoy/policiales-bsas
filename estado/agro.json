@@ -24471,6 +24471,94 @@
         40,
         30
       ]
+    },
+    "ae50a5fd7a5d29c7": {
+      "conversacion": 3,
+      "historia_concreta": 5,
+      "cercania_pba": 5,
+      "interes_productores": 4,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 28,
+      "commercial_score": 20,
+      "subtema": "empresas",
+      "tema": "ley de cabotaje",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es una ley de transporte fluvial que interesa más a los grandes exportadores que al productor de Chivilcoy.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "c737ebe482038805": {
+      "conversacion": 4,
+      "historia_concreta": 6,
+      "cercania_pba": 10,
+      "interes_productores": 8,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 39,
+      "commercial_score": 35,
+      "subtema": "agtech",
+      "tema": "bioinsumos",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Acuerdo institucional sobre bioinsumos entre cámaras, sin un impacto directo o una cara conocida en la zona.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "7e014cdc6d8ef69d": {
+      "conversacion": 5,
+      "historia_concreta": 4,
+      "cercania_pba": 10,
+      "interes_productores": 8,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 42,
+      "commercial_score": 32,
+      "subtema": "agro",
+      "tema": "logistica y transporte",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Proyección a 2035 sobre carga y rutas, un tema lejano y general para el día a día del productor.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        42,
+        41
+      ]
+    },
+    "d4bd98e7f19df934": {
+      "conversacion": 12,
+      "historia_concreta": 14,
+      "cercania_pba": 15,
+      "interes_productores": 6,
+      "impacto_economico": 2,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 56,
+      "commercial_score": 30,
+      "subtema": "agro",
+      "tema": "alerta senasa",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Alerta del Senasa por un producto trucho que se vende online, pero no es estrictamente del campo.",
+      "tema_doc": "sanidad",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        57,
+        56
+      ]
     }
   },
   "indice": {
@@ -26082,7 +26170,11 @@
       "https://lanacion.com.ar/economia/campo/cierre-de-semana-con-altibajos-en-el-mercado-agroganadero-de-canuelas-nid04122026": "2026-12-04",
       "https://lanacion.com.ar/economia/campo/apuesta-en-alza-la-colza-ya-supera-las-130000-hectareas-y-gana-terreno-como-negocio-nid04122026": "2026-12-04",
       "https://agroempresario.com/publicacion/124502/caminos-rurales-de-junin-mantenimiento-sobre-1-800-kilometros-en-2026": "2026-12-04",
-      "https://noticiasagropecuarias.com/2026/12/04/girasol-se-termina-la-siembra-y-se-acerca-del-inicio-de-la-cosecha": "2026-12-04"
+      "https://noticiasagropecuarias.com/2026/12/04/girasol-se-termina-la-siembra-y-se-acerca-del-inicio-de-la-cosecha": "2026-12-04",
+      "https://infocampo.com.ar/la-nueva-ley-de-cabotaje-fluye-tambien-en-diputados-celebran-los-agroexportadores-y-la-patagonia": "2026-12-04",
+      "https://bichosdecampo.com/cambiame-la-musica-aapresid-sigue-ampliando-su-mirada-sobre-el-negocio-agricola-y-ahora-se-acerco-a-los-bioinsumos-mediante-un-acuerdo-con-sus-fabricantes": "2026-12-04",
+      "https://news.agrofy.com.ar/noticia/217146/agro-mineria-sumaran-mas-20-millones-toneladas-carga-desafio-enfrenta-logistica-argentina": "2026-12-04",
+      "https://argentina.gob.ar/noticias/se-recomienda-no-consumir-vitafer-l-por-falta-de-autorizacion-y-posible-ingrediente-no": "2026-12-04"
     },
     "titulo": {
       "clima hoy en tucuman el pronostico del tiempo para este 23 noviembre 2026": "2026-11-23",
@@ -27692,7 +27784,11 @@
       "cierre de semana con altibajos en el mercado agroganadero de canuelas": "2026-12-04",
       "apuesta en alza la colza ya supera las 130 000 hectareas y gana terreno como negocio": "2026-12-04",
       "caminos rurales de junin mantenimiento sobre 1 800 kilometros en 2026": "2026-12-04",
-      "girasol se termina la siembra y se acerca el inicio de la cosecha": "2026-12-04"
+      "girasol se termina la siembra y se acerca el inicio de la cosecha": "2026-12-04",
+      "la nueva ley de cabotaje fluye tambien en diputados celebran los agroexportadores y la patagonia": "2026-12-04",
+      "cambiame la musica aapresid sigue ampliando su mirada sobre el negocio agricola y ahora se acerco a los bioinsumos mediante un acuerdo con sus fabricantes": "2026-12-04",
+      "el agro y la mineria sumaran mas de 20 millones de toneladas de carga": "2026-12-04",
+      "se recomienda no consumir vitafer l por falta de autorizacion y posible ingrediente no declarado": "2026-12-04"
     },
     "hash": {
       "3411f7569ec0eadd": "2026-11-23",
@@ -29302,7 +29398,11 @@
       "7b7d3d3a128eaaae": "2026-12-04",
       "f953623adc124b27": "2026-12-04",
       "159fd18097391b7d": "2026-12-04",
-      "885c1cc1be13f7d8": "2026-12-04"
+      "885c1cc1be13f7d8": "2026-12-04",
+      "ae50a5fd7a5d29c7": "2026-12-04",
+      "c737ebe482038805": "2026-12-04",
+      "7e014cdc6d8ef69d": "2026-12-04",
+      "d4bd98e7f19df934": "2026-12-04"
     }
   },
   "elegidas": [
@@ -34122,9 +34222,137 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_642c288d34bc_portada.jpg"
+    },
+    {
+      "id": "8d3543d4efd8",
+      "cuando": "2026-12-04T18:35-03:00",
+      "titulo_original": "La ‘hermana seca’ de El Niño: qué es La Niña y por qué el campo la sigue de cerca",
+      "descripcion": "La Niña es una fase fría del ENOS que provoca sequía en Argentina, afectando al campo y la producción agrícola. Descubrí cómo se forma y sus diferencias con El Niño.",
+      "fuente": "Infocampo",
+      "url": "https://www.infocampo.com.ar/la-nina-impacto-campo/",
+      "titular": "La Niña: qué es el fenómeno climático que golpea al agro",
+      "volanta": "Clima",
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 5,
+        "cercania_pba": 15,
+        "interes_productores": 12,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 65,
+        "commercial_score": 40,
+        "subtema": "agro",
+        "tema": "la niña",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Es una nota conceptual sobre el clima que preocupa a todos los productores de la zona.",
+        "tema_doc": "clima",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-04T18:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "7e13b28f-67f4-4039-9df4-ff06c8df5e1e",
+          "slug": "la-nina-y-su-impacto-en-el-agro-por-que-preocupa-la-falta-de-a4826b",
+          "url": "https://www.diariolacampaña.com.ar/n/la-nina-y-su-impacto-en-el-agro-por-que-preocupa-la-falta-de-a4826b",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "17921094192555463",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_8d3543d4efd8_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "8ad0943e7cce",
+      "rep": {
+        "id": "8ad0943e7cce",
+        "fuente": "Senasa",
+        "tipo_fuente": "oficial",
+        "source_url": "https://www.argentina.gob.ar/senasa/noticias/rss",
+        "url": "https://www.argentina.gob.ar/noticias/se-recomienda-no-consumir-vitafer-l-por-falta-de-autorizacion-y-posible-ingrediente-no",
+        "canonical_url": "https://argentina.gob.ar/noticias/se-recomienda-no-consumir-vitafer-l-por-falta-de-autorizacion-y-posible-ingrediente-no",
+        "titulo": "Se recomienda no consumir VITAFER-L por falta de autorización y posible ingrediente no declarado",
+        "titulo_norm": "se recomienda no consumir vitafer l por falta de autorizacion y posible ingrediente no declarado",
+        "descripcion": "El Servicio Nacional de Sanidad y Calidad Agroalimentaria (SENASA) recomienda no consumir el suplemento dietario marca VITAFER-L (500 ml, leyenda \"Tipo exportación\"), que se comercia en Mercado Libre, en algunas ocasiones publicado como \"VITALFER-L\". El producto no tiene autorización sanitaria ni registro de ingreso al país, por lo que no es posible garantizar su inocuidad ni su trazabilidad. El SENASA sugiere a quienes lo hayan adquirido que eviten consumirlo. Agencias sanitarias de Estados Unidos, Colombia, España, México y Chile detectaron en algunos lotes tadalafilo, un principio activo utilizado para tratar la disfunción eréctil. El mismo no figura en el rótulo y puede causar riesgos para la salud. En Colombia, el INVIMA informó el retiro del producto y advirtió que fue falsificado. Idioma EspañolImagen destacada: Categoría: Senasa destacadosGroups audience: Senasa",
+        "imagen_url": "https://www.argentina.gob.ar/sites/default/files/2026/12/whatsapp_image_2026-12-04_at_16.01.23.jpeg",
+        "autor": "fbravo",
+        "publicado": "2026-12-04T16:42-03:00",
+        "capturado": "2026-12-04T18:35-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "d4bd98e7f19df934",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "8ad0943e7cce",
+          "fuente": "Senasa",
+          "tipo_fuente": "oficial",
+          "source_url": "https://www.argentina.gob.ar/senasa/noticias/rss",
+          "url": "https://www.argentina.gob.ar/noticias/se-recomienda-no-consumir-vitafer-l-por-falta-de-autorizacion-y-posible-ingrediente-no",
+          "canonical_url": "https://argentina.gob.ar/noticias/se-recomienda-no-consumir-vitafer-l-por-falta-de-autorizacion-y-posible-ingrediente-no",
+          "titulo": "Se recomienda no consumir VITAFER-L por falta de autorización y posible ingrediente no declarado",
+          "titulo_norm": "se recomienda no consumir vitafer l por falta de autorizacion y posible ingrediente no declarado",
+          "descripcion": "El Servicio Nacional de Sanidad y Calidad Agroalimentaria (SENASA) recomienda no consumir el suplemento dietario marca VITAFER-L (500 ml, leyenda \"Tipo exportación\"), que se comercia en Mercado Libre, en algunas ocasiones publicado como \"VITALFER-L\". El producto no tiene autorización sanitaria ni registro de ingreso al país, por lo que no es posible garantizar su inocuidad ni su trazabilidad. El SENASA sugiere a quienes lo hayan adquirido que eviten consumirlo. Agencias sanitarias de Estados Unidos, Colombia, España, México y Chile detectaron en algunos lotes tadalafilo, un principio activo utilizado para tratar la disfunción eréctil. El mismo no figura en el rótulo y puede causar riesgos para la salud. En Colombia, el INVIMA informó el retiro del producto y advirtió que fue falsificado. Idioma EspañolImagen destacada: Categoría: Senasa destacadosGroups audience: Senasa",
+          "imagen_url": "https://www.argentina.gob.ar/sites/default/files/2026/12/whatsapp_image_2026-12-04_at_16.01.23.jpeg",
+          "autor": "fbravo",
+          "publicado": "2026-12-04T16:42-03:00",
+          "capturado": "2026-12-04T18:35-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "d4bd98e7f19df934",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 14,
+        "cercania_pba": 15,
+        "interes_productores": 6,
+        "impacto_economico": 2,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 56,
+        "commercial_score": 30,
+        "subtema": "agro",
+        "tema": "alerta senasa",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Alerta del Senasa por un producto trucho que se vende online, pero no es estrictamente del campo.",
+        "tema_doc": "sanidad",
+        "urgente": false,
+        "potencial_carrusel": 4,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          57,
+          56
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-04T18:35-03:00"
+    },
     {
       "id": "11f5ceed9126",
       "rep": {
@@ -34882,74 +35110,6 @@
       "cuando": "2026-12-04T14:01-03:00"
     },
     {
-      "id": "6c64726576e7",
-      "rep": {
-        "id": "6c64726576e7",
-        "fuente": "Clarín Rural",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.clarin.com/rss/rural/",
-        "url": "https://www.clarin.com/rural/granos-perdieron-poder-compra-flete-precisa-tonelada-maiz-trigo-hace-anos-costear-transporte-produccion_0_HyDyXJO5AA.html",
-        "canonical_url": "https://clarin.com/rural/granos-perdieron-poder-compra-flete-precisa-tonelada-maiz-trigo-hace-anos-costear-transporte-produccion_0_HyDyXJO5AA.html",
-        "titulo": "Los granos perdieron poder de compra ante el flete y se precisa una tonelada más de maíz y trigo que hace cinco años para costear el transporte de la producción",
-        "titulo_norm": "los granos perdieron poder de compra ante el flete y se precisa una tonelada mas de maiz y trigo que hace cinco anos para costear el transporte de la produccion",
-        "descripcion": "Así lo indica un informe de Coninagro. El viaje en camión se encareció un 24%, mientras que el incremento de los precios de los granos se ubicó por debajo,",
-        "imagen_url": "https://www.clarin.com/img/2019/10/06/8aSbOpaO_1200x630__1.jpg",
-        "autor": "Clarin.com - Home",
-        "publicado": "2026-12-04T10:23-03:00",
-        "capturado": "2026-12-04T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "f4f6828733b6dc0e",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "6c64726576e7",
-          "fuente": "Clarín Rural",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.clarin.com/rss/rural/",
-          "url": "https://www.clarin.com/rural/granos-perdieron-poder-compra-flete-precisa-tonelada-maiz-trigo-hace-anos-costear-transporte-produccion_0_HyDyXJO5AA.html",
-          "canonical_url": "https://clarin.com/rural/granos-perdieron-poder-compra-flete-precisa-tonelada-maiz-trigo-hace-anos-costear-transporte-produccion_0_HyDyXJO5AA.html",
-          "titulo": "Los granos perdieron poder de compra ante el flete y se precisa una tonelada más de maíz y trigo que hace cinco años para costear el transporte de la producción",
-          "titulo_norm": "los granos perdieron poder de compra ante el flete y se precisa una tonelada mas de maiz y trigo que hace cinco anos para costear el transporte de la produccion",
-          "descripcion": "Así lo indica un informe de Coninagro. El viaje en camión se encareció un 24%, mientras que el incremento de los precios de los granos se ubicó por debajo,",
-          "imagen_url": "https://www.clarin.com/img/2019/10/06/8aSbOpaO_1200x630__1.jpg",
-          "autor": "Clarin.com - Home",
-          "publicado": "2026-12-04T10:23-03:00",
-          "capturado": "2026-12-04T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "f4f6828733b6dc0e",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 12,
-        "cercania_pba": 10,
-        "interes_productores": 14,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 68,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "fletes y granos",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "El costo del flete preocupa a todo productor que tiene que sacar la cosecha.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-04T14:01-03:00"
-    },
-    {
       "id": "8cb2c9d01114",
       "rep": {
         "id": "8cb2c9d01114",
@@ -35430,74 +35590,6 @@
       "cuando": "2026-12-04T10:10-03:00"
     },
     {
-      "id": "309e9f168c13",
-      "rep": {
-        "id": "309e9f168c13",
-        "fuente": "Agrofy News",
-        "tipo_fuente": "medio",
-        "source_url": "https://news.agrofy.com.ar/rss.xml",
-        "url": "https://news.agrofy.com.ar/noticia/217135/faltan-lluvias-region-nucleo-maiz-temprano-llega-floracion-agua-justa-depende-diciembre",
-        "canonical_url": "https://news.agrofy.com.ar/noticia/217135/faltan-lluvias-region-nucleo-maiz-temprano-llega-floracion-agua-justa-depende-diciembre",
-        "titulo": "Faltan lluvias en la región núcleo: el maíz temprano llega a la floración con el agua justa y depende de diciembre",
-        "titulo_norm": "faltan lluvias en la region nucleo el maiz temprano llega a la floracion con el agua justa y depende de diciembre",
-        "descripcion": "El 90 % de los suelos están con la humedad ajustada; noviembre marcó un déficit de precipitaciones",
-        "imagen_url": "https://news.agrofystatic.com/portadas/maiz_3.jpeg",
-        "autor": "",
-        "publicado": "2026-12-04T08:54-03:00",
-        "capturado": "2026-12-04T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "2223e990607d36bf",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "309e9f168c13",
-          "fuente": "Agrofy News",
-          "tipo_fuente": "medio",
-          "source_url": "https://news.agrofy.com.ar/rss.xml",
-          "url": "https://news.agrofy.com.ar/noticia/217135/faltan-lluvias-region-nucleo-maiz-temprano-llega-floracion-agua-justa-depende-diciembre",
-          "canonical_url": "https://news.agrofy.com.ar/noticia/217135/faltan-lluvias-region-nucleo-maiz-temprano-llega-floracion-agua-justa-depende-diciembre",
-          "titulo": "Faltan lluvias en la región núcleo: el maíz temprano llega a la floración con el agua justa y depende de diciembre",
-          "titulo_norm": "faltan lluvias en la region nucleo el maiz temprano llega a la floracion con el agua justa y depende de diciembre",
-          "descripcion": "El 90 % de los suelos están con la humedad ajustada; noviembre marcó un déficit de precipitaciones",
-          "imagen_url": "https://news.agrofystatic.com/portadas/maiz_3.jpeg",
-          "autor": "",
-          "publicado": "2026-12-04T08:54-03:00",
-          "capturado": "2026-12-04T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "2223e990607d36bf",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 78,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "maíz temprano",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Preocupa a los productores de la zona porque el maíz temprano está jugado con la humedad.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-04T10:10-03:00"
-    },
-    {
       "id": "e950ed927715",
       "rep": {
         "id": "e950ed927715",
@@ -35770,74 +35862,6 @@
       "cuando": "2026-12-04T08:55-03:00"
     },
     {
-      "id": "dde33898982b",
-      "rep": {
-        "id": "dde33898982b",
-        "fuente": "El Regional Digital",
-        "tipo_fuente": "medio",
-        "source_url": "https://elregionaldigital.com.ar/feed/",
-        "url": "https://elregionaldigital.com.ar/violento-robo-sufrio-un-matrimonio-de-productores-rurales-en-gral-alvear/",
-        "canonical_url": "https://elregionaldigital.com.ar/violento-robo-sufrio-un-matrimonio-de-productores-rurales-en-gral-alvear",
-        "titulo": "Violento robo sufrio un matrimonio de productores rurales en Gral. Alvear",
-        "titulo_norm": "violento robo sufrio un matrimonio de productores rurales en gral alvear",
-        "descripcion": "Un grave hecho de inseguridad rural sacude por estas horas a la región y mantiene en vilo a los vecinos y productores del centro bonaerense. Tres sujetos armados irrumpieron en un campo ubicado en el Cuartel VI del partido de General Alvear, redujeron al propietario del lugar y a su esposa, y tras mantenerlo maniatados",
-        "imagen_url": "",
-        "autor": "ciri340043",
-        "publicado": "2026-12-04T08:21-03:00",
-        "capturado": "2026-12-04T08:55-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "bada69dda0cfc5f5",
-        "localidad_medio": "9 de Julio"
-      },
-      "grupo": [
-        {
-          "id": "dde33898982b",
-          "fuente": "El Regional Digital",
-          "tipo_fuente": "medio",
-          "source_url": "https://elregionaldigital.com.ar/feed/",
-          "url": "https://elregionaldigital.com.ar/violento-robo-sufrio-un-matrimonio-de-productores-rurales-en-gral-alvear/",
-          "canonical_url": "https://elregionaldigital.com.ar/violento-robo-sufrio-un-matrimonio-de-productores-rurales-en-gral-alvear",
-          "titulo": "Violento robo sufrio un matrimonio de productores rurales en Gral. Alvear",
-          "titulo_norm": "violento robo sufrio un matrimonio de productores rurales en gral alvear",
-          "descripcion": "Un grave hecho de inseguridad rural sacude por estas horas a la región y mantiene en vilo a los vecinos y productores del centro bonaerense. Tres sujetos armados irrumpieron en un campo ubicado en el Cuartel VI del partido de General Alvear, redujeron al propietario del lugar y a su esposa, y tras mantenerlo maniatados",
-          "imagen_url": "",
-          "autor": "ciri340043",
-          "publicado": "2026-12-04T08:21-03:00",
-          "capturado": "2026-12-04T08:55-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "bada69dda0cfc5f5",
-          "localidad_medio": "9 de Julio"
-        }
-      ],
-      "score": {
-        "conversacion": 24,
-        "historia_concreta": 20,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 82,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "inseguridad rural",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Indigna y preocupa porque es un violento robo a productores rurales de la región.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 2,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": true,
-        "suceso": true,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-04T08:55-03:00"
-    },
-    {
       "id": "ac33ed6f666b",
       "rep": {
         "id": "ac33ed6f666b",
@@ -36105,74 +36129,6 @@
         "tema_doc": "campana",
         "urgente": false,
         "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-03T18:35-03:00"
-    },
-    {
-      "id": "3f2dbd7c8667",
-      "rep": {
-        "id": "3f2dbd7c8667",
-        "fuente": "Noticias AgroPecuarias",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.noticiasagropecuarias.com/feed/",
-        "url": "https://www.noticiasagropecuarias.com/2026/12/03/el-costo-del-flete-exige-mas-soja-maiz-y-trigo-que-el-promedio-de-5-anos/",
-        "canonical_url": "https://noticiasagropecuarias.com/2026/12/03/el-costo-del-flete-exige-mas-soja-maiz-y-trigo-que-el-promedio-de-5-anos",
-        "titulo": "El costo del flete exige más soja, maíz y trigo que el promedio de 5 años",
-        "titulo_norm": "el costo del flete exige mas soja maiz y trigo que el promedio de 5 anos",
-        "descripcion": "Un relevamiento de Coninagro de la relación insumo-producto encontró que hoy cubrir un traslado de 300 km demanda más grano. El maíz lidera el deterioro relativo. (NAP) Un nuevo informe...",
-        "imagen_url": "",
-        "autor": "Gabriel Quaizel",
-        "publicado": "2026-12-03T18:06-03:00",
-        "capturado": "2026-12-03T18:35-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "131cf32c5571226f",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "3f2dbd7c8667",
-          "fuente": "Noticias AgroPecuarias",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.noticiasagropecuarias.com/feed/",
-          "url": "https://www.noticiasagropecuarias.com/2026/12/03/el-costo-del-flete-exige-mas-soja-maiz-y-trigo-que-el-promedio-de-5-anos/",
-          "canonical_url": "https://noticiasagropecuarias.com/2026/12/03/el-costo-del-flete-exige-mas-soja-maiz-y-trigo-que-el-promedio-de-5-anos",
-          "titulo": "El costo del flete exige más soja, maíz y trigo que el promedio de 5 años",
-          "titulo_norm": "el costo del flete exige mas soja maiz y trigo que el promedio de 5 anos",
-          "descripcion": "Un relevamiento de Coninagro de la relación insumo-producto encontró que hoy cubrir un traslado de 300 km demanda más grano. El maíz lidera el deterioro relativo. (NAP) Un nuevo informe...",
-          "imagen_url": "",
-          "autor": "Gabriel Quaizel",
-          "publicado": "2026-12-03T18:06-03:00",
-          "capturado": "2026-12-03T18:35-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "131cf32c5571226f",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 70,
-        "commercial_score": 65,
-        "subtema": "agro",
-        "tema": "fletes",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "El impacto del costo del flete preocupa directamente al bolsillo de los productores zonales.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 6,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
@@ -36653,74 +36609,6 @@
         "tema_doc": "campana",
         "urgente": false,
         "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-03T16:30-03:00"
-    },
-    {
-      "id": "deb394f91866",
-      "rep": {
-        "id": "deb394f91866",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/la-maquina-de-comer-granos-segun-coninagro-el-maiz-y-el-trigo-deben-entregar-20-mas-que-el-promedio-de-los-ultimos-cinco-anos-para-pagar-el-flete/",
-        "canonical_url": "https://bichosdecampo.com/la-maquina-de-comer-granos-segun-coninagro-el-maiz-y-el-trigo-deben-entregar-20-mas-que-el-promedio-de-los-ultimos-cinco-anos-para-pagar-el-flete",
-        "titulo": "La máquina de comer granos: Según Coninagro, el maíz y el trigo deben entregar 20% más que el promedio de los últimos cinco años para pagar el flete",
-        "titulo_norm": "la maquina de comer granos segun coninagro el maiz y el trigo deben entregar 20 mas que el promedio de los ultimos cinco anos para pagar el flete",
-        "descripcion": "El costo de sacar la producción del campo volvió ser protagonista en la cuenta de los márgenes de los productores agrícolas. Un informe de Coninagro mostró que pagar un flete de 300 kilómetros requiere hoy entregar más soja, maíz y trigo que lo que demandaba ese mismo servicio en promedio durante los últimos cinco años. […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-03-160327.png",
-        "autor": "Bichos de campo",
-        "publicado": "2026-12-03T16:08-03:00",
-        "capturado": "2026-12-03T16:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "6beeda4db5513ec6",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "deb394f91866",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/la-maquina-de-comer-granos-segun-coninagro-el-maiz-y-el-trigo-deben-entregar-20-mas-que-el-promedio-de-los-ultimos-cinco-anos-para-pagar-el-flete/",
-          "canonical_url": "https://bichosdecampo.com/la-maquina-de-comer-granos-segun-coninagro-el-maiz-y-el-trigo-deben-entregar-20-mas-que-el-promedio-de-los-ultimos-cinco-anos-para-pagar-el-flete",
-          "titulo": "La máquina de comer granos: Según Coninagro, el maíz y el trigo deben entregar 20% más que el promedio de los últimos cinco años para pagar el flete",
-          "titulo_norm": "la maquina de comer granos segun coninagro el maiz y el trigo deben entregar 20 mas que el promedio de los ultimos cinco anos para pagar el flete",
-          "descripcion": "El costo de sacar la producción del campo volvió ser protagonista en la cuenta de los márgenes de los productores agrícolas. Un informe de Coninagro mostró que pagar un flete de 300 kilómetros requiere hoy entregar más soja, maíz y trigo que lo que demandaba ese mismo servicio en promedio durante los últimos cinco años. […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-03-160327.png",
-          "autor": "Bichos de campo",
-          "publicado": "2026-12-03T16:08-03:00",
-          "capturado": "2026-12-03T16:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "6beeda4db5513ec6",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 14,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 77,
-        "commercial_score": 70,
-        "subtema": "agro",
-        "tema": "fletes",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "El costo del flete impacta de lleno en el bolsillo del productor de la zona para sacar la cosecha.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 8,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
@@ -37510,74 +37398,6 @@
       "cuando": "2026-12-03T12:05-03:00"
     },
     {
-      "id": "8d3543d4efd8",
-      "rep": {
-        "id": "8d3543d4efd8",
-        "fuente": "Infocampo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.infocampo.com.ar/feed/",
-        "url": "https://www.infocampo.com.ar/la-nina-impacto-campo/",
-        "canonical_url": "https://infocampo.com.ar/la-nina-impacto-campo",
-        "titulo": "La ‘hermana seca’ de El Niño: qué es La Niña y por qué el campo la sigue de cerca",
-        "titulo_norm": "la hermana seca de el nino que es la nina y por que el campo la sigue de cerca",
-        "descripcion": "La Niña es una fase fría del ENOS que provoca sequía en Argentina, afectando al campo y la producción agrícola. Descubrí cómo se forma y sus diferencias con El Niño.",
-        "imagen_url": "",
-        "autor": "infocampo",
-        "publicado": "2026-12-03T09:25-03:00",
-        "capturado": "2026-12-03T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "12cd033fe08d19a7",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "8d3543d4efd8",
-          "fuente": "Infocampo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.infocampo.com.ar/feed/",
-          "url": "https://www.infocampo.com.ar/la-nina-impacto-campo/",
-          "canonical_url": "https://infocampo.com.ar/la-nina-impacto-campo",
-          "titulo": "La ‘hermana seca’ de El Niño: qué es La Niña y por qué el campo la sigue de cerca",
-          "titulo_norm": "la hermana seca de el nino que es la nina y por que el campo la sigue de cerca",
-          "descripcion": "La Niña es una fase fría del ENOS que provoca sequía en Argentina, afectando al campo y la producción agrícola. Descubrí cómo se forma y sus diferencias con El Niño.",
-          "imagen_url": "",
-          "autor": "infocampo",
-          "publicado": "2026-12-03T09:25-03:00",
-          "capturado": "2026-12-03T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "12cd033fe08d19a7",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 5,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 65,
-        "commercial_score": 40,
-        "subtema": "agro",
-        "tema": "la niña",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Es una nota conceptual sobre el clima que preocupa a todos los productores de la zona.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-03T10:10-03:00"
-    },
-    {
       "id": "15a9df52c9c6",
       "rep": {
         "id": "15a9df52c9c6",
@@ -37922,30 +37742,9 @@
       "cuando": "2026-12-03T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-04T18:10:41-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-04T18:40:15-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
-    "2026-11-26T18:25:00-03:00": {
-      "bloque": "viral",
-      "items": [
-        {
-          "titular": "La tucura sapo arrasa campos en Santa Cruz desde 2005",
-          "url": "https://www.lanacion.com.ar/economia/campo/como-si-le-hubieran-dado-vitaminas-la-tucura-sapo-avanza-en-los-campos-de-la-patagonia-y-donde-pasa-nid26112026/",
-          "fuente": "La Nación",
-          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-11-26_1825_viral/viral.mp4",
-          "duracion": 22.0,
-          "con": "video"
-        }
-      ],
-      "publicado": {
-        "instagram": {
-          "id": "18122487259964330"
-        },
-        "facebook": {
-          "omitido": "el Facebook de agro ya tiene 4 posteos en 24 h (tope 6, 2 reservados para lo propio)"
-        }
-      }
-    },
     "2026-11-26T19:00:00-03:00": {
       "dia": "2026-11-26",
       "bloque": "participa",
@@ -44430,7 +44229,8 @@
     "55512c40ca2e": "2026-12-04T16:30",
     "c68aec9677dc": "2026-12-04T16:30",
     "a8842c8efb71": "2026-12-04T16:30",
-    "11f5ceed9126": "2026-12-04T17:45"
+    "11f5ceed9126": "2026-12-04T17:45",
+    "8ad0943e7cce": "2026-12-04T18:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
