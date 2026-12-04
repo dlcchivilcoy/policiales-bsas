@@ -22887,6 +22887,30 @@
         43,
         30
       ]
+    },
+    "61329a9076165ca2": {
+      "conversacion": 14,
+      "historia_concreta": 14,
+      "cercania_pba": 10,
+      "interes_productores": 10,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 61,
+      "commercial_score": 45,
+      "subtema": "empresas",
+      "tema": "inta campos",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Genera debate en la zona por la venta de tierras del INTA, aunque no afecta de forma directa al bolsillo del productor.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        59,
+        63
+      ]
     }
   },
   "indice": {
@@ -24413,7 +24437,8 @@
       "https://tn.com.ar/campo/2026/12/03/un-toro-se-metio-en-una-escuela-de-una-isla-frente-a-rosario-y-no-hubo-clases": "2026-12-03",
       "https://bichosdecampo.com/educando-a-sergio-massa-para-hacer-campana-con-la-crisis-yerbatera-que-es-realmente-grave-es-necesario-estudiar-bien-la-situacion-y-no-tirar-cualquier-cifra-a-la-bartola": "2026-12-03",
       "https://lanacion.com.ar/economia/campo/la-nueva-cosecha-de-trigo-sera-la-de-mayor-ingreso-de-dolares-de-la-historia-nid03122026": "2026-12-03",
-      "https://tn.com.ar/campo/2026/12/03/quiebra-de-algodonera-avellaneda-la-justicia-adjudico-2-desmotadoras-y-un-activo-en-formosa": "2026-12-03"
+      "https://tn.com.ar/campo/2026/12/03/quiebra-de-algodonera-avellaneda-la-justicia-adjudico-2-desmotadoras-y-un-activo-en-formosa": "2026-12-03",
+      "https://bichosdecampo.com/oidos-sordos-las-dos-regionales-del-inta-en-buenos-aires-se-opusieron-a-la-venta-de-dos-campos-del-instituto-tecnologico-que-suman-casi-2-000-hectareas": "2026-12-03"
     },
     "titulo": {
       "dolar blue hoy a cuanto cotiza el 22 noviembre 2026": "2026-11-22",
@@ -25938,7 +25963,8 @@
       "un toro se metio en una escuela de una isla frente a rosario y no hubo clases": "2026-12-03",
       "educando a sergio massa para hacer campana con la crisis yerbatera que es realmente grave es necesario estudiar bien la situacion y no tirar cualquier cifra a la bartola": "2026-12-03",
       "la nueva cosecha de trigo sera la de mayor ingreso de dolares de la historia": "2026-12-03",
-      "quiebra de algodonera avellaneda la justicia adjudico 2 desmotadoras y un activo en formosa": "2026-12-03"
+      "quiebra de algodonera avellaneda la justicia adjudico 2 desmotadoras y un activo en formosa": "2026-12-03",
+      "oidos sordos las dos regionales del inta en buenos aires se opusieron a la venta de dos campos del instituto tecnologico que suman casi 2 000 hectareas": "2026-12-03"
     },
     "hash": {
       "6d4bf8feab6ea443": "2026-11-22",
@@ -27463,66 +27489,11 @@
       "2ba0f661766483e8": "2026-12-03",
       "5a9fa197441762b7": "2026-12-03",
       "c8680cdd864c290e": "2026-12-03",
-      "f85ba565ea2511d5": "2026-12-03"
+      "f85ba565ea2511d5": "2026-12-03",
+      "61329a9076165ca2": "2026-12-03"
     }
   },
   "elegidas": [
-    {
-      "id": "33247c2b3237",
-      "cuando": "2026-11-25T21:35-03:00",
-      "titulo_original": "Vacunos: comenzó la semana con subas en el Mercado Agroganadero de Cañuelas",
-      "descripcion": "Con una entrada de 5622 cabezas, se pagó $4500 por novillos; el Índice Novillo del Mercado Agroganadero quedó en $4091,349",
-      "fuente": "LA NACION Campo",
-      "url": "https://www.lanacion.com.ar/economia/campo/vacunos-comenzo-la-semana-con-subas-en-el-mercado-agroganadero-de-canuelas-nid24112026/",
-      "titular": "Hacienda: subas y 5622 animales en Cañuelas",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 78,
-        "commercial_score": 70,
-        "subtema": "ganaderia",
-        "tema": "hacienda",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Informa subas en el Mercado Agroganadero de Cañuelas, dato que interesa directamente a los ganaderos de la zona.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-25T21:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "15c544e4-3382-4de8-94db-8ffd91a0e537",
-          "slug": "hacienda-en-canuelas-subas-del-indice-novillo-y-5622-vacunos-604b6a",
-          "url": "https://www.diariolacampaña.com.ar/n/hacienda-en-canuelas-subas-del-indice-novillo-y-5622-vacunos-604b6a",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "17869126719679558",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_33247c2b3237_portada.jpg"
-    },
     {
       "id": "65139acc77ef",
       "cuando": "2026-11-25T22:50-03:00",
@@ -32473,9 +32444,137 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_6a39327a105c_portada.jpg"
+    },
+    {
+      "id": "c38b8315bcb0",
+      "cuando": "2026-12-03T21:35-03:00",
+      "titulo_original": "Un novillo compra 1,79 terneros y cae el poder de reposición ganadero",
+      "descripcion": "Un informe del INTA Bahía Blanca muestra que la relación de intercambio cayó 10,5% interanual. Aunque la hacienda registró subas nominales de hasta 28%, el novillo perdió 19,5% de su valor",
+      "fuente": "Agroempresario",
+      "url": "https://agroempresario.com/publicacion/124452/un-novillo-compra-179-terneros-y-cae-el-poder-de-reposicion-ganadero/",
+      "titular": "El poder de reposición ganadero cae a 1,79 terneros por novillo",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 14,
+        "historia_concreta": 14,
+        "cercania_pba": 12,
+        "interes_productores": 13,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 68,
+        "commercial_score": 55,
+        "subtema": "ganaderia",
+        "tema": "poder de reposición terneros",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Informe del INTA sobre la caída en la relación de compra entre novillo y ternero; crucial para ganaderos.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-03T21:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "1432a366-ef55-4e88-864c-3d33035b4493",
+          "slug": "el-poder-de-reposicion-ganadero-cae-a-1-79-terneros-por-novillo-4499ce",
+          "url": "https://www.diariolacampaña.com.ar/n/el-poder-de-reposicion-ganadero-cae-a-1-79-terneros-por-novillo-4499ce",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18018928184971943",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_c38b8315bcb0_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "b26a64dc1773",
+      "rep": {
+        "id": "b26a64dc1773",
+        "fuente": "Bichos de Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://bichosdecampo.com/feed/",
+        "url": "https://bichosdecampo.com/oidos-sordos-las-dos-regionales-del-inta-en-buenos-aires-se-opusieron-a-la-venta-de-dos-campos-del-instituto-tecnologico-que-suman-casi-2-000-hectareas/",
+        "canonical_url": "https://bichosdecampo.com/oidos-sordos-las-dos-regionales-del-inta-en-buenos-aires-se-opusieron-a-la-venta-de-dos-campos-del-instituto-tecnologico-que-suman-casi-2-000-hectareas",
+        "titulo": "Oídos sordos: Las dos regionales del INTA en Buenos Aires se opusieron a la venta de dos campos del instituto tecnológico que suman casi 2.000 hectáreas",
+        "titulo_norm": "oidos sordos las dos regionales del inta en buenos aires se opusieron a la venta de dos campos del instituto tecnologico que suman casi 2 000 hectareas",
+        "descripcion": "El presidente del INTA, Nicolás Bronzovich, y los técnicos de la AABE (Administración de Bienes del Estado) parecen haber hecho una cuenta de almacenero para determinar cuáles eran los primeros campos experimentales que iban a ponerse a la venta en la Provincia de Buenos Aires. Casi con seguridad miraron la distribución en el mapa político […]",
+        "imagen_url": "",
+        "autor": "Bichos de campo",
+        "publicado": "2026-12-03T21:30-03:00",
+        "capturado": "2026-12-03T21:35-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "61329a9076165ca2",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "b26a64dc1773",
+          "fuente": "Bichos de Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://bichosdecampo.com/feed/",
+          "url": "https://bichosdecampo.com/oidos-sordos-las-dos-regionales-del-inta-en-buenos-aires-se-opusieron-a-la-venta-de-dos-campos-del-instituto-tecnologico-que-suman-casi-2-000-hectareas/",
+          "canonical_url": "https://bichosdecampo.com/oidos-sordos-las-dos-regionales-del-inta-en-buenos-aires-se-opusieron-a-la-venta-de-dos-campos-del-instituto-tecnologico-que-suman-casi-2-000-hectareas",
+          "titulo": "Oídos sordos: Las dos regionales del INTA en Buenos Aires se opusieron a la venta de dos campos del instituto tecnológico que suman casi 2.000 hectáreas",
+          "titulo_norm": "oidos sordos las dos regionales del inta en buenos aires se opusieron a la venta de dos campos del instituto tecnologico que suman casi 2 000 hectareas",
+          "descripcion": "El presidente del INTA, Nicolás Bronzovich, y los técnicos de la AABE (Administración de Bienes del Estado) parecen haber hecho una cuenta de almacenero para determinar cuáles eran los primeros campos experimentales que iban a ponerse a la venta en la Provincia de Buenos Aires. Casi con seguridad miraron la distribución en el mapa político […]",
+          "imagen_url": "",
+          "autor": "Bichos de campo",
+          "publicado": "2026-12-03T21:30-03:00",
+          "capturado": "2026-12-03T21:35-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "61329a9076165ca2",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 14,
+        "historia_concreta": 14,
+        "cercania_pba": 10,
+        "interes_productores": 10,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 61,
+        "commercial_score": 45,
+        "subtema": "empresas",
+        "tema": "inta campos",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Genera debate en la zona por la venta de tierras del INTA, aunque no afecta de forma directa al bolsillo del productor.",
+        "tema_doc": "reglas",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          59,
+          63
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-03T21:35-03:00"
+    },
     {
       "id": "dfac92d1bf26",
       "rep": {
@@ -34204,74 +34303,6 @@
         "tema_doc": "sanidad",
         "urgente": false,
         "potencial_carrusel": 3,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-03T12:05-03:00"
-    },
-    {
-      "id": "c38b8315bcb0",
-      "rep": {
-        "id": "c38b8315bcb0",
-        "fuente": "Agroempresario",
-        "tipo_fuente": "medio",
-        "source_url": "https://agroempresario.com/news-sitemap.xml/",
-        "url": "https://agroempresario.com/publicacion/124452/un-novillo-compra-179-terneros-y-cae-el-poder-de-reposicion-ganadero/",
-        "canonical_url": "https://agroempresario.com/publicacion/124452/un-novillo-compra-179-terneros-y-cae-el-poder-de-reposicion-ganadero",
-        "titulo": "Un novillo compra 1,79 terneros y cae el poder de reposición ganadero",
-        "titulo_norm": "un novillo compra 1 79 terneros y cae el poder de reposicion ganadero",
-        "descripcion": "Un informe del INTA Bahía Blanca muestra que la relación de intercambio cayó 10,5% interanual. Aunque la hacienda registró subas nominales de hasta 28%, el novillo perdió 19,5% de su valor",
-        "imagen_url": "https://cdn.agroempresario.com/images/posts/716b257a42816ad55c6673d6df6f9f479ffb2f1d4535f3e9_840.jpg",
-        "autor": "",
-        "publicado": "2026-12-03T09:00-03:00",
-        "capturado": "2026-12-03T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "2701af46e4cbf3ae",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "c38b8315bcb0",
-          "fuente": "Agroempresario",
-          "tipo_fuente": "medio",
-          "source_url": "https://agroempresario.com/news-sitemap.xml/",
-          "url": "https://agroempresario.com/publicacion/124452/un-novillo-compra-179-terneros-y-cae-el-poder-de-reposicion-ganadero/",
-          "canonical_url": "https://agroempresario.com/publicacion/124452/un-novillo-compra-179-terneros-y-cae-el-poder-de-reposicion-ganadero",
-          "titulo": "Un novillo compra 1,79 terneros y cae el poder de reposición ganadero",
-          "titulo_norm": "un novillo compra 1 79 terneros y cae el poder de reposicion ganadero",
-          "descripcion": "Un informe del INTA Bahía Blanca muestra que la relación de intercambio cayó 10,5% interanual. Aunque la hacienda registró subas nominales de hasta 28%, el novillo perdió 19,5% de su valor",
-          "imagen_url": "https://cdn.agroempresario.com/images/posts/716b257a42816ad55c6673d6df6f9f479ffb2f1d4535f3e9_840.jpg",
-          "autor": "",
-          "publicado": "2026-12-03T09:00-03:00",
-          "capturado": "2026-12-03T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "2701af46e4cbf3ae",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 14,
-        "cercania_pba": 12,
-        "interes_productores": 13,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 68,
-        "commercial_score": 55,
-        "subtema": "ganaderia",
-        "tema": "poder de reposición terneros",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Informe del INTA sobre la caída en la relación de compra entre novillo y ternero; crucial para ganaderos.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
@@ -36243,222 +36274,10 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-02T10:10-03:00"
-    },
-    {
-      "id": "86dbd9bcb0ef",
-      "rep": {
-        "id": "86dbd9bcb0ef",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/tiene-200-burras-desarrollo-una-leche-para-chicos-con-patologias-y-ya-esta-entre-las-12-empresas-mas-nid02122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/tiene-200-burras-desarrollo-una-leche-para-chicos-con-patologias-y-ya-esta-entre-las-12-empresas-mas-nid02122026",
-        "titulo": "Tiene 200 burras, desarrolló una leche para chicos con patologías y ya está entre las 12 empresas más innovadoras",
-        "titulo_norm": "tiene 200 burras desarrollo una leche para chicos con patologias y ya esta entre las 12 empresas mas innovadoras",
-        "descripcion": "Equslac, una firma de Córdoba, es finalista de un programa impulsado por Eatable Adventures y BID Lab para acompañar emprendimientos vinculados con la alimentación; su producto ya lo consumen unos 70 chicos",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/UIQFLC5NLFHQDOXR75JZSPX5BA.JPG?auth=60174fe7893ac9d0717a73d33ac03cdcd80ed5164d71813469fcf9f8bb1037bc&smart=true",
-        "autor": "Gabriela Origlia",
-        "publicado": "2026-12-02T07:00-03:00",
-        "capturado": "2026-12-02T08:55-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "746198c10ed997a3",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "86dbd9bcb0ef",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/tiene-200-burras-desarrollo-una-leche-para-chicos-con-patologias-y-ya-esta-entre-las-12-empresas-mas-nid02122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/tiene-200-burras-desarrollo-una-leche-para-chicos-con-patologias-y-ya-esta-entre-las-12-empresas-mas-nid02122026",
-          "titulo": "Tiene 200 burras, desarrolló una leche para chicos con patologías y ya está entre las 12 empresas más innovadoras",
-          "titulo_norm": "tiene 200 burras desarrollo una leche para chicos con patologias y ya esta entre las 12 empresas mas innovadoras",
-          "descripcion": "Equslac, una firma de Córdoba, es finalista de un programa impulsado por Eatable Adventures y BID Lab para acompañar emprendimientos vinculados con la alimentación; su producto ya lo consumen unos 70 chicos",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/UIQFLC5NLFHQDOXR75JZSPX5BA.JPG?auth=60174fe7893ac9d0717a73d33ac03cdcd80ed5164d71813469fcf9f8bb1037bc&smart=true",
-          "autor": "Gabriela Origlia",
-          "publicado": "2026-12-02T07:00-03:00",
-          "capturado": "2026-12-02T08:55-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "746198c10ed997a3",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 16,
-        "cercania_pba": 5,
-        "interes_productores": 8,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 57,
-        "commercial_score": 55,
-        "subtema": "ganaderia",
-        "tema": "leche de burra",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Es una historia llamativa de emprendedor con producto innovador que entretiene y da para comentar.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          56,
-          59
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-02T08:55-03:00"
-    },
-    {
-      "id": "269ffb48a99b",
-      "rep": {
-        "id": "269ffb48a99b",
-        "fuente": "Agro Bonaerense",
-        "tipo_fuente": "medio",
-        "source_url": "https://agrobonaerense.com.ar/rss",
-        "url": "https://agrobonaerense.com.ar/nota/4335/impulsan-un-punto-de-recepcion-de-envases-de-fitosanitarios-en-general-la-madrid",
-        "canonical_url": "https://agrobonaerense.com.ar/nota/4335/impulsan-un-punto-de-recepcion-de-envases-de-fitosanitarios-en-general-la-madrid",
-        "titulo": "Impulsan un punto de recepción de envases de fitosanitarios en General La Madrid",
-        "titulo_norm": "impulsan un punto de recepcion de envases de fitosanitarios en general la madrid",
-        "descripcion": "Autoridades del Ministerio de Ambiente bonaerense, Campo Limpio, productores y el municipio analizaron los pasos para habilitar el espacio y encauzar la gestión de estos residuos según la normativa vigente.",
-        "imagen_url": "http://agrobonaerense.com.ar/uploads/noticias/5/2026/12/20261202083331_captura-de-pantalla-2026-12-02-083317.png",
-        "autor": "agrobonaerenseweb@gmail.com (Agro Bonaerense)",
-        "publicado": "2026-12-02T08:26-03:00",
-        "capturado": "2026-12-02T08:55-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "1f782a958d3e54ad",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "269ffb48a99b",
-          "fuente": "Agro Bonaerense",
-          "tipo_fuente": "medio",
-          "source_url": "https://agrobonaerense.com.ar/rss",
-          "url": "https://agrobonaerense.com.ar/nota/4335/impulsan-un-punto-de-recepcion-de-envases-de-fitosanitarios-en-general-la-madrid",
-          "canonical_url": "https://agrobonaerense.com.ar/nota/4335/impulsan-un-punto-de-recepcion-de-envases-de-fitosanitarios-en-general-la-madrid",
-          "titulo": "Impulsan un punto de recepción de envases de fitosanitarios en General La Madrid",
-          "titulo_norm": "impulsan un punto de recepcion de envases de fitosanitarios en general la madrid",
-          "descripcion": "Autoridades del Ministerio de Ambiente bonaerense, Campo Limpio, productores y el municipio analizaron los pasos para habilitar el espacio y encauzar la gestión de estos residuos según la normativa vigente.",
-          "imagen_url": "http://agrobonaerense.com.ar/uploads/noticias/5/2026/12/20261202083331_captura-de-pantalla-2026-12-02-083317.png",
-          "autor": "agrobonaerenseweb@gmail.com (Agro Bonaerense)",
-          "publicado": "2026-12-02T08:26-03:00",
-          "capturado": "2026-12-02T08:55-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "1f782a958d3e54ad",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 10,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 62,
-        "commercial_score": 30,
-        "subtema": "agro",
-        "tema": "envases fitosanitarios",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Habla de gestión de envases en General La Madrid, un tema operativo pero lejos de Chivilcoy.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-02T08:55-03:00"
-    },
-    {
-      "id": "72210702f77e",
-      "rep": {
-        "id": "72210702f77e",
-        "fuente": "Agro Bonaerense",
-        "tipo_fuente": "medio",
-        "source_url": "https://agrobonaerense.com.ar/rss",
-        "url": "https://agrobonaerense.com.ar/nota/4334/las-leyes-de-biocombustibles-y-cabotaje-entran-a-extraordinarias-y-tensan-al-agro",
-        "canonical_url": "https://agrobonaerense.com.ar/nota/4334/las-leyes-de-biocombustibles-y-cabotaje-entran-a-extraordinarias-y-tensan-al-agro",
-        "titulo": "Las leyes de Biocombustibles y cabotaje entran a extraordinarias y tensan al agro",
-        "titulo_norm": "las leyes de biocombustibles y cabotaje entran a extraordinarias y tensan al agro",
-        "descripcion": "El Gobierno convocó al Congreso del 1 al 31 de diciembre con dos proyectos clave para el sector: más corte en biodiésel y bioetanol y cambios en el transporte marítimo de cargas.",
-        "imagen_url": "http://agrobonaerense.com.ar/uploads/noticias/5/2026/12/20261202082451_congreso-5.jpg",
-        "autor": "agrobonaerenseweb@gmail.com (Agro Bonaerense)",
-        "publicado": "2026-12-02T08:21-03:00",
-        "capturado": "2026-12-02T08:55-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "aacea8d339438f2a",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "72210702f77e",
-          "fuente": "Agro Bonaerense",
-          "tipo_fuente": "medio",
-          "source_url": "https://agrobonaerense.com.ar/rss",
-          "url": "https://agrobonaerense.com.ar/nota/4334/las-leyes-de-biocombustibles-y-cabotaje-entran-a-extraordinarias-y-tensan-al-agro",
-          "canonical_url": "https://agrobonaerense.com.ar/nota/4334/las-leyes-de-biocombustibles-y-cabotaje-entran-a-extraordinarias-y-tensan-al-agro",
-          "titulo": "Las leyes de Biocombustibles y cabotaje entran a extraordinarias y tensan al agro",
-          "titulo_norm": "las leyes de biocombustibles y cabotaje entran a extraordinarias y tensan al agro",
-          "descripcion": "El Gobierno convocó al Congreso del 1 al 31 de diciembre con dos proyectos clave para el sector: más corte en biodiésel y bioetanol y cambios en el transporte marítimo de cargas.",
-          "imagen_url": "http://agrobonaerense.com.ar/uploads/noticias/5/2026/12/20261202082451_congreso-5.jpg",
-          "autor": "agrobonaerenseweb@gmail.com (Agro Bonaerense)",
-          "publicado": "2026-12-02T08:21-03:00",
-          "capturado": "2026-12-02T08:55-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "aacea8d339438f2a",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 8,
-        "cercania_pba": 10,
-        "interes_productores": 11,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 0,
-        "ai_score": 50,
-        "commercial_score": 32,
-        "subtema": "empresas",
-        "tema": "biocombustibles",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Trata sobre proyectos de ley en extraordinarias, algo muy nacional y abstracto para el día a día.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          40,
-          60
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-02T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-03T20:55:28-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-03T21:42:47-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-11-25T21:45:00-03:00": {
       "dia": "2026-11-25",
@@ -42872,7 +42691,16 @@
     "4a200e674fc7": "2026-12-03T19:40",
     "372209eecec0": "2026-12-03T19:40",
     "d8630f9f52ef": "2026-12-03T19:40",
-    "16ddd56f6571": "2026-12-03T20:30"
+    "16ddd56f6571": "2026-12-03T20:30",
+    "0588da577493": "2026-12-03T17:45",
+    "78845b4ff061": "2026-12-03T16:30",
+    "ab1319bbe01d": "2026-12-03T12:05",
+    "3e08c7e4b2e1": "2026-12-03T17:45",
+    "1aa3d0487319": "2026-12-03T12:05",
+    "53ad38592255": "2026-12-02T14:01",
+    "15a9df52c9c6": "2026-12-03T10:10",
+    "b26a64dc1773": "2026-12-03T21:35",
+    "521742293e7f": "2026-12-02T16:30"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
