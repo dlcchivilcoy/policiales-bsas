@@ -24643,6 +24643,46 @@
       "urgente": false,
       "potencial_carrusel": 3,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "6c24715a7894d65a": {
+      "conversacion": 5,
+      "historia_concreta": 10,
+      "cercania_pba": 5,
+      "interes_productores": 8,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 39,
+      "commercial_score": 40,
+      "subtema": "empresas",
+      "tema": "las taperitas",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una empresa agropecuaria importante consiguiendo financiamiento, pero a nuestro lector le queda lejos y abstracto.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "8b9fad65a532620f": {
+      "conversacion": 15,
+      "historia_concreta": 15,
+      "cercania_pba": 20,
+      "interes_productores": 15,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 80,
+      "commercial_score": 60,
+      "subtema": "agro",
+      "tema": "inta 25 de mayo",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Toca de cerca a la región por la agencia de 25 de Mayo y el ajuste en el INTA, generando preocupación en productores.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -26260,7 +26300,9 @@
       "https://clarin.com/rural/aula-campo-preparan-jovenes-transformar-agro-argentino_0_rTgUaQk42e.html": "2026-12-05",
       "https://noticiasagropecuarias.com/2026/12/05/el-toro-tarquino-se-perpetuo-en-la-memoria-ganadera-con-un-monumento-en-el-acceso-al-mac": "2026-12-05",
       "https://bichosdecampo.com/la-expoagro-de-los-humildes-la-utt-organizo-una-exposicion-de-tecnologia-para-pequenos-productores-horticolas-poniendo-enfasis-en-bajar-los-costos-y-promover-la-agroecologia": "2026-12-05",
-      "https://chacabucoenred.com/oportunidad-se-vende-cosechadora-john-deere-doble-traccion-en-chacabuco": "2026-12-05"
+      "https://chacabucoenred.com/oportunidad-se-vende-cosechadora-john-deere-doble-traccion-en-chacabuco": "2026-12-05",
+      "https://bichosdecampo.com/obligaciones-negociables-las-taperitas-consiguio-financiamiento-en-dolares-de-largo-plazo-a-una-tasa-del-875-anual": "2026-12-05",
+      "https://lamanana.com.ar/el-inta-cumplio-70-anos-en-medio-de-un-proceso-de-ajuste-y-venta-de-tierras-en-25-de-mayo-y-otros-distritos": "2026-12-05"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 24 noviembre 2026": "2026-11-24",
@@ -27876,7 +27918,9 @@
       "del aula al campo como se preparan los jovenes para transformar el agro argentino": "2026-12-05",
       "el toro tarquino se perpetuo en la memoria ganadera con un monumento en el acceso al mac": "2026-12-05",
       "la expoagro de los humildes la utt organizo una exposicion de tecnologia para pequenos productores horticolas poniendo enfasis en bajar los costos y promover la agroecologia": "2026-12-05",
-      "oportunidad se vende cosechadora john deere doble traccion en chacabuco": "2026-12-05"
+      "oportunidad se vende cosechadora john deere doble traccion en chacabuco": "2026-12-05",
+      "obligaciones negociables las taperitas consiguio financiamiento en dolares de largo plazo a una tasa del 8 75 anual": "2026-12-05",
+      "el inta cumplio 70 anos en medio de un proceso de ajuste y venta de tierras en 25 de mayo y otros distritos": "2026-12-05"
     },
     "hash": {
       "1abec392ec863ab0": "2026-11-24",
@@ -29492,7 +29536,9 @@
       "ea8eb3b44a9f2e2d": "2026-12-05",
       "e76242fbfa762a00": "2026-12-05",
       "4250113d8b57b7c9": "2026-12-05",
-      "48ccf94951ca8876": "2026-12-05"
+      "48ccf94951ca8876": "2026-12-05",
+      "6c24715a7894d65a": "2026-12-05",
+      "8b9fad65a532620f": "2026-12-05"
     }
   },
   "elegidas": [
@@ -34232,9 +34278,133 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_267263d5cd62_portada.jpg"
+    },
+    {
+      "id": "4d6c8665f31d",
+      "cuando": "2026-12-05T17:45-03:00",
+      "titulo_original": "Pese a caer en Chicago, la soja se mantuvo en $575 mil por tonelada en la previa del fin de semana largo",
+      "descripcion": "",
+      "fuente": "TN Campo",
+      "url": "https://tn.com.ar/campo/2026/12/04/pese-a-caer-en-chicago-la-soja-se-mantuvo-en-575-mil-por-tonelada-en-la-previa-del-fin-de-semana-largo/",
+      "titular": "Soja sin cambios a $575.000 por tonelada en Rosario",
+      "volanta": "Mercados",
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 10,
+        "cercania_pba": 10,
+        "interes_productores": 14,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 61,
+        "commercial_score": 65,
+        "subtema": "mercados",
+        "tema": "precio soja local",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "El precio local de la soja interesa de forma directa a cualquier productor de la región antes del fin de semana.",
+        "tema_doc": "precios",
+        "urgente": false,
+        "potencial_carrusel": 4,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-05T17:45:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "1341e3a9-5890-466e-a830-2eb09db10803",
+          "slug": "la-soja-se-mantuvo-a-575-000-por-tonelada-en-rosario-pese-a-las-ce00c3",
+          "url": "https://www.diariolacampaña.com.ar/n/la-soja-se-mantuvo-a-575-000-por-tonelada-en-rosario-pese-a-las-ce00c3",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18055571150820458",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_4d6c8665f31d_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "e2e316bb1c0a",
+      "rep": {
+        "id": "e2e316bb1c0a",
+        "fuente": "La Mañana (25 de Mayo)",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.lamanana.com.ar/feed/",
+        "url": "https://www.lamanana.com.ar/el-inta-cumplio-70-anos-en-medio-de-un-proceso-de-ajuste-y-venta-de-tierras-en-25-de-mayo-y-otros-distritos/",
+        "canonical_url": "https://lamanana.com.ar/el-inta-cumplio-70-anos-en-medio-de-un-proceso-de-ajuste-y-venta-de-tierras-en-25-de-mayo-y-otros-distritos",
+        "titulo": "El INTA cumplió 70 años en medio de un proceso de ajuste y venta de tierras en 25 de Mayo y otros distritos",
+        "titulo_norm": "el inta cumplio 70 anos en medio de un proceso de ajuste y venta de tierras en 25 de mayo y otros distritos",
+        "descripcion": "Creado en 1956, el organismo fue protagonista de buena parte de la transformación tecnológica del campo argentino. Sin embargo, atraviesa una reestructuración que incluye retiros voluntarios, reducción de estructuras territoriales y la desafectación de campos experimentales.",
+        "imagen_url": "https://www.lamanana.com.ar/wp-content/uploads/2026/12/Estacion-Forestal-INTA.jpg",
+        "autor": "Remi Morosi",
+        "publicado": "2026-12-05T17:45-03:00",
+        "capturado": "2026-12-05T17:45-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "8b9fad65a532620f",
+        "localidad_medio": "25 de Mayo"
+      },
+      "grupo": [
+        {
+          "id": "e2e316bb1c0a",
+          "fuente": "La Mañana (25 de Mayo)",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.lamanana.com.ar/feed/",
+          "url": "https://www.lamanana.com.ar/el-inta-cumplio-70-anos-en-medio-de-un-proceso-de-ajuste-y-venta-de-tierras-en-25-de-mayo-y-otros-distritos/",
+          "canonical_url": "https://lamanana.com.ar/el-inta-cumplio-70-anos-en-medio-de-un-proceso-de-ajuste-y-venta-de-tierras-en-25-de-mayo-y-otros-distritos",
+          "titulo": "El INTA cumplió 70 años en medio de un proceso de ajuste y venta de tierras en 25 de Mayo y otros distritos",
+          "titulo_norm": "el inta cumplio 70 anos en medio de un proceso de ajuste y venta de tierras en 25 de mayo y otros distritos",
+          "descripcion": "Creado en 1956, el organismo fue protagonista de buena parte de la transformación tecnológica del campo argentino. Sin embargo, atraviesa una reestructuración que incluye retiros voluntarios, reducción de estructuras territoriales y la desafectación de campos experimentales.",
+          "imagen_url": "https://www.lamanana.com.ar/wp-content/uploads/2026/12/Estacion-Forestal-INTA.jpg",
+          "autor": "Remi Morosi",
+          "publicado": "2026-12-05T17:45-03:00",
+          "capturado": "2026-12-05T17:45-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "8b9fad65a532620f",
+          "localidad_medio": "25 de Mayo"
+        }
+      ],
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 15,
+        "cercania_pba": 20,
+        "interes_productores": 15,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 80,
+        "commercial_score": 60,
+        "subtema": "agro",
+        "tema": "inta 25 de mayo",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Toca de cerca a la región por la agencia de 25 de Mayo y el ajuste en el INTA, generando preocupación en productores.",
+        "tema_doc": "reglas",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": true,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-05T17:45-03:00"
+    },
     {
       "id": "605f5e085d74",
       "rep": {
@@ -34306,78 +34476,6 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-05T14:01-03:00"
-    },
-    {
-      "id": "fdbffbfb25ed",
-      "rep": {
-        "id": "fdbffbfb25ed",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/argentina-opera-con-existencias-minimas-de-fertilizantes-fosfatados-pero-los-precios-apenas-se-enteraron-ante-una-demanda-flojisima/",
-        "canonical_url": "https://bichosdecampo.com/argentina-opera-con-existencias-minimas-de-fertilizantes-fosfatados-pero-los-precios-apenas-se-enteraron-ante-una-demanda-flojisima",
-        "titulo": "Argentina opera con existencias mínimas de fertilizantes fosfatados, pero los precios apenas se enteraron ante una demanda flojísima",
-        "titulo_norm": "argentina opera con existencias minimas de fertilizantes fosfatados pero los precios apenas se enteraron ante una demanda flojisima",
-        "descripcion": "El mercado internacional de fertilizantes nitrogenados profundizó su tono bajista y de cautela. La esperada publicación de la licitación de importación de National Fertilizers Limited (NFL) en India por 1,5 millones de toneladas (con cierre de ofertas para el 8 de diciembre) no logró reactivar el optimismo ni sostener las cotizaciones en las plazas exportadoras. […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/d2.png",
-        "autor": "Valor Soja",
-        "publicado": "2026-12-05T11:11-03:00",
-        "capturado": "2026-12-05T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "1345bdf5e3c4cb44",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "fdbffbfb25ed",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/argentina-opera-con-existencias-minimas-de-fertilizantes-fosfatados-pero-los-precios-apenas-se-enteraron-ante-una-demanda-flojisima/",
-          "canonical_url": "https://bichosdecampo.com/argentina-opera-con-existencias-minimas-de-fertilizantes-fosfatados-pero-los-precios-apenas-se-enteraron-ante-una-demanda-flojisima",
-          "titulo": "Argentina opera con existencias mínimas de fertilizantes fosfatados, pero los precios apenas se enteraron ante una demanda flojísima",
-          "titulo_norm": "argentina opera con existencias minimas de fertilizantes fosfatados pero los precios apenas se enteraron ante una demanda flojisima",
-          "descripcion": "El mercado internacional de fertilizantes nitrogenados profundizó su tono bajista y de cautela. La esperada publicación de la licitación de importación de National Fertilizers Limited (NFL) en India por 1,5 millones de toneladas (con cierre de ofertas para el 8 de diciembre) no logró reactivar el optimismo ni sostener las cotizaciones en las plazas exportadoras. […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/d2.png",
-          "autor": "Valor Soja",
-          "publicado": "2026-12-05T11:11-03:00",
-          "capturado": "2026-12-05T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "1345bdf5e3c4cb44",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 5,
-        "cercania_pba": 12,
-        "interes_productores": 12,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 52,
-        "commercial_score": 40,
-        "subtema": "mercados",
-        "tema": "fertilizantes",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Informa sobre stock y precios de fertilizantes, de gran interés para planificar la campaña.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          50,
-          55
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-05T12:05-03:00"
     },
     {
       "id": "8d32de78f75e",
@@ -34732,74 +34830,6 @@
           57,
           49
         ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-04T19:40-03:00"
-    },
-    {
-      "id": "4d6c8665f31d",
-      "rep": {
-        "id": "4d6c8665f31d",
-        "fuente": "TN Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-        "url": "https://tn.com.ar/campo/2026/12/04/pese-a-caer-en-chicago-la-soja-se-mantuvo-en-575-mil-por-tonelada-en-la-previa-del-fin-de-semana-largo/",
-        "canonical_url": "https://tn.com.ar/campo/2026/12/04/pese-a-caer-en-chicago-la-soja-se-mantuvo-en-575-mil-por-tonelada-en-la-previa-del-fin-de-semana-largo",
-        "titulo": "Pese a caer en Chicago, la soja se mantuvo en $575 mil por tonelada en la previa del fin de semana largo",
-        "titulo_norm": "pese a caer en chicago la soja se mantuvo en 575 mil por tonelada en la previa del fin de semana largo",
-        "descripcion": "",
-        "imagen_url": "https://tn.com.ar/resizer/v2/W3H4HMJXRRC2XCCBYK5CDFCP2U.jpg?auth=c8a4a9f09d636edacdfb039d7dd7091db456466c307c5d43809e5213529616b2",
-        "autor": "Juan Erreca",
-        "publicado": "2026-12-04T19:28-03:00",
-        "capturado": "2026-12-04T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "05819734ed2861f6",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "4d6c8665f31d",
-          "fuente": "TN Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-          "url": "https://tn.com.ar/campo/2026/12/04/pese-a-caer-en-chicago-la-soja-se-mantuvo-en-575-mil-por-tonelada-en-la-previa-del-fin-de-semana-largo/",
-          "canonical_url": "https://tn.com.ar/campo/2026/12/04/pese-a-caer-en-chicago-la-soja-se-mantuvo-en-575-mil-por-tonelada-en-la-previa-del-fin-de-semana-largo",
-          "titulo": "Pese a caer en Chicago, la soja se mantuvo en $575 mil por tonelada en la previa del fin de semana largo",
-          "titulo_norm": "pese a caer en chicago la soja se mantuvo en 575 mil por tonelada en la previa del fin de semana largo",
-          "descripcion": "",
-          "imagen_url": "https://tn.com.ar/resizer/v2/W3H4HMJXRRC2XCCBYK5CDFCP2U.jpg?auth=c8a4a9f09d636edacdfb039d7dd7091db456466c307c5d43809e5213529616b2",
-          "autor": "Juan Erreca",
-          "publicado": "2026-12-04T19:28-03:00",
-          "capturado": "2026-12-04T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "05819734ed2861f6",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 10,
-        "cercania_pba": 10,
-        "interes_productores": 14,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 61,
-        "commercial_score": 65,
-        "subtema": "mercados",
-        "tema": "precio soja local",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "El precio local de la soja interesa de forma directa a cualquier productor de la región antes del fin de semana.",
-        "tema_doc": "precios",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
@@ -35640,8 +35670,8 @@
       "cuando": "2026-12-04T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-05T17:11:34-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-05T17:52:28-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-11-27T18:25:00-03:00": {
       "bloque": "viral",
@@ -42209,7 +42239,8 @@
     "c6bb77201d54": "2026-12-05T14:01",
     "605f5e085d74": "2026-12-05T14:01",
     "6531cf5c50cf": "2026-12-05T14:01",
-    "29fb414141a1": "2026-12-05T16:30"
+    "29fb414141a1": "2026-12-05T16:30",
+    "e2e316bb1c0a": "2026-12-05T17:45"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
