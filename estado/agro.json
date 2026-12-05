@@ -24495,6 +24495,114 @@
         60,
         50
       ]
+    },
+    "6d2af26fbc0e8ce8": {
+      "conversacion": 2,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 4,
+      "impacto_economico": 3,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 23,
+      "commercial_score": 10,
+      "subtema": "agro",
+      "tema": "suelo",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una efeméride genérica sobre buenas prácticas sin un caso local o novedad concreta.",
+      "tema_doc": "sanidad",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "20871fefd52fa777": {
+      "conversacion": 18,
+      "historia_concreta": 18,
+      "cercania_pba": 5,
+      "interes_productores": 14,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 69,
+      "commercial_score": 45,
+      "subtema": "ganaderia",
+      "tema": "jauría de perros",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "El drama de los perros cazadores afecta a productores de cualquier zona y genera mucha indignación.",
+      "tema_doc": "sanidad",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "f7e0f707d660d61d": {
+      "conversacion": 9,
+      "historia_concreta": 15,
+      "cercania_pba": 5,
+      "interes_productores": 8,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 52,
+      "commercial_score": 38,
+      "subtema": "agro",
+      "tema": "maní",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Buena historia humana de productor, pero centrada en una economía regional muy lejana (Córdoba).",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        50,
+        53
+      ]
+    },
+    "ea8eb3b44a9f2e2d": {
+      "conversacion": 3,
+      "historia_concreta": 5,
+      "cercania_pba": 5,
+      "interes_productores": 5,
+      "impacto_economico": 3,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 29,
+      "commercial_score": 20,
+      "subtema": "agtech",
+      "tema": "jóvenes y tecnología",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Nota institucional y genérica sobre capacitación corporativa sin anclaje local.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "e76242fbfa762a00": {
+      "conversacion": 4,
+      "historia_concreta": 10,
+      "cercania_pba": 10,
+      "interes_productores": 6,
+      "impacto_economico": 3,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 42,
+      "commercial_score": 25,
+      "subtema": "ganaderia",
+      "tema": "toro tarquino",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Homenaje histórico ganadero en Cañuelas, de interés medio para criadores pero poco urgente.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        46,
+        37
+      ]
     }
   },
   "indice": {
@@ -26104,7 +26212,13 @@
       "https://bichosdecampo.com/argentina-opera-con-existencias-minimas-de-fertilizantes-fosfatados-pero-los-precios-apenas-se-enteraron-ante-una-demanda-flojisima": "2026-12-05",
       "https://lacapital.com.ar/agro/dia-mundial-del-suelo-conservar-la-salud-los-suelos-es-clave-garantizar-la-seguridad-alimentaria-n10295687.html": "2026-12-05",
       "https://news.agrofy.com.ar/noticia/217147/banco-nacion-lanza-creditos-dolares-maquinaria-agricola-575-anual-financia-100-bien-48-meses": "2026-12-05",
-      "https://9dejulio.diariotiempodigital.com/campo/ganaderia/96004_quedaron-inauguradas-las-nuevas-instalaciones-de-sociedad-rural-de-9-de-julio": "2026-12-05"
+      "https://9dejulio.diariotiempodigital.com/campo/ganaderia/96004_quedaron-inauguradas-las-nuevas-instalaciones-de-sociedad-rural-de-9-de-julio": "2026-12-05",
+      "https://infocampo.com.ar/dia-mundial-del-suelo-buenas-practicas-e-innovacion-para-una-produccion-responsable-de-soja": "2026-12-05",
+      "https://bichosdecampo.com/desesperado-pedido-de-una-productora-santafesina-por-el-descontrol-de-una-jauria-de-perros-y-la-falta-de-respuestas-de-la-policia": "2026-12-05",
+      "https://bichosdecampo.com/es-una-produccion-compleja-que-te-lleva-al-cielo-y-te-lleva-al-infierno-juan-berardi-explica-como-se-hace-el-mani-mas-rico-del-mundo": "2026-12-05",
+      "https://bichosdecampo.com/el-mercado-argentino-de-trigo-es-en-realidad-dos-llego-la-segregacion-de-la-mano-de-la-desesperacion-por-hacerse-con-partidas-de-calidad": "2026-12-05",
+      "https://clarin.com/rural/aula-campo-preparan-jovenes-transformar-agro-argentino_0_rTgUaQk42e.html": "2026-12-05",
+      "https://noticiasagropecuarias.com/2026/12/05/el-toro-tarquino-se-perpetuo-en-la-memoria-ganadera-con-un-monumento-en-el-acceso-al-mac": "2026-12-05"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 24 noviembre 2026": "2026-11-24",
@@ -27712,7 +27826,13 @@
       "argentina opera con existencias minimas de fertilizantes fosfatados pero los precios apenas se enteraron ante una demanda flojisima": "2026-12-05",
       "dia mundial del suelo conservar la salud de los suelos es clave para garantizar la seguridad alimentaria": "2026-12-05",
       "banco nacion lanza creditos en dolares para maquinaria agricola desde 5 75 anual financia hasta el 100 del bien y a 48 meses": "2026-12-05",
-      "quedaron inauguradas las nuevas instalaciones de sociedad rural de 9 de julio": "2026-12-05"
+      "quedaron inauguradas las nuevas instalaciones de sociedad rural de 9 de julio": "2026-12-05",
+      "dia mundial del suelo buenas practicas e innovacion para una produccion responsable de soja": "2026-12-05",
+      "desesperado pedido de una productora santafesina por el descontrol de una jauria de perros y la falta de respuestas de la policia": "2026-12-05",
+      "es una produccion compleja que te lleva al cielo y te lleva al infierno juan berardi explica como se hace el mani mas rico del mundo": "2026-12-05",
+      "el mercado argentino de trigo es en realidad dos llego la segregacion de la mano de la desesperacion por hacerse con partidas de calidad": "2026-12-05",
+      "del aula al campo como se preparan los jovenes para transformar el agro argentino": "2026-12-05",
+      "el toro tarquino se perpetuo en la memoria ganadera con un monumento en el acceso al mac": "2026-12-05"
     },
     "hash": {
       "1abec392ec863ab0": "2026-11-24",
@@ -29320,7 +29440,13 @@
       "1345bdf5e3c4cb44": "2026-12-05",
       "fe82d8f02c38a3de": "2026-12-05",
       "f3cff67b6f42ff13": "2026-12-05",
-      "64c43a1e4a1dc2c4": "2026-12-05"
+      "64c43a1e4a1dc2c4": "2026-12-05",
+      "6d2af26fbc0e8ce8": "2026-12-05",
+      "20871fefd52fa777": "2026-12-05",
+      "f7e0f707d660d61d": "2026-12-05",
+      "d048a52d829a2a1f": "2026-12-05",
+      "ea8eb3b44a9f2e2d": "2026-12-05",
+      "e76242fbfa762a00": "2026-12-05"
     }
   },
   "elegidas": [
@@ -34056,9 +34182,141 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_b9cd3a0681c3_portada.jpg"
+    },
+    {
+      "id": "c6bb77201d54",
+      "cuando": "2026-12-05T14:01-03:00",
+      "titulo_original": "Desesperado pedido de una productora santafesina, por el descontrol de una jauría de perros y la falta de respuestas de la policía",
+      "descripcion": "Lo que muchas veces contamos como una problemática de la Patagonia (este sábado Bichos de Campo dedicó su programa de tele a la crisis de los perros asilvestrados en Tierra del Fuego) se repite en otras zonas productivas y complica la actividad, el bienestar animal y la tranquilidad del día a día. C",
+      "fuente": "Bichos de Campo",
+      "url": "https://bichosdecampo.com/desesperado-pedido-de-una-productora-santafesina-por-el-descontrol-de-una-jauria-de-perros-y-la-falta-de-respuestas-de-la-policia/",
+      "titular": "Santa Fe: jauría mata más de 11 animales en campo ganadero",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 18,
+        "cercania_pba": 5,
+        "interes_productores": 14,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 69,
+        "commercial_score": 45,
+        "subtema": "ganaderia",
+        "tema": "jauría de perros",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "El drama de los perros cazadores afecta a productores de cualquier zona y genera mucha indignación.",
+        "tema_doc": "sanidad",
+        "urgente": false,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": true,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-05T14:00:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "dcabf536-864d-4f62-a0bf-fa3dd6aa815a",
+          "slug": "santa-fe-jauria-mata-mas-de-11-animales-en-campo-ganadero-y-dfc79b",
+          "url": "https://www.diariolacampaña.com.ar/n/santa-fe-jauria-mata-mas-de-11-animales-en-campo-ganadero-y-dfc79b",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18124071896104858",
+          "diapositivas": 6,
+          "colab": "si"
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        },
+        "colab_aceptada": {
+          "estado": "aceptada"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_c6bb77201d54_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "605f5e085d74",
+      "rep": {
+        "id": "605f5e085d74",
+        "fuente": "Bichos de Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://bichosdecampo.com/feed/",
+        "url": "https://bichosdecampo.com/es-una-produccion-compleja-que-te-lleva-al-cielo-y-te-lleva-al-infierno-juan-berardi-explica-como-se-hace-el-mani-mas-rico-del-mundo/",
+        "canonical_url": "https://bichosdecampo.com/es-una-produccion-compleja-que-te-lleva-al-cielo-y-te-lleva-al-infierno-juan-berardi-explica-como-se-hace-el-mani-mas-rico-del-mundo",
+        "titulo": "“Es una producción compleja que te lleva al cielo y te lleva al infierno”: Juan Berardi explica cómo se hace “el maní más rico del mundo”",
+        "titulo_norm": "es una produccion compleja que te lleva al cielo y te lleva al infierno juan berardi explica como se hace el mani mas rico del mundo",
+        "descripcion": "El maní tiene algo especial para Juan Berardi. No es solamente un cultivo que forma parte de la economía del sur de Córdoba, sino una actividad que atraviesa la historia de su familia y que aprendió a querer desde muy chico. Hoy, como tercera generación de productores maniceros en General Cabrera, sigue arriba de las […]",
+        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/juan-berardi-10.png",
+        "autor": "Nicolas Razzetti",
+        "publicado": "2026-12-05T12:56-03:00",
+        "capturado": "2026-12-05T14:01-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "f7e0f707d660d61d",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "605f5e085d74",
+          "fuente": "Bichos de Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://bichosdecampo.com/feed/",
+          "url": "https://bichosdecampo.com/es-una-produccion-compleja-que-te-lleva-al-cielo-y-te-lleva-al-infierno-juan-berardi-explica-como-se-hace-el-mani-mas-rico-del-mundo/",
+          "canonical_url": "https://bichosdecampo.com/es-una-produccion-compleja-que-te-lleva-al-cielo-y-te-lleva-al-infierno-juan-berardi-explica-como-se-hace-el-mani-mas-rico-del-mundo",
+          "titulo": "“Es una producción compleja que te lleva al cielo y te lleva al infierno”: Juan Berardi explica cómo se hace “el maní más rico del mundo”",
+          "titulo_norm": "es una produccion compleja que te lleva al cielo y te lleva al infierno juan berardi explica como se hace el mani mas rico del mundo",
+          "descripcion": "El maní tiene algo especial para Juan Berardi. No es solamente un cultivo que forma parte de la economía del sur de Córdoba, sino una actividad que atraviesa la historia de su familia y que aprendió a querer desde muy chico. Hoy, como tercera generación de productores maniceros en General Cabrera, sigue arriba de las […]",
+          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/juan-berardi-10.png",
+          "autor": "Nicolas Razzetti",
+          "publicado": "2026-12-05T12:56-03:00",
+          "capturado": "2026-12-05T14:01-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "f7e0f707d660d61d",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 9,
+        "historia_concreta": 15,
+        "cercania_pba": 5,
+        "interes_productores": 8,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 52,
+        "commercial_score": 38,
+        "subtema": "agro",
+        "tema": "maní",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Buena historia humana de productor, pero centrada en una economía regional muy lejana (Córdoba).",
+        "tema_doc": "campana",
+        "urgente": false,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          50,
+          53
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-05T14:01-03:00"
+    },
     {
       "id": "fdbffbfb25ed",
       "rep": {
@@ -35528,8 +35786,8 @@
       "cuando": "2026-12-04T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-05T14:01:17-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-05T14:07:43-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-11-27T14:35:00-03:00": {
       "bloque": "viral",
@@ -42114,7 +42372,10 @@
     "267263d5cd62": "2026-12-04T08:55",
     "8cb2c9d01114": "2026-12-04T14:01",
     "fdbffbfb25ed": "2026-12-05T12:05",
-    "a0af5cb270c7": "2026-12-04T12:05"
+    "a0af5cb270c7": "2026-12-04T12:05",
+    "c6bb77201d54": "2026-12-05T14:01",
+    "605f5e085d74": "2026-12-05T14:01",
+    "6531cf5c50cf": "2026-12-05T14:01"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
