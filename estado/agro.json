@@ -29325,62 +29325,6 @@
   },
   "elegidas": [
     {
-      "id": "c72753c46b68",
-      "cuando": "2026-11-27T14:01-03:00",
-      "titulo_original": "Piedras de hielo en pleno verano: cómo se forma el granizo y cómo proteger cultivos y autos",
-      "descripcion": "Granizo: cómo se forma, por qué cae en primavera y verano y cómo proteger cultivos y autos. Impacto en el campo argentino y medidas de prevención.",
-      "fuente": "Infocampo",
-      "url": "https://www.infocampo.com.ar/granizo-formacion-danos-proteccion/",
-      "titular": "Granizo en el campo: formación, daños y medidas preventivas",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 10,
-        "cercania_pba": 20,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 80,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "granizo",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "El granizo preocupa a toda la zona rural y urbana en verano.",
-        "tema_doc": "clima",
-        "urgente": true,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-27T14:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "d5e3cdcd-70c9-4c3b-8efa-8fab0dd9a6a8",
-          "slug": "granizo-en-el-campo-argentino-como-se-forma-y-que-defensas-usar-d7797a",
-          "url": "https://www.diariolacampaña.com.ar/n/granizo-en-el-campo-argentino-como-se-forma-y-que-defensas-usar-d7797a",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18171089566524925",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_c72753c46b68_portada.jpg"
-    },
-    {
       "id": "3f375ae06eda",
       "cuando": "2026-11-27T15:15-03:00",
       "titulo_original": "El Niño se consolida: perspectivas para los cultivos y la ganadería",
@@ -35584,46 +35528,9 @@
       "cuando": "2026-12-04T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-05T13:20:48-03:00",
+  "actualizado": "2026-12-05T14:01:17-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-11-27T14:00:00-03:00": {
-      "dia": "2026-11-27",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué animal te tocó separar primero en el corral?",
-          "opciones": [],
-          "publico": "peones",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "17920676319495230"
-            },
-            "facebook": {
-              "id": "1442544654255588"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "17920676319495230"
-              },
-              "facebook": {
-                "id": "1442544654255588"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-11-27T14:35:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -38068,6 +37975,43 @@
       "items": [],
       "publicado": {
         "omitido": "el guion no la dio por apta (calca 16 palabras seguidas del original (nota_web))"
+      }
+    },
+    "2026-12-05T14:00:00-03:00": {
+      "dia": "2026-12-05",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué lote te tocó recorrer primero?",
+          "opciones": [],
+          "publico": "peones",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18098022743285111"
+            },
+            "facebook": {
+              "id": "1221846953746269"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18098022743285111"
+              },
+              "facebook": {
+                "id": "1221846953746269"
+              }
+            }
+          ]
+        }
       }
     }
   },
