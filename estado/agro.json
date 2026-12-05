@@ -24851,6 +24851,26 @@
       "urgente": false,
       "potencial_carrusel": 0,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "35df3299e96851d2": {
+      "conversacion": 22,
+      "historia_concreta": 15,
+      "cercania_pba": 18,
+      "interes_productores": 15,
+      "impacto_economico": 9,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 88,
+      "commercial_score": 75,
+      "subtema": "agro",
+      "tema": "trigo",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Alerta de tormentas en plena cosecha de trigo que preocupa a los productores de la zona pampeana.",
+      "tema_doc": "clima",
+      "urgente": true,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -26480,7 +26500,8 @@
       "https://lanacion.com.ar/economia/campo/el-nino-en-algunas-zonas-las-lluvias-no-llegaron-como-se-esperaba-y-en-la-region-nucleo-hay-nid04122026": "2026-12-04",
       "https://clarin.com/rural/nuevas-variedades-trigo-salto-rendimiento-sanidad-adaptacion_0_EdTLffId2h.html": "2026-12-04",
       "https://agrobonaerense.com.ar/nota/4342/la-justicia-ordeno-a-osprera-reincorporar-a-aixa-petriati-por-tutela-sindical": "2026-12-04",
-      "https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95999_la-intendente-entreg-un-tractor-cortacsped-0-km-en-udignac": "2026-12-04"
+      "https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95999_la-intendente-entreg-un-tractor-cortacsped-0-km-en-udignac": "2026-12-04",
+      "https://bichosdecampo.com/alerta-trigo-se-vienen-tormentas-fuertes-en-la-zona-pampeana-a-dias-del-comienzo-de-la-cosecha": "2026-12-04"
     },
     "titulo": {
       "clima hoy en tucuman el pronostico del tiempo para este 23 noviembre 2026": "2026-11-23",
@@ -28108,7 +28129,8 @@
       "el nino a medias las lluvias en la principal zona productiva no fueron las esperadas y hay inquietud": "2026-12-04",
       "tres nuevas variedades de trigo para otro salto en rendimiento sanidad y adaptacion": "2026-12-04",
       "la justicia ordeno a osprera reincorporar a aixa petriati por tutela sindical": "2026-12-04",
-      "la intendente entrego un tractor cortacesped 0 km en udignac": "2026-12-04"
+      "la intendente entrego un tractor cortacesped 0 km en udignac": "2026-12-04",
+      "alerta trigo se vienen tormentas fuertes en la zona pampeana a dias del comienzo de la cosecha": "2026-12-04"
     },
     "hash": {
       "3411f7569ec0eadd": "2026-11-23",
@@ -29736,66 +29758,11 @@
       "5421a6259f69c68a": "2026-12-04",
       "fe356c95b4a820e1": "2026-12-04",
       "8213c6c44eb45e00": "2026-12-04",
-      "6e0b2476e09ea2cf": "2026-12-04"
+      "6e0b2476e09ea2cf": "2026-12-04",
+      "35df3299e96851d2": "2026-12-04"
     }
   },
   "elegidas": [
-    {
-      "id": "fdd9198b6774",
-      "cuando": "2026-11-26T21:35-03:00",
-      "titulo_original": "Agropharma apuesta a la ‘inmunidad entrenada’ para reducir pérdidas por estrés en tambos y feedlots",
-      "descripcion": "El laboratorio desarrolló Protech, un producto que fortalece las defensas, aporta energía y brinda protección antioxidante. En feedlots, se registraron entre 200 y 300 gr de ganancia de peso diaria...",
-      "fuente": "Noticias AgroPecuarias",
-      "url": "https://www.noticiasagropecuarias.com/2026/11/25/agropharma-apuesta-a-la-inmunidad-entrenada-para-reducir-perdidas-por-estres-en-tambos-y-feedlots/",
-      "titular": "Protech: inmunidad entrenada reduce estrés en tambos y feedlots",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 64,
-        "commercial_score": 50,
-        "subtema": "ganaderia",
-        "tema": "tambos y feedlots",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Interesa a tamberos y productores con feedlots de la región por el dato concreto de aumento de peso.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-26T21:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "51ba1905-d761-4ea1-beb5-42226cd2588b",
-          "slug": "protech-la-inmunidad-entrenada-que-mejora-la-ganancia-de-peso-y-f16052",
-          "url": "https://www.diariolacampaña.com.ar/n/protech-la-inmunidad-entrenada-que-mejora-la-ganancia-de-peso-y-f16052",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18084765479744038",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_fdd9198b6774_portada.jpg"
-    },
     {
       "id": "0aa4d3f093f0",
       "cuando": "2026-11-26T22:50-03:00",
@@ -34580,77 +34547,65 @@
       "fuera_de_cupo": false,
       "formato": "carrusel",
       "turno": "2026-12-04T20:30:00-03:00"
-    }
-  ],
-  "pendientes": [
+    },
     {
-      "id": "083dc695b246",
-      "rep": {
-        "id": "083dc695b246",
-        "fuente": "Clarín Rural",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.clarin.com/rss/rural/",
-        "url": "https://www.clarin.com/rural/nuevas-variedades-trigo-salto-rendimiento-sanidad-adaptacion_0_EdTLffId2h.html",
-        "canonical_url": "https://clarin.com/rural/nuevas-variedades-trigo-salto-rendimiento-sanidad-adaptacion_0_EdTLffId2h.html",
-        "titulo": "Tres nuevas variedades de trigo para otro salto en rendimiento, sanidad y adaptación",
-        "titulo_norm": "tres nuevas variedades de trigo para otro salto en rendimiento sanidad y adaptacion",
-        "descripcion": "Las presentó Donmario en Chacabuco y Tandil. Radal, Eucalipto y Acacia ampliarán las herramientas de los productores hacia nuevos techos de rinde.En las jornadas técnicas, especialistas analizaron el potencial productivo, los desafíos climáticos y las innovaciones que se acercan.",
-        "imagen_url": "https://www.clarin.com/img/2026/12/04/V6ElE9BNN_1200x630__1.jpg",
-        "autor": "Clarin.com - Home",
-        "publicado": "2026-12-04T16:08-03:00",
-        "capturado": "2026-12-04T20:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "fe356c95b4a820e1",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "083dc695b246",
-          "fuente": "Clarín Rural",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.clarin.com/rss/rural/",
-          "url": "https://www.clarin.com/rural/nuevas-variedades-trigo-salto-rendimiento-sanidad-adaptacion_0_EdTLffId2h.html",
-          "canonical_url": "https://clarin.com/rural/nuevas-variedades-trigo-salto-rendimiento-sanidad-adaptacion_0_EdTLffId2h.html",
-          "titulo": "Tres nuevas variedades de trigo para otro salto en rendimiento, sanidad y adaptación",
-          "titulo_norm": "tres nuevas variedades de trigo para otro salto en rendimiento sanidad y adaptacion",
-          "descripcion": "Las presentó Donmario en Chacabuco y Tandil. Radal, Eucalipto y Acacia ampliarán las herramientas de los productores hacia nuevos techos de rinde.En las jornadas técnicas, especialistas analizaron el potencial productivo, los desafíos climáticos y las innovaciones que se acercan.",
-          "imagen_url": "https://www.clarin.com/img/2026/12/04/V6ElE9BNN_1200x630__1.jpg",
-          "autor": "Clarin.com - Home",
-          "publicado": "2026-12-04T16:08-03:00",
-          "capturado": "2026-12-04T20:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "fe356c95b4a820e1",
-          "localidad_medio": ""
-        }
-      ],
+      "id": "3c4c0842aab2",
+      "cuando": "2026-12-04T21:35-03:00",
+      "titulo_original": "La presencia de chicharritas sigue a la baja en el cierre del año, pero alertan que se debe mantener el control",
+      "descripcion": "",
+      "fuente": "TN Campo",
+      "url": "https://tn.com.ar/campo/2026/12/04/la-presencia-de-chicharritas-sigue-a-la-baja-en-el-cierre-del-ano-pero-alertan-que-se-debe-mantener-el-control/",
+      "titular": "Chicharrita del maíz: poblaciones a la baja pero piden mantener controles",
+      "volanta": "Agricultura",
       "score": {
-        "conversacion": 10,
-        "historia_concreta": 12,
-        "cercania_pba": 20,
-        "interes_productores": 12,
-        "impacto_economico": 6,
+        "conversacion": 12,
+        "historia_concreta": 10,
+        "cercania_pba": 15,
+        "interes_productores": 15,
+        "impacto_economico": 7,
         "cercania_argentina": 5,
         "potencial_reel": 2,
-        "ai_score": 67,
-        "commercial_score": 50,
+        "ai_score": 66,
+        "commercial_score": 60,
         "subtema": "agro",
-        "tema": "trigo donmario",
+        "tema": "chicharrita maíz",
         "ambito": "argentina",
         "sensible": false,
-        "explicacion": "Presentación de variedades de trigo con evento en Chacabuco, directo para la zona.",
-        "tema_doc": "tecnologia",
+        "explicacion": "Evolución de la chicharrita del maíz, tema clave que preocupa al productor de la región en plena campaña.",
+        "tema_doc": "sanidad",
         "urgente": false,
-        "potencial_carrusel": 5,
+        "potencial_carrusel": 6,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": true,
+        "de_zona": false,
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false
       },
-      "cuando": "2026-12-04T20:30-03:00"
-    },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-04T21:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "3dc210be-0220-4043-bb69-662401fed3ac",
+          "slug": "chicharrita-del-maiz-poblaciones-a-la-baja-a-fin-de-ano-pero-eaee99",
+          "url": "https://www.diariolacampaña.com.ar/n/chicharrita-del-maiz-poblaciones-a-la-baja-a-fin-de-ano-pero-eaee99",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "17907616185605209",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_3c4c0842aab2_portada.jpg"
+    }
+  ],
+  "pendientes": [
     {
       "id": "2a7877cef38c",
       "rep": {
@@ -34996,74 +34951,6 @@
           55,
           47
         ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-04T16:30-03:00"
-    },
-    {
-      "id": "3c4c0842aab2",
-      "rep": {
-        "id": "3c4c0842aab2",
-        "fuente": "TN Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-        "url": "https://tn.com.ar/campo/2026/12/04/la-presencia-de-chicharritas-sigue-a-la-baja-en-el-cierre-del-ano-pero-alertan-que-se-debe-mantener-el-control/",
-        "canonical_url": "https://tn.com.ar/campo/2026/12/04/la-presencia-de-chicharritas-sigue-a-la-baja-en-el-cierre-del-ano-pero-alertan-que-se-debe-mantener-el-control",
-        "titulo": "La presencia de chicharritas sigue a la baja en el cierre del año, pero alertan que se debe mantener el control",
-        "titulo_norm": "la presencia de chicharritas sigue a la baja en el cierre del ano pero alertan que se debe mantener el control",
-        "descripcion": "",
-        "imagen_url": "https://tn.com.ar/resizer/v2/ZWHXQOLCBFACXHJA6QQXUP5VJE.jpg?auth=e7c1baa4f707a5eea69b9203c410d41e8516fa5f142e310b83066a87c6a67a8e",
-        "autor": "",
-        "publicado": "2026-12-04T14:38-03:00",
-        "capturado": "2026-12-04T16:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "783dcd298419af88",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "3c4c0842aab2",
-          "fuente": "TN Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-          "url": "https://tn.com.ar/campo/2026/12/04/la-presencia-de-chicharritas-sigue-a-la-baja-en-el-cierre-del-ano-pero-alertan-que-se-debe-mantener-el-control/",
-          "canonical_url": "https://tn.com.ar/campo/2026/12/04/la-presencia-de-chicharritas-sigue-a-la-baja-en-el-cierre-del-ano-pero-alertan-que-se-debe-mantener-el-control",
-          "titulo": "La presencia de chicharritas sigue a la baja en el cierre del año, pero alertan que se debe mantener el control",
-          "titulo_norm": "la presencia de chicharritas sigue a la baja en el cierre del ano pero alertan que se debe mantener el control",
-          "descripcion": "",
-          "imagen_url": "https://tn.com.ar/resizer/v2/ZWHXQOLCBFACXHJA6QQXUP5VJE.jpg?auth=e7c1baa4f707a5eea69b9203c410d41e8516fa5f142e310b83066a87c6a67a8e",
-          "autor": "",
-          "publicado": "2026-12-04T14:38-03:00",
-          "capturado": "2026-12-04T16:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "783dcd298419af88",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 66,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "chicharrita maíz",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Evolución de la chicharrita del maíz, tema clave que preocupa al productor de la región en plena campaña.",
-        "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
@@ -37698,78 +37585,10 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-03T10:10-03:00"
-    },
-    {
-      "id": "3375e4f3b120",
-      "rep": {
-        "id": "3375e4f3b120",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/un-sueno-productivo-que-comenzo-escuchando-la-radio-diego-y-maximiliano-recuperaron-unos-tunales-semi-abandonados-en-el-norte-cordobes-y-hasta-exportaron-a-espana-convencidos-de-que-esa-fruta-tiene-u/",
-        "canonical_url": "https://bichosdecampo.com/un-sueno-productivo-que-comenzo-escuchando-la-radio-diego-y-maximiliano-recuperaron-unos-tunales-semi-abandonados-en-el-norte-cordobes-y-hasta-exportaron-a-espana-convencidos-de-que-esa-fruta-tiene-u",
-        "titulo": "Un sueño productivo que comenzó escuchando la radio: Diego y Maximiliano recuperaron unos tunales semi-abandonados en el norte cordobés y hasta exportaron a España convencidos de que esa fruta tiene un gran potencial",
-        "titulo_norm": "un sueno productivo que comenzo escuchando la radio diego y maximiliano recuperaron unos tunales semi abandonados en el norte cordobes y hasta exportaron a espana convencidos de que esa fruta tiene un gran potencial",
-        "descripcion": "Hace más de 25 años, dos amigos de Córdoba escucharon por radio la historia de un hombre que se había empeñado en cultivar tunas en el norte de la provincia. Tanto les llamó la atención aquella experiencia que decidieron viajar para conocerla. Eran muy jóvenes y ninguno de los dos tenía por entonces demasiado vínculo […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/11/tunales.png",
-        "autor": "Bichos de campo",
-        "publicado": "2026-12-03T08:18-03:00",
-        "capturado": "2026-12-03T08:55-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "79cc650c707b021f",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "3375e4f3b120",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/un-sueno-productivo-que-comenzo-escuchando-la-radio-diego-y-maximiliano-recuperaron-unos-tunales-semi-abandonados-en-el-norte-cordobes-y-hasta-exportaron-a-espana-convencidos-de-que-esa-fruta-tiene-u/",
-          "canonical_url": "https://bichosdecampo.com/un-sueno-productivo-que-comenzo-escuchando-la-radio-diego-y-maximiliano-recuperaron-unos-tunales-semi-abandonados-en-el-norte-cordobes-y-hasta-exportaron-a-espana-convencidos-de-que-esa-fruta-tiene-u",
-          "titulo": "Un sueño productivo que comenzó escuchando la radio: Diego y Maximiliano recuperaron unos tunales semi-abandonados en el norte cordobés y hasta exportaron a España convencidos de que esa fruta tiene un gran potencial",
-          "titulo_norm": "un sueno productivo que comenzo escuchando la radio diego y maximiliano recuperaron unos tunales semi abandonados en el norte cordobes y hasta exportaron a espana convencidos de que esa fruta tiene un gran potencial",
-          "descripcion": "Hace más de 25 años, dos amigos de Córdoba escucharon por radio la historia de un hombre que se había empeñado en cultivar tunas en el norte de la provincia. Tanto les llamó la atención aquella experiencia que decidieron viajar para conocerla. Eran muy jóvenes y ninguno de los dos tenía por entonces demasiado vínculo […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/11/tunales.png",
-          "autor": "Bichos de campo",
-          "publicado": "2026-12-03T08:18-03:00",
-          "capturado": "2026-12-03T08:55-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "79cc650c707b021f",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 18,
-        "cercania_pba": 5,
-        "interes_productores": 10,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 62,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "tunas",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Buena historia de esfuerzo personal y exportación, aunque pasó lejos de nuestra región.",
-        "tema_doc": "campana",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-03T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-04T20:56:05-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-04T21:40:39-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-11-26T21:45:00-03:00": {
       "dia": "2026-11-26",
@@ -44266,7 +44085,9 @@
     "4d6c8665f31d": "2026-12-04T19:40",
     "2a7877cef38c": "2026-12-04T19:40",
     "ebd5d7962dc1": "2026-12-04T20:30",
-    "065529b4709c": "2026-12-04T20:30"
+    "065529b4709c": "2026-12-04T20:30",
+    "77f0554d0378": "2026-12-04T21:35",
+    "083dc695b246": "2026-12-04T20:30"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
