@@ -29543,77 +29543,6 @@
   },
   "elegidas": [
     {
-      "id": "480cd6205669",
-      "cuando": "2026-11-27T19:00-03:00",
-      "titulo_original": "Un nuevo hecho de abigeato en un campo de 9 de Julio: Mataron dos terneros de 240 kilos",
-      "descripcion": "En la jornada de este ultimo jueves se denuncio en el Comando de Patrulla Rural un hecho de abigeato en un establecimiento rural sobre camino «Fantasma», y a unos 2.000 metros de ruta nacional 5 en el partido de 9 de Julio. Conforme se conoció, se trata de que delincuentes mataron dos terneros de un",
-      "fuente": "El Regional Digital",
-      "url": "https://elregionaldigital.com.ar/un-nuevo-hecho-de-abigeato-en-un-campo-de-9-de-julio-mataron-dos-terneros-de-240-kilos/",
-      "titular": "Nuevo abigeato en 9 de Julio: matan y faenan dos terneros",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 20,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 81,
-        "commercial_score": 40,
-        "subtema": "ganaderia",
-        "tema": "abigeato en 9 de julio",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Delito rural grave en partido vecino que genera preocupación directa en todos los productores de la zona.",
-        "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 3,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": true,
-        "policial_rural": true,
-        "suceso": true,
-        "empresa_agro": false,
-        "con_video": true
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "reel",
-      "turno": "2026-11-27T19:00:00-03:00",
-      "publicado": {
-        "youtube": {
-          "id": "HH7jK2T5Pdg",
-          "url": "https://youtube.com/shorts/HH7jK2T5Pdg",
-          "privacidad": "public",
-          "subida": "uploaded",
-          "miniatura": "portada del reel"
-        },
-        "web": {
-          "id": "69983fdf-5afc-46ec-97b7-59de4c9962a6",
-          "slug": "nuevo-caso-de-abigeato-en-9-de-julio-mataron-y-faenaron-dos-5f709e",
-          "url": "https://www.diariolacampaña.com.ar/n/nuevo-caso-de-abigeato-en-9-de-julio-mataron-y-faenaron-dos-5f709e",
-          "foto": true,
-          "video": true
-        },
-        "facebook": {
-          "id": "2274647233394123",
-          "miniatura": "propia"
-        },
-        "instagram": {
-          "id": "18132873292845870",
-          "portada": "propia"
-        },
-        "historia_instagram": {
-          "id": "18115799836881697"
-        },
-        "historia_facebook": {
-          "id": "1910873496778095"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_480cd6205669_portada.jpg"
-    },
-    {
       "id": "ea6588e1a440",
       "cuando": "2026-11-27T21:35-03:00",
       "titulo_original": "Argentina autorizó una nueva soja transgénica, pero su comercialización quedó condicionada a la aprobación europea",
@@ -35493,46 +35422,9 @@
       "cuando": "2026-12-04T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-05T18:41:09-03:00",
+  "actualizado": "2026-12-05T19:00:22-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-11-27T19:00:00-03:00": {
-      "dia": "2026-11-27",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué categoría se está pidiendo más en la feria?",
-          "opciones": [],
-          "publico": "consignatarios",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18116384060171315"
-            },
-            "facebook": {
-              "id": "1131087859701208"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18116384060171315"
-              },
-              "facebook": {
-                "id": "1131087859701208"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-11-27T19:40:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -37969,6 +37861,47 @@
         },
         "facebook": {
           "omitido": "el Facebook de agro ya tiene 4 posteos en 24 h (tope 6, 2 reservados para lo propio)"
+        }
+      }
+    },
+    "2026-12-05T19:00:00-03:00": {
+      "dia": "2026-12-05",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cómo arrancó la entrada de hacienda?",
+          "opciones": [
+            "Mucha",
+            "Normal",
+            "Poca"
+          ],
+          "publico": "consignatarios",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18120498833009025"
+            },
+            "facebook": {
+              "id": "3052891121770502"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18120498833009025"
+              },
+              "facebook": {
+                "id": "3052891121770502"
+              }
+            }
+          ]
         }
       }
     }
