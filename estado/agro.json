@@ -22711,6 +22711,102 @@
       "urgente": true,
       "potencial_carrusel": 9,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "f18f17402eeff3f2": {
+      "conversacion": 14,
+      "historia_concreta": 8,
+      "cercania_pba": 15,
+      "interes_productores": 14,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 66,
+      "commercial_score": 52,
+      "subtema": "agro",
+      "tema": "clima",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Explica por qué fallaron las lluvias pronosticadas, algo que le importa al productor de la zona para planificar el verano.",
+      "tema_doc": "clima",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        57,
+        74
+      ]
+    },
+    "c07d78cdce2ed52c": {
+      "conversacion": 4,
+      "historia_concreta": 6,
+      "cercania_pba": 10,
+      "interes_productores": 10,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 41,
+      "commercial_score": 32,
+      "subtema": "agro",
+      "tema": "genética soja",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una entrevista institucional sobre genética y tecnología de semillas que no refiere a un hecho local concreto.",
+      "tema_doc": "sanidad",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        40,
+        43
+      ]
+    },
+    "eeae56b07e15790d": {
+      "conversacion": 7,
+      "historia_concreta": 8,
+      "cercania_pba": 10,
+      "interes_productores": 12,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 50,
+      "commercial_score": 48,
+      "subtema": "ganaderia",
+      "tema": "toros reproductores",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Datos estadísticos nacionales sobre venta de reproductores, útiles para ganaderos pero basados en un informe general.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        50,
+        51
+      ]
+    },
+    "d6ffa95b9b5ff049": {
+      "conversacion": 8,
+      "historia_concreta": 15,
+      "cercania_pba": 5,
+      "interes_productores": 9,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 52,
+      "commercial_score": 48,
+      "subtema": "empresas",
+      "tema": "frigorífico bustos y beltrán",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Cuenta la inversión y expansión de un frigorífico específico que exporta a China, aunque es de otra provincia.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        56,
+        47
+      ]
     }
   },
   "indice": {
@@ -24227,7 +24323,11 @@
       "https://bichosdecampo.com/el-banco-nacion-lanza-creditos-con-tasas-subsidiadas-para-intentar-promover-la-inversion-en-maquinaria-agricola-y-tecnologia": "2026-12-06",
       "https://bichosdecampo.com/en-2026-27-europa-tendra-que-importar-un-volumen-record-de-maiz-de-ee-uu-y-brasil-argentina-no-podra-participar-del-negocio": "2026-12-06",
       "https://bichosdecampo.com/que-alguien-le-avise-al-super-nino-las-reservas-estan-ajustadas-para-los-maices-tempranos-en-la-region-nucleo-y-la-falta-de-humedad-ya-demora-siembras-de-la-gruesa": "2026-12-06",
-      "https://tn.com.ar/campo/2026/12/06/suben-los-costos-del-campo-advierten-que-se-necesita-mas-soja-trigo-y-maiz-para-pagar-un-flete": "2026-12-06"
+      "https://tn.com.ar/campo/2026/12/06/suben-los-costos-del-campo-advierten-que-se-necesita-mas-soja-trigo-y-maiz-para-pagar-un-flete": "2026-12-06",
+      "https://agrositio.com.ar/canal-agrositio/30-online/249680-por-que-no-llovio-lo-esperado-con-el-super-nino-la-influencia-del-vortice-polar-antartico-y-de-otros-forzantes-climaticos.html": "2026-12-06",
+      "https://agrositio.com.ar/canal-agrositio/entrevistas/249681-rodolfo-rossi-como-sembra-evolucion-impulsa-la-innovacion-genetica-en-soja-y-en-semillas-autogamas.html": "2026-12-06",
+      "https://agrositio.com.ar/noticia/249674-mercado-de-reproductores-una-zafra-de-toros-que-confirma-la-recuperacion-de-la-cria.html": "2026-12-06",
+      "https://bichosdecampo.com/el-frigorifico-bustos-y-beltran-entro-a-china-con-su-carne-mejoro-la-integracion-de-la-media-res-y-ahora-proyecta-nuevas-inversiones-para-apuntalar-la-produccion": "2026-12-06"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 25 noviembre 2026": "2026-11-25",
@@ -25742,7 +25842,11 @@
       "el banco nacion lanza creditos con tasas subsidiadas para intentar promover la inversion en maquinaria agricola y tecnologia": "2026-12-06",
       "en 2026 27 europa tendra que importar un volumen record de maiz de ee uu y brasil argentina no podra participar del negocio": "2026-12-06",
       "que alguien le avise al super nino las reservas estan ajustadas para los maices tempranos en la region nucleo y la falta de humedad ya demora siembras de la gruesa": "2026-12-06",
-      "suben los costos del campo advierten que se necesita mas soja trigo y maiz para pagar un flete": "2026-12-06"
+      "suben los costos del campo advierten que se necesita mas soja trigo y maiz para pagar un flete": "2026-12-06",
+      "por que fallo el super nino fernando forgioni explica el papel del vortice polar antartico": "2026-12-06",
+      "rodolfo rossi como sembra evolucion impulsa la innovacion genetica en soja y en semillas autogamas": "2026-12-06",
+      "boom de reproductores se vendieron 104 822 toros y toritos un 23 mas que en 2025": "2026-12-06",
+      "el frigorifico bustos y beltran entro a china con su carne mejoro la integracion de la media res y ahora proyecta nuevas inversiones para apuntalar la produccion": "2026-12-06"
     },
     "hash": {
       "a8c5ae9400ad4c34": "2026-11-25",
@@ -27257,66 +27361,14 @@
       "e6330fa5e71c0630": "2026-12-06",
       "f1e3d59abf002e56": "2026-12-06",
       "8e318cfb5f20cdfb": "2026-12-06",
-      "32c9c915576ebd6c": "2026-12-06"
+      "32c9c915576ebd6c": "2026-12-06",
+      "f18f17402eeff3f2": "2026-12-06",
+      "c07d78cdce2ed52c": "2026-12-06",
+      "eeae56b07e15790d": "2026-12-06",
+      "d6ffa95b9b5ff049": "2026-12-06"
     }
   },
   "elegidas": [
-    {
-      "id": "941cfa24b12d",
-      "cuando": "2026-11-28T16:30-03:00",
-      "titulo_original": "Tomás Gortari está cumpliendo el sueño que imaginó andando en bicicleta: Con un singular financiamiento privado está reinventando todo el tambo familiar en Henderson, que tendrá galpones, ordeño rotativo y hasta biodigestores",
-      "descripcion": "En un momento en el que buena parte de las discusiones sobre el sector lechero giran en torno a los costos, la rentabilidad y las dificultades para acceder al financiamiento, Tomás Gortari decidió avanzar en una innovadora inversión. En Henderson, a poco de Pehuajó, encabeza junto a su familia un am",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/tomas-gortari-esta-cumpliendo-el-sueno-que-imagino-andando-en-bicicleta-con-un-singular-financiamiento-privado-esta-reinventando-todo-el-tambo-familiar-en-henderson-que-tendra-galpones-ordeno-rotat/",
-      "titular": "Inversión millonaria reconvierte el tambo familiar San Leonardo en Henderson",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 19,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 80,
-        "commercial_score": 70,
-        "subtema": "ganaderia",
-        "tema": "tambo henderson",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Cuenta la historia concreta de un productor tambero modernizando su establecimiento en la región.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-28T16:30:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "d3e07b29-340f-4ed2-9a83-294686f0fcbd",
-          "slug": "una-tambo-de-henderson-impulsa-una-historica-reconversion-con-efc0ca",
-          "url": "https://www.diariolacampaña.com.ar/n/una-tambo-de-henderson-impulsa-una-historica-reconversion-con-efc0ca",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18444254404177529",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_941cfa24b12d_portada.jpg"
-    },
     {
       "id": "66eeb4682b64",
       "cuando": "2026-11-28T17:45-03:00",
@@ -32127,7 +32179,7 @@
     }
   ],
   "pendientes": [],
-  "actualizado": "2026-12-06T14:41:54-03:00",
+  "actualizado": "2026-12-06T16:35:18-03:00",
   "tema_ultimo": "grafito",
   "historias": {
     "2026-11-28T17:10:00-03:00": {
@@ -38718,7 +38770,11 @@
     "c08b080890d1": "2026-12-06T10:10",
     "23d974c3abde": "2026-12-06T12:05",
     "46264b8a713d": "2026-12-06T12:05",
-    "d690bd980b3b": "2026-12-06T12:05"
+    "d690bd980b3b": "2026-12-06T12:05",
+    "3907f45f7fcb": "2026-12-06T16:30",
+    "6e62b01352b5": "2026-12-06T16:30",
+    "af7ba0d32481": "2026-12-06T16:30",
+    "1c3f738ebefc": "2026-12-06T16:30"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
