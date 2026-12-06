@@ -22475,6 +22475,66 @@
       "urgente": true,
       "potencial_carrusel": 8,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "8f3862b52967a81a": {
+      "conversacion": 5,
+      "historia_concreta": 10,
+      "cercania_pba": 0,
+      "interes_productores": 3,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 29,
+      "commercial_score": 20,
+      "subtema": "mercados",
+      "tema": "ajo",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es sobre el ajo en Mendoza, queda muy lejos y no afecta al productor de Chivilcoy.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "0aa50a7f9739652d": {
+      "conversacion": 10,
+      "historia_concreta": 12,
+      "cercania_pba": 0,
+      "interes_productores": 2,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 36,
+      "commercial_score": 30,
+      "subtema": "empresas",
+      "tema": "litio",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Pasa en Tucumán y es un tema ambiental y energético ajeno al día a día de la zona.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "5cae106549260d58": {
+      "conversacion": 12,
+      "historia_concreta": 8,
+      "cercania_pba": 15,
+      "interes_productores": 12,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 62,
+      "commercial_score": 50,
+      "subtema": "mercados",
+      "tema": "maíz",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "El mercado de maíz importa al productor de la región, aunque es un análisis general.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -23970,7 +24030,10 @@
       "https://infocampo.com.ar/clima-hoy-en-neuquen-el-pronostico-del-tiempo-para-este-6-diciembre-2026": "2026-12-06",
       "https://infocampo.com.ar/clima-hoy-en-san-juan-el-pronostico-del-tiempo-para-este-6-diciembre-2026": "2026-12-06",
       "https://infocampo.com.ar/clima-en-la-rioja-nubes-dispersas-el-pronostico-para-hoy-6-de-diciembre": "2026-12-06",
-      "https://lacapital.com.ar/agro/cronicas-campana-el-nino-dejo-poca-agua-noviembre-n10295727.html": "2026-12-06"
+      "https://lacapital.com.ar/agro/cronicas-campana-el-nino-dejo-poca-agua-noviembre-n10295727.html": "2026-12-06",
+      "https://infocampo.com.ar/la-cosecha-de-ajo-en-mendoza-avanza-con-sabor-agridulce-buenos-calibres-pero-bajos-precios": "2026-12-06",
+      "https://bichosdecampo.com/el-nuevo-negocio-energetico-de-brito-desembarca-con-polemica-en-tucuman-piden-a-jaldo-que-frene-la-instalacion-de-una-planta-de-baterias-de-litio-por-desmontes-y-riesgos-ambientales": "2026-12-06",
+      "https://lanacion.com.ar/economia/campo/maiz-claves-en-un-mercado-atipico-nid06122026": "2026-12-06"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 25 noviembre 2026": "2026-11-25",
@@ -25464,7 +25527,10 @@
       "clima hoy en neuquen el pronostico del tiempo para este 6 diciembre 2026": "2026-12-06",
       "clima hoy en san juan el pronostico del tiempo para este 6 diciembre 2026": "2026-12-06",
       "clima en la rioja nubes dispersas el pronostico para hoy 6 de diciembre": "2026-12-06",
-      "cronicas de campana el nino dejo poca agua en noviembre": "2026-12-06"
+      "cronicas de campana el nino dejo poca agua en noviembre": "2026-12-06",
+      "la cosecha de ajo en mendoza avanza con sabor agridulce buenos calibres pero bajos precios": "2026-12-06",
+      "el nuevo negocio energetico de brito desembarca con polemica en tucuman piden a jaldo que frene la instalacion de una planta de baterias de litio por desmontes y riesgos ambientales": "2026-12-06",
+      "maiz claves en un mercado atipico": "2026-12-06"
     },
     "hash": {
       "a8c5ae9400ad4c34": "2026-11-25",
@@ -26958,66 +27024,13 @@
       "b71c7de1d976c757": "2026-12-06",
       "807b124981b1108b": "2026-12-06",
       "54dbca83ee7dca15": "2026-12-06",
-      "fef59ad4f69ac1f6": "2026-12-06"
+      "fef59ad4f69ac1f6": "2026-12-06",
+      "8f3862b52967a81a": "2026-12-06",
+      "0aa50a7f9739652d": "2026-12-06",
+      "5cae106549260d58": "2026-12-06"
     }
   },
   "elegidas": [
-    {
-      "id": "31c5ea7bfcd9",
-      "cuando": "2026-11-28T08:55-03:00",
-      "titulo_original": "De tractorista a compartir el campo con sus hijos: la historia de Nechi Bonardo junto a Case IH",
-      "descripcion": "Con el paso de los años, sus hijos Germán y Alexis se sumaron al proyecto familiar, que hoy cuenta con tres cosechadoras y un tractor Case IH para realizar servicios...",
-      "fuente": "Noticias AgroPecuarias",
-      "url": "https://www.noticiasagropecuarias.com/2026/11/28/de-tractorista-a-compartir-el-campo-con-sus-hijos-la-historia-de-nechi-bonardo-junto-a-case-ih/",
-      "titular": "Familia Bonardo consolida flota de tres cosechadoras en Río Tercero",
-      "volanta": "Maquinaria",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 18,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 5,
-        "ai_score": 74,
-        "commercial_score": 60,
-        "subtema": "maquinaria",
-        "tema": "productor local",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Es una linda historia de familia rural y contratistas que siempre engancha al lector.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-28T08:55:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "1a29ec31-01ba-4c2b-98b7-c4a47945bd75",
-          "slug": "familia-bonardo-consolida-flota-de-tres-cosechadoras-y-un-7f5554",
-          "url": "https://www.diariolacampaña.com.ar/n/familia-bonardo-consolida-flota-de-tres-cosechadoras-y-un-7f5554",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18067046390795128",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_31c5ea7bfcd9_portada.jpg"
-    },
     {
       "id": "bb25e8498320",
       "cuando": "2026-11-28T10:10-03:00",
@@ -31937,6 +31950,62 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_9872ed752e9c_portada.jpg"
+    },
+    {
+      "id": "f01e13f2abb5",
+      "cuando": "2026-12-06T08:55-03:00",
+      "titulo_original": "Maíz: claves en un mercado atípico",
+      "descripcion": "Tras una cosecha récord y con un volumen holgado sin comercializar, se proyecta una nueva campaña muy particular que ya se refleja en el mercado",
+      "fuente": "LA NACION Campo",
+      "url": "https://www.lanacion.com.ar/economia/campo/maiz-claves-en-un-mercado-atipico-nid06122026/",
+      "titular": "Maíz: cotizaciones atípicas y stocks elevados condicionan la nueva campaña",
+      "volanta": "Mercados",
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 8,
+        "cercania_pba": 15,
+        "interes_productores": 12,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 62,
+        "commercial_score": 50,
+        "subtema": "mercados",
+        "tema": "maíz",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "El mercado de maíz importa al productor de la región, aunque es un análisis general.",
+        "tema_doc": "precios",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-06T08:55:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "6bcd569b-e623-42cb-a4a5-e9cd92363cd1",
+          "slug": "maiz-precios-atipicos-stocks-de-10-millones-de-toneladas-y-d5082d",
+          "url": "https://www.diariolacampaña.com.ar/n/maiz-precios-atipicos-stocks-de-10-millones-de-toneladas-y-d5082d",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18130357145512854",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_f01e13f2abb5_portada.jpg"
     }
   ],
   "pendientes": [
@@ -32227,82 +32296,10 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-05T08:55-03:00"
-    },
-    {
-      "id": "2a7877cef38c",
-      "rep": {
-        "id": "2a7877cef38c",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/se-vienen-las-fiestas-preven-que-la-carne-siga-estable-y-haya-ofertas-en-algunos-cortes-nid04122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/se-vienen-las-fiestas-preven-que-la-carne-siga-estable-y-haya-ofertas-en-algunos-cortes-nid04122026",
-        "titulo": "Se vienen las Fiestas: prevén que la carne siga estable y haya ofertas en algunos cortes",
-        "titulo_norm": "se vienen las fiestas preven que la carne siga estable y haya ofertas en algunos cortes",
-        "descripcion": "Según los expertos, si hay incrementos no serán de gran magnitud",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/DMPIXI6G7BBOZCMNNMIORR53JI.jpg?auth=1ee2dad81c8b8df4ae3ea71a86d6c67ae1e1430d73dbad668162d4f8c6236fae&smart=true",
-        "autor": "Belkis Martínez",
-        "publicado": "2026-12-04T18:46-03:00",
-        "capturado": "2026-12-04T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "bd2601b3363c7756",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "2a7877cef38c",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/se-vienen-las-fiestas-preven-que-la-carne-siga-estable-y-haya-ofertas-en-algunos-cortes-nid04122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/se-vienen-las-fiestas-preven-que-la-carne-siga-estable-y-haya-ofertas-en-algunos-cortes-nid04122026",
-          "titulo": "Se vienen las Fiestas: prevén que la carne siga estable y haya ofertas en algunos cortes",
-          "titulo_norm": "se vienen las fiestas preven que la carne siga estable y haya ofertas en algunos cortes",
-          "descripcion": "Según los expertos, si hay incrementos no serán de gran magnitud",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/DMPIXI6G7BBOZCMNNMIORR53JI.jpg?auth=1ee2dad81c8b8df4ae3ea71a86d6c67ae1e1430d73dbad668162d4f8c6236fae&smart=true",
-          "autor": "Belkis Martínez",
-          "publicado": "2026-12-04T18:46-03:00",
-          "capturado": "2026-12-04T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "bd2601b3363c7756",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 8,
-        "cercania_pba": 10,
-        "interes_productores": 6,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 53,
-        "commercial_score": 50,
-        "subtema": "ganaderia",
-        "tema": "precios carne",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Apunta al consumo y al bolsillo general frente a las Fiestas, un tema que comentan todos los vecinos.",
-        "tema_doc": "precios",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          57,
-          49
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-04T19:40-03:00"
     }
   ],
-  "actualizado": "2026-12-06T08:17:19-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-06T08:59:47-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-11-28T09:30:00-03:00": {
       "bloque": "viral",
@@ -38905,7 +38902,8 @@
     "a55b9a66d03f": "2026-12-05T20:30",
     "faf4fc870280": "2026-12-05T20:30",
     "9872ed752e9c": "2026-12-06T07:00",
-    "a57b283fdb49": "2026-12-06T07:00"
+    "a57b283fdb49": "2026-12-06T07:00",
+    "f01e13f2abb5": "2026-12-06T08:55"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
