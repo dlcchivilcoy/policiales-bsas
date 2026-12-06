@@ -35575,46 +35575,9 @@
       "cuando": "2026-12-04T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-05T21:41:40-03:00",
+  "actualizado": "2026-12-05T21:45:21-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-11-27T21:45:00-03:00": {
-      "dia": "2026-11-27",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué insumo se está llevando más el productor?",
-          "opciones": [],
-          "publico": "acopios",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "17966907657214998"
-            },
-            "facebook": {
-              "id": "1684638243065378"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "17966907657214998"
-              },
-              "facebook": {
-                "id": "1684638243065378"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-11-27T22:10:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -38056,6 +38019,43 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2026-12-05T21:45:00-03:00": {
+      "dia": "2026-12-05",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué consulta te tocó responder primero en el mostrador?",
+          "opciones": [],
+          "publico": "acopios",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "17957739582292795"
+            },
+            "facebook": {
+              "id": "1463798242535963"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "17957739582292795"
+              },
+              "facebook": {
+                "id": "1463798242535963"
+              }
+            }
+          ]
+        }
       }
     }
   },
