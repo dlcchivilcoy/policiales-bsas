@@ -32428,50 +32428,9 @@
       "cuando": "2026-12-05T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-06T10:51:30-03:00",
+  "actualizado": "2026-12-06T11:00:21-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-11-28T11:00:00-03:00": {
-      "dia": "2026-11-28",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cómo están aguantando los lotes?",
-          "opciones": [
-            "Bien",
-            "Regular",
-            "Mal"
-          ],
-          "publico": "agricultura",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18036544127914343"
-            },
-            "facebook": {
-              "id": "1805174950560315"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18036544127914343"
-              },
-              "facebook": {
-                "id": "1805174950560315"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-11-28T13:20:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -34880,6 +34839,43 @@
         },
         "facebook": {
           "omitido": "el Facebook de agro ya tiene 4 posteos en 24 h (tope 6, 2 reservados para lo propio)"
+        }
+      }
+    },
+    "2026-12-06T11:00:00-03:00": {
+      "dia": "2026-12-06",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cómo aguantan los lotes con la lluvia que se viene?",
+          "opciones": [],
+          "publico": "agricultura",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18147610927609902"
+            },
+            "facebook": {
+              "id": "1124652083954977"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18147610927609902"
+              },
+              "facebook": {
+                "id": "1124652083954977"
+              }
+            }
+          ]
         }
       }
     }
