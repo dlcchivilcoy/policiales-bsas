@@ -27262,62 +27262,6 @@
   },
   "elegidas": [
     {
-      "id": "ed874c9c8480",
-      "cuando": "2026-11-28T14:01-03:00",
-      "titulo_original": "Maíz tardío: las claves para apuntar a un planteo ofensivo y capturar más rendimiento",
-      "descripcion": "Esta herramienta agronómica tiene particularidades propias que conviene considerar a la hora de aplicarla",
-      "fuente": "LA NACION Campo",
-      "url": "https://www.lanacion.com.ar/economia/campo/agricultura/maiz-tardio-las-claves-para-apuntar-a-un-planteo-ofensivo-y-capturar-mas-rendimiento-nid28112026/",
-      "titular": "Maíz tardío: claves de manejo para capturar mayor rendimiento",
-      "volanta": "Agricultura",
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 8,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 63,
-        "commercial_score": 65,
-        "subtema": "agro",
-        "tema": "maíz tardío",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Claves agronómicas para el maíz tardío, muy útil técnicamente para los lotes de la región.",
-        "tema_doc": "campana",
-        "urgente": false,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-28T14:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "3d78e0f8-dd0a-4d1f-ac0e-295783704eee",
-          "slug": "maiz-tardio-claves-agronomicas-para-potenciar-el-rendimiento-y-2f0296",
-          "url": "https://www.diariolacampaña.com.ar/n/maiz-tardio-claves-agronomicas-para-potenciar-el-rendimiento-y-2f0296",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "17915430276561330",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_ed874c9c8480_portada.jpg"
-    },
-    {
       "id": "941cfa24b12d",
       "cuando": "2026-11-28T16:30-03:00",
       "titulo_original": "Tomás Gortari está cumpliendo el sueño que imaginó andando en bicicleta: Con un singular financiamiento privado está reinventando todo el tambo familiar en Henderson, que tendrá galpones, ordeño rotativo y hasta biodigestores",
@@ -32256,46 +32200,9 @@
       "cuando": "2026-12-05T19:40-03:00"
     }
   ],
-  "actualizado": "2026-12-06T13:21:41-03:00",
+  "actualizado": "2026-12-06T14:01:19-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-11-28T14:00:00-03:00": {
-      "dia": "2026-11-28",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Por dónde anda rindiendo el equipo?",
-          "opciones": [],
-          "publico": "contratistas",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18069270683795433"
-            },
-            "facebook": {
-              "id": "2037308060990444"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18069270683795433"
-              },
-              "facebook": {
-                "id": "2037308060990444"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-11-28T14:40:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -34704,6 +34611,43 @@
         },
         "facebook": {
           "omitido": "el Facebook de agro ya tiene 4 posteos en 24 h (tope 6, 2 reservados para lo propio)"
+        }
+      }
+    },
+    "2026-12-06T14:00:00-03:00": {
+      "dia": "2026-12-06",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Por dónde anda saliendo la máquina esta semana?",
+          "opciones": [],
+          "publico": "contratistas",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18127244548932844"
+            },
+            "facebook": {
+              "id": "1473681404869523"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18127244548932844"
+              },
+              "facebook": {
+                "id": "1473681404869523"
+              }
+            }
+          ]
         }
       }
     }
