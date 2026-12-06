@@ -22855,6 +22855,50 @@
         57,
         44
       ]
+    },
+    "bdd94d6ba9a41052": {
+      "conversacion": 5,
+      "historia_concreta": 10,
+      "cercania_pba": 5,
+      "interes_productores": 5,
+      "impacto_economico": 2,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 35,
+      "commercial_score": 30,
+      "subtema": "maquinaria",
+      "tema": "expendedora de carne",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una invención curiosa pero queda lejos en Córdoba y no afecta directamente al productor.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "56b2d1bd12e0de36": {
+      "conversacion": 14,
+      "historia_concreta": 14,
+      "cercania_pba": 10,
+      "interes_productores": 9,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 60,
+      "commercial_score": 48,
+      "subtema": "empresas",
+      "tema": "sancor",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "El conflicto lácteo importa por la marca conocida, pero sin datos locales directos no tracciona fuerte.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        54,
+        63
+      ]
     }
   },
   "indice": {
@@ -24377,7 +24421,9 @@
       "https://agrositio.com.ar/noticia/249674-mercado-de-reproductores-una-zafra-de-toros-que-confirma-la-recuperacion-de-la-cria.html": "2026-12-06",
       "https://bichosdecampo.com/el-frigorifico-bustos-y-beltran-entro-a-china-con-su-carne-mejoro-la-integracion-de-la-media-res-y-ahora-proyecta-nuevas-inversiones-para-apuntalar-la-produccion": "2026-12-06",
       "https://bichosdecampo.com/el-maestro-de-los-alcauciles-el-agronomo-gonzalo-villena-lleva-32-anos-buscando-nuevas-variedades-siempre-pensando-en-ampliar-el-mercado-para-que-los-argentinos-vuelvan-a-consumir-esa-tradicional-ho": "2026-12-06",
-      "https://lanacion.com.ar/economia/campo/tiene-52000-hectareas-buscan-probar-la-siembra-de-cultivos-en-una-de-las-estancias-mas-lujosas-de-nid06122026": "2026-12-06"
+      "https://lanacion.com.ar/economia/campo/tiene-52000-hectareas-buscan-probar-la-siembra-de-cultivos-en-una-de-las-estancias-mas-lujosas-de-nid06122026": "2026-12-06",
+      "https://lanacion.com.ar/economia/campo/gabriel-pinto-caceres-creador-de-la-ingeniosa-expendedora-de-carne-a-esta-primera-maquina-la-nid06122026": "2026-12-06",
+      "https://tn.com.ar/campo/2026/12/06/trabajadores-de-sancor-piden-a-la-justicia-una-decision-urgente-y-plantean-dejar-de-producir-a-fason": "2026-12-06"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 25 noviembre 2026": "2026-11-25",
@@ -25898,7 +25944,9 @@
       "boom de reproductores se vendieron 104 822 toros y toritos un 23 mas que en 2025": "2026-12-06",
       "el frigorifico bustos y beltran entro a china con su carne mejoro la integracion de la media res y ahora proyecta nuevas inversiones para apuntalar la produccion": "2026-12-06",
       "el maestro de los alcauciles el agronomo gonzalo villena lleva 32 anos buscando nuevas variedades siempre pensando en ampliar el mercado para que los argentinos vuelvan a consumir esa tradicional hortaliza": "2026-12-06",
-      "tiene 52 000 hectareas buscan probar la siembra de cultivos en una de las estancias mas lujosas de lazaro baez": "2026-12-06"
+      "tiene 52 000 hectareas buscan probar la siembra de cultivos en una de las estancias mas lujosas de lazaro baez": "2026-12-06",
+      "gabriel pinto caceres creador de la ingeniosa expendedora de carne a esta primera maquina la consideramos un laboratorio": "2026-12-06",
+      "trabajadores de sancor piden a la justicia una decision urgente y plantean dejar de producir a fason": "2026-12-06"
     },
     "hash": {
       "a8c5ae9400ad4c34": "2026-11-25",
@@ -27419,70 +27467,12 @@
       "eeae56b07e15790d": "2026-12-06",
       "d6ffa95b9b5ff049": "2026-12-06",
       "3f443f5beb582475": "2026-12-06",
-      "6d45393555cc8c38": "2026-12-06"
+      "6d45393555cc8c38": "2026-12-06",
+      "bdd94d6ba9a41052": "2026-12-06",
+      "56b2d1bd12e0de36": "2026-12-06"
     }
   },
   "elegidas": [
-    {
-      "id": "2e07d94bab22",
-      "cuando": "2026-11-28T18:35-03:00",
-      "titulo_original": "Capacitación a veterinarios privados para acreditarse como vacunadores contra fiebre aftosa y brucelosis",
-      "descripcion": "Con la participación de más de 60 veterinarios privados, el Servicio Nacional de Sanidad y Calidad Agroalimentaria (SENASA) dictó el curso de acreditación para vacunadores contra la fiebre aftosa y la brucelosis bovina en la ciudad de Villaguay, provincia de Entre Ríos. Con vistas a las próximas cam",
-      "fuente": "Senasa",
-      "url": "https://www.argentina.gob.ar/noticias/capacitacion-veterinarios-privados-para-acreditarse-como-vacunadores-contra-fiebre-aftosa-y",
-      "titular": "Veterinarios privados se capacitan para vacunar contra aftosa y brucelosis",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 9,
-        "historia_concreta": 10,
-        "cercania_pba": 8,
-        "interes_productores": 12,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 50,
-        "commercial_score": 35,
-        "subtema": "empresas",
-        "tema": "vacunación aftosa",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Informa sobre capacitaciones sanitarias en Entre Ríos, poco cercano para Buenos Aires.",
-        "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          52,
-          47
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-28T18:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "964d8eb7-d826-4b2c-a12c-67ff7ef3098b",
-          "slug": "veterinarios-privados-se-acreditan-en-entre-rios-para-vacunar-7cf544",
-          "url": "https://www.diariolacampaña.com.ar/n/veterinarios-privados-se-acreditan-en-entre-rios-para-vacunar-7cf544",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18252239551312636",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_2e07d94bab22_portada.jpg"
-    },
     {
       "id": "86cdb876c367",
       "cuando": "2026-11-29T07:00-03:00",
@@ -32194,7 +32184,7 @@
     }
   ],
   "pendientes": [],
-  "actualizado": "2026-12-06T18:12:31-03:00",
+  "actualizado": "2026-12-06T18:39:25-03:00",
   "tema_ultimo": "grafito",
   "historias": {
     "2026-11-28T19:00:00-03:00": {
@@ -38805,7 +38795,8 @@
     "af7ba0d32481": "2026-12-06T16:30",
     "1c3f738ebefc": "2026-12-06T16:30",
     "72fd12dfbb70": "2026-12-06T17:45",
-    "cfe2e140cab8": "2026-12-06T17:45"
+    "cfe2e140cab8": "2026-12-06T17:45",
+    "62946b37b81a": "2026-12-06T18:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
