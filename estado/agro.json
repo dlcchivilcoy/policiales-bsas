@@ -21787,6 +21787,26 @@
       "urgente": false,
       "potencial_carrusel": 2,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "58d359b4c0d98c69": {
+      "conversacion": 10,
+      "historia_concreta": 5,
+      "cercania_pba": 20,
+      "interes_productores": 12,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 61,
+      "commercial_score": 40,
+      "subtema": "maquinaria",
+      "tema": "ventas maquinaria",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un dato estadistico nacional que refleja la realidad del sector pero sin un caso puntual.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -23227,7 +23247,9 @@
       "https://9dejulio.diariotiempodigital.com/deportes/futbol/96033_club-agropecuario-realizar-una-prueba-de-jugadores-para-su-divisin-reserva": "2026-12-07",
       "https://agrositio.com.ar/canal-agrositio/agro-maquinarias/249687-que-novedades-trae-john-deere-mas-tecnologia-digitalizacion-y-la-inteligencia-artificial-en-los-fierros.html": "2026-12-07",
       "https://lanacion.com.ar/economia/campo/compraba-hacienda-con-cheques-sin-fondos-detuvieron-a-un-hombre-por-una-presunta-estafa-de-mas-de-nid07122026": "2026-12-07",
-      "https://agroempresario.com/publicacion/124543/federico-schroer-destaca-el-potencial-productivo-de-argentina": "2026-12-07"
+      "https://agroempresario.com/publicacion/124543/federico-schroer-destaca-el-potencial-productivo-de-argentina": "2026-12-07",
+      "https://lacapital.com.ar/agro/el-nino-santa-fe-define-caminos-rurales-prioritarios-la-salida-la-produccion-n10296305.html": "2026-12-07",
+      "https://tn.com.ar/campo/2026/12/07/las-ventas-de-maquinaria-agricola-cayeron-122-en-unidades-y-239-en-facturacion-entre-enero-y-septiembre": "2026-12-07"
     },
     "titulo": {
       "clima hoy en corrientes el pronostico del tiempo para este 26 noviembre 2026": "2026-11-26",
@@ -24666,7 +24688,9 @@
       "club agropecuario realizara una prueba de jugadores para su division reserva": "2026-12-07",
       "como esta cambiando la ia a la maquinaria agricola jose rossi anticipa las novedades de john deere": "2026-12-07",
       "compraba hacienda con cheques sin fondos detuvieron a un hombre por una presunta estafa de mas de 1000 millones": "2026-12-07",
-      "federico schroer destaca el potencial productivo de argentina": "2026-12-07"
+      "federico schroer destaca el potencial productivo de argentina": "2026-12-07",
+      "el nino santa fe define caminos rurales prioritarios para la salida de la produccion": "2026-12-07",
+      "las ventas de maquinaria agricola cayeron 12 2 en unidades y 23 9 en facturacion entre enero y septiembre": "2026-12-07"
     },
     "hash": {
       "21db43774c938409": "2026-11-26",
@@ -26105,7 +26129,9 @@
       "061b36ae6c32ad2a": "2026-12-07",
       "f0b98033d8b4f929": "2026-12-07",
       "d2aa200f410dabb6": "2026-12-07",
-      "be388f410be2b4a8": "2026-12-07"
+      "be388f410be2b4a8": "2026-12-07",
+      "e0151eb976646ccc": "2026-12-07",
+      "58d359b4c0d98c69": "2026-12-07"
     }
   },
   "elegidas": [
@@ -30848,6 +30874,62 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_f4fa27ee8327_portada.jpg"
+    },
+    {
+      "id": "a389970e2fdf",
+      "cuando": "2026-12-07T19:40-03:00",
+      "titulo_original": "Las ventas de maquinaria agrícola cayeron 12,2% en unidades y 23,9% en facturación entre enero y septiembre",
+      "descripcion": "",
+      "fuente": "TN Campo",
+      "url": "https://tn.com.ar/campo/2026/12/07/las-ventas-de-maquinaria-agricola-cayeron-122-en-unidades-y-239-en-facturacion-entre-enero-y-septiembre/",
+      "titular": "Caen 12,2% las ventas de maquinaria agrícola entre enero y septiembre",
+      "volanta": "Maquinaria",
+      "score": {
+        "conversacion": 10,
+        "historia_concreta": 5,
+        "cercania_pba": 20,
+        "interes_productores": 12,
+        "impacto_economico": 7,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 61,
+        "commercial_score": 40,
+        "subtema": "maquinaria",
+        "tema": "ventas maquinaria",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Es un dato estadistico nacional que refleja la realidad del sector pero sin un caso puntual.",
+        "tema_doc": "costos",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-07T19:40:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "dc6fdc44-0efb-450c-b1c1-52cad4728df8",
+          "slug": "la-maquinaria-agricola-registra-una-caida-del-12-2-en-unidades-ee6a43",
+          "url": "https://www.diariolacampaña.com.ar/n/la-maquinaria-agricola-registra-una-caida-del-12-2-en-unidades-ee6a43",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "17974111821207426",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_a389970e2fdf_portada.jpg"
     }
   ],
   "pendientes": [
@@ -31212,8 +31294,8 @@
       "cuando": "2026-12-07T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-07T19:05:39-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-07T19:45:21-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-11-29T20:55:00-03:00": {
       "bloque": "viral",
@@ -37845,7 +37927,9 @@
     "edcd75610c76": "2026-12-07T14:01",
     "18daa22899ba": "2026-12-07T17:45",
     "f4fa27ee8327": "2026-12-07T17:45",
-    "e507e312cb1d": "2026-12-07T18:35"
+    "e507e312cb1d": "2026-12-07T18:35",
+    "a389970e2fdf": "2026-12-07T19:40",
+    "9afe16b3af13": "2026-12-07T10:10"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
