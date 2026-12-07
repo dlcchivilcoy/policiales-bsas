@@ -59,18 +59,29 @@
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "dia": "2026-12-07",
+      "tipo": "lluvia_horas",
+      "cuando": "2026-12-07T09:05-03:00",
+      "motivo": "5 mm previstos en 24 h",
+      "publicado": {
+        "facebook": {
+          "id": "1712284930488557",
+          "miniatura": "propia"
+        },
+        "instagram": {
+          "id": "18103713149219554",
+          "portada": "propia"
+        }
+      },
+      "redes": [
+        "instagram",
+        "facebook"
+      ]
     }
   ],
   "registro": {
-    "2026-12-03T11": {
-      "Chivilcoy": 0.0,
-      "Moquehuá": 0.0,
-      "Gorostiaga": 0.0,
-      "Ramón Biaus": 0.0,
-      "San Sebastián": 0.0,
-      "Emilio Ayarza": 0.0,
-      "La Rica": 0.0
-    },
     "2026-12-03T12": {
       "Chivilcoy": 0.0,
       "Moquehuá": 0.0,
@@ -907,11 +918,20 @@
       "San Sebastián": 0.0,
       "Emilio Ayarza": 0.0,
       "La Rica": 0.0
+    },
+    "2026-12-07T17": {
+      "Chivilcoy": 0.0,
+      "Moquehuá": 0.0,
+      "Gorostiaga": 0.0,
+      "Ramón Biaus": 0.0,
+      "San Sebastián": 0.0,
+      "Emilio Ayarza": 0.0,
+      "La Rica": 0.0
     }
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-12-01T10:05-03:00",
     "bv_lluvia_02.mp4": "2026-12-01T20:05-03:00",
-    "bv_lluvia_03.mp4": "2026-11-30T08:05-03:00"
+    "bv_lluvia_03.mp4": "2026-12-07T09:05-03:00"
   }
 }
