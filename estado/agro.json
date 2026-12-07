@@ -20735,6 +20735,114 @@
         60,
         52
       ]
+    },
+    "f2088365412adab2": {
+      "conversacion": 3,
+      "historia_concreta": 2,
+      "cercania_pba": 10,
+      "interes_productores": 4,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 31,
+      "commercial_score": 25,
+      "subtema": "agro",
+      "tema": "bioplásticos",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un informe general sobre tendencias sin impacto directo ni inmediato para el productor local.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "5101d055b7ee66c3": {
+      "conversacion": 9,
+      "historia_concreta": 14,
+      "cercania_pba": 10,
+      "interes_productores": 8,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 54,
+      "commercial_score": 48,
+      "subtema": "agro",
+      "tema": "bioinsumos",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Cuenta una iniciativa concreta de producción y venta de bioinsumos en La Plata que llama la atención.",
+      "tema_doc": "sanidad",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        53,
+        56
+      ]
+    },
+    "b78ca392e2920132": {
+      "conversacion": 15,
+      "historia_concreta": 8,
+      "cercania_pba": 15,
+      "interes_productores": 14,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 67,
+      "commercial_score": 60,
+      "subtema": "ganaderia",
+      "tema": "novillos y maíz",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Muestra un dato clave de la relación de precios entre la ganadería y la agricultura que interesa mucho a los productores.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 7,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "faeafc8e0850f62a": {
+      "conversacion": 18,
+      "historia_concreta": 5,
+      "cercania_pba": 12,
+      "interes_productores": 10,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 60,
+      "commercial_score": 55,
+      "subtema": "agro",
+      "tema": "precios góndola",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "El clásico informe de CAME sobre la brecha de precios genera indignación y charla entre los vecinos.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        58,
+        63
+      ]
+    },
+    "dea959b1d078c3fb": {
+      "conversacion": 22,
+      "historia_concreta": 18,
+      "cercania_pba": 20,
+      "interes_productores": 14,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 88,
+      "commercial_score": 75,
+      "subtema": "agro",
+      "tema": "fitosanitarios o'higgins",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Pasa en O'Higgins (partido vecino), es una denuncia penal concreta por agroquímicos abandonados y toca de cerca a la zona.",
+      "tema_doc": "reglas",
+      "urgente": true,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -22114,7 +22222,13 @@
       "https://noticiasagropecuarias.com/2026/12/07/la-bccba-reeligio-a-sus-autoridades": "2026-12-07",
       "https://noticiasagropecuarias.com/2026/12/07/el-bna-lanza-una-nueva-propuesta-para-impulsar-la-inversion-en-maquinaria-agricola-con-tasas-bonificadas-por-fabricantes": "2026-12-07",
       "https://casaresonline.com.ar/lecheria-argentina-2027-se-activa-la-demanda-de-la-materia-prima": "2026-12-07",
-      "https://elregionaldigital.com.ar/campana-26-27-el-campo-expectante-por-los-rindes-de-la-campana-26-27-pero-los-numeros-del-productor-no-son-tan-buenos": "2026-12-07"
+      "https://elregionaldigital.com.ar/campana-26-27-el-campo-expectante-por-los-rindes-de-la-campana-26-27-pero-los-numeros-del-productor-no-son-tan-buenos": "2026-12-07",
+      "https://infocampo.com.ar/dolar-blue-dolar-hoy-dolar-mep-en-cordoba-7-diciembre-2026": "2026-12-07",
+      "https://infocampo.com.ar/bioplasticos-la-agroindustria-busca-ganar-terreno-en-un-mercado-que-ya-mueve-millones-de-toneladas": "2026-12-07",
+      "https://bichosdecampo.com/la-expoagro-de-los-humildes-la-utt-tiene-su-propia-agronomia-en-el-cinturon-horticola-platense-donde-vende-los-bioinsumos-que-se-elaboran-alli-mismo": "2026-12-07",
+      "https://clarin.com/rural/poder-compra-actual-novillos-terminos-maiz-alto-ultimos-25-anos_0_MMXdmvofrZ.html": "2026-12-07",
+      "https://news.agrofy.com.ar/noticia/217149/naranja-cuesta-165-veces-mas-gondola-campo-alimentos-mayor-brecha-octubre": "2026-12-07",
+      "https://chacabucoenred.com/herrera-presento-una-denuncia-penal-por-fitosanitarios-abandonados": "2026-12-07"
     },
     "titulo": {
       "clima hoy en corrientes el pronostico del tiempo para este 26 noviembre 2026": "2026-11-26",
@@ -23492,7 +23606,13 @@
       "la bccba reeligio a sus autoridades": "2026-12-07",
       "el bna lanza una nueva propuesta para impulsar la inversion en maquinaria agricola con tasas bonificadas por fabricantes": "2026-12-07",
       "lecheria argentina 2027 se activa la demanda de la materia prima": "2026-12-07",
-      "campana 26 27 el campo expectante por los rindes de la campana 26 27 pero los numeros del productor no son tan buenos": "2026-12-07"
+      "campana 26 27 el campo expectante por los rindes de la campana 26 27 pero los numeros del productor no son tan buenos": "2026-12-07",
+      "dolar blue a cuanto cotizan hoy en cordoba 7 diciembre 2026": "2026-12-07",
+      "bioplasticos la agroindustria busca ganar terreno en un mercado que ya mueve millones de toneladas": "2026-12-07",
+      "la expoagro de los humildes la utt tiene su propia agronomia en el cinturon horticola platense donde vende los bioinsumos que se elaboran alli mismo": "2026-12-07",
+      "el poder de compra actual de novillos en terminos de maiz es el mas alto de los ultimos 25 anos": "2026-12-07",
+      "del campo a la gondola los alimentos multiplicaron por cuatro su precio en octubre": "2026-12-07",
+      "herrera presento una denuncia penal por fitosanitarios abandonados": "2026-12-07"
     },
     "hash": {
       "21db43774c938409": "2026-11-26",
@@ -24870,66 +24990,16 @@
       "610a7afbca55636b": "2026-12-07",
       "83870faeacfc1760": "2026-12-07",
       "6435f156bcfa5733": "2026-12-07",
-      "dc674455c4e4a1ce": "2026-12-07"
+      "dc674455c4e4a1ce": "2026-12-07",
+      "2d9160827eff3543": "2026-12-07",
+      "f2088365412adab2": "2026-12-07",
+      "5101d055b7ee66c3": "2026-12-07",
+      "b78ca392e2920132": "2026-12-07",
+      "faeafc8e0850f62a": "2026-12-07",
+      "dea959b1d078c3fb": "2026-12-07"
     }
   },
   "elegidas": [
-    {
-      "id": "bde3168167f9",
-      "cuando": "2026-11-29T10:10-03:00",
-      "titulo_original": "“Va a ser un año bueno, pero no extraordinario”: el trigo de la zona núcleo arranca con buenos rindes",
-      "descripcion": "",
-      "fuente": "TN Campo",
-      "url": "https://tn.com.ar/campo/2026/11/29/va-a-ser-un-ano-bueno-pero-no-extraordinario-el-trigo-de-la-zona-nucleo-arranca-con-buenos-rindes/",
-      "titular": "Trigo en zona núcleo: arranca la cosecha con rindes superiores al promedio",
-      "volanta": "Agricultura",
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 67,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "trigo",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Habla del arranque del trigo en la zona núcleo, algo que interesa directamente al productor local.",
-        "tema_doc": "campana",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-29T10:10:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "f73dee44-9418-4fb8-8998-7e8ab14436d9",
-          "slug": "arranco-la-cosecha-de-trigo-en-la-zona-nucleo-con-rindes-cab4cd",
-          "url": "https://www.diariolacampaña.com.ar/n/arranco-la-cosecha-de-trigo-en-la-zona-nucleo-con-rindes-cab4cd",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "17984057994168095",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bde3168167f9_portada.jpg"
-    },
     {
       "id": "6ce848863932",
       "cuando": "2026-11-29T12:05-03:00",
@@ -29582,9 +29652,248 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_db235d0caa3e_portada.jpg"
+    },
+    {
+      "id": "c5831df8d08a",
+      "cuando": "2026-12-07T10:10-03:00",
+      "titulo_original": "Herrera presentó una denuncia penal por fitosanitarios abandonados",
+      "descripcion": "En un basural de O'Higgins. Source",
+      "fuente": "Chacabuco en Red",
+      "url": "https://chacabucoenred.com/herrera-presento-una-denuncia-penal-por-fitosanitarios-abandonados/",
+      "titular": "Denuncian abandono de envases fitosanitarios en un basural de Chacabuco",
+      "volanta": "Medio Ambiente",
+      "score": {
+        "conversacion": 22,
+        "historia_concreta": 18,
+        "cercania_pba": 20,
+        "interes_productores": 14,
+        "impacto_economico": 5,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 88,
+        "commercial_score": 75,
+        "subtema": "agro",
+        "tema": "fitosanitarios o'higgins",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Pasa en O'Higgins (partido vecino), es una denuncia penal concreta por agroquímicos abandonados y toca de cerca a la zona.",
+        "tema_doc": "reglas",
+        "urgente": true,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": false,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-07T10:10:00-03:00"
+    },
+    {
+      "id": "4e53cc252494",
+      "cuando": "2026-12-07T10:10-03:00",
+      "titulo_original": "El poder de compra actual de novillos en términos de maíz es el más alto de los últimos 25 años",
+      "descripcion": "La faena de ganado vacuno alcanzaría los 12,34 millones de cabezas, es decir, 1,25 millones menos que el año previo (-9,2%).El consumo de carne vacuna por habitante terminará este año en alrededor de 45 kilos anuales.",
+      "fuente": "Clarín Rural",
+      "url": "https://www.clarin.com/rural/poder-compra-actual-novillos-terminos-maiz-alto-ultimos-25-anos_0_MMXdmvofrZ.html",
+      "titular": "El poder de compra del novillo en maíz toca un récord",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 8,
+        "cercania_pba": 15,
+        "interes_productores": 14,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 67,
+        "commercial_score": 60,
+        "subtema": "ganaderia",
+        "tema": "novillos y maíz",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Muestra un dato clave de la relación de precios entre la ganadería y la agricultura que interesa mucho a los productores.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-07T10:10:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "e70d7de4-c3a3-4b8c-96a9-8fa26971e273",
+          "slug": "el-poder-de-compra-del-novillo-en-maiz-alcanza-su-nivel-mas-4333e8",
+          "url": "https://www.diariolacampaña.com.ar/n/el-poder-de-compra-del-novillo-en-maiz-alcanza-su-nivel-mas-4333e8",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "17921426958539259",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_4e53cc252494_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "0e7a7f2ab5a2",
+      "rep": {
+        "id": "0e7a7f2ab5a2",
+        "fuente": "Bichos de Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://bichosdecampo.com/feed/",
+        "url": "https://bichosdecampo.com/la-expoagro-de-los-humildes-la-utt-tiene-su-propia-agronomia-en-el-cinturon-horticola-platense-donde-vende-los-bioinsumos-que-se-elaboran-alli-mismo/",
+        "canonical_url": "https://bichosdecampo.com/la-expoagro-de-los-humildes-la-utt-tiene-su-propia-agronomia-en-el-cinturon-horticola-platense-donde-vende-los-bioinsumos-que-se-elaboran-alli-mismo",
+        "titulo": "La Expoagro de los humildes: La UTT tiene su propia “agronomía” en el cinturón hortícola platense, donde vende los bioinsumos que se elaboran allí mismo",
+        "titulo_norm": "la expoagro de los humildes la utt tiene su propia agronomia en el cinturon horticola platense donde vende los bioinsumos que se elaboran alli mismo",
+        "descripcion": "Como cualquier otra agronomía de la región pampeana, el local abre sus puertas de lunes a viernes y ofrece a los productores una serie de insumos para fertilizar los cultivos o combatir las plagas. Pero esta tienda está ubicada en el corazón del cinturón hortícola de La Plata y vende insumos biológicos que son elaborados […]",
+        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-4.13.08-PM-2.jpeg",
+        "autor": "Matias Longoni",
+        "publicado": "2026-12-07T09:49-03:00",
+        "capturado": "2026-12-07T10:10-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "5101d055b7ee66c3",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "0e7a7f2ab5a2",
+          "fuente": "Bichos de Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://bichosdecampo.com/feed/",
+          "url": "https://bichosdecampo.com/la-expoagro-de-los-humildes-la-utt-tiene-su-propia-agronomia-en-el-cinturon-horticola-platense-donde-vende-los-bioinsumos-que-se-elaboran-alli-mismo/",
+          "canonical_url": "https://bichosdecampo.com/la-expoagro-de-los-humildes-la-utt-tiene-su-propia-agronomia-en-el-cinturon-horticola-platense-donde-vende-los-bioinsumos-que-se-elaboran-alli-mismo",
+          "titulo": "La Expoagro de los humildes: La UTT tiene su propia “agronomía” en el cinturón hortícola platense, donde vende los bioinsumos que se elaboran allí mismo",
+          "titulo_norm": "la expoagro de los humildes la utt tiene su propia agronomia en el cinturon horticola platense donde vende los bioinsumos que se elaboran alli mismo",
+          "descripcion": "Como cualquier otra agronomía de la región pampeana, el local abre sus puertas de lunes a viernes y ofrece a los productores una serie de insumos para fertilizar los cultivos o combatir las plagas. Pero esta tienda está ubicada en el corazón del cinturón hortícola de La Plata y vende insumos biológicos que son elaborados […]",
+          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-4.13.08-PM-2.jpeg",
+          "autor": "Matias Longoni",
+          "publicado": "2026-12-07T09:49-03:00",
+          "capturado": "2026-12-07T10:10-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "5101d055b7ee66c3",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 9,
+        "historia_concreta": 14,
+        "cercania_pba": 10,
+        "interes_productores": 8,
+        "impacto_economico": 4,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 54,
+        "commercial_score": 48,
+        "subtema": "agro",
+        "tema": "bioinsumos",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Cuenta una iniciativa concreta de producción y venta de bioinsumos en La Plata que llama la atención.",
+        "tema_doc": "sanidad",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          53,
+          56
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-07T10:10-03:00"
+    },
+    {
+      "id": "9afe16b3af13",
+      "rep": {
+        "id": "9afe16b3af13",
+        "fuente": "Agrofy News",
+        "tipo_fuente": "medio",
+        "source_url": "https://news.agrofy.com.ar/rss.xml",
+        "url": "https://news.agrofy.com.ar/noticia/217149/naranja-cuesta-165-veces-mas-gondola-campo-alimentos-mayor-brecha-octubre",
+        "canonical_url": "https://news.agrofy.com.ar/noticia/217149/naranja-cuesta-165-veces-mas-gondola-campo-alimentos-mayor-brecha-octubre",
+        "titulo": "Del campo a la góndola: los alimentos multiplicaron por cuatro su precio en octubre",
+        "titulo_norm": "del campo a la gondola los alimentos multiplicaron por cuatro su precio en octubre",
+        "descripcion": "El indicador de precios en origen y destino de CAME mostró que la participación del productor bajó al 21,3 %",
+        "imagen_url": "https://news.agrofystatic.com/super-198243.jpg",
+        "autor": "",
+        "publicado": "2026-12-07T08:43-03:00",
+        "capturado": "2026-12-07T10:10-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "faeafc8e0850f62a",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "9afe16b3af13",
+          "fuente": "Agrofy News",
+          "tipo_fuente": "medio",
+          "source_url": "https://news.agrofy.com.ar/rss.xml",
+          "url": "https://news.agrofy.com.ar/noticia/217149/naranja-cuesta-165-veces-mas-gondola-campo-alimentos-mayor-brecha-octubre",
+          "canonical_url": "https://news.agrofy.com.ar/noticia/217149/naranja-cuesta-165-veces-mas-gondola-campo-alimentos-mayor-brecha-octubre",
+          "titulo": "Del campo a la góndola: los alimentos multiplicaron por cuatro su precio en octubre",
+          "titulo_norm": "del campo a la gondola los alimentos multiplicaron por cuatro su precio en octubre",
+          "descripcion": "El indicador de precios en origen y destino de CAME mostró que la participación del productor bajó al 21,3 %",
+          "imagen_url": "https://news.agrofystatic.com/super-198243.jpg",
+          "autor": "",
+          "publicado": "2026-12-07T08:43-03:00",
+          "capturado": "2026-12-07T10:10-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "faeafc8e0850f62a",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 5,
+        "cercania_pba": 12,
+        "interes_productores": 10,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 60,
+        "commercial_score": 55,
+        "subtema": "agro",
+        "tema": "precios góndola",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "El clásico informe de CAME sobre la brecha de precios genera indignación y charla entre los vecinos.",
+        "tema_doc": "precios",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          58,
+          63
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-07T10:10-03:00"
+    },
     {
       "id": "d7650a36d078",
       "rep": {
@@ -29658,8 +29967,8 @@
       "cuando": "2026-12-07T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-07T09:31:49-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-07T10:14:41-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-11-29T10:50:00-03:00": {
       "bloque": "viral",
@@ -36294,7 +36603,10 @@
     "71f63e0ab82f": "2026-12-07T08:55",
     "4bfd2742e625": "2026-12-07T08:55",
     "60b8856f8d92": "2026-12-07T08:55",
-    "6afe25039612": "2026-12-07T08:55"
+    "6afe25039612": "2026-12-07T08:55",
+    "c5831df8d08a": "2026-12-07T10:10",
+    "4e53cc252494": "2026-12-07T10:10",
+    "0e7a7f2ab5a2": "2026-12-07T10:10"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
