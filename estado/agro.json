@@ -21599,6 +21599,134 @@
       "urgente": false,
       "potencial_carrusel": 2,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "e052abf5ab841ed9": {
+      "conversacion": 2,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 2,
+      "impacto_economico": 1,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 17,
+      "commercial_score": 10,
+      "subtema": "empresas",
+      "tema": "encuentro anual",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un evento corporativo y académico sin impacto directo ni historia concreta para el productor local.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "982c214464a4360d": {
+      "conversacion": 10,
+      "historia_concreta": 6,
+      "cercania_pba": 15,
+      "interes_productores": 11,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 56,
+      "commercial_score": 45,
+      "subtema": "agro",
+      "tema": "tormentas",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Nota educativa sobre clima y nubes que le interesa a cualquiera en el campo por el riesgo de tormentas.",
+      "tema_doc": "clima",
+      "urgente": false,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        51,
+        61
+      ]
+    },
+    "8900503ef14b8111": {
+      "conversacion": 5,
+      "historia_concreta": 6,
+      "cercania_pba": 5,
+      "interes_productores": 8,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 34,
+      "commercial_score": 30,
+      "subtema": "ganaderia",
+      "tema": "sistemas mixtos",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Habla de sistemas mixtos y sorgo, pero está enfocado en el NEA y alejado de la zona núcleo.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        41,
+        27
+      ]
+    },
+    "b874c58cbc54e737": {
+      "conversacion": 15,
+      "historia_concreta": 15,
+      "cercania_pba": 18,
+      "interes_productores": 15,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 78,
+      "commercial_score": 60,
+      "subtema": "agro",
+      "tema": "lluvias",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Pronóstico de lluvias clave para la zona núcleo que todo productor local mira y comenta.",
+      "tema_doc": "clima",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "c11559c7cec37c18": {
+      "conversacion": 5,
+      "historia_concreta": 8,
+      "cercania_pba": 0,
+      "interes_productores": 5,
+      "impacto_economico": 2,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 26,
+      "commercial_score": 20,
+      "subtema": "agro",
+      "tema": "fao",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Entrevista institucional de la FAO en Misiones, muy alejada de las preocupaciones cotidianas de la zona.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "061b36ae6c32ad2a": {
+      "conversacion": 0,
+      "historia_concreta": 0,
+      "cercania_pba": 0,
+      "interes_productores": 0,
+      "impacto_economico": 0,
+      "cercania_argentina": 0,
+      "potencial_reel": 0,
+      "ai_score": 0,
+      "commercial_score": 0,
+      "subtema": "agro",
+      "tema": "futbol",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una noticia sobre fútbol (prueba de jugadores de un club) sin relación con el agro ni la producción.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -23030,7 +23158,13 @@
       "https://news.agrofy.com.ar/noticia/217145/santa-fe-tendra-siete-fiscales-especializados-delitos-rurales-funcionara-cambia-productores": "2026-12-07",
       "https://news.agrofy.com.ar/noticia/217137/corrientes-campo-no-se-mide-quintales-soja-define-precio-hectarea": "2026-12-07",
       "https://news.agrofy.com.ar/noticia/217130/productora-perdio-dos-campanas-recupero-cosecha-ayuda-claude": "2026-12-07",
-      "https://agroempresario.com/publicacion/124539/uruguay-y-vietnam-fortalecen-su-alianza-comercial-y-productiva": "2026-12-07"
+      "https://agroempresario.com/publicacion/124539/uruguay-y-vietnam-fortalecen-su-alianza-comercial-y-productiva": "2026-12-07",
+      "https://infocampo.com.ar/argentina-hoy-duele-un-encuento-para-reflexionar-sobre-el-futuro-del-pais": "2026-12-07",
+      "https://infocampo.com.ar/cumulonimbus-nube-tormenta-reconocer": "2026-12-07",
+      "https://agrositio.com.ar/canal-agrositio/entrevistas/249686-martin-canteros-asesora-sobre-sistemas-mixtos-ganaderia-y-cultivos-para-estabilidad-productiva.html": "2026-12-07",
+      "https://agrositio.com.ar/noticia/249685-mejora-el-volumen-de-lluvias-ccaagrositio.html": "2026-12-07",
+      "https://bichosdecampo.com/entrevista-a-rodrigo-castaneda-sepulveda-nuevo-representante-de-la-fao-en-argentina-pese-a-su-capacidad-para-producir-alimentos-argentina-registra-niveles-crecientes-de-malnutricion": "2026-12-07",
+      "https://9dejulio.diariotiempodigital.com/deportes/futbol/96033_club-agropecuario-realizar-una-prueba-de-jugadores-para-su-divisin-reserva": "2026-12-07"
     },
     "titulo": {
       "clima hoy en corrientes el pronostico del tiempo para este 26 noviembre 2026": "2026-11-26",
@@ -24460,7 +24594,13 @@
       "santa fe tendra siete fiscales especializados en delitos rurales como funcionara y que cambia para los productores": "2026-12-07",
       "por que en corrientes un campo no se mide en quintales de soja que define el precio de la hectarea": "2026-12-07",
       "la productora perdio dos campanas y recupero la cosecha con ayuda de claude": "2026-12-07",
-      "uruguay y vietnam fortalecen su alianza comercial y productiva": "2026-12-07"
+      "uruguay y vietnam fortalecen su alianza comercial y productiva": "2026-12-07",
+      "argentina hoy duele un encuento para reflexionar sobre el futuro del pais": "2026-12-07",
+      "la nube que anticipa la tormenta como identificar un cumulonimbus en el cielo": "2026-12-07",
+      "martin canteros por que los sistemas mixtos ganaderos y agricolas ganan terreno": "2026-12-07",
+      "german heinzenknecht donde llegaran las lluvias mas abundantes y que pasara en la zona nucleo cca agrositio": "2026-12-07",
+      "entrevista a rodrigo castaneda sepulveda nuevo representante de la fao en argentina pese a su capacidad para producir alimentos argentina registra niveles crecientes de malnutricion": "2026-12-07",
+      "club agropecuario realizara una prueba de jugadores para su division reserva": "2026-12-07"
     },
     "hash": {
       "21db43774c938409": "2026-11-26",
@@ -25890,117 +26030,16 @@
       "6369aa012ac15b77": "2026-12-07",
       "df1c0ead5440ffc7": "2026-12-07",
       "6fc0eb65b7cef156": "2026-12-07",
-      "25386a438cd01a40": "2026-12-07"
+      "25386a438cd01a40": "2026-12-07",
+      "e052abf5ab841ed9": "2026-12-07",
+      "982c214464a4360d": "2026-12-07",
+      "8900503ef14b8111": "2026-12-07",
+      "b874c58cbc54e737": "2026-12-07",
+      "c11559c7cec37c18": "2026-12-07",
+      "061b36ae6c32ad2a": "2026-12-07"
     }
   },
   "elegidas": [
-    {
-      "id": "bcb950ff426a",
-      "cuando": "2026-11-29T17:45-03:00",
-      "titulo_original": "Brasil quedó afuera de Europa y en el Río de la Plata aprovechan la oportunidad: Argentina y Uruguay aumentan las ventas de cortes congelados y consiguen precios de hasta 10.000 dólares por tonelada",
-      "descripcion": "La reciente salida de Brasil del mercado europeo, luego de ser señalado por no poder garantizar la ausencia de promotores de crecimiento y determinados antibióticos en el ganado, comenzó a modificar el comercio internacional de carne vacuna. Y entre los efectos más claros se vislumbra la oportunidad",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/brasil-quedo-afuera-de-europa-y-en-el-rio-de-la-plata-aprovechan-la-oportunidad-argentina-y-uruguay-aumentan-las-ventas-de-cortes-congelados-y-consiguen-precios-de-hasta-10-000-dolares-por-tonelada/",
-      "titular": "Carne vacuna: Argentina y Uruguay aumentan ventas a Europa por US$ 10.000",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 11,
-        "historia_concreta": 8,
-        "cercania_pba": 8,
-        "interes_productores": 11,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 53,
-        "commercial_score": 50,
-        "subtema": "ganaderia",
-        "tema": "exportación carne",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Es una buena noticia para la exportación de carne pero al productor local le queda lejos del día a día.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          54,
-          50
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": false,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-29T17:45:00-03:00"
-    },
-    {
-      "id": "277c1455ccc4",
-      "cuando": "2026-11-29T17:45-03:00",
-      "titulo_original": "Senador piramidal: Cómo fue que los ganaderos de Formosa pasaron de admirar al senador Francisco Paoltroni a denunciarlo por estafas y asociación ilícita",
-      "descripcion": "Dicen que no hay peor traición que la que realiza un par. Ocho años de relación comercial, confianza y pagos que llegaban incluso antes de los vencimientos terminaron de la peor manera para decenas de productores ganaderos de Formosa. Hoy denuncian públicamente al senador nacional Francisco Paoltron",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/senador-piramidal-como-fue-que-los-ganaderos-de-formosa-pasaron-de-admirar-al-senador-francsco-paoltroni-a-denunciarlo-por-estafas-y-asociacion-ilicita/",
-      "titular": "Ganaderos de Formosa denuncian penalmente al senador Francisco Paoltroni",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 16,
-        "historia_concreta": 16,
-        "cercania_pba": 2,
-        "interes_productores": 8,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 54,
-        "commercial_score": 35,
-        "subtema": "ganaderia",
-        "tema": "estafa ganadera",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Una estafa grande a ganaderos pero pasa en Formosa, muy lejos de nuestra zona.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          48,
-          62
-        ],
-        "de_zona": false,
-        "policial_rural": true,
-        "suceso": true,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-29T17:45:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "095bfcf1-b95f-4aea-82de-dfb6927e7c08",
-          "slug": "ganaderos-de-formosa-denuncian-al-senador-francisco-paoltroni-c269d9",
-          "url": "https://www.diariolacampaña.com.ar/n/ganaderos-de-formosa-denuncian-al-senador-francisco-paoltroni-c269d9",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18149591788720218",
-          "diapositivas": 6,
-          "colab": "si"
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        },
-        "colab_aceptada": {
-          "estado": "aceptada"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_277c1455ccc4_portada.jpg"
-    },
     {
       "id": "7b54be873ca1",
       "cuando": "2026-11-29T22:50-03:00",
@@ -30624,9 +30663,137 @@
       "fuera_de_cupo": false,
       "formato": "carrusel",
       "turno": "2026-12-07T16:30:00-03:00"
+    },
+    {
+      "id": "18daa22899ba",
+      "cuando": "2026-12-07T17:45-03:00",
+      "titulo_original": "Germán Heinzenknecht: dónde llegarán las lluvias más abundantes y qué pasará en la zona núcleo – CCA/Agrositio",
+      "descripcion": "Mejora el volumen de lluvias. La disponibilidad de reservas de humedad presenta un ajuste generalizado. Las recargas previstas son necesarias en toda la región sin excepción, pero no se vería un abastecimiento tan marcado sobre la zona núcleo....",
+      "fuente": "Agrositio",
+      "url": "https://www.agrositio.com.ar/noticia/249685-mejora-el-volumen-de-lluvias-ccaagrositio.html",
+      "titular": "Lluvias y tormentas llegan al centro y norte del país",
+      "volanta": "Clima",
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 15,
+        "cercania_pba": 18,
+        "interes_productores": 15,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 78,
+        "commercial_score": 60,
+        "subtema": "agro",
+        "tema": "lluvias",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Pronóstico de lluvias clave para la zona núcleo que todo productor local mira y comenta.",
+        "tema_doc": "clima",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-07T17:45:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "1365e5d7-e120-4264-ae05-a01cae3d2da5",
+          "slug": "lluvias-y-tormentas-que-zonas-recibiran-los-mayores-volumenes-adaf24",
+          "url": "https://www.diariolacampaña.com.ar/n/lluvias-y-tormentas-que-zonas-recibiran-los-mayores-volumenes-adaf24",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18122751169787728",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_18daa22899ba_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "f4fa27ee8327",
+      "rep": {
+        "id": "f4fa27ee8327",
+        "fuente": "Infocampo",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.infocampo.com.ar/feed/",
+        "url": "https://www.infocampo.com.ar/cumulonimbus-nube-tormenta-reconocer/",
+        "canonical_url": "https://infocampo.com.ar/cumulonimbus-nube-tormenta-reconocer",
+        "titulo": "La nube que anticipa la tormenta: cómo identificar un cumulonimbus en el cielo",
+        "titulo_norm": "la nube que anticipa la tormenta como identificar un cumulonimbus en el cielo",
+        "descripcion": "Descubrí qué es un cumulonimbus, cómo identificar esta nube de tormenta y su impacto en el campo argentino. Tipos de nubes, granizo y tormenta eléctrica.",
+        "imagen_url": "",
+        "autor": "infocampo",
+        "publicado": "2026-12-07T16:35-03:00",
+        "capturado": "2026-12-07T17:45-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "982c214464a4360d",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "f4fa27ee8327",
+          "fuente": "Infocampo",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.infocampo.com.ar/feed/",
+          "url": "https://www.infocampo.com.ar/cumulonimbus-nube-tormenta-reconocer/",
+          "canonical_url": "https://infocampo.com.ar/cumulonimbus-nube-tormenta-reconocer",
+          "titulo": "La nube que anticipa la tormenta: cómo identificar un cumulonimbus en el cielo",
+          "titulo_norm": "la nube que anticipa la tormenta como identificar un cumulonimbus en el cielo",
+          "descripcion": "Descubrí qué es un cumulonimbus, cómo identificar esta nube de tormenta y su impacto en el campo argentino. Tipos de nubes, granizo y tormenta eléctrica.",
+          "imagen_url": "",
+          "autor": "infocampo",
+          "publicado": "2026-12-07T16:35-03:00",
+          "capturado": "2026-12-07T17:45-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "982c214464a4360d",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 10,
+        "historia_concreta": 6,
+        "cercania_pba": 15,
+        "interes_productores": 11,
+        "impacto_economico": 5,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 56,
+        "commercial_score": 45,
+        "subtema": "agro",
+        "tema": "tormentas",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Nota educativa sobre clima y nubes que le interesa a cualquiera en el campo por el riesgo de tormentas.",
+        "tema_doc": "clima",
+        "urgente": false,
+        "potencial_carrusel": 8,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          51,
+          61
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-07T17:45-03:00"
+    },
     {
       "id": "09f4f1c18f10",
       "rep": {
@@ -31060,8 +31227,8 @@
       "cuando": "2026-12-07T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-07T17:12:21-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-07T17:51:10-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-11-29T18:10:00-03:00": {
       "bloque": "viral",
@@ -37690,7 +37857,9 @@
     "1b4f36234548": "2026-12-07T14:01",
     "02ff8bb5e505": "2026-12-07T14:01",
     "afac0c4e52a5": "2026-12-07T14:01",
-    "edcd75610c76": "2026-12-07T14:01"
+    "edcd75610c76": "2026-12-07T14:01",
+    "18daa22899ba": "2026-12-07T17:45",
+    "f4fa27ee8327": "2026-12-07T17:45"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
