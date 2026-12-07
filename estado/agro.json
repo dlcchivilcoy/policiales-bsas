@@ -21727,6 +21727,66 @@
       "urgente": false,
       "potencial_carrusel": 0,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "f0b98033d8b4f929": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 10,
+      "interes_productores": 8,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 37,
+      "commercial_score": 30,
+      "subtema": "maquinaria",
+      "tema": "john deere",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una entrevista institucional sobre tecnología futura y Expoagro que no afecta de forma urgente al productor local.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "d2aa200f410dabb6": {
+      "conversacion": 18,
+      "historia_concreta": 20,
+      "cercania_pba": 10,
+      "interes_productores": 12,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 76,
+      "commercial_score": 40,
+      "subtema": "ganaderia",
+      "tema": "estafa ganadera",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un caso policial fuerte de estafa a ganaderos con cheques sin fondo que genera mucha charla en el sector.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "be388f410be2b4a8": {
+      "conversacion": 2,
+      "historia_concreta": 1,
+      "cercania_pba": 10,
+      "interes_productores": 4,
+      "impacto_economico": 3,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 26,
+      "commercial_score": 10,
+      "subtema": "empresas",
+      "tema": "rigi",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Declaraciones generales de un ejecutivo sobre inversiones y el RIGI sin impacto directo ni historia concreta.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -23164,7 +23224,10 @@
       "https://agrositio.com.ar/canal-agrositio/entrevistas/249686-martin-canteros-asesora-sobre-sistemas-mixtos-ganaderia-y-cultivos-para-estabilidad-productiva.html": "2026-12-07",
       "https://agrositio.com.ar/noticia/249685-mejora-el-volumen-de-lluvias-ccaagrositio.html": "2026-12-07",
       "https://bichosdecampo.com/entrevista-a-rodrigo-castaneda-sepulveda-nuevo-representante-de-la-fao-en-argentina-pese-a-su-capacidad-para-producir-alimentos-argentina-registra-niveles-crecientes-de-malnutricion": "2026-12-07",
-      "https://9dejulio.diariotiempodigital.com/deportes/futbol/96033_club-agropecuario-realizar-una-prueba-de-jugadores-para-su-divisin-reserva": "2026-12-07"
+      "https://9dejulio.diariotiempodigital.com/deportes/futbol/96033_club-agropecuario-realizar-una-prueba-de-jugadores-para-su-divisin-reserva": "2026-12-07",
+      "https://agrositio.com.ar/canal-agrositio/agro-maquinarias/249687-que-novedades-trae-john-deere-mas-tecnologia-digitalizacion-y-la-inteligencia-artificial-en-los-fierros.html": "2026-12-07",
+      "https://lanacion.com.ar/economia/campo/compraba-hacienda-con-cheques-sin-fondos-detuvieron-a-un-hombre-por-una-presunta-estafa-de-mas-de-nid07122026": "2026-12-07",
+      "https://agroempresario.com/publicacion/124543/federico-schroer-destaca-el-potencial-productivo-de-argentina": "2026-12-07"
     },
     "titulo": {
       "clima hoy en corrientes el pronostico del tiempo para este 26 noviembre 2026": "2026-11-26",
@@ -24600,7 +24663,10 @@
       "martin canteros por que los sistemas mixtos ganaderos y agricolas ganan terreno": "2026-12-07",
       "german heinzenknecht donde llegaran las lluvias mas abundantes y que pasara en la zona nucleo cca agrositio": "2026-12-07",
       "entrevista a rodrigo castaneda sepulveda nuevo representante de la fao en argentina pese a su capacidad para producir alimentos argentina registra niveles crecientes de malnutricion": "2026-12-07",
-      "club agropecuario realizara una prueba de jugadores para su division reserva": "2026-12-07"
+      "club agropecuario realizara una prueba de jugadores para su division reserva": "2026-12-07",
+      "como esta cambiando la ia a la maquinaria agricola jose rossi anticipa las novedades de john deere": "2026-12-07",
+      "compraba hacienda con cheques sin fondos detuvieron a un hombre por una presunta estafa de mas de 1000 millones": "2026-12-07",
+      "federico schroer destaca el potencial productivo de argentina": "2026-12-07"
     },
     "hash": {
       "21db43774c938409": "2026-11-26",
@@ -26036,7 +26102,10 @@
       "8900503ef14b8111": "2026-12-07",
       "b874c58cbc54e737": "2026-12-07",
       "c11559c7cec37c18": "2026-12-07",
-      "061b36ae6c32ad2a": "2026-12-07"
+      "061b36ae6c32ad2a": "2026-12-07",
+      "f0b98033d8b4f929": "2026-12-07",
+      "d2aa200f410dabb6": "2026-12-07",
+      "be388f410be2b4a8": "2026-12-07"
     }
   },
   "elegidas": [
@@ -30719,51 +30788,16 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_18daa22899ba_portada.jpg"
-    }
-  ],
-  "pendientes": [
+    },
     {
       "id": "f4fa27ee8327",
-      "rep": {
-        "id": "f4fa27ee8327",
-        "fuente": "Infocampo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.infocampo.com.ar/feed/",
-        "url": "https://www.infocampo.com.ar/cumulonimbus-nube-tormenta-reconocer/",
-        "canonical_url": "https://infocampo.com.ar/cumulonimbus-nube-tormenta-reconocer",
-        "titulo": "La nube que anticipa la tormenta: cómo identificar un cumulonimbus en el cielo",
-        "titulo_norm": "la nube que anticipa la tormenta como identificar un cumulonimbus en el cielo",
-        "descripcion": "Descubrí qué es un cumulonimbus, cómo identificar esta nube de tormenta y su impacto en el campo argentino. Tipos de nubes, granizo y tormenta eléctrica.",
-        "imagen_url": "",
-        "autor": "infocampo",
-        "publicado": "2026-12-07T16:35-03:00",
-        "capturado": "2026-12-07T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "982c214464a4360d",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "f4fa27ee8327",
-          "fuente": "Infocampo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.infocampo.com.ar/feed/",
-          "url": "https://www.infocampo.com.ar/cumulonimbus-nube-tormenta-reconocer/",
-          "canonical_url": "https://infocampo.com.ar/cumulonimbus-nube-tormenta-reconocer",
-          "titulo": "La nube que anticipa la tormenta: cómo identificar un cumulonimbus en el cielo",
-          "titulo_norm": "la nube que anticipa la tormenta como identificar un cumulonimbus en el cielo",
-          "descripcion": "Descubrí qué es un cumulonimbus, cómo identificar esta nube de tormenta y su impacto en el campo argentino. Tipos de nubes, granizo y tormenta eléctrica.",
-          "imagen_url": "",
-          "autor": "infocampo",
-          "publicado": "2026-12-07T16:35-03:00",
-          "capturado": "2026-12-07T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "982c214464a4360d",
-          "localidad_medio": ""
-        }
-      ],
+      "cuando": "2026-12-07T18:35-03:00",
+      "titulo_original": "La nube que anticipa la tormenta: cómo identificar un cumulonimbus en el cielo",
+      "descripcion": "Descubrí qué es un cumulonimbus, cómo identificar esta nube de tormenta y su impacto en el campo argentino. Tipos de nubes, granizo y tormenta eléctrica.",
+      "fuente": "Infocampo",
+      "url": "https://www.infocampo.com.ar/cumulonimbus-nube-tormenta-reconocer/",
+      "titular": "Cumulonimbus: cómo identificar la nube de tormenta en el campo",
+      "volanta": "Clima",
       "score": {
         "conversacion": 10,
         "historia_concreta": 6,
@@ -30792,80 +30826,31 @@
         "suceso": false,
         "empresa_agro": false
       },
-      "cuando": "2026-12-07T17:45-03:00"
-    },
-    {
-      "id": "09f4f1c18f10",
-      "rep": {
-        "id": "09f4f1c18f10",
-        "fuente": "Agrofy News",
-        "tipo_fuente": "medio",
-        "source_url": "https://news.agrofy.com.ar/rss.xml",
-        "url": "https://news.agrofy.com.ar/noticia/217145/santa-fe-tendra-siete-fiscales-especializados-delitos-rurales-funcionara-cambia-productores",
-        "canonical_url": "https://news.agrofy.com.ar/noticia/217145/santa-fe-tendra-siete-fiscales-especializados-delitos-rurales-funcionara-cambia-productores",
-        "titulo": "Santa Fe tendrá siete fiscales especializados en delitos rurales: cómo funcionará y qué cambia para los productores",
-        "titulo_norm": "santa fe tendra siete fiscales especializados en delitos rurales como funcionara y que cambia para los productores",
-        "descripcion": "La designación fue dispuesta por la fiscal general María Cecilia Vranicich y busca agilizar las investigaciones por abigeato y otros delitos que afectan al sector agropecuario, según informó la Sociedad Rural de Rosario",
-        "imagen_url": "https://news.agrofystatic.com/portadas/WhatsApp_Image_2026-12-04_at_15.31.27-be7ys.jpeg",
-        "autor": "",
-        "publicado": "2026-12-07T15:28-03:00",
-        "capturado": "2026-12-07T16:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "6369aa012ac15b77",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "09f4f1c18f10",
-          "fuente": "Agrofy News",
-          "tipo_fuente": "medio",
-          "source_url": "https://news.agrofy.com.ar/rss.xml",
-          "url": "https://news.agrofy.com.ar/noticia/217145/santa-fe-tendra-siete-fiscales-especializados-delitos-rurales-funcionara-cambia-productores",
-          "canonical_url": "https://news.agrofy.com.ar/noticia/217145/santa-fe-tendra-siete-fiscales-especializados-delitos-rurales-funcionara-cambia-productores",
-          "titulo": "Santa Fe tendrá siete fiscales especializados en delitos rurales: cómo funcionará y qué cambia para los productores",
-          "titulo_norm": "santa fe tendra siete fiscales especializados en delitos rurales como funcionara y que cambia para los productores",
-          "descripcion": "La designación fue dispuesta por la fiscal general María Cecilia Vranicich y busca agilizar las investigaciones por abigeato y otros delitos que afectan al sector agropecuario, según informó la Sociedad Rural de Rosario",
-          "imagen_url": "https://news.agrofystatic.com/portadas/WhatsApp_Image_2026-12-04_at_15.31.27-be7ys.jpeg",
-          "autor": "",
-          "publicado": "2026-12-07T15:28-03:00",
-          "capturado": "2026-12-07T16:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "6369aa012ac15b77",
-          "localidad_medio": ""
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-07T18:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "4d0d28d9-b37c-4f95-ae6b-f69f910e284f",
+          "slug": "cumulonimbus-en-el-campo-como-identificar-la-nube-de-tormenta-y-5edb85",
+          "url": "https://www.diariolacampaña.com.ar/n/cumulonimbus-en-el-campo-como-identificar-la-nube-de-tormenta-y-5edb85",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18136182892784645",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
         }
-      ],
-      "score": {
-        "conversacion": 11,
-        "historia_concreta": 10,
-        "cercania_pba": 8,
-        "interes_productores": 11,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 52,
-        "commercial_score": 42,
-        "subtema": "agro",
-        "tema": "delitos rurales",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Fiscales especializados en delitos rurales en Santa Fe; un tema que interesa por el abigeato pero pasa en otra provincia.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          53,
-          49
-        ],
-        "de_zona": false,
-        "policial_rural": true,
-        "suceso": true,
-        "empresa_agro": false
       },
-      "cuando": "2026-12-07T16:30-03:00"
-    },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_f4fa27ee8327_portada.jpg"
+    }
+  ],
+  "pendientes": [
     {
       "id": "02ff8bb5e505",
       "rep": {
@@ -31227,8 +31212,8 @@
       "cuando": "2026-12-07T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-07T18:10:43-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-07T18:40:59-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-11-29T19:00:00-03:00": {
       "dia": "2026-11-29",
@@ -37859,7 +37844,8 @@
     "afac0c4e52a5": "2026-12-07T14:01",
     "edcd75610c76": "2026-12-07T14:01",
     "18daa22899ba": "2026-12-07T17:45",
-    "f4fa27ee8327": "2026-12-07T17:45"
+    "f4fa27ee8327": "2026-12-07T17:45",
+    "e507e312cb1d": "2026-12-07T18:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
