@@ -19963,6 +19963,66 @@
       "urgente": false,
       "potencial_carrusel": 2,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "965685b5a79b88dc": {
+      "conversacion": 5,
+      "historia_concreta": 10,
+      "cercania_pba": 5,
+      "interes_productores": 5,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 36,
+      "commercial_score": 20,
+      "subtema": "agro",
+      "tema": "zanahoria",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una investigación científica de interés general pero de poca aplicación directa y urgente para el productor de la zona.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "1683a29ce4a0d03b": {
+      "conversacion": 2,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 3,
+      "impacto_economico": 2,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 20,
+      "commercial_score": 10,
+      "subtema": "agtech",
+      "tema": "inteligencia artificial",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Trata sobre conceptos generales de marketing y tecnología sin impacto práctico inmediato para el ganadero local.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "ea213e30eac39cde": {
+      "conversacion": 3,
+      "historia_concreta": 5,
+      "cercania_pba": 10,
+      "interes_productores": 6,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 38,
+      "commercial_score": 30,
+      "subtema": "mercados",
+      "tema": "exportaciones",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Informa sobre el crecimiento general de exportaciones a la UE, un dato macro que no le cambia el día a día al productor de la zona.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -21282,7 +21342,12 @@
       "https://agrobonaerense.com.ar/nota/4344/la-justicia-desplazo-a-voytenco-el-titular-de-uatre-cercano-a-kicillof-por-desvio-de-fondos": "2026-12-08",
       "https://agrobonaerense.com.ar/nota/4343/la-sociedad-rural-de-la-plata-estallo-contra-alak-por-la-nueva-tasa-rural": "2026-12-08",
       "https://elregionaldigital.com.ar/inteligencia-artificial-en-ganaderia-de-precision-y-marketing-de-carnes": "2026-12-08",
-      "https://elregionaldigital.com.ar/eficiencia-de-implantacion-nutricion-y-proteccion-sanitaria-las-claves-para-consolidar-el-potencial-del-maiz": "2026-12-08"
+      "https://elregionaldigital.com.ar/eficiencia-de-implantacion-nutricion-y-proteccion-sanitaria-las-claves-para-consolidar-el-potencial-del-maiz": "2026-12-08",
+      "https://infocampo.com.ar/incertidumbre-en-la-uatre-una-sorpresiva-medida-judicial-aparto-a-voytenco-y-suspendio-las-elecciones": "2026-12-08",
+      "https://tn.com.ar/campo/2026/12/08/ciencia-argentina-en-la-zanahoria-identifican-dos-genes-clave-para-evitar-la-floracion-prematura-segun-el-frio": "2026-12-08",
+      "https://maquinac.com/2026/12/el-banco-nacion-lanzo-creditos-en-dolares-para-maquinas-agricolas": "2026-12-08",
+      "https://noticiasagropecuarias.com/2026/12/08/la-ia-en-la-ganaderia-de-precision-y-marketing-de-carne": "2026-12-08",
+      "https://noticiasagropecuarias.com/2026/12/08/las-exportaciones-agroindustriales-a-la-ue-crecieron-23": "2026-12-08"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 27 noviembre 2026": "2026-11-27",
@@ -22600,7 +22665,12 @@
       "la justicia desplazo a voytenco el titular de uatre cercano a kicillof por desvio de fondos": "2026-12-08",
       "la sociedad rural de la plata estallo contra alak por la nueva tasa rural": "2026-12-08",
       "inteligencia artificial en ganaderia de precision y marketing de carnes": "2026-12-08",
-      "eficiencia de implantacion nutricion y proteccion sanitaria las claves para consolidar el potencial del maiz": "2026-12-08"
+      "eficiencia de implantacion nutricion y proteccion sanitaria las claves para consolidar el potencial del maiz": "2026-12-08",
+      "incertidumbre en la uatre una sorpresiva medida judicial aparto a voytenco y suspendio las elecciones": "2026-12-08",
+      "ciencia argentina en la zanahoria identifican dos genes clave para evitar la floracion prematura segun el frio": "2026-12-08",
+      "el banco nacion lanzo creditos en dolares para maquinas agricolas": "2026-12-08",
+      "la ia en la ganaderia de precision y marketing de carne": "2026-12-08",
+      "las exportaciones agroindustriales a la ue crecieron 23": "2026-12-08"
     },
     "hash": {
       "f9812c689617c27c": "2026-11-27",
@@ -23918,70 +23988,15 @@
       "17c76d0f6eee58c4": "2026-12-08",
       "846cf20a1da641a3": "2026-12-08",
       "5c59e9401e64794f": "2026-12-08",
-      "baecb416ae61760a": "2026-12-08"
+      "baecb416ae61760a": "2026-12-08",
+      "f66e722b4fc3076e": "2026-12-08",
+      "965685b5a79b88dc": "2026-12-08",
+      "5a82dae3754b6a4b": "2026-12-08",
+      "1683a29ce4a0d03b": "2026-12-08",
+      "ea213e30eac39cde": "2026-12-08"
     }
   },
   "elegidas": [
-    {
-      "id": "bd62b001f61d",
-      "cuando": "2026-11-30T08:55-03:00",
-      "titulo_original": "Animales sueltos en las Rutas: un peligro que no podemos seguir ignorando",
-      "descripcion": "Un nuevo accidente registrado durante la noche del domingo, protagonizado por un novillo y que... La entrada Animales sueltos en las Rutas: un peligro que no podemos seguir ignorando aparece primero en 25 Digital.",
-      "fuente": "25 Digital",
-      "url": "https://www.25digital.com.ar/index.php/2026/11/30/animales-sueltos-en-las-rutas-un-peligro-que-no-podemos-seguir-ignorando/",
-      "titular": "Alerta en 25 de Mayo por un choque con un novillo",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 18,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 80,
-        "commercial_score": 50,
-        "subtema": "ganaderia",
-        "tema": "accidentes viales",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Toca un problema cotidiano y peligroso en las rutas de la zona que indigna y preocupa a cualquiera que viaja.",
-        "tema_doc": "ganaderia",
-        "urgente": true,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": true,
-        "suceso": true,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-30T08:55:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "845d765d-feb5-49ec-98b0-296b3dab57d7",
-          "slug": "alerta-en-25-de-mayo-por-un-choque-contra-un-novillo-en-la-ruta-c2c84b",
-          "url": "https://www.diariolacampaña.com.ar/n/alerta-en-25-de-mayo-por-un-choque-contra-un-novillo-en-la-ruta-c2c84b",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18138515617674163",
-          "diapositivas": 6,
-          "colab": "si"
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        },
-        "colab_aceptada": {
-          "estado": "aceptada"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bd62b001f61d_portada.jpg"
-    },
     {
       "id": "3825ae728147",
       "cuando": "2026-11-30T10:10-03:00",
@@ -28765,6 +28780,62 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_15ecdf9802c0_portada.jpg"
+    },
+    {
+      "id": "00b07a8fad0b",
+      "cuando": "2026-12-08T08:55-03:00",
+      "titulo_original": "El maíz temprano 2026/27 se salvó de la chicharrita, el tardío tiene un panorama prometedor,",
+      "descripcion": "Pero será clave eliminar las plantas voluntarias y monitorear los cultivos . En el Litoral, las capturas tuvieron un leve incremento, aunque siguieron en niveles muy bajos. (NAP) Se observa un...",
+      "fuente": "Noticias AgroPecuarias",
+      "url": "https://www.noticiasagropecuarias.com/2026/12/08/el-maiz-temprano-2026-27-se-salvo-de-la-chicharrita-el-tardio-tiene-un-panorama-prometedor/",
+      "titular": "El maíz temprano 2026/27 se salva de la chicharrita según la red",
+      "volanta": "Agricultura",
+      "score": {
+        "conversacion": 20,
+        "historia_concreta": 15,
+        "cercania_pba": 18,
+        "interes_productores": 15,
+        "impacto_economico": 10,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 86,
+        "commercial_score": 85,
+        "subtema": "agro",
+        "tema": "chicharrita",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Actualización fundamental sobre el estado del maíz y la chicharrita que desvela a los productores.",
+        "tema_doc": "sanidad",
+        "urgente": true,
+        "potencial_carrusel": 9,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-08T08:55:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "6958bb32-be7b-48c9-98b8-8cb9132f1046",
+          "slug": "el-maiz-temprano-2026-27-se-salva-de-la-chicharrita-segun-el-3b0117",
+          "url": "https://www.diariolacampaña.com.ar/n/el-maiz-temprano-2026-27-se-salva-de-la-chicharrita-segun-el-3b0117",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18391418833233871",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_00b07a8fad0b_portada.jpg"
     }
   ],
   "pendientes": [
@@ -28896,74 +28967,6 @@
         "tema_doc": "tecnologia",
         "urgente": false,
         "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-08T07:00-03:00"
-    },
-    {
-      "id": "00b07a8fad0b",
-      "rep": {
-        "id": "00b07a8fad0b",
-        "fuente": "Noticias AgroPecuarias",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.noticiasagropecuarias.com/feed/",
-        "url": "https://www.noticiasagropecuarias.com/2026/12/08/el-maiz-temprano-2026-27-se-salvo-de-la-chicharrita-el-tardio-tiene-un-panorama-prometedor/",
-        "canonical_url": "https://noticiasagropecuarias.com/2026/12/08/el-maiz-temprano-2026-27-se-salvo-de-la-chicharrita-el-tardio-tiene-un-panorama-prometedor",
-        "titulo": "El maíz temprano 2026/27 se salvó de la chicharrita, el tardío tiene un panorama prometedor,",
-        "titulo_norm": "el maiz temprano 2026 27 se salvo de la chicharrita el tardio tiene un panorama prometedor",
-        "descripcion": "Pero será clave eliminar las plantas voluntarias y monitorear los cultivos . En el Litoral, las capturas tuvieron un leve incremento, aunque siguieron en niveles muy bajos. (NAP) Se observa un...",
-        "imagen_url": "",
-        "autor": "Eduardo Bustos",
-        "publicado": "2026-12-08T06:45-03:00",
-        "capturado": "2026-12-08T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "5484372ea1cf7d57",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "00b07a8fad0b",
-          "fuente": "Noticias AgroPecuarias",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.noticiasagropecuarias.com/feed/",
-          "url": "https://www.noticiasagropecuarias.com/2026/12/08/el-maiz-temprano-2026-27-se-salvo-de-la-chicharrita-el-tardio-tiene-un-panorama-prometedor/",
-          "canonical_url": "https://noticiasagropecuarias.com/2026/12/08/el-maiz-temprano-2026-27-se-salvo-de-la-chicharrita-el-tardio-tiene-un-panorama-prometedor",
-          "titulo": "El maíz temprano 2026/27 se salvó de la chicharrita, el tardío tiene un panorama prometedor,",
-          "titulo_norm": "el maiz temprano 2026 27 se salvo de la chicharrita el tardio tiene un panorama prometedor",
-          "descripcion": "Pero será clave eliminar las plantas voluntarias y monitorear los cultivos . En el Litoral, las capturas tuvieron un leve incremento, aunque siguieron en niveles muy bajos. (NAP) Se observa un...",
-          "imagen_url": "",
-          "autor": "Eduardo Bustos",
-          "publicado": "2026-12-08T06:45-03:00",
-          "capturado": "2026-12-08T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "5484372ea1cf7d57",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 15,
-        "cercania_pba": 18,
-        "interes_productores": 15,
-        "impacto_economico": 10,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 86,
-        "commercial_score": 85,
-        "subtema": "agro",
-        "tema": "chicharrita",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Actualización fundamental sobre el estado del maíz y la chicharrita que desvela a los productores.",
-        "tema_doc": "sanidad",
-        "urgente": true,
-        "potencial_carrusel": 9,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
@@ -29325,8 +29328,8 @@
       "cuando": "2026-12-07T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-08T08:17:51-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-08T09:00:23-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-11-30T09:30:00-03:00": {
       "bloque": "viral",
