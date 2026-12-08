@@ -20367,6 +20367,86 @@
       "urgente": false,
       "potencial_carrusel": 3,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "cbf85f234c3b859c": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 10,
+      "interes_productores": 5,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 31,
+      "commercial_score": 20,
+      "subtema": "empresas",
+      "tema": "costos en dólares",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es una entrevista analítica general sobre costos, sin casos locales concretos ni datos que afecten de forma directa e inmediata al productor de la zona.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "1bd361c02ceb5cc8": {
+      "conversacion": 2,
+      "historia_concreta": 5,
+      "cercania_pba": 0,
+      "interes_productores": 2,
+      "impacto_economico": 2,
+      "cercania_argentina": 0,
+      "potencial_reel": 3,
+      "ai_score": 14,
+      "commercial_score": 10,
+      "subtema": "agtech",
+      "tema": "robótica agrícola",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Inversión millonaria en robótica en Estados Unidos; demasiado lejano y abstracto para el día a día en Chivilcoy.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 1,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "9a355a47a2c4284c": {
+      "conversacion": 2,
+      "historia_concreta": 3,
+      "cercania_pba": 0,
+      "interes_productores": 4,
+      "impacto_economico": 2,
+      "cercania_argentina": 0,
+      "potencial_reel": 1,
+      "ai_score": 12,
+      "commercial_score": 10,
+      "subtema": "agtech",
+      "tema": "adopción de tecnología",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Nota conceptual sobre la adopción de tecnología en un establecimiento extranjero que no le aporta soluciones concretas al productor local.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "150250bb74da13d4": {
+      "conversacion": 4,
+      "historia_concreta": 3,
+      "cercania_pba": 5,
+      "interes_productores": 3,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 26,
+      "commercial_score": 20,
+      "subtema": "empresas",
+      "tema": "sector forestal",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Análisis macro sobre la forestación nacional que no moviliza al público rural de nuestra zona, volcada mayoritariamente a la agricultura y ganadería.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -21716,7 +21796,11 @@
       "https://lacapital.com.ar/agro/la-bcr-abrio-el-certamen-el-remate-del-primer-lote-soja-la-campana-202627-n10296335.html": "2026-12-08",
       "https://clarin.com/rural/acuerdos-comerciales-exportaciones-agro-union-europea-crecieron-23-valor-alcanzaron-us-4852-millones_0_U8VXFnK0uH.html": "2026-12-08",
       "https://clarin.com/rural/justicia-ordeno-municipio-buenos-aires-rendir-cuentas-tasa-vial-fondo-compensador_0_ZA9apFwpJv.html": "2026-12-08",
-      "https://tn.com.ar/campo/2026/12/08/detienen-al-jefe-de-una-comisaria-chaquena-por-un-presunto-abigeato-en-medio-del-reclamo-de-seguridad-rural": "2026-12-08"
+      "https://tn.com.ar/campo/2026/12/08/detienen-al-jefe-de-una-comisaria-chaquena-por-un-presunto-abigeato-en-medio-del-reclamo-de-seguridad-rural": "2026-12-08",
+      "https://lanacion.com.ar/economia/campo/martin-gana-consultor-sobre-empresas-del-agro-con-dificultades-lo-llamativo-es-que-el-problema-no-nid08122026": "2026-12-08",
+      "https://agfundernews.com/burro-raises-30m-to-scale-swiss-army-knife-of-ag-robotics-a-great-robot-blends-into-the-background": "2026-12-08",
+      "https://agfundernews.com/show-me-the-roi-inside-a-century-old-ranchs-strategy-for-vetting-new-ag-technologies": "2026-12-08",
+      "https://noticiasagropecuarias.com/2026/12/08/el-sector-forestal-necesita-nuevas-inversiones-para-evitar-un-bache-en-la-provision-de-madera": "2026-12-08"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 27 noviembre 2026": "2026-11-27",
@@ -23064,7 +23148,11 @@
       "la bcr abrio el certamen para el remate del primer lote de soja de la campana 2026 27": "2026-12-08",
       "acuerdos comerciales las exportaciones del agro a la union europea crecieron 23 en valor y alcanzaron los us 4 852 millones": "2026-12-08",
       "la justicia le ordeno a un municipio de buenos aires rendir cuentas sobre la tasa vial y el fondo compensador": "2026-12-08",
-      "detienen al jefe de una comisaria chaquena por un presunto abigeato en medio del reclamo de seguridad rural": "2026-12-08"
+      "detienen al jefe de una comisaria chaquena por un presunto abigeato en medio del reclamo de seguridad rural": "2026-12-08",
+      "martin gana consultor sobre empresas del agro con dificultades lo llamativo es que el problema no proviene de los precios": "2026-12-08",
+      "burro raises 30m to scale swiss army knife of ag robotics a great robot blends into the background": "2026-12-08",
+      "show me the roi inside a century old ranch s strategy for vetting new ag technologies": "2026-12-08",
+      "el sector forestal necesita nuevas inversiones para evitar un bache en la provision de madera": "2026-12-08"
     },
     "hash": {
       "f9812c689617c27c": "2026-11-27",
@@ -24412,7 +24500,11 @@
       "de542ed94243f6ef": "2026-12-08",
       "5c1d98e6cd34c1da": "2026-12-08",
       "17a7066380e83bc9": "2026-12-08",
-      "e6faffdd8740c9e3": "2026-12-08"
+      "e6faffdd8740c9e3": "2026-12-08",
+      "cbf85f234c3b859c": "2026-12-08",
+      "1bd361c02ceb5cc8": "2026-12-08",
+      "9a355a47a2c4284c": "2026-12-08",
+      "150250bb74da13d4": "2026-12-08"
     }
   },
   "elegidas": [
@@ -29195,6 +29287,66 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_b9adc8f521cb_portada.jpg"
+    },
+    {
+      "id": "ca612366ceef",
+      "cuando": "2026-12-08T14:01-03:00",
+      "titulo_original": "Detienen al jefe de una comisaría chaqueña por un presunto abigeato, en medio del reclamo de seguridad rural",
+      "descripcion": "",
+      "fuente": "TN Campo",
+      "url": "https://tn.com.ar/campo/2026/12/08/detienen-al-jefe-de-una-comisaria-chaquena-por-un-presunto-abigeato-en-medio-del-reclamo-de-seguridad-rural/",
+      "titular": "Detienen al jefe policial por abigeato en Chaco",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 20,
+        "historia_concreta": 15,
+        "cercania_pba": 10,
+        "interes_productores": 12,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 70,
+        "commercial_score": 50,
+        "subtema": "agro",
+        "tema": "abigeato",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Detienen a un comisario por abigeato en Chaco; toca un tema ultra sensible como la seguridad rural.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 3,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": true,
+        "suceso": true,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-08T14:00:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "92c923a5-f3be-4b44-8735-3de708c8517d",
+          "slug": "detienen-al-jefe-de-una-comisaria-chaquena-y-a-un-sargento-por-7dfeea",
+          "url": "https://www.diariolacampaña.com.ar/n/detienen-al-jefe-de-una-comisaria-chaquena-y-a-un-sargento-por-7dfeea",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18291481549288504",
+          "diapositivas": 5,
+          "colab": "si"
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        },
+        "colab_aceptada": {
+          "estado": "aceptada"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_ca612366ceef_portada.jpg"
     }
   ],
   "pendientes": [
@@ -29339,74 +29491,6 @@
       "cuando": "2026-12-08T12:05-03:00"
     },
     {
-      "id": "ca612366ceef",
-      "rep": {
-        "id": "ca612366ceef",
-        "fuente": "TN Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-        "url": "https://tn.com.ar/campo/2026/12/08/detienen-al-jefe-de-una-comisaria-chaquena-por-un-presunto-abigeato-en-medio-del-reclamo-de-seguridad-rural/",
-        "canonical_url": "https://tn.com.ar/campo/2026/12/08/detienen-al-jefe-de-una-comisaria-chaquena-por-un-presunto-abigeato-en-medio-del-reclamo-de-seguridad-rural",
-        "titulo": "Detienen al jefe de una comisaría chaqueña por un presunto abigeato, en medio del reclamo de seguridad rural",
-        "titulo_norm": "detienen al jefe de una comisaria chaquena por un presunto abigeato en medio del reclamo de seguridad rural",
-        "descripcion": "",
-        "imagen_url": "https://tn.com.ar/resizer/v2/JLAOX2TZV5ERBPDE7YQNRKYWFU.jpg?auth=4c3a295b1e7137aaf774c1319ce17cad6a4a461562973a85df2c3b0f327a421e",
-        "autor": "",
-        "publicado": "2026-12-08T11:42-03:00",
-        "capturado": "2026-12-08T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "e6faffdd8740c9e3",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "ca612366ceef",
-          "fuente": "TN Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-          "url": "https://tn.com.ar/campo/2026/12/08/detienen-al-jefe-de-una-comisaria-chaquena-por-un-presunto-abigeato-en-medio-del-reclamo-de-seguridad-rural/",
-          "canonical_url": "https://tn.com.ar/campo/2026/12/08/detienen-al-jefe-de-una-comisaria-chaquena-por-un-presunto-abigeato-en-medio-del-reclamo-de-seguridad-rural",
-          "titulo": "Detienen al jefe de una comisaría chaqueña por un presunto abigeato, en medio del reclamo de seguridad rural",
-          "titulo_norm": "detienen al jefe de una comisaria chaquena por un presunto abigeato en medio del reclamo de seguridad rural",
-          "descripcion": "",
-          "imagen_url": "https://tn.com.ar/resizer/v2/JLAOX2TZV5ERBPDE7YQNRKYWFU.jpg?auth=4c3a295b1e7137aaf774c1319ce17cad6a4a461562973a85df2c3b0f327a421e",
-          "autor": "",
-          "publicado": "2026-12-08T11:42-03:00",
-          "capturado": "2026-12-08T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "e6faffdd8740c9e3",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 15,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 70,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "abigeato",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Detienen a un comisario por abigeato en Chaco; toca un tema ultra sensible como la seguridad rural.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 3,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": true,
-        "suceso": true,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-08T12:05-03:00"
-    },
-    {
       "id": "d3d1ca5221d9",
       "rep": {
         "id": "d3d1ca5221d9",
@@ -29472,74 +29556,6 @@
           58
         ],
         "de_zona": true,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-08T10:10-03:00"
-    },
-    {
-      "id": "35194c85b325",
-      "rep": {
-        "id": "35194c85b325",
-        "fuente": "Clarín Rural",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.clarin.com/rss/rural/",
-        "url": "https://www.clarin.com/rural/encarecio-transporte-cargas-relacion-precio-granos_0_UqKh9zA7Rm.html",
-        "canonical_url": "https://clarin.com/rural/encarecio-transporte-cargas-relacion-precio-granos_0_UqKh9zA7Rm.html",
-        "titulo": "Se encareció el transporte de cargas en relación al precio de los granos",
-        "titulo_norm": "se encarecio el transporte de cargas en relacion al precio de los granos",
-        "descripcion": "Un informe de Coninagro muestra que pagar un flete cuesta más soja, maíz y trigo que el promedio de los últimos cinco años.",
-        "imagen_url": "https://www.clarin.com/img/2016/12/02/BJf2cZatNg_1200x630.jpg",
-        "autor": "Clarin.com - Home",
-        "publicado": "2026-12-08T06:00-03:00",
-        "capturado": "2026-12-08T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "ccfe719b40dc26fd",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "35194c85b325",
-          "fuente": "Clarín Rural",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.clarin.com/rss/rural/",
-          "url": "https://www.clarin.com/rural/encarecio-transporte-cargas-relacion-precio-granos_0_UqKh9zA7Rm.html",
-          "canonical_url": "https://clarin.com/rural/encarecio-transporte-cargas-relacion-precio-granos_0_UqKh9zA7Rm.html",
-          "titulo": "Se encareció el transporte de cargas en relación al precio de los granos",
-          "titulo_norm": "se encarecio el transporte de cargas en relacion al precio de los granos",
-          "descripcion": "Un informe de Coninagro muestra que pagar un flete cuesta más soja, maíz y trigo que el promedio de los últimos cinco años.",
-          "imagen_url": "https://www.clarin.com/img/2016/12/02/BJf2cZatNg_1200x630.jpg",
-          "autor": "Clarin.com - Home",
-          "publicado": "2026-12-08T06:00-03:00",
-          "capturado": "2026-12-08T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "ccfe719b40dc26fd",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 12,
-        "cercania_pba": 12,
-        "interes_productores": 14,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 70,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "fletes granos",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "El encarecimiento del transporte de granos golpea directo al bolsillo del productor local y genera bronca.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false
@@ -29967,8 +29983,8 @@
       "cuando": "2026-12-07T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-08T14:01:50-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-08T14:06:24-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-11-30T14:40:00-03:00": {
       "bloque": "viral",
