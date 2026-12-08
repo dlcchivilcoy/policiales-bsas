@@ -20719,6 +20719,30 @@
       "urgente": false,
       "potencial_carrusel": 3,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "bac05996be7c89f7": {
+      "conversacion": 11,
+      "historia_concreta": 15,
+      "cercania_pba": 12,
+      "interes_productores": 2,
+      "impacto_economico": 0,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 46,
+      "commercial_score": 15,
+      "subtema": "agro",
+      "tema": "tragedia aerea",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un hecho histórico local de Bolívar, pero no tiene relación directa con la producción ni el agro actual.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        44,
+        49
+      ]
     }
   },
   "indice": {
@@ -22086,7 +22110,9 @@
       "https://bichosdecampo.com/jose-voytenco-rechazo-la-intervencion-de-la-justicia-penal-sobre-la-uatre-y-ratifico-que-el-proximo-lunes-el-gremio-realizara-normalmente-una-eleccion-para-reelegirlo": "2026-12-08",
       "https://lanacion.com.ar/economia/campo/se-desarma-un-mito-bajan-las-retenciones-y-la-recaudacion-se-mantiene-en-niveles-elevados-nid08122026": "2026-12-08",
       "https://noticiasagropecuarias.com/2026/12/08/reclaman-incentivos-economicos-para-impulsar-la-conservacion-de-los-suelos": "2026-12-08",
-      "https://presentenoticias.com/noticias/2026/12/08/23672-alerta-amarilla-por-tormentas-para-este-miercoles-en-bolivar-se-esperan-lluvias-intensas": "2026-12-08"
+      "https://presentenoticias.com/noticias/2026/12/08/23672-alerta-amarilla-por-tormentas-para-este-miercoles-en-bolivar-se-esperan-lluvias-intensas": "2026-12-08",
+      "https://lanacion.com.ar/economia/campo/escandalo-detuvieron-al-jefe-de-una-comisaria-y-a-un-sargento-e-investigan-si-participaban-del-robo-nid08122026": "2026-12-08",
+      "https://presentenoticias.com/noticias/2026/12/08/23675-la-tragedia-aerea-de-1957-el-accidente-que-dejo-61-victimas-y-marco-para-siempre-a-bolivar": "2026-12-08"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 27 noviembre 2026": "2026-11-27",
@@ -23452,7 +23478,9 @@
       "jose voytenco rechazo la intervencion de la justicia penal sobre la uatre y ratifico que el proximo lunes el gremio realizara normalmente una eleccion para reelegirlo": "2026-12-08",
       "se desarma un mito bajan las retenciones y la recaudacion se mantiene en niveles elevados": "2026-12-08",
       "reclaman incentivos economicos para impulsar la conservacion de los suelos": "2026-12-08",
-      "alerta amarilla por tormentas para este miercoles en bolivar se esperan lluvias intensas": "2026-12-08"
+      "alerta amarilla por tormentas para este miercoles en bolivar se esperan lluvias intensas": "2026-12-08",
+      "escandalo detuvieron al jefe de una comisaria y a un sargento e investigan si participaban del robo de ganado con un patrullero": "2026-12-08",
+      "la tragedia aerea de 1957 el accidente que dejo 61 victimas y marco para siempre a bolivar": "2026-12-08"
     },
     "hash": {
       "f9812c689617c27c": "2026-11-27",
@@ -24818,70 +24846,12 @@
       "53d8f22cf8c29b1b": "2026-12-08",
       "853eb8e242584cd2": "2026-12-08",
       "37ecd0d6a2f48b6e": "2026-12-08",
-      "7d28c7fa14b07d99": "2026-12-08"
+      "7d28c7fa14b07d99": "2026-12-08",
+      "bde091d9703db03c": "2026-12-08",
+      "bac05996be7c89f7": "2026-12-08"
     }
   },
   "elegidas": [
-    {
-      "id": "bc5b0d0c4296",
-      "cuando": "2026-11-30T19:40-03:00",
-      "titulo_original": "Actualidad ganadera: entre los márgenes negativos de los feedlots a los muy buenos precios de exportación",
-      "descripcion": "Los corrales llevan dos meses en un ciclo de pérdidas estacionales, con el ganado gordo muy flojo, una oferta elevada de los corrales y una invernada cara y escasa.Los precios FOB actuales de la carne argentina son muy buenos, pero existe incertidumbre sobre cómo evolucionarán en las próximas semana",
-      "fuente": "Clarín Rural",
-      "url": "https://www.clarin.com/rural/actualidad-ganadera-margenes-negativos-feedlots-buenos-precios-exportacion_0_fBvOLb9pHD.html",
-      "titular": "Feedlots registran pérdidas mientras los precios FOB de exportación repuntan",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 10,
-        "cercania_pba": 12,
-        "interes_productores": 13,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 64,
-        "commercial_score": 50,
-        "subtema": "ganaderia",
-        "tema": "feedlots",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Habla de la crisis en los feedlots y precios, algo que le pega directo al criador y engordador local.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          52,
-          78
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-30T19:40:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "86b8ccd0-c608-4cf4-b363-807e24284c61",
-          "slug": "ganaderia-en-tension-feedlots-con-perdidas-de-60-850-por-animal-0c73a5",
-          "url": "https://www.diariolacampaña.com.ar/n/ganaderia-en-tension-feedlots-con-perdidas-de-60-850-por-animal-0c73a5",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18134475013867827",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bc5b0d0c4296_portada.jpg"
-    },
     {
       "id": "b9ece069fe63",
       "cuando": "2026-11-30T20:30-03:00",
@@ -29665,51 +29635,16 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bef3075422b8_portada.jpg"
-    }
-  ],
-  "pendientes": [
+    },
     {
       "id": "5cca763647a5",
-      "rep": {
-        "id": "5cca763647a5",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/el-primer-secretario-de-agricultura-de-javier-milei-reconocio-que-el-gobierno-tuvo-cero-merito-en-la-cosecha-record-solo-llovio-admitio-fernando-vilella/",
-        "canonical_url": "https://bichosdecampo.com/el-primer-secretario-de-agricultura-de-javier-milei-reconocio-que-el-gobierno-tuvo-cero-merito-en-la-cosecha-record-solo-llovio-admitio-fernando-vilella",
-        "titulo": "El primer secretario de Agricultura de Javier Milei reconoció que el gobierno tuvo cero mérito en la cosecha récord: “Sólo llovió”, admitió Fernando Vilella",
-        "titulo_norm": "el primer secretario de agricultura de javier milei reconocio que el gobierno tuvo cero merito en la cosecha record solo llovio admitio fernando vilella",
-        "descripcion": "“El récord productivo 2025/26 no fue por lo que decidimos; lo fue por buenas lluvias bien distribuidas. Las superficies sembradas no fueron mayores, la fertilización fue similar, la venta de nueva genética no cambió y se vendieron menos máquinas. Solo llovió”. Con esta explicación, breve pero contundente, quien condujo los primeros ocho meses del gobierno […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2024/12/vilella_y_sergio_iraeta-e1735387340876.png",
-        "autor": "Bichos de campo",
-        "publicado": "2026-12-08T10:42-03:00",
-        "capturado": "2026-12-08T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "20b9db26733a865d",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "5cca763647a5",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/el-primer-secretario-de-agricultura-de-javier-milei-reconocio-que-el-gobierno-tuvo-cero-merito-en-la-cosecha-record-solo-llovio-admitio-fernando-vilella/",
-          "canonical_url": "https://bichosdecampo.com/el-primer-secretario-de-agricultura-de-javier-milei-reconocio-que-el-gobierno-tuvo-cero-merito-en-la-cosecha-record-solo-llovio-admitio-fernando-vilella",
-          "titulo": "El primer secretario de Agricultura de Javier Milei reconoció que el gobierno tuvo cero mérito en la cosecha récord: “Sólo llovió”, admitió Fernando Vilella",
-          "titulo_norm": "el primer secretario de agricultura de javier milei reconocio que el gobierno tuvo cero merito en la cosecha record solo llovio admitio fernando vilella",
-          "descripcion": "“El récord productivo 2025/26 no fue por lo que decidimos; lo fue por buenas lluvias bien distribuidas. Las superficies sembradas no fueron mayores, la fertilización fue similar, la venta de nueva genética no cambió y se vendieron menos máquinas. Solo llovió”. Con esta explicación, breve pero contundente, quien condujo los primeros ocho meses del gobierno […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2024/12/vilella_y_sergio_iraeta-e1735387340876.png",
-          "autor": "Bichos de campo",
-          "publicado": "2026-12-08T10:42-03:00",
-          "capturado": "2026-12-08T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "20b9db26733a865d",
-          "localidad_medio": ""
-        }
-      ],
+      "cuando": "2026-12-08T19:40-03:00",
+      "titulo_original": "El primer secretario de Agricultura de Javier Milei reconoció que el gobierno tuvo cero mérito en la cosecha récord: “Sólo llovió”, admitió Fernando Vilella",
+      "descripcion": "“El récord productivo 2025/26 no fue por lo que decidimos; lo fue por buenas lluvias bien distribuidas. Las superficies sembradas no fueron mayores, la fertilización fue similar, la venta de nueva genética no cambió y se vendieron menos máquinas. Solo llovió”. Con esta explicación, breve pero contun",
+      "fuente": "Bichos de Campo",
+      "url": "https://bichosdecampo.com/el-primer-secretario-de-agricultura-de-javier-milei-reconocio-que-el-gobierno-tuvo-cero-merito-en-la-cosecha-record-solo-llovio-admitio-fernando-vilella/",
+      "titular": "Fernando Vilella atribuyó el récord de 171 millones de toneladas solo",
+      "volanta": "Agricultura",
       "score": {
         "conversacion": 15,
         "historia_concreta": 12,
@@ -29734,8 +29669,31 @@
         "suceso": false,
         "empresa_agro": false
       },
-      "cuando": "2026-12-08T12:05-03:00"
-    },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-08T19:40:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "d4aaa96c-b2fc-4215-853d-810ebe541ca6",
+          "slug": "fernando-vilella-afirmo-que-la-cosecha-record-de-171-millones-007b8e",
+          "url": "https://www.diariolacampaña.com.ar/n/fernando-vilella-afirmo-que-la-cosecha-record-de-171-millones-007b8e",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18502014502107455",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_5cca763647a5_portada.jpg"
+    }
+  ],
+  "pendientes": [
     {
       "id": "5b73b46e673c",
       "rep": {
@@ -29953,8 +29911,8 @@
       "cuando": "2026-12-07T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-08T19:07:27-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-08T19:47:47-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-11-30T20:55:00-03:00": {
       "bloque": "viral",
@@ -36704,7 +36662,8 @@
     "5293a31ba05c": "2026-12-08T16:30",
     "ebd9eeb6ebaa": "2026-12-08T16:30",
     "484dfc24a46a": "2026-12-08T17:45",
-    "2ff1b39fe2e4": "2026-12-08T17:45"
+    "2ff1b39fe2e4": "2026-12-08T17:45",
+    "907b6c66f541": "2026-12-08T19:40"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
