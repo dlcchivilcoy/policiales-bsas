@@ -20743,6 +20743,86 @@
         44,
         49
       ]
+    },
+    "f7c92553f65b49e7": {
+      "conversacion": 5,
+      "historia_concreta": 5,
+      "cercania_pba": 5,
+      "interes_productores": 5,
+      "impacto_economico": 3,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 28,
+      "commercial_score": 10,
+      "subtema": "empresas",
+      "tema": "uatre",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un conflicto gremial nacional que no toca el día a día local de los productores de la zona.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "25cb626489f6546f": {
+      "conversacion": 2,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 8,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 28,
+      "commercial_score": 30,
+      "subtema": "agro",
+      "tema": "fungicida soja",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un lanzamiento comercial de un insumo, no una noticia local con nombre y apellido.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "e4968da1ca1aaf14": {
+      "conversacion": 4,
+      "historia_concreta": 4,
+      "cercania_pba": 5,
+      "interes_productores": 7,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 31,
+      "commercial_score": 20,
+      "subtema": "mercados",
+      "tema": "trigo fob",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Análisis técnico de exportación de trigo que le importa al cerealista pero es muy abstracto para el vecino.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "bf69e7321d9bab8a": {
+      "conversacion": 15,
+      "historia_concreta": 12,
+      "cercania_pba": 15,
+      "interes_productores": 12,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 70,
+      "commercial_score": 50,
+      "subtema": "agro",
+      "tema": "lluvias trigo soja",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "El impacto de las lluvias en la cosecha interesa a toda la región pampeana y al productor local.",
+      "tema_doc": "clima",
+      "urgente": false,
+      "potencial_carrusel": 7,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -22112,7 +22192,12 @@
       "https://noticiasagropecuarias.com/2026/12/08/reclaman-incentivos-economicos-para-impulsar-la-conservacion-de-los-suelos": "2026-12-08",
       "https://presentenoticias.com/noticias/2026/12/08/23672-alerta-amarilla-por-tormentas-para-este-miercoles-en-bolivar-se-esperan-lluvias-intensas": "2026-12-08",
       "https://lanacion.com.ar/economia/campo/escandalo-detuvieron-al-jefe-de-una-comisaria-y-a-un-sargento-e-investigan-si-participaban-del-robo-nid08122026": "2026-12-08",
-      "https://presentenoticias.com/noticias/2026/12/08/23675-la-tragedia-aerea-de-1957-el-accidente-que-dejo-61-victimas-y-marco-para-siempre-a-bolivar": "2026-12-08"
+      "https://presentenoticias.com/noticias/2026/12/08/23675-la-tragedia-aerea-de-1957-el-accidente-que-dejo-61-victimas-y-marco-para-siempre-a-bolivar": "2026-12-08",
+      "https://infocampo.com.ar/la-uatre-ratifico-a-jose-voytenco-estamos-frente-a-una-maniobra-articulada": "2026-12-08",
+      "https://agrositio.com.ar/canal-agrositio/entrevistas/249689-por-que-es-clave-aplicar-fungicidas-a-tiempo-en-soja-la-sinergia-entre-carboxamidas-y-estrobilurinas.html": "2026-12-08",
+      "https://bichosdecampo.com/los-valores-fob-oficiales-del-trigo-argentino-dejaron-de-ser-una-referencia-confiable": "2026-12-08",
+      "https://lanacion.com.ar/economia/negocios/ofrece-us10-millones-un-grupo-inversor-propone-reactivar-una-maderera-de-celulosa-argentina-y-nid08122026": "2026-12-08",
+      "https://tn.com.ar/campo/2026/12/08/lluvias-en-el-centro-del-pais-como-impactaron-sobre-la-cosecha-de-trigo-en-marcha-y-la-soja-de-segunda-en-la-mira": "2026-12-08"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 27 noviembre 2026": "2026-11-27",
@@ -23480,7 +23565,12 @@
       "reclaman incentivos economicos para impulsar la conservacion de los suelos": "2026-12-08",
       "alerta amarilla por tormentas para este miercoles en bolivar se esperan lluvias intensas": "2026-12-08",
       "escandalo detuvieron al jefe de una comisaria y a un sargento e investigan si participaban del robo de ganado con un patrullero": "2026-12-08",
-      "la tragedia aerea de 1957 el accidente que dejo 61 victimas y marco para siempre a bolivar": "2026-12-08"
+      "la tragedia aerea de 1957 el accidente que dejo 61 victimas y marco para siempre a bolivar": "2026-12-08",
+      "la uatre ratifico a jose voytenco estamos frente a una maniobra articulada": "2026-12-08",
+      "frelizek duo pack carboxamida y estrobilurina para fortalecer la proteccion de la soja": "2026-12-08",
+      "los valores fob oficiales del trigo argentino dejaron de ser una referencia confiable": "2026-12-08",
+      "ofrece us 10 millones un grupo inversor propone reactivar una maderera de celulosa argentina y reincorporar 200 empleados": "2026-12-08",
+      "lluvias en el centro del pais como impactaron sobre la cosecha de trigo en marcha y la soja de segunda en la mira": "2026-12-08"
     },
     "hash": {
       "f9812c689617c27c": "2026-11-27",
@@ -24848,66 +24938,15 @@
       "37ecd0d6a2f48b6e": "2026-12-08",
       "7d28c7fa14b07d99": "2026-12-08",
       "bde091d9703db03c": "2026-12-08",
-      "bac05996be7c89f7": "2026-12-08"
+      "bac05996be7c89f7": "2026-12-08",
+      "f7c92553f65b49e7": "2026-12-08",
+      "25cb626489f6546f": "2026-12-08",
+      "e4968da1ca1aaf14": "2026-12-08",
+      "e806389edc4b9c9d": "2026-12-08",
+      "bf69e7321d9bab8a": "2026-12-08"
     }
   },
   "elegidas": [
-    {
-      "id": "b9ece069fe63",
-      "cuando": "2026-11-30T20:30-03:00",
-      "titulo_original": "La agricultura cambió el balance del agua: las napas subieron y hay 305.000 hectáreas en riesgo",
-      "descripcion": "Un estudio del INTA detectó cómo la transformación de los sistemas agrícolas modificó el balance hídrico en el noreste pampeano, favoreciendo la recarga de los acuíferos y el avance de la salinización. ¿Qué herramientas se plantean para revertir el proceso? La entrada La agricultura cambió el balanc",
-      "fuente": "TodoAgro",
-      "url": "https://www.todoagro.com.ar/la-agricultura-cambio-el-balance-del-agua-las-napas-subieron-y-hay-305-000-hectareas-en-riesgo/",
-      "titular": "Napas altas ponen en riesgo 305.000 hectáreas en el noreste pampeano",
-      "volanta": "Agua y Suelos",
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 62,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "napas de agua",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Interesa por el problema de las napas altas en la región pampeana, aunque es un estudio general.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-30T20:30:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "f97d61f2-fe8c-4245-89cc-bd969f2eed57",
-          "slug": "napas-altas-y-salinizacion-alerta-del-inta-para-305-000-deb36f",
-          "url": "https://www.diariolacampaña.com.ar/n/napas-altas-y-salinizacion-alerta-del-inta-para-305-000-deb36f",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18119235425611859",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_b9ece069fe63_portada.jpg"
-    },
     {
       "id": "308d7a0d7d04",
       "cuando": "2026-11-30T21:35-03:00",
@@ -29691,6 +29730,62 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_5cca763647a5_portada.jpg"
+    },
+    {
+      "id": "9dfb5da37b4c",
+      "cuando": "2026-12-08T20:30-03:00",
+      "titulo_original": "Lluvias en el centro del país: cómo impactaron sobre la cosecha de trigo en marcha y la soja de segunda en la mira",
+      "descripcion": "",
+      "fuente": "TN Campo",
+      "url": "https://tn.com.ar/campo/2026/12/08/lluvias-en-el-centro-del-pais-como-impactaron-sobre-la-cosecha-de-trigo-en-marcha-y-la-soja-de-segunda-en-la-mira/",
+      "titular": "Lluvias de hasta 80 milímetros alivian la región núcleo y demoran",
+      "volanta": "Clima",
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 12,
+        "cercania_pba": 15,
+        "interes_productores": 12,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 70,
+        "commercial_score": 50,
+        "subtema": "agro",
+        "tema": "lluvias trigo soja",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "El impacto de las lluvias en la cosecha interesa a toda la región pampeana y al productor local.",
+        "tema_doc": "clima",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-08T20:30:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "bea7db3b-fcaa-4216-bdce-949dc802ce4a",
+          "slug": "lluvias-de-hasta-80-milimetros-en-el-centro-del-pais-impacto-en-4fb6f6",
+          "url": "https://www.diariolacampaña.com.ar/n/lluvias-de-hasta-80-milimetros-en-el-centro-del-pais-impacto-en-4fb6f6",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18116154053155354",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_9dfb5da37b4c_portada.jpg"
     }
   ],
   "pendientes": [
@@ -29911,8 +30006,8 @@
       "cuando": "2026-12-07T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-08T19:47:47-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-08T20:35:20-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-11-30T20:55:00-03:00": {
       "bloque": "viral",
@@ -36663,7 +36758,8 @@
     "ebd9eeb6ebaa": "2026-12-08T16:30",
     "484dfc24a46a": "2026-12-08T17:45",
     "2ff1b39fe2e4": "2026-12-08T17:45",
-    "907b6c66f541": "2026-12-08T19:40"
+    "907b6c66f541": "2026-12-08T19:40",
+    "9dfb5da37b4c": "2026-12-08T20:30"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
