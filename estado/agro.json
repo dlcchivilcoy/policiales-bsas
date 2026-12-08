@@ -20635,6 +20635,90 @@
       "urgente": true,
       "potencial_carrusel": 7,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "6773d6ea7801b2f5": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 10,
+      "interes_productores": 6,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 33,
+      "commercial_score": 15,
+      "subtema": "mercados",
+      "tema": "granos",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es una entrevista general sobre tendencias y volatilidad, sin datos concretos para el día a día del productor.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "53d8f22cf8c29b1b": {
+      "conversacion": 18,
+      "historia_concreta": 15,
+      "cercania_pba": 15,
+      "interes_productores": 12,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 74,
+      "commercial_score": 40,
+      "subtema": "empresas",
+      "tema": "uatre",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Conflicto sindical fuerte que afecta a los trabajadores rurales y estibadores de toda la zona.",
+      "tema_doc": "reglas",
+      "urgente": true,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "853eb8e242584cd2": {
+      "conversacion": 10,
+      "historia_concreta": 4,
+      "cercania_pba": 10,
+      "interes_productores": 9,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 45,
+      "commercial_score": 30,
+      "subtema": "agro",
+      "tema": "retenciones",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Análisis macroeconómico sobre retenciones y recaudación, sin un impacto directo o inmediato para el productor local.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        48,
+        41
+      ]
+    },
+    "37ecd0d6a2f48b6e": {
+      "conversacion": 6,
+      "historia_concreta": 4,
+      "cercania_pba": 10,
+      "interes_productores": 8,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 37,
+      "commercial_score": 15,
+      "subtema": "agro",
+      "tema": "suelos",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Reclamos genéricos sobre conservación de suelos y preocupación por el INTA, sin una medida concreta.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -21997,7 +22081,12 @@
       "https://croplife.com/management/legislation/epa-releases-final-strategy-to-better-protect-endangered-species-from-fungicides": "2026-12-08",
       "https://croplife.com/management/employees/ara-honors-industry-leaders-and-rising-talent-at-2026-conference-expo": "2026-12-08",
       "https://tn.com.ar/campo/2026/12/08/mas-de-700-animales-silvestres-fueron-rescatados-y-devueltos-a-su-habitat-en-santa-fe": "2026-12-08",
-      "https://presentenoticias.com/noticias/2026/12/08/23672-alerta-amarilla-por-tormentas-para-bolivar-se-esperan-lluvias-intensas-y-rafagas-de-hasta-90-kmh": "2026-12-08"
+      "https://presentenoticias.com/noticias/2026/12/08/23672-alerta-amarilla-por-tormentas-para-bolivar-se-esperan-lluvias-intensas-y-rafagas-de-hasta-90-kmh": "2026-12-08",
+      "https://agrositio.com.ar/canal-agrositio/30-online/249688-geier-de-safras-mercados-la-volatilidad-en-granos-y-como-clima-y-fondos-marcan-el-rumbo-del-mercado.html": "2026-12-08",
+      "https://bichosdecampo.com/jose-voytenco-rechazo-la-intervencion-de-la-justicia-penal-sobre-la-uatre-y-ratifico-que-el-proximo-lunes-el-gremio-realizara-normalmente-una-eleccion-para-reelegirlo": "2026-12-08",
+      "https://lanacion.com.ar/economia/campo/se-desarma-un-mito-bajan-las-retenciones-y-la-recaudacion-se-mantiene-en-niveles-elevados-nid08122026": "2026-12-08",
+      "https://noticiasagropecuarias.com/2026/12/08/reclaman-incentivos-economicos-para-impulsar-la-conservacion-de-los-suelos": "2026-12-08",
+      "https://presentenoticias.com/noticias/2026/12/08/23672-alerta-amarilla-por-tormentas-para-este-miercoles-en-bolivar-se-esperan-lluvias-intensas": "2026-12-08"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 27 noviembre 2026": "2026-11-27",
@@ -23358,7 +23447,12 @@
       "epa releases final strategy to better protect endangered species from fungicides": "2026-12-08",
       "ara honors industry leaders and rising talent at 2026 conference expo": "2026-12-08",
       "mas de 700 animales silvestres fueron rescatados y devueltos a su habitat en santa fe": "2026-12-08",
-      "alerta amarilla por tormentas para bolivar se esperan lluvias intensas y rafagas de hasta 90 km h": "2026-12-08"
+      "alerta amarilla por tormentas para bolivar se esperan lluvias intensas y rafagas de hasta 90 km h": "2026-12-08",
+      "geier de safras mercados la volatilidad en granos y como clima y fondos marcan el rumbo del mercado": "2026-12-08",
+      "jose voytenco rechazo la intervencion de la justicia penal sobre la uatre y ratifico que el proximo lunes el gremio realizara normalmente una eleccion para reelegirlo": "2026-12-08",
+      "se desarma un mito bajan las retenciones y la recaudacion se mantiene en niveles elevados": "2026-12-08",
+      "reclaman incentivos economicos para impulsar la conservacion de los suelos": "2026-12-08",
+      "alerta amarilla por tormentas para este miercoles en bolivar se esperan lluvias intensas": "2026-12-08"
     },
     "hash": {
       "f9812c689617c27c": "2026-11-27",
@@ -24719,66 +24813,15 @@
       "1a5f44bcfc0e6205": "2026-12-08",
       "363f6d2bff795593": "2026-12-08",
       "ac7f4517c1c62c46": "2026-12-08",
-      "68d0d4c47af83559": "2026-12-08"
+      "68d0d4c47af83559": "2026-12-08",
+      "6773d6ea7801b2f5": "2026-12-08",
+      "53d8f22cf8c29b1b": "2026-12-08",
+      "853eb8e242584cd2": "2026-12-08",
+      "37ecd0d6a2f48b6e": "2026-12-08",
+      "7d28c7fa14b07d99": "2026-12-08"
     }
   },
   "elegidas": [
-    {
-      "id": "4912373d1f0a",
-      "cuando": "2026-11-30T17:45-03:00",
-      "titulo_original": "Una reina, miles de obreras y pocos zánganos: así se organiza una colmena por dentro",
-      "descripcion": "Descubrí cómo se organizan las abejas en la colmena: la función de la reina, obreras y zánganos, y cómo producen miel. Guía completa para apicultores.",
-      "fuente": "Infocampo",
-      "url": "https://www.infocampo.com.ar/organizacion-colmena-abejas-argentina/",
-      "titular": "Organización y roles dentro de una colmena de abejas",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 14,
-        "cercania_pba": 15,
-        "interes_productores": 10,
-        "impacto_economico": 2,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 62,
-        "commercial_score": 50,
-        "subtema": "ganaderia",
-        "tema": "apicultura",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Es una guía educativa sobre apicultura que sirve para armar un carrusel visual para redes.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-30T17:45:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "0fb449a4-c3b0-4a6c-84fd-ea8ddf7da058",
-          "slug": "como-se-organiza-una-colmena-por-dentro-roles-reina-y-94a198",
-          "url": "https://www.diariolacampaña.com.ar/n/como-se-organiza-una-colmena-por-dentro-roles-reina-y-94a198",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18121512211975674",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_4912373d1f0a_portada.jpg"
-    },
     {
       "id": "29de5eb8345c",
       "cuando": "2026-11-30T18:35-03:00",
@@ -29562,67 +29605,32 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_45397583ab3f_portada.jpg"
-    }
-  ],
-  "pendientes": [
+    },
     {
-      "id": "3b2f24148576",
-      "rep": {
-        "id": "3b2f24148576",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/a-los-14-anos-claudio-sileo-dejo-ramos-mejia-y-se-fue-a-estudiar-a-una-escuela-rural-cumplio-su-sueno-de-ser-productor-y-ahora-cria-limangus-en-entre-rios/",
-        "canonical_url": "https://bichosdecampo.com/a-los-14-anos-claudio-sileo-dejo-ramos-mejia-y-se-fue-a-estudiar-a-una-escuela-rural-cumplio-su-sueno-de-ser-productor-y-ahora-cria-limangus-en-entre-rios",
-        "titulo": "A los 14 años Claudio Sileo dejó Ramos Mejía y se fue a estudiar a una escuela rural: Cumplió su sueño de ser productor y ahora cría Limangus en Entre Ríos",
-        "titulo_norm": "a los 14 anos claudio sileo dejo ramos mejia y se fue a estudiar a una escuela rural cumplio su sueno de ser productor y ahora cria limangus en entre rios",
-        "descripcion": "Claudio Sileo tenía apenas 14 años cuando tomó la decisión que marcaría su vida: dejar Ramos Mejía, donde había nacido y se había criado, para irse a estudiar a una escuela agrotécnica en Entre Ríos. Más de cinco décadas después, instalado en Concordia, con una familia formada y un proyecto ganadero propio, sigue persiguiendo aquella […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/limangus-ternero-e1796740060735.jpeg",
-        "autor": "Nicolas Razzetti",
-        "publicado": "2026-12-08T14:58-03:00",
-        "capturado": "2026-12-08T16:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "1ef4fe855d8b2563",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "3b2f24148576",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/a-los-14-anos-claudio-sileo-dejo-ramos-mejia-y-se-fue-a-estudiar-a-una-escuela-rural-cumplio-su-sueno-de-ser-productor-y-ahora-cria-limangus-en-entre-rios/",
-          "canonical_url": "https://bichosdecampo.com/a-los-14-anos-claudio-sileo-dejo-ramos-mejia-y-se-fue-a-estudiar-a-una-escuela-rural-cumplio-su-sueno-de-ser-productor-y-ahora-cria-limangus-en-entre-rios",
-          "titulo": "A los 14 años Claudio Sileo dejó Ramos Mejía y se fue a estudiar a una escuela rural: Cumplió su sueño de ser productor y ahora cría Limangus en Entre Ríos",
-          "titulo_norm": "a los 14 anos claudio sileo dejo ramos mejia y se fue a estudiar a una escuela rural cumplio su sueno de ser productor y ahora cria limangus en entre rios",
-          "descripcion": "Claudio Sileo tenía apenas 14 años cuando tomó la decisión que marcaría su vida: dejar Ramos Mejía, donde había nacido y se había criado, para irse a estudiar a una escuela agrotécnica en Entre Ríos. Más de cinco décadas después, instalado en Concordia, con una familia formada y un proyecto ganadero propio, sigue persiguiendo aquella […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/limangus-ternero-e1796740060735.jpeg",
-          "autor": "Nicolas Razzetti",
-          "publicado": "2026-12-08T14:58-03:00",
-          "capturado": "2026-12-08T16:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "1ef4fe855d8b2563",
-          "localidad_medio": ""
-        }
-      ],
+      "id": "421af91a28b5",
+      "cuando": "2026-12-08T17:45-03:00",
+      "titulo_original": "“Las puertas sí se abren”: tiene 25 años, no heredó un campo y busca que más jóvenes se animen a trabajar en el agro",
+      "descripcion": "Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria",
+      "fuente": "LA NACION Campo",
+      "url": "https://www.lanacion.com.ar/economia/campo/las-puertas-si-se-abren-tiene-25-anos-no-heredo-un-campo-y-busca-que-mas-jovenes-se-animen-a-nid08122026/",
+      "titular": "Producen maíz sin heredar tierras y lideran el Ateneo CRA",
+      "volanta": "Jvenes en el Agro",
       "score": {
         "conversacion": 15,
         "historia_concreta": 18,
         "cercania_pba": 10,
-        "interes_productores": 10,
-        "impacto_economico": 4,
+        "interes_productores": 12,
+        "impacto_economico": 5,
         "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 66,
-        "commercial_score": 50,
-        "subtema": "ganaderia",
-        "tema": "escuela rural",
+        "potencial_reel": 3,
+        "ai_score": 68,
+        "commercial_score": 55,
+        "subtema": "agro",
+        "tema": "jóvenes rurales",
         "ambito": "argentina",
         "sensible": false,
-        "explicacion": "Hermosa historia de vida sobre la elección del campo y las escuelas agrotécnicas, muy afín al público local.",
-        "tema_doc": "ganaderia",
+        "explicacion": "Historia de vida inspiradora de un joven productor sin herencia que moviliza al sector.",
+        "tema_doc": "reglas",
         "urgente": false,
         "potencial_carrusel": 6,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
@@ -29631,8 +29639,31 @@
         "suceso": false,
         "empresa_agro": false
       },
-      "cuando": "2026-12-08T16:30-03:00"
-    },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-08T17:45:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "3ddd81d0-07c8-49c9-8353-7150ca39be0e",
+          "slug": "el-joven-de-25-anos-que-no-heredo-campos-produce-maiz-y-lidera-5db9ee",
+          "url": "https://www.diariolacampaña.com.ar/n/el-joven-de-25-anos-que-no-heredo-campos-produce-maiz-y-lidera-5db9ee",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18134155981891548",
+          "diapositivas": 5
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_421af91a28b5_portada.jpg"
+    }
+  ],
+  "pendientes": [
     {
       "id": "bef3075422b8",
       "rep": {
@@ -29844,210 +29875,6 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-08T10:10-03:00"
-    },
-    {
-      "id": "421af91a28b5",
-      "rep": {
-        "id": "421af91a28b5",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/las-puertas-si-se-abren-tiene-25-anos-no-heredo-un-campo-y-busca-que-mas-jovenes-se-animen-a-nid08122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/las-puertas-si-se-abren-tiene-25-anos-no-heredo-un-campo-y-busca-que-mas-jovenes-se-animen-a-nid08122026",
-        "titulo": "“Las puertas sí se abren”: tiene 25 años, no heredó un campo y busca que más jóvenes se animen a trabajar en el agro",
-        "titulo_norm": "las puertas si se abren tiene 25 anos no heredo un campo y busca que mas jovenes se animen a trabajar en el agro",
-        "descripcion": "Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/IXLPUC6CX5DARFUWZ6LFNE6YPU.png?auth=a025f6a3e4c6ebc195dda5197d6191cbfe674827e5cafb8fae3ea16d28c6f4d5&smart=true",
-        "autor": "Pilar Vazquez",
-        "publicado": "2026-12-08T07:00-03:00",
-        "capturado": "2026-12-08T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "5b0227e61fd1c2c6",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "421af91a28b5",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/las-puertas-si-se-abren-tiene-25-anos-no-heredo-un-campo-y-busca-que-mas-jovenes-se-animen-a-nid08122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/las-puertas-si-se-abren-tiene-25-anos-no-heredo-un-campo-y-busca-que-mas-jovenes-se-animen-a-nid08122026",
-          "titulo": "“Las puertas sí se abren”: tiene 25 años, no heredó un campo y busca que más jóvenes se animen a trabajar en el agro",
-          "titulo_norm": "las puertas si se abren tiene 25 anos no heredo un campo y busca que mas jovenes se animen a trabajar en el agro",
-          "descripcion": "Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/IXLPUC6CX5DARFUWZ6LFNE6YPU.png?auth=a025f6a3e4c6ebc195dda5197d6191cbfe674827e5cafb8fae3ea16d28c6f4d5&smart=true",
-          "autor": "Pilar Vazquez",
-          "publicado": "2026-12-08T07:00-03:00",
-          "capturado": "2026-12-08T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "5b0227e61fd1c2c6",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 18,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 68,
-        "commercial_score": 55,
-        "subtema": "agro",
-        "tema": "jóvenes rurales",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Historia de vida inspiradora de un joven productor sin herencia que moviliza al sector.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-08T07:00-03:00"
-    },
-    {
-      "id": "419e2ca8c087",
-      "rep": {
-        "id": "419e2ca8c087",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/mariano-balbarrey-de-la-cerveza-en-un-cuartito-a-un-acuerdo-inedito-es-como-conseguir-la-licencia-nid08122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/mariano-balbarrey-de-la-cerveza-en-un-cuartito-a-un-acuerdo-inedito-es-como-conseguir-la-licencia-nid08122026",
-        "titulo": "Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como conseguir la licencia para fabricar Ferrari”",
-        "titulo_norm": "mariano balbarrey de la cerveza en un cuartito a un acuerdo inedito es como conseguir la licencia para fabricar ferrari",
-        "descripcion": "El ingeniero santafesino creó un laboratorio de biotecnología que produce levaduras para bebidas fermentadas; logró una licencia internacional con uno de los centros científicos más prestigiosos del mundo en materia cervecera, TUM Weihenstephan, perteneciente a la Universidad Técnica de Múnich",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/TYDLGEG6DVF47IHBWYCKYLU4YY.jpeg?auth=3d371344f3b54ebd77533d41c31c539c9934d15794edb0bfcae6aaea3bece530&smart=true",
-        "autor": "Gabriela Origlia",
-        "publicado": "2026-12-08T03:00-03:00",
-        "capturado": "2026-12-08T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "034fc252ddb447c1",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "419e2ca8c087",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/mariano-balbarrey-de-la-cerveza-en-un-cuartito-a-un-acuerdo-inedito-es-como-conseguir-la-licencia-nid08122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/mariano-balbarrey-de-la-cerveza-en-un-cuartito-a-un-acuerdo-inedito-es-como-conseguir-la-licencia-nid08122026",
-          "titulo": "Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como conseguir la licencia para fabricar Ferrari”",
-          "titulo_norm": "mariano balbarrey de la cerveza en un cuartito a un acuerdo inedito es como conseguir la licencia para fabricar ferrari",
-          "descripcion": "El ingeniero santafesino creó un laboratorio de biotecnología que produce levaduras para bebidas fermentadas; logró una licencia internacional con uno de los centros científicos más prestigiosos del mundo en materia cervecera, TUM Weihenstephan, perteneciente a la Universidad Técnica de Múnich",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/TYDLGEG6DVF47IHBWYCKYLU4YY.jpeg?auth=3d371344f3b54ebd77533d41c31c539c9934d15794edb0bfcae6aaea3bece530&smart=true",
-          "autor": "Gabriela Origlia",
-          "publicado": "2026-12-08T03:00-03:00",
-          "capturado": "2026-12-08T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "034fc252ddb447c1",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 20,
-        "cercania_pba": 10,
-        "interes_productores": 10,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 73,
-        "commercial_score": 65,
-        "subtema": "empresas",
-        "tema": "biotecnología",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Gran logro de un emprendedor argentino que llega a acuerdos internacionales de primer nivel.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-08T07:00-03:00"
-    },
-    {
-      "id": "0bade7bec77e",
-      "rep": {
-        "id": "0bade7bec77e",
-        "fuente": "Agro Bonaerense",
-        "tipo_fuente": "medio",
-        "source_url": "https://agrobonaerense.com.ar/rss",
-        "url": "https://agrobonaerense.com.ar/nota/4344/la-justicia-desplazo-a-voytenco-el-titular-de-uatre-cercano-a-kicillof-por-desvio-de-fondos",
-        "canonical_url": "https://agrobonaerense.com.ar/nota/4344/la-justicia-desplazo-a-voytenco-el-titular-de-uatre-cercano-a-kicillof-por-desvio-de-fondos",
-        "titulo": "La Justicia desplazó a Voytenco, el titular de UATRE cercano a Kicillof, por desvío de fondos",
-        "titulo_norm": "la justicia desplazo a voytenco el titular de uatre cercano a kicillof por desvio de fondos",
-        "descripcion": "El Juzgado Federal N° 2 de Tucumán apartó al titular del gremio y suspendió las elecciones del 14 de diciembre.",
-        "imagen_url": "http://agrobonaerense.com.ar/uploads/noticias/5/2026/12/20261208025113_uatre-voytenco.jpg",
-        "autor": "agrobonaerenseweb@gmail.com (Agro Bonaerense)",
-        "publicado": "2026-12-08T02:46-03:00",
-        "capturado": "2026-12-08T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "17c76d0f6eee58c4",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "0bade7bec77e",
-          "fuente": "Agro Bonaerense",
-          "tipo_fuente": "medio",
-          "source_url": "https://agrobonaerense.com.ar/rss",
-          "url": "https://agrobonaerense.com.ar/nota/4344/la-justicia-desplazo-a-voytenco-el-titular-de-uatre-cercano-a-kicillof-por-desvio-de-fondos",
-          "canonical_url": "https://agrobonaerense.com.ar/nota/4344/la-justicia-desplazo-a-voytenco-el-titular-de-uatre-cercano-a-kicillof-por-desvio-de-fondos",
-          "titulo": "La Justicia desplazó a Voytenco, el titular de UATRE cercano a Kicillof, por desvío de fondos",
-          "titulo_norm": "la justicia desplazo a voytenco el titular de uatre cercano a kicillof por desvio de fondos",
-          "descripcion": "El Juzgado Federal N° 2 de Tucumán apartó al titular del gremio y suspendió las elecciones del 14 de diciembre.",
-          "imagen_url": "http://agrobonaerense.com.ar/uploads/noticias/5/2026/12/20261208025113_uatre-voytenco.jpg",
-          "autor": "agrobonaerenseweb@gmail.com (Agro Bonaerense)",
-          "publicado": "2026-12-08T02:46-03:00",
-          "capturado": "2026-12-08T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "17c76d0f6eee58c4",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 20,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 84,
-        "commercial_score": 60,
-        "subtema": "empresas",
-        "tema": "uatre",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Noticia gremial pesada sobre el desplazamiento del titular de UATRE que afecta a trabajadores rurales.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": true
-      },
-      "cuando": "2026-12-08T07:00-03:00"
     },
     {
       "id": "5b73b46e673c",
@@ -30266,8 +30093,8 @@
       "cuando": "2026-12-07T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-08T17:12:20-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-08T17:51:11-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-11-30T18:10:00-03:00": {
       "bloque": "viral",
@@ -36987,7 +36814,9 @@
     "45397583ab3f": "2026-12-08T16:30",
     "3b2f24148576": "2026-12-08T16:30",
     "5293a31ba05c": "2026-12-08T16:30",
-    "ebd9eeb6ebaa": "2026-12-08T16:30"
+    "ebd9eeb6ebaa": "2026-12-08T16:30",
+    "484dfc24a46a": "2026-12-08T17:45",
+    "2ff1b39fe2e4": "2026-12-08T17:45"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
