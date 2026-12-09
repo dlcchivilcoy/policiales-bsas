@@ -23728,62 +23728,6 @@
   },
   "elegidas": [
     {
-      "id": "8e36b20fb2c9",
-      "cuando": "2026-12-01T14:01-03:00",
-      "titulo_original": "Registro de lluvias caídas en las ultimas horas - 30/11/2026 al 01/12/2026",
-      "descripcion": "Registro correspondiente desde el 30/11 al 01/12 del corriente en varias zonas de país, provistos por las redes de productores y técnicos...",
-      "fuente": "Agrositio",
-      "url": "https://www.agrositio.com.ar/noticia/249599-registro-de-lluvias-caidas-en-las-ultimas-horas-30112026-al-01122026.html",
-      "titular": "Lluvias en Buenos Aires: registros de hasta 50 milímetros",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 76,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "lluvias",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Los registros de lluvia son de consulta obligatoria y constante para todo el productor.",
-        "tema_doc": "clima",
-        "urgente": true,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-01T14:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "7bf24e09-f73a-4999-9e0c-58744dadabfd",
-          "slug": "lluvias-en-buenos-aires-el-registro-completo-partido-por-f87240",
-          "url": "https://www.diariolacampaña.com.ar/n/lluvias-en-buenos-aires-el-registro-completo-partido-por-f87240",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18117937325032112",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_8e36b20fb2c9_portada.jpg"
-    },
-    {
       "id": "a40988068bec",
       "cuando": "2026-12-01T16:30-03:00",
       "titulo_original": "Buenos Aires: Se confirmó un caso de influenza aviar en aves de traspatio en Esteban Echeverría",
@@ -29425,46 +29369,9 @@
       "cuando": "2026-12-09T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-09T13:22:26-03:00",
+  "actualizado": "2026-12-09T14:01:03-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-01T14:00:00-03:00": {
-      "dia": "2026-12-01",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué lote estás recorriendo a pie o a caballo?",
-          "opciones": [],
-          "publico": "peones",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18126247910471273"
-            },
-            "facebook": {
-              "id": "2116975585601541"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18126247910471273"
-              },
-              "facebook": {
-                "id": "2116975585601541"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-01T14:40:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -31873,6 +31780,43 @@
         },
         "facebook": {
           "id": "3088144191517270"
+        }
+      }
+    },
+    "2026-12-09T14:00:00-03:00": {
+      "dia": "2026-12-09",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué animal te hizo renegar en la tranquera?",
+          "opciones": [],
+          "publico": "peones",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18369571456219767"
+            },
+            "facebook": {
+              "id": "2587782748393143"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18369571456219767"
+              },
+              "facebook": {
+                "id": "2587782748393143"
+              }
+            }
+          ]
         }
       }
     }
