@@ -20823,6 +20823,90 @@
       "urgente": true,
       "potencial_carrusel": 7,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "7c622d77cd903a44": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 10,
+      "interes_productores": 5,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 33,
+      "commercial_score": 30,
+      "subtema": "empresas",
+      "tema": "riesgo país",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es una charla de análisis macroeconómico general, sin impacto directo ni anclaje local para el productor de Chivilcoy.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "d6583f9d1b810b48": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 8,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 32,
+      "commercial_score": 35,
+      "subtema": "mercados",
+      "tema": "dólar y granos",
+      "ambito": "internacional",
+      "sensible": true,
+      "explicacion": "Análisis internacional sobre los mercados y Chicago; afecta los precios pero es una columna de opinión muy técnica.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "2d63b8d6a819c486": {
+      "conversacion": 9,
+      "historia_concreta": 7,
+      "cercania_pba": 8,
+      "interes_productores": 8,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 44,
+      "commercial_score": 38,
+      "subtema": "ganaderia",
+      "tema": "inundaciones",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Toca un tema sensible como las inundaciones y la hacienda, aunque llega tarde con las recomendaciones oficiales desde el Litoral.",
+      "tema_doc": "clima",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        44,
+        43
+      ]
+    },
+    "fc9ac569f4bc8443": {
+      "conversacion": 6,
+      "historia_concreta": 5,
+      "cercania_pba": 5,
+      "interes_productores": 6,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 33,
+      "commercial_score": 35,
+      "subtema": "empresas",
+      "tema": "avicultura en jaulas",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Normativa europea sobre producción avícola que afecta a exportadores, pero queda lejos del día a día del productor local.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -22182,7 +22266,11 @@
       "https://tn.com.ar/campo/2026/12/09/las-lluvias-se-concentraran-sobre-un-area-en-forma-de-herradura-durante-los-proximos-dias": "2026-12-09",
       "https://maquinac.com/2026/12/premios-ae50-las-grandes-innovaciones-de-la-maquinaria-agricola-mundial": "2026-12-09",
       "https://noticiasagropecuarias.com/2026/12/09/el-mercosur-se-encamina-a-una-flexibilizacion-y-crece-la-incertidumbre-sobre-el-comercio-agroindustrial": "2026-12-09",
-      "https://argentina.gob.ar/noticias/senasa-advierte-sobre-estafas-por-telefono-y-whatsapp-dirigidas-los-usuarios": "2026-12-09"
+      "https://argentina.gob.ar/noticias/senasa-advierte-sobre-estafas-por-telefono-y-whatsapp-dirigidas-los-usuarios": "2026-12-09",
+      "https://agrositio.com.ar/canal-agrositio/30-online/249722-la-economia-que-viene-el-impacto-del-riesgo-pais-y-la-deuda-en-el-contexto-electoral-segun-agustin-etchebarne.html": "2026-12-09",
+      "https://agrositio.com.ar/noticia/249723-ahora-el-dolar-en-el-mundo-va-en-contra-de-los-granos-ojala-el-clima-nos-salve-por-manuel-alvarado-ledesma.html": "2026-12-09",
+      "https://bichosdecampo.com/tarde-pero-seguro-tras-varias-semanas-en-que-el-nino-viene-afectando-a-los-campos-del-litoral-el-gobierno-salio-a-repartir-recomendaciones": "2026-12-09",
+      "https://bichosdecampo.com/europa-quiere-poner-fin-a-la-produccion-avicola-en-jaulas-sus-autoridades-presentaron-un-proyecto-que-tambien-alcanzaria-a-los-proveedores-externos-y-los-productores-lo-rechazaron": "2026-12-09"
     },
     "titulo": {
       "el proceso de retencion se extendera por 4 anos o mas y con ello la tension de precios": "2026-11-28",
@@ -23540,7 +23628,11 @@
       "las lluvias se concentraran sobre un area en forma de herradura durante los proximos dias": "2026-12-09",
       "premios ae50 las grandes innovaciones de la maquinaria agricola mundial": "2026-12-09",
       "el mercosur avanza hacia una mayor flexibilizacion de sus reglas comerciales": "2026-12-09",
-      "senasa advierte sobre estafas por telefono y whatsapp dirigidas a los usuarios": "2026-12-09"
+      "senasa advierte sobre estafas por telefono y whatsapp dirigidas a los usuarios": "2026-12-09",
+      "la economia que viene el impacto del riesgo pais y la deuda en el contexto electoral segun agustin etchebarne": "2026-12-09",
+      "ahora el dolar en el mundo va en contra de los granos ojala el clima nos salve por manuel alvarado ledesma": "2026-12-09",
+      "tarde pero seguro tras varias semanas en que el nino viene afectando a los campos del litoral el gobierno salio a repartir recomendaciones": "2026-12-09",
+      "europa quiere poner fin a la produccion avicola en jaulas sus autoridades presentaron un proyecto que tambien alcanzaria a los proveedores externos y los productores lo rechazaron": "2026-12-09"
     },
     "hash": {
       "4b111f3147aa1775": "2026-11-28",
@@ -24898,70 +24990,14 @@
       "f663acce6e6caea4": "2026-12-09",
       "09625ba8109c70c6": "2026-12-09",
       "ff0b93c885af26db": "2026-12-09",
-      "ab190054d10ac68d": "2026-12-09"
+      "ab190054d10ac68d": "2026-12-09",
+      "7c622d77cd903a44": "2026-12-09",
+      "d6583f9d1b810b48": "2026-12-09",
+      "2d63b8d6a819c486": "2026-12-09",
+      "fc9ac569f4bc8443": "2026-12-09"
     }
   },
   "elegidas": [
-    {
-      "id": "399e4a54fc67",
-      "cuando": "2026-12-01T18:35-03:00",
-      "titulo_original": "Trigo: manchas y roya del tallo anticipan posibles pérdidas de rinde en la cosecha",
-      "descripcion": "Durante la Jornada DONMARIOMAS, la fitopatóloga Lucrecia Couretot, analizó cómo el clima extremo moldeó el complejo sanitario del trigo y adelantó una marcada brecha de kilos entre lotes tratados y testigos. Desde el INTA Marcos Juárez también señalaron recomendaciones.",
-      "fuente": "Infocampo",
-      "url": "https://www.infocampo.com.ar/trigo-manchas-y-roya-del-tallo-anticipan-posibles-perdidas-de-rinde-en-la-cosecha/",
-      "titular": "Trigo: manchas y roya del tallo amenazan el rinde",
-      "volanta": "Agricultura",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 13,
-        "cercania_pba": 12,
-        "interes_productores": 14,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 68,
-        "commercial_score": 58,
-        "subtema": "agro",
-        "tema": "trigo",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Alerta sobre enfermedades en trigo que interesa a los productores en plena campaña.",
-        "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          57,
-          80
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-01T18:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "2e56bf81-9dbd-4125-8dba-bf2208d696c6",
-          "slug": "trigo-manchas-y-roya-del-tallo-amenazan-el-rinde-de-la-cosecha-33e76b",
-          "url": "https://www.diariolacampaña.com.ar/n/trigo-manchas-y-roya-del-tallo-amenazan-el-rinde-de-la-cosecha-33e76b",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18002129255829605",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_399e4a54fc67_portada.jpg"
-    },
     {
       "id": "ef967654e0ce",
       "cuando": "2026-12-01T19:40-03:00",
@@ -29672,6 +29708,62 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_53e0258d90cb_portada.jpg"
+    },
+    {
+      "id": "afb1e92b13db",
+      "cuando": "2026-12-09T18:35-03:00",
+      "titulo_original": "Se acelera la venta de vacas en los tambos: El clima y la crisis de rentabilidad empujan el descarte y potencian la concentración lechera",
+      "descripcion": "El negocio lechero atraviesa otro momento complicado que potencia síntomas que ya venía evidenciando la producción: tambos cada vez más grandes que se van quedando con las vacas más productivas, a las que se les sacan más litros de leche por día. Si bien la cantidad de tambos continúa disminuyendo a",
+      "fuente": "Bichos de Campo",
+      "url": "https://bichosdecampo.com/se-acelera-la-venta-de-vacas-en-los-tambos-el-clima-y-la-crisis-de-rentabilidad-empujan-el-descarte-y-potencian-la-concentracion-lechera/",
+      "titular": "Caen los tambos y se acelera el descarte de vacas lecheras",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 14,
+        "historia_concreta": 12,
+        "cercania_pba": 15,
+        "interes_productores": 13,
+        "impacto_economico": 7,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 69,
+        "commercial_score": 60,
+        "subtema": "ganaderia",
+        "tema": "tambos",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "La crisis en los tambos y la venta de vacas toca de cerca a los productores tamberos de la cuenca.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": true
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-09T18:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "fc124a05-b068-4a5b-b849-d1d4330c85c5",
+          "slug": "se-acelera-el-descarte-de-vacas-lecheras-y-cae-la-cantidad-de-210299",
+          "url": "https://www.diariolacampaña.com.ar/n/se-acelera-el-descarte-de-vacas-lecheras-y-cae-la-cantidad-de-210299",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "17950249548364273",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_afb1e92b13db_portada.jpg"
     }
   ],
   "pendientes": [
@@ -29739,74 +29831,6 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-09T17:45-03:00"
-    },
-    {
-      "id": "86574550d45a",
-      "rep": {
-        "id": "86574550d45a",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/ojo-al-piojo-una-cooperativa-bonaerense-denuncio-que-utilizan-su-nombre-para-intentar-comprar-hacienda-con-cheques-y-alerto-sobre-una-posible-estafa/",
-        "canonical_url": "https://bichosdecampo.com/ojo-al-piojo-una-cooperativa-bonaerense-denuncio-que-utilizan-su-nombre-para-intentar-comprar-hacienda-con-cheques-y-alerto-sobre-una-posible-estafa",
-        "titulo": "Ojo al piojo: Una cooperativa bonaerense denunció que utilizan su nombre para intentar comprar hacienda con cheques y alertó sobre una posible estafa",
-        "titulo_norm": "ojo al piojo una cooperativa bonaerense denuncio que utilizan su nombre para intentar comprar hacienda con cheques y alerto sobre una posible estafa",
-        "descripcion": "La Cooperativa Agrícola Ganadera de Ascensión advirtió sobre una maniobra en la que una persona se presenta como supuesto representante de la entidad para ofrecer compras de hacienda en distintas localidades del país. Desde la institución aseguraron que no realizan ese tipo de operaciones, que desconocen al individuo involucrado y que ya presentaron una denuncia […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-09-170154.jpg",
-        "autor": "Diego Mañas",
-        "publicado": "2026-12-09T17:22-03:00",
-        "capturado": "2026-12-09T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "2074da1dbdfc9ff4",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "86574550d45a",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/ojo-al-piojo-una-cooperativa-bonaerense-denuncio-que-utilizan-su-nombre-para-intentar-comprar-hacienda-con-cheques-y-alerto-sobre-una-posible-estafa/",
-          "canonical_url": "https://bichosdecampo.com/ojo-al-piojo-una-cooperativa-bonaerense-denuncio-que-utilizan-su-nombre-para-intentar-comprar-hacienda-con-cheques-y-alerto-sobre-una-posible-estafa",
-          "titulo": "Ojo al piojo: Una cooperativa bonaerense denunció que utilizan su nombre para intentar comprar hacienda con cheques y alertó sobre una posible estafa",
-          "titulo_norm": "ojo al piojo una cooperativa bonaerense denuncio que utilizan su nombre para intentar comprar hacienda con cheques y alerto sobre una posible estafa",
-          "descripcion": "La Cooperativa Agrícola Ganadera de Ascensión advirtió sobre una maniobra en la que una persona se presenta como supuesto representante de la entidad para ofrecer compras de hacienda en distintas localidades del país. Desde la institución aseguraron que no realizan ese tipo de operaciones, que desconocen al individuo involucrado y que ya presentaron una denuncia […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-09-170154.jpg",
-          "autor": "Diego Mañas",
-          "publicado": "2026-12-09T17:22-03:00",
-          "capturado": "2026-12-09T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "2074da1dbdfc9ff4",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 18,
-        "cercania_pba": 20,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 90,
-        "commercial_score": 75,
-        "subtema": "empresas",
-        "tema": "estafa hacienda",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Alerta directa de una cooperativa bonaerense sobre estafas con compra de hacienda; toca de cerca a los productores.",
-        "tema_doc": "reglas",
-        "urgente": true,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": true,
-        "suceso": true,
         "empresa_agro": false
       },
       "cuando": "2026-12-09T17:45-03:00"
@@ -30156,74 +30180,6 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false
-      },
-      "cuando": "2026-12-09T16:30-03:00"
-    },
-    {
-      "id": "afb1e92b13db",
-      "rep": {
-        "id": "afb1e92b13db",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/se-acelera-la-venta-de-vacas-en-los-tambos-el-clima-y-la-crisis-de-rentabilidad-empujan-el-descarte-y-potencian-la-concentracion-lechera/",
-        "canonical_url": "https://bichosdecampo.com/se-acelera-la-venta-de-vacas-en-los-tambos-el-clima-y-la-crisis-de-rentabilidad-empujan-el-descarte-y-potencian-la-concentracion-lechera",
-        "titulo": "Se acelera la venta de vacas en los tambos: El clima y la crisis de rentabilidad empujan el descarte y potencian la concentración lechera",
-        "titulo_norm": "se acelera la venta de vacas en los tambos el clima y la crisis de rentabilidad empujan el descarte y potencian la concentracion lechera",
-        "descripcion": "El negocio lechero atraviesa otro momento complicado que potencia síntomas que ya venía evidenciando la producción: tambos cada vez más grandes que se van quedando con las vacas más productivas, a las que se les sacan más litros de leche por día. Si bien la cantidad de tambos continúa disminuyendo a un ritmo similar al […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/37936900_100.png",
-        "autor": "Nicolas Razzetti",
-        "publicado": "2026-12-09T15:50-03:00",
-        "capturado": "2026-12-09T16:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "d0588e1b21a0c644",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "afb1e92b13db",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/se-acelera-la-venta-de-vacas-en-los-tambos-el-clima-y-la-crisis-de-rentabilidad-empujan-el-descarte-y-potencian-la-concentracion-lechera/",
-          "canonical_url": "https://bichosdecampo.com/se-acelera-la-venta-de-vacas-en-los-tambos-el-clima-y-la-crisis-de-rentabilidad-empujan-el-descarte-y-potencian-la-concentracion-lechera",
-          "titulo": "Se acelera la venta de vacas en los tambos: El clima y la crisis de rentabilidad empujan el descarte y potencian la concentración lechera",
-          "titulo_norm": "se acelera la venta de vacas en los tambos el clima y la crisis de rentabilidad empujan el descarte y potencian la concentracion lechera",
-          "descripcion": "El negocio lechero atraviesa otro momento complicado que potencia síntomas que ya venía evidenciando la producción: tambos cada vez más grandes que se van quedando con las vacas más productivas, a las que se les sacan más litros de leche por día. Si bien la cantidad de tambos continúa disminuyendo a un ritmo similar al […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/37936900_100.png",
-          "autor": "Nicolas Razzetti",
-          "publicado": "2026-12-09T15:50-03:00",
-          "capturado": "2026-12-09T16:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "d0588e1b21a0c644",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 13,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 69,
-        "commercial_score": 60,
-        "subtema": "ganaderia",
-        "tema": "tambos",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "La crisis en los tambos y la venta de vacas toca de cerca a los productores tamberos de la cuenca.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": true
       },
       "cuando": "2026-12-09T16:30-03:00"
     },
@@ -31776,8 +31732,8 @@
       "cuando": "2026-12-09T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-09T18:11:53-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-09T18:44:02-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-12-01T19:00:00-03:00": {
       "dia": "2026-12-01",
@@ -38578,7 +38534,8 @@
     "2cc02063e133": "2026-12-09T17:45",
     "6e3382e93d0c": "2026-12-09T17:45",
     "c32e3f4ea7d3": "2026-12-09T17:45",
-    "b2a950f066e3": "2026-12-09T17:45"
+    "b2a950f066e3": "2026-12-09T17:45",
+    "af60432f408d": "2026-12-09T18:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
