@@ -20987,6 +20987,114 @@
       "urgente": false,
       "potencial_carrusel": 3,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "af26e2f15806e7db": {
+      "conversacion": 3,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 4,
+      "impacto_economico": 3,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 22,
+      "commercial_score": 10,
+      "subtema": "mercados",
+      "tema": "mercosur",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un análisis geopolítico y comercial demasiado abstracto para el productor común de la zona.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "73681698db674c75": {
+      "conversacion": 7,
+      "historia_concreta": 8,
+      "cercania_pba": 10,
+      "interes_productores": 10,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 48,
+      "commercial_score": 35,
+      "subtema": "ganaderia",
+      "tema": "visec",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Explica la normativa europea y la trazabilidad que afecta directamente al negocio de carne y soja.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 7,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        54,
+        41
+      ]
+    },
+    "2e51a1bee7baa553": {
+      "conversacion": 5,
+      "historia_concreta": 8,
+      "cercania_pba": 0,
+      "interes_productores": 6,
+      "impacto_economico": 4,
+      "cercania_argentina": 1,
+      "potencial_reel": 0,
+      "ai_score": 24,
+      "commercial_score": 15,
+      "subtema": "empresas",
+      "tema": "fertilizantes",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Una demanda en Estados Unidos por precios de fertilizantes es lejana y no cambia el día a dia local.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "b164a294927345ae": {
+      "conversacion": 12,
+      "historia_concreta": 10,
+      "cercania_pba": 15,
+      "interes_productores": 14,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 65,
+      "commercial_score": 50,
+      "subtema": "mercados",
+      "tema": "trigo",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Interesa mucho a los productores locales que están cosechando trigo y sufren la caída de precios.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "329dbc0fb93a3747": {
+      "conversacion": 4,
+      "historia_concreta": 4,
+      "cercania_pba": 8,
+      "interes_productores": 8,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 34,
+      "commercial_score": 20,
+      "subtema": "mercados",
+      "tema": "soja",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es solo el reporte rutinario de precios de la soja, sin gran novedad para una pieza propia.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        40,
+        24
+      ]
     }
   },
   "indice": {
@@ -22356,7 +22464,12 @@
       "https://lanacion.com.ar/economia/campo/hallazgo-central-pata-de-gallina-le-pelea-el-primer-puesto-al-sorgo-de-alepo-en-un-ranking-de-nid09122026": "2026-12-09",
       "https://lanacion.com.ar/economia/campo/negocio-de-us1000-millones-se-abrio-una-puja-por-la-primera-cuota-para-el-langostino-nid09122026": "2026-12-09",
       "https://clarin.com/rural/2500-dia-aluvion-record-camiones-cargados-trigo-puertos-buques-esperando-cargar-17-millones-toneladas_0_3oUx3gagcn.html": "2026-12-09",
-      "https://noticiasagropecuarias.com/2026/12/09/las-pruebas-pastoriles-de-angus-marcan-un-record-de-participacion-en-el-cierre-de-un-2026-historico-para-la-raza": "2026-12-09"
+      "https://noticiasagropecuarias.com/2026/12/09/las-pruebas-pastoriles-de-angus-marcan-un-record-de-participacion-en-el-cierre-de-un-2026-historico-para-la-raza": "2026-12-09",
+      "https://infocampo.com.ar/el-desafio-argentino-ante-el-nuevo-mercosur-como-abrir-mercados-sin-perder-el-acceso-preferencial-a-brasil": "2026-12-09",
+      "https://agrositio.com.ar/canal-agrositio/ganaderia-tv/249726-a-costamagna-profundiza-en-vicec-y-ganaderia-por-que-la-ue-nos-califica-con-riesgo-estandar-y-solicita-trazabilidad.html": "2026-12-09",
+      "https://bichosdecampo.com/el-estado-de-missouri-inicia-una-demanda-contra-grandes-corporaciones-de-fertilizantes-al-considerar-que-manipularon-los-precios-para-obtener-beneficios-extraordinarios": "2026-12-09",
+      "https://lanacion.com.ar/economia/campo/bajo-presion-el-trigo-cayo-a-un-minimo-de-casi-diez-meses-y-sugieren-una-estrategia-para-esperar-a-nid09122026": "2026-12-09",
+      "https://tn.com.ar/campo/2026/12/09/el-precio-de-la-soja-opero-estable-en-rosario-tras-el-fin-de-semana-largo": "2026-12-09"
     },
     "titulo": {
       "el proceso de retencion se extendera por 4 anos o mas y con ello la tension de precios": "2026-11-28",
@@ -23724,7 +23837,12 @@
       "hallazgo central pata de gallina le pelea el primer puesto al sorgo de alepo en un ranking de malezas y hay inquietud entre los expertos": "2026-12-09",
       "us 1000 millones en juego se abrio una polemica por la primera cuota para el langostino": "2026-12-09",
       "2 500 por dia hay un aluvion record de camiones cargados con trigo a los puertos y de buques esperando para cargar 1 7 millones de toneladas": "2026-12-09",
-      "las pruebas pastoriles de angus marcan un record de participacion en el cierre de un 2026 historico para la raza": "2026-12-09"
+      "las pruebas pastoriles de angus marcan un record de participacion en el cierre de un 2026 historico para la raza": "2026-12-09",
+      "el desafio argentino ante el nuevo mercosur como abrir mercados sin perder el acceso preferencial a brasil": "2026-12-09",
+      "costamagna profundiza en visec y ganaderia por que ue nos califica con riesgo y solicita trazabilidad": "2026-12-09",
+      "el estado de missouri inicia una demanda contra grandes corporaciones de fertilizantes al considerar que manipularon los precios para obtener beneficios extraordinarios": "2026-12-09",
+      "bajo presion el trigo cayo a un minimo de casi diez meses y sugieren una estrategia para esperar a vender la cosecha": "2026-12-09",
+      "el precio de la soja opero estable en rosario tras el fin de semana largo": "2026-12-09"
     },
     "hash": {
       "4b111f3147aa1775": "2026-11-28",
@@ -25092,66 +25210,15 @@
       "9b105ca20b99bb9d": "2026-12-09",
       "a8ba93203f626902": "2026-12-09",
       "c3b7fb91c5201708": "2026-12-09",
-      "c4fe1645bd57d60d": "2026-12-09"
+      "c4fe1645bd57d60d": "2026-12-09",
+      "af26e2f15806e7db": "2026-12-09",
+      "73681698db674c75": "2026-12-09",
+      "2e51a1bee7baa553": "2026-12-09",
+      "b164a294927345ae": "2026-12-09",
+      "329dbc0fb93a3747": "2026-12-09"
     }
   },
   "elegidas": [
-    {
-      "id": "7d465163c138",
-      "cuando": "2026-12-01T20:30-03:00",
-      "titulo_original": "¿Adiós a la bolsa por kilos?: una empresa busca cambiar la forma de vender semillas de soja",
-      "descripcion": "DONMARIO ya prueba con su red de multiplicadores un esquema de comercialización por número de semillas, similar al que se utiliza en maíz. El objetivo es ganar precisión en la siembra y optimizar los costos de implantación.",
-      "fuente": "Infocampo",
-      "url": "https://www.infocampo.com.ar/chau-a-la-bolsa-por-kilos-una-semillera-busca-cambiar-la-forma-de-vender-semillas-de-soja/",
-      "titular": "Soja: DONMARIO prueba vender por cantidad de semillas para mejorar la siembra",
-      "volanta": "Agricultura",
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 64,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "semillas de soja",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Cambia la forma de venta de semillas y le interesa al productor de soja.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-01T20:30:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "177cf507-dd8c-4655-acb6-9618d6e65752",
-          "slug": "soja-donmario-proyecta-vender-por-cantidad-de-semillas-como-en-f2c819",
-          "url": "https://www.diariolacampaña.com.ar/n/soja-donmario-proyecta-vender-por-cantidad-de-semillas-como-en-f2c819",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18080580980775074",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_7d465163c138_portada.jpg"
-    },
     {
       "id": "bd887a7d44c6",
       "cuando": "2026-12-01T21:35-03:00",
@@ -29862,9 +29929,133 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_40222f830941_portada.jpg"
+    },
+    {
+      "id": "5064ebc0acd3",
+      "cuando": "2026-12-09T20:30-03:00",
+      "titulo_original": "El negocio de engorde vuelve a complicarse",
+      "descripcion": "La invernada y la hacienda gorda profundizaron sus bajas al inicio de diciembre, mientras el encarecimiento del maíz deterioró las relaciones de compra y alimentación. (NAP) El ternero de 160...",
+      "fuente": "Noticias AgroPecuarias",
+      "url": "https://www.noticiasagropecuarias.com/2026/12/09/el-negocio-de-engorde-vuelve-a-complicarse/",
+      "titular": "Caen precios de invernada y hacienda gorda en diciembre",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 10,
+        "cercania_pba": 15,
+        "interes_productores": 15,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 0,
+        "ai_score": 68,
+        "commercial_score": 60,
+        "subtema": "ganaderia",
+        "tema": "invernada maiz",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Toca de lleno el negocio ganadero de la zona: baja la hacienda y sube el maíz, complicando el engorde.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-09T20:30:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "8dcd44a9-eec0-4b7c-b15d-1767dcf44dff",
+          "slug": "caen-la-invernada-y-la-hacienda-gorda-en-diciembre-con-suba-del-d0fb3e",
+          "url": "https://www.diariolacampaña.com.ar/n/caen-la-invernada-y-la-hacienda-gorda-en-diciembre-con-suba-del-d0fb3e",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18418066720095565",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_5064ebc0acd3_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "ee429f9bc886",
+      "rep": {
+        "id": "ee429f9bc886",
+        "fuente": "LA NACION Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
+        "url": "https://www.lanacion.com.ar/economia/campo/bajo-presion-el-trigo-cayo-a-un-minimo-de-casi-diez-meses-y-sugieren-una-estrategia-para-esperar-a-nid09122026/",
+        "canonical_url": "https://lanacion.com.ar/economia/campo/bajo-presion-el-trigo-cayo-a-un-minimo-de-casi-diez-meses-y-sugieren-una-estrategia-para-esperar-a-nid09122026",
+        "titulo": "Bajo presión: el trigo cayó a un mínimo de casi diez meses y sugieren una estrategia para esperar a vender la cosecha",
+        "titulo_norm": "bajo presion el trigo cayo a un minimo de casi diez meses y sugieren una estrategia para esperar a vender la cosecha",
+        "descripcion": "Las buenas perspectivas de producción en la Argentina y Australia impactan sobre las cotizaciones internacionales en la Bolsa de Chicago",
+        "imagen_url": "https://resizer.glanacion.com/resizer/v2/EF7RE6DY6JA4HA5UP2KRBERFRE.jpg?auth=94dffbdc5d9d419b7cb6c93266ed51c87f2160bdc0fe298f776ba25a896948fc&smart=true",
+        "autor": "Pilar Vazquez",
+        "publicado": "2026-12-09T20:21-03:00",
+        "capturado": "2026-12-09T20:30-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "b164a294927345ae",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "ee429f9bc886",
+          "fuente": "LA NACION Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
+          "url": "https://www.lanacion.com.ar/economia/campo/bajo-presion-el-trigo-cayo-a-un-minimo-de-casi-diez-meses-y-sugieren-una-estrategia-para-esperar-a-nid09122026/",
+          "canonical_url": "https://lanacion.com.ar/economia/campo/bajo-presion-el-trigo-cayo-a-un-minimo-de-casi-diez-meses-y-sugieren-una-estrategia-para-esperar-a-nid09122026",
+          "titulo": "Bajo presión: el trigo cayó a un mínimo de casi diez meses y sugieren una estrategia para esperar a vender la cosecha",
+          "titulo_norm": "bajo presion el trigo cayo a un minimo de casi diez meses y sugieren una estrategia para esperar a vender la cosecha",
+          "descripcion": "Las buenas perspectivas de producción en la Argentina y Australia impactan sobre las cotizaciones internacionales en la Bolsa de Chicago",
+          "imagen_url": "https://resizer.glanacion.com/resizer/v2/EF7RE6DY6JA4HA5UP2KRBERFRE.jpg?auth=94dffbdc5d9d419b7cb6c93266ed51c87f2160bdc0fe298f776ba25a896948fc&smart=true",
+          "autor": "Pilar Vazquez",
+          "publicado": "2026-12-09T20:21-03:00",
+          "capturado": "2026-12-09T20:30-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "b164a294927345ae",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 10,
+        "cercania_pba": 15,
+        "interes_productores": 14,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 1,
+        "ai_score": 65,
+        "commercial_score": 50,
+        "subtema": "mercados",
+        "tema": "trigo",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Interesa mucho a los productores locales que están cosechando trigo y sufren la caída de precios.",
+        "tema_doc": "precios",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-09T20:30-03:00"
+    },
     {
       "id": "970b22648f05",
       "rep": {
@@ -30630,74 +30821,6 @@
       "cuando": "2026-12-09T16:30-03:00"
     },
     {
-      "id": "fe20e806cda9",
-      "rep": {
-        "id": "fe20e806cda9",
-        "fuente": "ABC Saladillo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.abcsaladillo.com.ar/feed/",
-        "url": "https://www.abcsaladillo.com.ar/general/saladillo-y-la-facultad-de-ciencias-veterinarias-de-la-unlp-afianzan-su-vinculo/",
-        "canonical_url": "https://abcsaladillo.com.ar/general/saladillo-y-la-facultad-de-ciencias-veterinarias-de-la-unlp-afianzan-su-vinculo",
-        "titulo": "Saladillo y la Facultad de Ciencias Veterinarias de la UNLP afianzan su vínculo",
-        "titulo_norm": "saladillo y la facultad de ciencias veterinarias de la unlp afianzan su vinculo",
-        "descripcion": "En el 4° Encuentro del Programa PUENTES, el Intendente José Luis Salomón y el Director del CURS, Pablo Censi, se reunieron con la Decana Sara Inés Williams tras la Diplomatura en Producción Agropecuaria que la facultad dictó este año en Saladillo. Durante la jornada, el Intendente José Luis Salomón y el Director del Centro Universitario […] The post Saladillo y la Facultad de Ciencias Veterinarias de la UNLP afianzan su vínculo appeared first on ABC Saladilllo.",
-        "imagen_url": "",
-        "autor": "Julio Brugina",
-        "publicado": "2026-12-09T15:39-03:00",
-        "capturado": "2026-12-09T16:30-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "54bdf7126641b057",
-        "localidad_medio": "Roque Perez"
-      },
-      "grupo": [
-        {
-          "id": "fe20e806cda9",
-          "fuente": "ABC Saladillo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.abcsaladillo.com.ar/feed/",
-          "url": "https://www.abcsaladillo.com.ar/general/saladillo-y-la-facultad-de-ciencias-veterinarias-de-la-unlp-afianzan-su-vinculo/",
-          "canonical_url": "https://abcsaladillo.com.ar/general/saladillo-y-la-facultad-de-ciencias-veterinarias-de-la-unlp-afianzan-su-vinculo",
-          "titulo": "Saladillo y la Facultad de Ciencias Veterinarias de la UNLP afianzan su vínculo",
-          "titulo_norm": "saladillo y la facultad de ciencias veterinarias de la unlp afianzan su vinculo",
-          "descripcion": "En el 4° Encuentro del Programa PUENTES, el Intendente José Luis Salomón y el Director del CURS, Pablo Censi, se reunieron con la Decana Sara Inés Williams tras la Diplomatura en Producción Agropecuaria que la facultad dictó este año en Saladillo. Durante la jornada, el Intendente José Luis Salomón y el Director del Centro Universitario […] The post Saladillo y la Facultad de Ciencias Veterinarias de la UNLP afianzan su vínculo appeared first on ABC Saladilllo.",
-          "imagen_url": "",
-          "autor": "Julio Brugina",
-          "publicado": "2026-12-09T15:39-03:00",
-          "capturado": "2026-12-09T16:30-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "54bdf7126641b057",
-          "localidad_medio": "Roque Perez"
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 15,
-        "cercania_pba": 20,
-        "interes_productores": 12,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 70,
-        "commercial_score": 50,
-        "subtema": "empresas",
-        "tema": "veterinaria saladillo",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Vínculo institucional cercano en Saladillo con capacitación veterinaria de interés regional.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": true,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-09T16:30-03:00"
-    },
-    {
       "id": "926669ba8bed",
       "rep": {
         "id": "926669ba8bed",
@@ -30762,74 +30885,6 @@
           55,
           44
         ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-09T14:01-03:00"
-    },
-    {
-      "id": "028eb5f5dd0d",
-      "rep": {
-        "id": "028eb5f5dd0d",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/un-ciberataque-paralizo-parte-de-las-operaciones-de-un-gigante-de-la-maquinaria-agricola-nid09122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/un-ciberataque-paralizo-parte-de-las-operaciones-de-un-gigante-de-la-maquinaria-agricola-nid09122026",
-        "titulo": "Un ciberataque paralizó parte de las operaciones de un gigante de la maquinaria agrícola",
-        "titulo_norm": "un ciberataque paralizo parte de las operaciones de un gigante de la maquinaria agricola",
-        "descripcion": "AGCO informó que el incidente afectó a su división de agricultura de precisión y provocó demoras en la entrega de pedidos; la compañía advirtió que podría tener un impacto significativo en sus resultados económicos de 2026",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/5PZGR737XVA3HOG7GVSMRCYYYU.png?auth=c6cd43f2ee71d9b15f85492fb8bcef8daa6cb7d9aa9eb75b253e3ac1a246378a&smart=true",
-        "autor": "",
-        "publicado": "2026-12-09T12:20-03:00",
-        "capturado": "2026-12-09T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "b5ba28b2b1ee469f",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "028eb5f5dd0d",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/un-ciberataque-paralizo-parte-de-las-operaciones-de-un-gigante-de-la-maquinaria-agricola-nid09122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/un-ciberataque-paralizo-parte-de-las-operaciones-de-un-gigante-de-la-maquinaria-agricola-nid09122026",
-          "titulo": "Un ciberataque paralizó parte de las operaciones de un gigante de la maquinaria agrícola",
-          "titulo_norm": "un ciberataque paralizo parte de las operaciones de un gigante de la maquinaria agricola",
-          "descripcion": "AGCO informó que el incidente afectó a su división de agricultura de precisión y provocó demoras en la entrega de pedidos; la compañía advirtió que podría tener un impacto significativo en sus resultados económicos de 2026",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/5PZGR737XVA3HOG7GVSMRCYYYU.png?auth=c6cd43f2ee71d9b15f85492fb8bcef8daa6cb7d9aa9eb75b253e3ac1a246378a&smart=true",
-          "autor": "",
-          "publicado": "2026-12-09T12:20-03:00",
-          "capturado": "2026-12-09T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "b5ba28b2b1ee469f",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 15,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 63,
-        "commercial_score": 60,
-        "subtema": "maquinaria",
-        "tema": "agco ciberataque",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Ciberataque a AGCO afecta maquinaria y repuestos, afecta a contratistas y talleres.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
@@ -31553,75 +31608,6 @@
       "cuando": "2026-12-09T08:55-03:00"
     },
     {
-      "id": "e8586429653b",
-      "rep": {
-        "id": "e8586429653b",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/los-barra-brava-de-la-lecheria-cinco-hermanos-unieron-sus-fuerzas-para-mantener-activo-el-tambo-familiar-al-que-incorporaron-vacas-y-tecnologia/",
-        "canonical_url": "https://bichosdecampo.com/los-barra-brava-de-la-lecheria-cinco-hermanos-unieron-sus-fuerzas-para-mantener-activo-el-tambo-familiar-al-que-incorporaron-vacas-y-tecnologia",
-        "titulo": "Los Barra brava de la lechería: Cinco hermanos unieron sus fuerzas para mantener activo el tambo familiar, al que incorporaron vacas y tecnología",
-        "titulo_norm": "los barra brava de la lecheria cinco hermanos unieron sus fuerzas para mantener activo el tambo familiar al que incorporaron vacas y tecnologia",
-        "descripcion": "En Galisteo, en el centro de Santa Fe, la familia Barra se cruzó con uno de los mayores desafíos de la lechería: cómo lograr que los tambos sigan activos en manos de las nuevas generaciones y, al mismo tiempo, encuentren la escala y la eficiencia necesarias para sostenerse. Los cinco hermanos Barra, tercera generación de […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/WhatsApp-Video-2026-11-24-at-14.44.43.mp4",
-        "autor": "Nicolas Razzetti",
-        "publicado": "2026-12-09T08:03-03:00",
-        "capturado": "2026-12-09T08:55-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "cfb9f7ccb0264c1e",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "e8586429653b",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/los-barra-brava-de-la-lecheria-cinco-hermanos-unieron-sus-fuerzas-para-mantener-activo-el-tambo-familiar-al-que-incorporaron-vacas-y-tecnologia/",
-          "canonical_url": "https://bichosdecampo.com/los-barra-brava-de-la-lecheria-cinco-hermanos-unieron-sus-fuerzas-para-mantener-activo-el-tambo-familiar-al-que-incorporaron-vacas-y-tecnologia",
-          "titulo": "Los Barra brava de la lechería: Cinco hermanos unieron sus fuerzas para mantener activo el tambo familiar, al que incorporaron vacas y tecnología",
-          "titulo_norm": "los barra brava de la lecheria cinco hermanos unieron sus fuerzas para mantener activo el tambo familiar al que incorporaron vacas y tecnologia",
-          "descripcion": "En Galisteo, en el centro de Santa Fe, la familia Barra se cruzó con uno de los mayores desafíos de la lechería: cómo lograr que los tambos sigan activos en manos de las nuevas generaciones y, al mismo tiempo, encuentren la escala y la eficiencia necesarias para sostenerse. Los cinco hermanos Barra, tercera generación de […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/WhatsApp-Video-2026-11-24-at-14.44.43.mp4",
-          "autor": "Nicolas Razzetti",
-          "publicado": "2026-12-09T08:03-03:00",
-          "capturado": "2026-12-09T08:55-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "cfb9f7ccb0264c1e",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 18,
-        "cercania_pba": 5,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 64,
-        "commercial_score": 50,
-        "subtema": "ganaderia",
-        "tema": "tambo familiar",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Buena historia de hermanos tamberos en Santa Fe que resuena con los tambos de nuestra zona, aunque queda lejos.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "con_video": true
-      },
-      "cuando": "2026-12-09T08:55-03:00"
-    },
-    {
       "id": "e74696b18aab",
       "rep": {
         "id": "e74696b18aab",
@@ -31686,74 +31672,6 @@
           53,
           52
         ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-09T08:55-03:00"
-    },
-    {
-      "id": "5064ebc0acd3",
-      "rep": {
-        "id": "5064ebc0acd3",
-        "fuente": "Noticias AgroPecuarias",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.noticiasagropecuarias.com/feed/",
-        "url": "https://www.noticiasagropecuarias.com/2026/12/09/el-negocio-de-engorde-vuelve-a-complicarse/",
-        "canonical_url": "https://noticiasagropecuarias.com/2026/12/09/el-negocio-de-engorde-vuelve-a-complicarse",
-        "titulo": "El negocio de engorde vuelve a complicarse",
-        "titulo_norm": "el negocio de engorde vuelve a complicarse",
-        "descripcion": "La invernada y la hacienda gorda profundizaron sus bajas al inicio de diciembre, mientras el encarecimiento del maíz deterioró las relaciones de compra y alimentación. (NAP) El ternero de 160...",
-        "imagen_url": "",
-        "autor": "Eduardo Bustos",
-        "publicado": "2026-12-09T08:20-03:00",
-        "capturado": "2026-12-09T08:55-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "30cfdb2bd86d9a73",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "5064ebc0acd3",
-          "fuente": "Noticias AgroPecuarias",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.noticiasagropecuarias.com/feed/",
-          "url": "https://www.noticiasagropecuarias.com/2026/12/09/el-negocio-de-engorde-vuelve-a-complicarse/",
-          "canonical_url": "https://noticiasagropecuarias.com/2026/12/09/el-negocio-de-engorde-vuelve-a-complicarse",
-          "titulo": "El negocio de engorde vuelve a complicarse",
-          "titulo_norm": "el negocio de engorde vuelve a complicarse",
-          "descripcion": "La invernada y la hacienda gorda profundizaron sus bajas al inicio de diciembre, mientras el encarecimiento del maíz deterioró las relaciones de compra y alimentación. (NAP) El ternero de 160...",
-          "imagen_url": "",
-          "autor": "Eduardo Bustos",
-          "publicado": "2026-12-09T08:20-03:00",
-          "capturado": "2026-12-09T08:55-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "30cfdb2bd86d9a73",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 0,
-        "ai_score": 68,
-        "commercial_score": 60,
-        "subtema": "ganaderia",
-        "tema": "invernada maiz",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Toca de lleno el negocio ganadero de la zona: baja la hacienda y sube el maíz, complicando el engorde.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
@@ -31830,8 +31748,8 @@
       "cuando": "2026-12-09T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-09T19:47:11-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-09T20:36:26-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-12-01T20:55:00-03:00": {
       "bloque": "viral",
@@ -38624,7 +38542,9 @@
     "c32e3f4ea7d3": "2026-12-09T17:45",
     "b2a950f066e3": "2026-12-09T17:45",
     "af60432f408d": "2026-12-09T18:35",
-    "970b22648f05": "2026-12-09T19:40"
+    "970b22648f05": "2026-12-09T19:40",
+    "ee429f9bc886": "2026-12-09T20:30",
+    "3e2f4ca379a0": "2026-12-09T20:30"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
