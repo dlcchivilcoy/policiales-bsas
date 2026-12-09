@@ -20823,6 +20823,30 @@
       "urgente": false,
       "potencial_carrusel": 7,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "80d055174c2c9aae": {
+      "conversacion": 10,
+      "historia_concreta": 14,
+      "cercania_pba": 10,
+      "interes_productores": 6,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 52,
+      "commercial_score": 30,
+      "subtema": "empresas",
+      "tema": "uatre",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Conflicto gremial nacional que interesa poco al productor de la zona en su día a día.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        52,
+        52
+      ]
     }
   },
   "indice": {
@@ -22197,7 +22221,8 @@
       "https://agrositio.com.ar/canal-agrositio/entrevistas/249689-por-que-es-clave-aplicar-fungicidas-a-tiempo-en-soja-la-sinergia-entre-carboxamidas-y-estrobilurinas.html": "2026-12-08",
       "https://bichosdecampo.com/los-valores-fob-oficiales-del-trigo-argentino-dejaron-de-ser-una-referencia-confiable": "2026-12-08",
       "https://lanacion.com.ar/economia/negocios/ofrece-us10-millones-un-grupo-inversor-propone-reactivar-una-maderera-de-celulosa-argentina-y-nid08122026": "2026-12-08",
-      "https://tn.com.ar/campo/2026/12/08/lluvias-en-el-centro-del-pais-como-impactaron-sobre-la-cosecha-de-trigo-en-marcha-y-la-soja-de-segunda-en-la-mira": "2026-12-08"
+      "https://tn.com.ar/campo/2026/12/08/lluvias-en-el-centro-del-pais-como-impactaron-sobre-la-cosecha-de-trigo-en-marcha-y-la-soja-de-segunda-en-la-mira": "2026-12-08",
+      "https://agrobonaerense.com.ar/nota/4345/jose-voytenco-se-atrinchera-en-uatre-ratifico-el-congreso-y-convoco-a-una-movilizacion": "2026-12-08"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 27 noviembre 2026": "2026-11-27",
@@ -23570,7 +23595,8 @@
       "frelizek duo pack carboxamida y estrobilurina para fortalecer la proteccion de la soja": "2026-12-08",
       "los valores fob oficiales del trigo argentino dejaron de ser una referencia confiable": "2026-12-08",
       "ofrece us 10 millones un grupo inversor propone reactivar una maderera de celulosa argentina y reincorporar 200 empleados": "2026-12-08",
-      "lluvias en el centro del pais como impactaron sobre la cosecha de trigo en marcha y la soja de segunda en la mira": "2026-12-08"
+      "lluvias en el centro del pais como impactaron sobre la cosecha de trigo en marcha y la soja de segunda en la mira": "2026-12-08",
+      "jose voytenco se atrinchera en uatre ratifico el congreso y convoco a una movilizacion": "2026-12-08"
     },
     "hash": {
       "f9812c689617c27c": "2026-11-27",
@@ -24943,66 +24969,11 @@
       "25cb626489f6546f": "2026-12-08",
       "e4968da1ca1aaf14": "2026-12-08",
       "e806389edc4b9c9d": "2026-12-08",
-      "bf69e7321d9bab8a": "2026-12-08"
+      "bf69e7321d9bab8a": "2026-12-08",
+      "80d055174c2c9aae": "2026-12-08"
     }
   },
   "elegidas": [
-    {
-      "id": "e1a729edc2a6",
-      "cuando": "2026-11-30T22:50-03:00",
-      "titulo_original": "Mancha amarilla en trigo: riesgos y desafíos para su control",
-      "descripcion": "La enfermedad tuvo fuerte presencia en el centro del país. El INTA Marcos Juárez analizó su desarrollo y las dificultades para controlarla",
-      "fuente": "Agroempresario",
-      "url": "https://agroempresario.com/publicacion/124288/mancha-amarilla-en-trigo-riesgos-y-desafios-para-su-control/",
-      "titular": "Trigo: la mancha amarilla desafía el rendimiento en la región central",
-      "volanta": "Agricultura",
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 8,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 63,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "trigo",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Alerta sobre mancha amarilla en trigo del INTA Marcos Juárez, útil para lotes de la zona.",
-        "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-11-30T22:50:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "fd472db5-0075-498b-acb9-ea548c036fbc",
-          "slug": "trigo-el-inta-analizo-el-impacto-y-los-desafios-de-la-mancha-2f3484",
-          "url": "https://www.diariolacampaña.com.ar/n/trigo-el-inta-analizo-el-impacto-y-los-desafios-de-la-mancha-2f3484",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18659473693038820",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_e1a729edc2a6_portada.jpg"
-    },
     {
       "id": "2db71e7e8d81",
       "cuando": "2026-12-01T07:00-03:00",
@@ -29733,7 +29704,7 @@
     }
   ],
   "pendientes": [],
-  "actualizado": "2026-12-08T22:10:31-03:00",
+  "actualizado": "2026-12-08T22:52:59-03:00",
   "tema_ultimo": "blanco",
   "historias": {
     "2026-12-01T07:40:00-03:00": {
@@ -36472,7 +36443,8 @@
     "484dfc24a46a": "2026-12-08T17:45",
     "2ff1b39fe2e4": "2026-12-08T17:45",
     "907b6c66f541": "2026-12-08T19:40",
-    "9dfb5da37b4c": "2026-12-08T20:30"
+    "9dfb5da37b4c": "2026-12-08T20:30",
+    "ba6e5e6ca710": "2026-12-08T22:50"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
