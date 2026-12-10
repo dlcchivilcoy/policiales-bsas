@@ -541,6 +541,28 @@ def publicar_carrusel(jpgs: list, texto: str, log=print) -> dict:
     return _colab_y_diario(salida, lambda: _album_facebook(jpgs, texto), log)
 
 
+# 10/12/2026 (análisis de @diarioyradioagro del 14/11 al 8/12, 573 posteos): El campo hoy es lo peor del feed de Instagram por tercera medición seguida (159 vistas, varios
+# días 54-57) y las 8 es la peor hora de la cuenta. En Instagram sale solo como HISTORIA; en Facebook sigue el reel
+# (224 vistas). AGRO_DATOS_IG_FEED=1 lo vuelve al feed.
+class _YaEsta(Exception):
+    """Instagram ya salió como historia: no va el reel al feed."""
+
+
+def ig_feed() -> bool:
+    return (os.environ.get("AGRO_DATOS_IG_FEED") or "0").strip() == "1"
+
+
+def _historia_instagram(mp4: Path, log=print) -> dict:
+    """El reel como historia de Instagram (adentro de credenciales_agro)."""
+    from agro import publicar as PUB
+    from reels import publicador as PB
+    video = PUB._video_historia(mp4)
+    url = PB.subir_a_release(video, f"agro_datos_{mp4.parent.name}_historia.mp4")
+    r = PUB._historia_video_instagram(url)
+    r["formato"] = "historia"
+    return r
+
+
 def publicar(mp4: Path, texto: str, portada: Path, log=print) -> dict:
     """EL REEL (hasta el 24/10/2026; AGRO_DATOS_FORMATO=reel): Instagram (agro, con @diarioyradio de
     colaborador) y Facebook (agro y diario). Nunca lanza por una red: {red: {"id"…} | {"error"…}}."""
@@ -553,6 +575,10 @@ def publicar(mp4: Path, texto: str, portada: Path, log=print) -> dict:
     with PUB.credenciales_agro():
         uid, tok = os.environ["INSTAGRAM_USER_ID"], os.environ["INSTAGRAM_ACCESS_TOKEN"]
         try:
+            if not ig_feed():
+                salida["instagram"] = _historia_instagram(mp4, log)
+                log(f"   Instagram (historia): {salida['instagram'].get('id')}")
+                raise _YaEsta
             url = PB.subir_a_release(mp4, nombre)
             portada_url = PB.subir_a_release(portada, f"agro_datos_{mp4.parent.name}_portada.jpg") if portada else ""
             params = IG.contenedor_reel(url, texto, prueba=False, portada=portada_url)
@@ -561,6 +587,8 @@ def publicar(mp4: Path, texto: str, portada: Path, log=print) -> dict:
             colab = PUB.usuario_diario()
             salida["instagram"] = {"id": mid, "colab": f"@{colab}" if con_colab else "no"}
             log(f"   Instagram: {mid} (colab con @{colab}: {'sí' if con_colab else 'no'})")
+        except _YaEsta:
+            pass
         except Exception as e:                             # noqa: BLE001
             salida["instagram"] = {"error": f"{type(e).__name__}: {str(e)[:200]}"}
             log(f"   Instagram FALLÓ: {salida['instagram']['error']}")

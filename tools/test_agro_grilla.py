@@ -416,10 +416,10 @@ chequear("viral: con la página en el tope no sale en Facebook",
          "omitido" in VI.publicar_facebook(Path(__file__), "x", lugar=lambda: (26, 26), publicar_fn=lambda *a: 1 / 0))
 chequear("viral: si Facebook falla queda anotado", "error" in VI.publicar_facebook(
     Path(__file__), "x", lugar=lambda: None, publicar_fn=lambda *a: 1 / 0))
-os.environ["AGRO_VIRALES_FB"] = "0"
-chequear("AGRO_VIRALES_FB=0 lo apaga", not VI.a_facebook())
+os.environ["AGRO_VIRALES_FB"] = "1"
+chequear("AGRO_VIRALES_FB=1 lo prende", VI.a_facebook())
 os.environ.pop("AGRO_VIRALES_FB")
-chequear("viene prendido", VI.a_facebook())
+chequear("10/12/2026: viene APAGADO (en Facebook las noticias y virales de agro tenían 2 a 10 vistas)", not VI.a_facebook())
 
 # ---- 17/11: lo scrappeado sin imágenes IA; la nota con video usa un cuadro del video ----
 from agro import imagen as IMG

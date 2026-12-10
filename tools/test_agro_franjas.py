@@ -42,15 +42,16 @@ chequear("mínimo de fábrica 50", SE.score_min() == 50)
 precio = {"ai_score": 60, "tema_doc": "precios", "subtema": "mercados", "potencial_carrusel": 5}
 analisis = {"ai_score": 60, "tema_doc": "costos", "subtema": "agro", "potencial_carrusel": 8}
 suceso = {"ai_score": 60, "tema_doc": "", "subtema": "agro", "policial_rural": True, "suceso": True}
-for franja, gana in (("manana", "precio"), ("tarde", "analisis"), ("noche", "suceso")):
+# 10/12/2026: el suceso del campo va primero a CUALQUIER hora (rinde 6 veces lo normal); entre los demás, cada franja
+# sigue con su estilo (a la tarde, el análisis antes que el precio).
+for franja in ("manana", "tarde", "noche"):
     SE.FRANJA = franja
     orden = sorted((("precio", precio), ("analisis", analisis), ("suceso", suceso)),
                    key=lambda x: SE.prioridad(x[1], "carrusel"), reverse=True)
-    if franja == "manana":                      # 28/11/2026: precios resta más; igual le gana a un suceso de mañana
-        chequear("a la mañana, precio antes que suceso",
-                 [n for n, _ in orden].index("precio") < [n for n, _ in orden].index("suceso"))
-        continue
-    chequear(f"a la {franja} va primero {gana}", orden[0][0] == gana)
+    chequear(f"a la {franja} va primero el suceso del campo", orden[0][0] == "suceso")
+SE.FRANJA = "tarde"
+chequear("a la tarde, el análisis antes que el precio", SE.prioridad(analisis, "carrusel") > SE.prioridad(precio, "carrusel"))
+chequear("un suceso entra con 10 puntos menos que el mínimo", SE.minimo_de(suceso, 50, "carrusel") == 40)
 SE.FRANJA = "noche"
 chequear("el policial del campo a la noche suma el doble", SE.bono_franja(suceso) == 2 * SE.BONO_FRANJA)
 os.environ["AGRO_FRANJAS"] = "0"

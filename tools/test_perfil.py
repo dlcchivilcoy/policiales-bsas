@@ -10,6 +10,8 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.stdout.reconfigure(encoding="utf-8")
 
 from agro import perfil as PF  # noqa: E402
+_perfil_de_fabrica = PF.activo()
+os.environ["AGRO_PERFIL"] = "1"   # 10/12/2026: de fábrica APAGADO; acá se prueba la mecánica
 from agro import reel_zona as RZ  # noqa: E402
 
 fallas, total = [], 0

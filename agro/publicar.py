@@ -150,6 +150,51 @@ def lugar_facebook(reserva: int = 0, contar=None):
     return {"omitido": f"el Facebook de agro ya tiene {n} posteos en 24 h (tope {tope}{extra})"}
 
 
+# 10/12/2026 (análisis de @diarioyradioagro del 14/11 al 8/12, 573 posteos): en el Facebook de agro las noticias en reel tienen 2 a 10 vistas; solo rinden los reels de
+# DATOS (zona, lluvia, El campo hoy: 230-250) y los sucesos. Las demás noticias no van a Facebook.
+# AGRO_FB_SOLO_DATOS=0 vuelve a subir todo. Y el reel de LLUVIA («¿cuándo llueve?») salió tres días seguidos a las 11
+# y en Facebook cayó a 14-21 vistas: si ya hubo uno de lluvia en la página en las últimas FB_LLUVIA_HORAS, no se repite.
+FB_LLUVIA_HORAS = 30
+LLUVIA_RX = re.compile(r"llueve|tormenta en chivilcoy|lluvia prevista", re.I)
+
+
+def fb_solo_datos() -> bool:
+    return (os.environ.get("AGRO_FB_SOLO_DATOS") or "1").strip() != "0"
+
+
+def va_a_facebook(pieza: dict) -> bool:
+    if not fb_solo_datos():
+        return True
+    s = pieza.get("score") or {}
+    return bool(pieza.get("datos") or (pieza.get("imagen") or {}).get("origen") == "datos"
+                or s.get("policial_rural") or s.get("suceso"))
+
+
+def es_de_lluvia(pieza: dict) -> bool:
+    return bool(LLUVIA_RX.search(((pieza.get("guion") or {}).get("titular") or "")))
+
+
+def lluvia_reciente_en_facebook(leer=None) -> bool:
+    """¿Ya salió un reel de lluvia en la página ACTIVA en las últimas FB_LLUVIA_HORAS? (adentro de credenciales_agro).
+    Si no se puede leer, False: mejor publicar."""
+    if leer is not None:
+        return leer()
+    import time
+    from reels import publicador as PB
+    pid = os.environ.get("FACEBOOK_PAGE_ID", "")
+    tok = os.environ.get("FACEBOOK_PAGE_ACCESS_TOKEN", "")
+    if not pid or not tok:
+        return False
+    try:
+        r = PB._pedir("GET", f"{PB.GRAPH}/{pid}/posts", tok,
+                      params={"since": int(time.time()) - FB_LLUVIA_HORAS * 3600, "fields": "message", "limit": 100})
+        if r.status_code >= 400:
+            return False
+        return any(LLUVIA_RX.search(p.get("message") or "") for p in (r.json() or {}).get("data") or [])
+    except Exception:                                      # noqa: BLE001
+        return False
+
+
 class SalvaguardaAgro(RuntimeError):
     """Las credenciales agro faltan o apuntan a la cuenta del diario."""
 
@@ -347,7 +392,15 @@ def publicar_reel(pieza: dict, ya: dict = None, redes=REDES, log=print, portada_
 
     with credenciales_agro():
         lleno = lugar_facebook() if ("facebook" in redes and not hecho("facebook")) else None
-        if lleno:
+        if "facebook" in redes and not hecho("facebook") and not va_a_facebook(pieza):
+            salida["facebook"] = {"omitido": "en Facebook de agro solo van los reels de datos y los sucesos "
+                                             "(AGRO_FB_SOLO_DATOS=0 sube todo)"}
+            log(f"   Facebook: {salida['facebook']['omitido']}")
+        elif ("facebook" in redes and not hecho("facebook") and es_de_lluvia(pieza)
+              and lluvia_reciente_en_facebook()):
+            salida["facebook"] = {"omitido": f"ya hubo un reel de lluvia en Facebook en las últimas {FB_LLUVIA_HORAS} h"}
+            log(f"   Facebook: {salida['facebook']['omitido']}")
+        elif lleno:
             salida["facebook"] = lleno
             log(f"   Facebook: {lleno['omitido']}")
         elif "facebook" in redes and not hecho("facebook"):

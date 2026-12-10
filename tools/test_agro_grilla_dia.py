@@ -36,20 +36,21 @@ feed = [(h * 60 + m, t) for h, m, t in ag if AG.cuenta_para_el_margen(t)]
 # 28/11/2026: y 20:05 el reel del informe del día (informes/monitor.py), en el lugar de un viral.
 todo = sorted([t for t, _ in feed] + [11 * 60 + 25, 12 * 60 + 40, 20 * 60 + 5])
 tipos = [t for _, t in feed]
-chequear("26 posteos por día (12 noticias, 10 virales, El campo hoy, zona, Provincia e informe)",
-         len(todo) == 26 and tipos.count("viral") == 10 and sum(t in ("reel", "carrusel") for t in tipos) == 12
+# 10/12/2026: de 26 a 18 (7 noticias, 7 virales; El campo hoy en Instagram va como historia).
+chequear("18 posteos por día (7 noticias, 7 virales, El campo hoy, zona, Provincia e informe)",
+         len(todo) == 18 and tipos.count("viral") == 7 and sum(t in ("reel", "carrusel") for t in tipos) == 7
          and tipos.count("reel_datos") == 1)
 huecos = [b - a for a, b in zip(todo, todo[1:])]
 # 28/11/2026: nada a las 15 (de las peores franjas) y la noche más cargada (la mejor: 18 a 21 h).
 chequear("entre posteo y posteo, al menos 25 minutos", min(huecos) >= 25)
 chequear("a las 15 no sale nada", not any(15 * 60 <= t < 16 * 60 for t in todo))
-chequear("7 posteos entre las 18 y las 21", sum(18 * 60 <= t < 21 * 60 for t in todo) == 7)
-chequear("de 07:00 a 22:50", todo[0] == 7 * 60 and todo[-1] == 22 * 60 + 50)
+chequear("4 posteos entre las 18 y las 21 (más el 2.º reel de la zona)", sum(18 * 60 <= t < 21 * 60 for t in todo) == 4)
+chequear("de 07:00 a 22:10", todo[0] == 7 * 60 and todo[-1] == 22 * 60 + 10)
 chequear("noticia y viral alternados (nunca dos virales seguidos)",
          all(not (a == "viral" and b == "viral") for a, b in zip(tipos, tipos[1:])))
 franjas = [SE.franja_de(datetime(2026, 11, 26, t // 60, t % 60)) for t, x in feed if x in ("reel", "carrusel")]
-chequear("4 noticias de mañana, 3 de tarde y 5 de noche (28/11/2026)",
-         (franjas.count("manana"), franjas.count("tarde"), franjas.count("noche")) == (4, 3, 5))
+chequear("3 noticias de mañana, 2 de tarde y 2 de noche (10/12/2026)",
+         (franjas.count("manana"), franjas.count("tarde"), franjas.count("noche")) == (3, 2, 2))
 
 # Cada corrida espera como mucho 80 minutos (la máquina corta a los 150 y se saltea lo que pasa de 120).
 largos = []

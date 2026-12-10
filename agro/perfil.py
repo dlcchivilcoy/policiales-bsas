@@ -64,8 +64,9 @@ ORDEN = ("chivilcoy", "alberti", "bragado", "chacabuco", "suipacha", "25-de-mayo
 FUENTE = "Fuente: ArgenFields, con datos del INTA, el Ministerio de Agricultura y NOAA"
 
 
+# 10/12/2026 (análisis de @diarioyradioagro del 14/11 al 8/12, 573 posteos): los perfiles rindieron 50 a 65 vistas (lo peor de la cuenta): APAGADO. AGRO_PERFIL=1 lo vuelve.
 def activo() -> bool:
-    return (os.environ.get("AGRO_PERFIL") or "1").strip() != "0"
+    return (os.environ.get("AGRO_PERFIL") or "0").strip() == "1"
 
 
 def formato() -> str:

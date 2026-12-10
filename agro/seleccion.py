@@ -143,8 +143,12 @@ def prioridad(s: dict, formato: str = "reel") -> tuple:
         valor += BONO_ZONA
     # 24/11/2026: los policiales del campo se juntan a la noche (el estilo de esa franja); a la mañana y a la tarde no
     # suman, esperan como pendientes. Sin franja (o con AGRO_FRANJAS=0), como antes.
-    if s.get("policial_rural") and (not FRANJA or FRANJA == "noche" or not franjas_activas()):
+    # 10/12/2026: suman a CUALQUIER hora (un suceso que espera a la noche llega viejo); a la noche suma además el
+    # bono de la franja (bono_franja).
+    if s.get("policial_rural"):
         valor += BONO_POLICIAL_RURAL
+    elif s.get("suceso"):
+        valor += BONO_SUCESO
     if s.get("empresa_agro"):                       # 24/11/2026: empresas del agro con un hecho (conflicto, cierre, premio)
         valor += BONO_EMPRESA_AGRO
     if formato == "carrusel":
@@ -188,6 +192,8 @@ def minimo_de(s: dict, minimo: int, formato: str) -> int:
     """El puntaje mínimo de ESA candidata: más bajo si trae video y el turno es de reel."""
     if formato == "reel" and s.get("con_video"):
         return minimo - max(video_tolerancia(), policial_video_tolerancia() if s.get("policial_rural") else 0)
+    if s.get("policial_rural") or s.get("suceso"):          # 10/12/2026
+        return minimo - SUCESO_TOLERANCIA
     return minimo
 
 
@@ -198,7 +204,11 @@ def minimo_de(s: dict, minimo: int, formato: str) -> int:
 #   INNOVACION_TOLERANCIA puntos menos y va adelante (el puntaje de la IA no premia la innovación: sin esto casi
 #   nunca llegaba al mínimo);
 # - el mismo subtema que el último posteo va un poco atrás (VARIEDAD), para que el feed no repita.
-BONO_POLICIAL_RURAL = 26    # 20/11/2026: de 12 a 20; 28/11/2026: 26 (sucesos rurales, 1.546 vistas medianas)
+BONO_POLICIAL_RURAL = 36    # 20/11/2026: de 12 a 20; 28/11/2026: 26; 10/12/2026: 36 (análisis de @diarioyradioagro del 14/11 al 8/12, 573 posteos): los sucesos
+#                             rurales rinden 1.526 vistas medianas (6 veces lo normal) y trajeron 10 de los 13 seguidores
+#                             que Instagram atribuye a un posteo. Desde el 10/12 suman a cualquier hora (ver prioridad).
+BONO_SUCESO = 12            # 10/12/2026: lo insólito o trágico del campo que no es delito (suceso), también arriba
+SUCESO_TOLERANCIA = 10      # 10/12/2026: un suceso del campo entra con estos puntos menos que el mínimo
 INNOVACION = ("agtech", "maquinaria")
 BONO_INNOVACION = 15
 VARIEDAD = 8

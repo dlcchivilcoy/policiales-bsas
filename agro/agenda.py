@@ -85,10 +85,14 @@ CORRIDAS_DEFECTO = "07:00,10:00,13:00,16:00,18:00,21:00"
 # 25/11/2026: la grilla del día (ver arriba). «noticia» = reel o carrusel, alternados.
 # 28/11/2026 (métricas 14-27/11: la franja de 18 a 21 h es la que más rinde; las 15 h, de las peores): sale nada a las
 # 15 y la noche va más cargada (7 posteos entre las 18 y las 21 en vez de 5), cada 25-35 minutos. Mismas corridas.
-GRILLA_DIA = ("07:00 noticia, 07:40 viral, 08:15 reel_datos, 08:55 noticia, 09:30 viral, 10:10 noticia, 10:50 viral, "
-              "12:05 noticia, 13:20 viral, 14:00 noticia, 14:40 viral, 16:30 noticia, "
-              "17:10 viral, 17:45 noticia, 18:10 viral, 18:35 noticia, 19:05 viral, 19:40 noticia, "
-              "20:30 noticia, 20:55 viral, 21:35 noticia, 22:10 viral, 22:50 noticia")
+# 10/12/2026 (análisis de @diarioyradioagro del 14/11 al 8/12, 573 posteos): pasar de 14 a 18,5 posteos por día no
+# sumó vistas (la mediana por posteo bajó de 256 a 229 y las vistas por día también); lo que sobraba eran noticias de
+# ganadería, granos y mercados (120-195 vistas). De 12 noticias y 10 virales a 7 y 7, uno por corrida y bien
+# separados: con la zona (2), la Provincia y el informe, unos 18 posteos en el feed. El campo hoy (08:15) sigue en la
+# grilla pero en Instagram va como historia (agro/reel_datos.ig_feed).
+GRILLA_DIA = ("07:00 noticia, 07:40 viral, 08:15 reel_datos, 10:10 noticia, 10:50 viral, "
+              "12:05 noticia, 13:20 viral, 14:00 noticia, 16:20 viral, "
+              "17:45 noticia, 18:25 viral, 19:40 noticia, 20:40 viral, 21:35 noticia, 22:10 viral")
 # 28/11/2026 (el editor: «1 informe por día en diarioyradioagro, en un horario óptimo entre las 18 y las 21»): el viral
 # de las 20:05 se fue; a esa hora sale el reel del informe del día (informes/monitor.py, workflow informes.yml).
 CORRIDAS_GRILLA = "07:00,10:10,12:05,14:00,15:50,17:45,19:40,21:35"

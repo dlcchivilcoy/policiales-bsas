@@ -469,7 +469,8 @@ def a_facebook() -> bool:
     agro»): el viral sale también en la página de Facebook de agro, como reel NORMAL (la API de Facebook no
     tiene reels de prueba). AGRO_VIRALES_FB=0 lo apaga."""
     import os
-    return (os.environ.get("AGRO_VIRALES_FB") or "1").strip() != "0"
+    # 10/12/2026 (análisis de @diarioyradioagro del 14/11 al 8/12, 573 posteos): en Facebook las noticias y virales de agro tienen 2 a 10 vistas: APAGADO.
+    return (os.environ.get("AGRO_VIRALES_FB") or "0").strip() == "1"
 
 
 # 25/11/2026 (el editor: «pasá los reels de prueba como reels comunes»): en Instagram salen como reel NORMAL (al
