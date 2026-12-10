@@ -21095,6 +21095,26 @@
         40,
         24
       ]
+    },
+    "5edc884d8766c246": {
+      "conversacion": 18,
+      "historia_concreta": 12,
+      "cercania_pba": 20,
+      "interes_productores": 15,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 80,
+      "commercial_score": 50,
+      "subtema": "agro",
+      "tema": "lluvias soja",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Importante para los productores de la zona núcleo que esperaban agua para la siembra.",
+      "tema_doc": "clima",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -22469,7 +22489,8 @@
       "https://agrositio.com.ar/canal-agrositio/ganaderia-tv/249726-a-costamagna-profundiza-en-vicec-y-ganaderia-por-que-la-ue-nos-califica-con-riesgo-estandar-y-solicita-trazabilidad.html": "2026-12-09",
       "https://bichosdecampo.com/el-estado-de-missouri-inicia-una-demanda-contra-grandes-corporaciones-de-fertilizantes-al-considerar-que-manipularon-los-precios-para-obtener-beneficios-extraordinarios": "2026-12-09",
       "https://lanacion.com.ar/economia/campo/bajo-presion-el-trigo-cayo-a-un-minimo-de-casi-diez-meses-y-sugieren-una-estrategia-para-esperar-a-nid09122026": "2026-12-09",
-      "https://tn.com.ar/campo/2026/12/09/el-precio-de-la-soja-opero-estable-en-rosario-tras-el-fin-de-semana-largo": "2026-12-09"
+      "https://tn.com.ar/campo/2026/12/09/el-precio-de-la-soja-opero-estable-en-rosario-tras-el-fin-de-semana-largo": "2026-12-09",
+      "https://tn.com.ar/campo/2026/12/09/lluvias-intensas-en-el-campo-llego-el-agua-que-faltaba-en-la-zona-nucleo-para-avanzar-con-la-soja-de-segunda": "2026-12-09"
     },
     "titulo": {
       "el proceso de retencion se extendera por 4 anos o mas y con ello la tension de precios": "2026-11-28",
@@ -23842,7 +23863,8 @@
       "costamagna profundiza en visec y ganaderia por que ue nos califica con riesgo y solicita trazabilidad": "2026-12-09",
       "el estado de missouri inicia una demanda contra grandes corporaciones de fertilizantes al considerar que manipularon los precios para obtener beneficios extraordinarios": "2026-12-09",
       "bajo presion el trigo cayo a un minimo de casi diez meses y sugieren una estrategia para esperar a vender la cosecha": "2026-12-09",
-      "el precio de la soja opero estable en rosario tras el fin de semana largo": "2026-12-09"
+      "el precio de la soja opero estable en rosario tras el fin de semana largo": "2026-12-09",
+      "lluvias intensas en el campo llego el agua que faltaba en la zona nucleo para avanzar con la soja de segunda": "2026-12-09"
     },
     "hash": {
       "4b111f3147aa1775": "2026-11-28",
@@ -25215,70 +25237,11 @@
       "73681698db674c75": "2026-12-09",
       "2e51a1bee7baa553": "2026-12-09",
       "b164a294927345ae": "2026-12-09",
-      "329dbc0fb93a3747": "2026-12-09"
+      "329dbc0fb93a3747": "2026-12-09",
+      "5edc884d8766c246": "2026-12-09"
     }
   },
   "elegidas": [
-    {
-      "id": "bd887a7d44c6",
-      "cuando": "2026-12-01T21:35-03:00",
-      "titulo_original": "Cuando el río avanza, los costos también: El INTA le puso números a la evacuación de la hacienda en zona de islas y mostró que anticiparse evita pérdidas de peso y sobrecostos logísticos",
-      "descripcion": "En medio de la creciente del río Paraná, que en distintas localidades entrerrianas ya superó los niveles de evacuación, especialistas de la Estación Experimental Agropecuaria (EEA) Paraná del INTA pusieron números al costo que supone para los ganaderos isleños retirar su hacienda hacia tierra firme.",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/cuando-el-rio-avanza-los-costos-tambien-el-inta-le-puso-numeros-a-la-evacuacion-de-la-hacienda-en-zona-de-islas-y-mostro-que-anticiparse-evita-perdidas-de-peso-y-sobrecostos-logisticos/",
-      "titular": "Hacienda: evacuar islas del Paraná exige 18 viajes y 12 personas",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 11,
-        "historia_concreta": 15,
-        "cercania_pba": 8,
-        "interes_productores": 9,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 58,
-        "commercial_score": 35,
-        "subtema": "ganaderia",
-        "tema": "hacienda",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Muestra con números concretos el costo de evacuar hacienda por crecidas, útil para ganaderos pero lejos de la zona.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          51,
-          63
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-01T21:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "81a974e2-27ed-4049-b62f-2dc1c1c1a3bb",
-          "slug": "el-inta-puso-numeros-a-la-evacuacion-de-hacienda-en-las-islas-9256fb",
-          "url": "https://www.diariolacampaña.com.ar/n/el-inta-puso-numeros-a-la-evacuacion-de-hacienda-en-las-islas-9256fb",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18041970710891064",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bd887a7d44c6_portada.jpg"
-    },
     {
       "id": "640320cb9984",
       "cuando": "2026-12-01T22:50-03:00",
@@ -29985,9 +29948,133 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_5064ebc0acd3_portada.jpg"
+    },
+    {
+      "id": "af1cd4c0876c",
+      "cuando": "2026-12-09T21:35-03:00",
+      "titulo_original": "Soja: un biofertilizante con dos bacterias mejoró hasta 611 kilos el rendimiento en ensayos",
+      "descripcion": "Un tratamiento de semillas con dos bacterias sumó hasta 611 kg/ha en ensayos del Crea Mar y Sierras, lo que llevó a su fabricante, Novonesis, a cuadruplicar su producción en su planta de Pilar.",
+      "fuente": "Agroclave (La Capital)",
+      "url": "https://www.lacapital.com.ar/agro/soja-un-biofertilizante-dos-bacterias-mejoro-611-kilos-el-rendimiento-ensayos-n10296611.html",
+      "titular": "Soja: biofertilizante con dos bacterias sube rindes hasta 611 kilos",
+      "volanta": "Agricultura",
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 16,
+        "cercania_pba": 15,
+        "interes_productores": 14,
+        "impacto_economico": 7,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 75,
+        "commercial_score": 75,
+        "subtema": "empresas",
+        "tema": "biofertilizante soja",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Ensayo de biofertilizante en soja con gran aumento de rinde en la provincia, muy útil para el productor.",
+        "tema_doc": "tecnologia",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-09T21:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "e3929b64-0503-468b-b50b-d8dae6ff6e7b",
+          "slug": "el-rendimiento-de-la-soja-trepo-hasta-611-kilos-gracias-a-la-454c8b",
+          "url": "https://www.diariolacampaña.com.ar/n/el-rendimiento-de-la-soja-trepo-hasta-611-kilos-gracias-a-la-454c8b",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18111581801528820",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_af1cd4c0876c_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "048413ab07fd",
+      "rep": {
+        "id": "048413ab07fd",
+        "fuente": "TN Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
+        "url": "https://tn.com.ar/campo/2026/12/09/lluvias-intensas-en-el-campo-llego-el-agua-que-faltaba-en-la-zona-nucleo-para-avanzar-con-la-soja-de-segunda/",
+        "canonical_url": "https://tn.com.ar/campo/2026/12/09/lluvias-intensas-en-el-campo-llego-el-agua-que-faltaba-en-la-zona-nucleo-para-avanzar-con-la-soja-de-segunda",
+        "titulo": "Lluvias intensas en el campo: llegó el agua que faltaba en la zona núcleo para avanzar con la soja de segunda",
+        "titulo_norm": "lluvias intensas en el campo llego el agua que faltaba en la zona nucleo para avanzar con la soja de segunda",
+        "descripcion": "",
+        "imagen_url": "https://tn.com.ar/resizer/v2/LDA27IMNBZGWDBDPHDBB6WRHEM.jpg?auth=187cc04135dcc7f8e9198727731408dfaed595b13bd0c30ad81262ca57e5b1b1",
+        "autor": "",
+        "publicado": "2026-12-09T21:14-03:00",
+        "capturado": "2026-12-09T21:35-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "5edc884d8766c246",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "048413ab07fd",
+          "fuente": "TN Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
+          "url": "https://tn.com.ar/campo/2026/12/09/lluvias-intensas-en-el-campo-llego-el-agua-que-faltaba-en-la-zona-nucleo-para-avanzar-con-la-soja-de-segunda/",
+          "canonical_url": "https://tn.com.ar/campo/2026/12/09/lluvias-intensas-en-el-campo-llego-el-agua-que-faltaba-en-la-zona-nucleo-para-avanzar-con-la-soja-de-segunda",
+          "titulo": "Lluvias intensas en el campo: llegó el agua que faltaba en la zona núcleo para avanzar con la soja de segunda",
+          "titulo_norm": "lluvias intensas en el campo llego el agua que faltaba en la zona nucleo para avanzar con la soja de segunda",
+          "descripcion": "",
+          "imagen_url": "https://tn.com.ar/resizer/v2/LDA27IMNBZGWDBDPHDBB6WRHEM.jpg?auth=187cc04135dcc7f8e9198727731408dfaed595b13bd0c30ad81262ca57e5b1b1",
+          "autor": "",
+          "publicado": "2026-12-09T21:14-03:00",
+          "capturado": "2026-12-09T21:35-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "5edc884d8766c246",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 12,
+        "cercania_pba": 20,
+        "interes_productores": 15,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 80,
+        "commercial_score": 50,
+        "subtema": "agro",
+        "tema": "lluvias soja",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Importante para los productores de la zona núcleo que esperaban agua para la siembra.",
+        "tema_doc": "clima",
+        "urgente": false,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-09T21:35-03:00"
+    },
     {
       "id": "ee429f9bc886",
       "rep": {
@@ -30893,74 +30980,6 @@
       "cuando": "2026-12-09T14:01-03:00"
     },
     {
-      "id": "af1cd4c0876c",
-      "rep": {
-        "id": "af1cd4c0876c",
-        "fuente": "Agroclave (La Capital)",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lacapital.com.ar/sitemap-news.xml",
-        "url": "https://www.lacapital.com.ar/agro/soja-un-biofertilizante-dos-bacterias-mejoro-611-kilos-el-rendimiento-ensayos-n10296611.html",
-        "canonical_url": "https://lacapital.com.ar/agro/soja-un-biofertilizante-dos-bacterias-mejoro-611-kilos-el-rendimiento-ensayos-n10296611.html",
-        "titulo": "Soja: un biofertilizante con dos bacterias mejoró hasta 611 kilos el rendimiento en ensayos",
-        "titulo_norm": "soja un biofertilizante con dos bacterias mejoro hasta 611 kilos el rendimiento en ensayos",
-        "descripcion": "Un tratamiento de semillas con dos bacterias sumó hasta 611 kg/ha en ensayos del Crea Mar y Sierras, lo que llevó a su fabricante, Novonesis, a cuadruplicar su producción en su planta de Pilar.",
-        "imagen_url": "https://media.lacapital.com.ar/p/1cbacab0ef2d4d656157196280508335/adjuntos/203/imagenes/103/582/0103582084/1200x675/smart/soja-cultivo.jpg",
-        "autor": "",
-        "publicado": "2026-12-09T13:05-03:00",
-        "capturado": "2026-12-09T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "af3b17614638cc05",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "af1cd4c0876c",
-          "fuente": "Agroclave (La Capital)",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lacapital.com.ar/sitemap-news.xml",
-          "url": "https://www.lacapital.com.ar/agro/soja-un-biofertilizante-dos-bacterias-mejoro-611-kilos-el-rendimiento-ensayos-n10296611.html",
-          "canonical_url": "https://lacapital.com.ar/agro/soja-un-biofertilizante-dos-bacterias-mejoro-611-kilos-el-rendimiento-ensayos-n10296611.html",
-          "titulo": "Soja: un biofertilizante con dos bacterias mejoró hasta 611 kilos el rendimiento en ensayos",
-          "titulo_norm": "soja un biofertilizante con dos bacterias mejoro hasta 611 kilos el rendimiento en ensayos",
-          "descripcion": "Un tratamiento de semillas con dos bacterias sumó hasta 611 kg/ha en ensayos del Crea Mar y Sierras, lo que llevó a su fabricante, Novonesis, a cuadruplicar su producción en su planta de Pilar.",
-          "imagen_url": "https://media.lacapital.com.ar/p/1cbacab0ef2d4d656157196280508335/adjuntos/203/imagenes/103/582/0103582084/1200x675/smart/soja-cultivo.jpg",
-          "autor": "",
-          "publicado": "2026-12-09T13:05-03:00",
-          "capturado": "2026-12-09T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "af3b17614638cc05",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 16,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 75,
-        "commercial_score": 75,
-        "subtema": "empresas",
-        "tema": "biofertilizante soja",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Ensayo de biofertilizante en soja con gran aumento de rinde en la provincia, muy útil para el productor.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-09T14:01-03:00"
-    },
-    {
       "id": "5e71c1c202c3",
       "rep": {
         "id": "5e71c1c202c3",
@@ -31748,8 +31767,8 @@
       "cuando": "2026-12-09T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-09T20:56:36-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-09T21:43:45-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-12-01T21:45:00-03:00": {
       "dia": "2026-12-01",
@@ -38544,7 +38563,8 @@
     "af60432f408d": "2026-12-09T18:35",
     "970b22648f05": "2026-12-09T19:40",
     "ee429f9bc886": "2026-12-09T20:30",
-    "3e2f4ca379a0": "2026-12-09T20:30"
+    "3e2f4ca379a0": "2026-12-09T20:30",
+    "048413ab07fd": "2026-12-09T21:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
