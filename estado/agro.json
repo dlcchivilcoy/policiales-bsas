@@ -21115,6 +21115,46 @@
       "urgente": false,
       "potencial_carrusel": 5,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "b715ddab83620883": {
+      "conversacion": 10,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 5,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 32,
+      "commercial_score": 30,
+      "subtema": "agro",
+      "tema": "consumo interno",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es una columna de opinión política sobre exportaciones y consumo que no afecta directamente al productor local en su día a día.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "117e772d78b91d1a": {
+      "conversacion": 15,
+      "historia_concreta": 10,
+      "cercania_pba": 10,
+      "interes_productores": 12,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 61,
+      "commercial_score": 55,
+      "subtema": "agro",
+      "tema": "pronóstico del tiempo",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "El pronóstico y las temperaturas extremas interesan a todo el arco agropecuario por el impacto directo en los cultivos.",
+      "tema_doc": "clima",
+      "urgente": true,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -22490,7 +22530,9 @@
       "https://bichosdecampo.com/el-estado-de-missouri-inicia-una-demanda-contra-grandes-corporaciones-de-fertilizantes-al-considerar-que-manipularon-los-precios-para-obtener-beneficios-extraordinarios": "2026-12-09",
       "https://lanacion.com.ar/economia/campo/bajo-presion-el-trigo-cayo-a-un-minimo-de-casi-diez-meses-y-sugieren-una-estrategia-para-esperar-a-nid09122026": "2026-12-09",
       "https://tn.com.ar/campo/2026/12/09/el-precio-de-la-soja-opero-estable-en-rosario-tras-el-fin-de-semana-largo": "2026-12-09",
-      "https://tn.com.ar/campo/2026/12/09/lluvias-intensas-en-el-campo-llego-el-agua-que-faltaba-en-la-zona-nucleo-para-avanzar-con-la-soja-de-segunda": "2026-12-09"
+      "https://tn.com.ar/campo/2026/12/09/lluvias-intensas-en-el-campo-llego-el-agua-que-faltaba-en-la-zona-nucleo-para-avanzar-con-la-soja-de-segunda": "2026-12-09",
+      "https://bichosdecampo.com/la-estrategia-del-tero-la-secretaria-de-agricultura-festeja-que-se-exporto-mas-vino-escondiendo-que-lo-que-se-va-afuera-es-lo-que-estan-dejando-de-tomar-los-argentinos": "2026-12-09",
+      "https://clarin.com/rural/calor-extremo-norte-lluvias-desparejas-pronostico-campo-proximos-dias_0_In3hjgY1wc.html": "2026-12-09"
     },
     "titulo": {
       "el proceso de retencion se extendera por 4 anos o mas y con ello la tension de precios": "2026-11-28",
@@ -23864,7 +23906,9 @@
       "el estado de missouri inicia una demanda contra grandes corporaciones de fertilizantes al considerar que manipularon los precios para obtener beneficios extraordinarios": "2026-12-09",
       "bajo presion el trigo cayo a un minimo de casi diez meses y sugieren una estrategia para esperar a vender la cosecha": "2026-12-09",
       "el precio de la soja opero estable en rosario tras el fin de semana largo": "2026-12-09",
-      "lluvias intensas en el campo llego el agua que faltaba en la zona nucleo para avanzar con la soja de segunda": "2026-12-09"
+      "lluvias intensas en el campo llego el agua que faltaba en la zona nucleo para avanzar con la soja de segunda": "2026-12-09",
+      "la estrategia del tero la secretaria de agricultura festeja que se exporto mas vino escondiendo que lo que se va afuera es lo que estan dejando de tomar los argentinos": "2026-12-09",
+      "calor extremo en el norte y lluvias desparejas el pronostico para el campo en los proximos siete dias": "2026-12-09"
     },
     "hash": {
       "4b111f3147aa1775": "2026-11-28",
@@ -25238,70 +25282,12 @@
       "2e51a1bee7baa553": "2026-12-09",
       "b164a294927345ae": "2026-12-09",
       "329dbc0fb93a3747": "2026-12-09",
-      "5edc884d8766c246": "2026-12-09"
+      "5edc884d8766c246": "2026-12-09",
+      "b715ddab83620883": "2026-12-09",
+      "117e772d78b91d1a": "2026-12-09"
     }
   },
   "elegidas": [
-    {
-      "id": "640320cb9984",
-      "cuando": "2026-12-01T22:50-03:00",
-      "titulo_original": "El INTA analiza desprenderse de un campo de más de 1.800 hectáreas en el este bonaerense",
-      "descripcion": "Se trata de Colonia Ferrari, que originalmente fue una colonia de vacaciones de la Fundación Eva Perón.Afirman que se podría destinar los fondos a restaurar las instalaciones de Colonia Ortiz Basualdo, otro campo del INTA en la misma zona.",
-      "fuente": "Clarín Rural",
-      "url": "https://www.clarin.com/rural/inta-analiza-desprenderse-campo-1800-hectareas-bonaerense_0_MAFBt28z3I.html",
-      "titular": "El INTA analiza desprenderse de Colonia Ferrari en Buenos Aires",
-      "volanta": "Institucional",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 14,
-        "cercania_pba": 12,
-        "interes_productores": 9,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 63,
-        "commercial_score": 45,
-        "subtema": "empresas",
-        "tema": "inta",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Venta de tierras del INTA en la costa bonaerense, tema institucional lejano.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          59,
-          69
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-01T22:50:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "3d3c69b1-afc6-412c-b05c-21624ae7de12",
-          "slug": "el-inta-analiza-vender-colonia-ferrari-un-campo-de-mas-de-1-800-af3a6b",
-          "url": "https://www.diariolacampaña.com.ar/n/el-inta-analiza-vender-colonia-ferrari-un-campo-de-mas-de-1-800-af3a6b",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "17908905927356043",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_640320cb9984_portada.jpg"
-    },
     {
       "id": "f6042328ec6c",
       "cuando": "2026-12-02T07:00-03:00",
@@ -30004,6 +29990,62 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_af1cd4c0876c_portada.jpg"
+    },
+    {
+      "id": "1637bea6cd59",
+      "cuando": "2026-12-09T22:50-03:00",
+      "titulo_original": "Dos hermanos crecieron viendo a su padre asesorar a productores y bautizaron con su nombre una IA para el agro",
+      "descripcion": "Eduardo IA reúne los datos del campo con los del negocio. A un equipo que vende insumos a cosecha, por ejemplo, le permite estimar cuánto grano tendría disponible un cliente al vencimiento de su cuenta.",
+      "fuente": "Infocampo",
+      "url": "https://www.infocampo.com.ar/dos-hermanos-crecieron-viendo-a-su-padre-asesorar-a-productores-y-bautizaron-con-su-nombre-una-ia-para-el-agro/",
+      "titular": "Creadores bautizan Eduardo IA a una herramienta para agronegocios",
+      "volanta": "AgTech",
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 14,
+        "cercania_pba": 10,
+        "interes_productores": 10,
+        "impacto_economico": 4,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 61,
+        "commercial_score": 50,
+        "subtema": "agtech",
+        "tema": "inteligencia artificial",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Dos hermanos crean una IA agraria basada en su padre; tiene buena historia humana y tecnológica para contar.",
+        "tema_doc": "tecnologia",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-09T22:50:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "37655d24-9951-428e-a2f0-7274f74d7f7b",
+          "slug": "desarrollan-eduardo-ia-una-plataforma-tecnologica-para-integrar-c7fb09",
+          "url": "https://www.diariolacampaña.com.ar/n/desarrollan-eduardo-ia-una-plataforma-tecnologica-para-integrar-c7fb09",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18119323310128289",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_1637bea6cd59_portada.jpg"
     }
   ],
   "pendientes": [
@@ -30339,74 +30381,6 @@
         "tema_doc": "tecnologia",
         "urgente": false,
         "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-09T17:45-03:00"
-    },
-    {
-      "id": "21a944b2fd36",
-      "rep": {
-        "id": "21a944b2fd36",
-        "fuente": "INTA",
-        "tipo_fuente": "oficial",
-        "source_url": "https://intainforma.inta.gob.ar/feed/",
-        "url": "https://intainforma.inta.gob.ar/desarrollan-una-herramienta-genetica-para-seleccionar-bovinos-mas-resistentes/",
-        "canonical_url": "https://intainforma.inta.gob.ar/desarrollan-una-herramienta-genetica-para-seleccionar-bovinos-mas-resistentes",
-        "titulo": "Desarrollan una herramienta genética para seleccionar bovinos más resistentes",
-        "titulo_norm": "desarrollan una herramienta genetica para seleccionar bovinos mas resistentes",
-        "descripcion": "Un equipo de investigación del INTA, Conicet, la UBA y la UNLP y la Asociación Argentina de Brangus, desarrolló y validó una metodología que permite identificar bovinos genéticamente más resistentes a la garrapata. Por primera vez en el país, los productores cuentan con indicadores específicos para incorporar esta característica a la selección de reproductores. La entrada Desarrollan una herramienta genética para seleccionar bovinos más resistentes se publicó primero en INTA Informa.",
-        "imagen_url": "https://intainforma.inta.gob.ar/wp-content/uploads/2026/12/Garrapatas-herramienta-2.jpg",
-        "autor": "Cecilia Ayesta",
-        "publicado": "2026-12-09T14:27-03:00",
-        "capturado": "2026-12-09T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "a909ea8b37e31bba",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "21a944b2fd36",
-          "fuente": "INTA",
-          "tipo_fuente": "oficial",
-          "source_url": "https://intainforma.inta.gob.ar/feed/",
-          "url": "https://intainforma.inta.gob.ar/desarrollan-una-herramienta-genetica-para-seleccionar-bovinos-mas-resistentes/",
-          "canonical_url": "https://intainforma.inta.gob.ar/desarrollan-una-herramienta-genetica-para-seleccionar-bovinos-mas-resistentes",
-          "titulo": "Desarrollan una herramienta genética para seleccionar bovinos más resistentes",
-          "titulo_norm": "desarrollan una herramienta genetica para seleccionar bovinos mas resistentes",
-          "descripcion": "Un equipo de investigación del INTA, Conicet, la UBA y la UNLP y la Asociación Argentina de Brangus, desarrolló y validó una metodología que permite identificar bovinos genéticamente más resistentes a la garrapata. Por primera vez en el país, los productores cuentan con indicadores específicos para incorporar esta característica a la selección de reproductores. La entrada Desarrollan una herramienta genética para seleccionar bovinos más resistentes se publicó primero en INTA Informa.",
-          "imagen_url": "https://intainforma.inta.gob.ar/wp-content/uploads/2026/12/Garrapatas-herramienta-2.jpg",
-          "autor": "Cecilia Ayesta",
-          "publicado": "2026-12-09T14:27-03:00",
-          "capturado": "2026-12-09T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "a909ea8b37e31bba",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 15,
-        "cercania_pba": 12,
-        "interes_productores": 15,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 68,
-        "commercial_score": 50,
-        "subtema": "ganaderia",
-        "tema": "garrapata brangus",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Nueva herramienta genética del INTA para bovinos resistentes a la garrapata, de gran interés ganadero.",
-        "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 7,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
@@ -31046,74 +31020,6 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-09T14:01-03:00"
-    },
-    {
-      "id": "1637bea6cd59",
-      "rep": {
-        "id": "1637bea6cd59",
-        "fuente": "Infocampo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.infocampo.com.ar/feed/",
-        "url": "https://www.infocampo.com.ar/dos-hermanos-crecieron-viendo-a-su-padre-asesorar-a-productores-y-bautizaron-con-su-nombre-una-ia-para-el-agro/",
-        "canonical_url": "https://infocampo.com.ar/dos-hermanos-crecieron-viendo-a-su-padre-asesorar-a-productores-y-bautizaron-con-su-nombre-una-ia-para-el-agro",
-        "titulo": "Dos hermanos crecieron viendo a su padre asesorar a productores y bautizaron con su nombre una IA para el agro",
-        "titulo_norm": "dos hermanos crecieron viendo a su padre asesorar a productores y bautizaron con su nombre una ia para el agro",
-        "descripcion": "Eduardo IA reúne los datos del campo con los del negocio. A un equipo que vende insumos a cosecha, por ejemplo, le permite estimar cuánto grano tendría disponible un cliente al vencimiento de su cuenta.",
-        "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/12/Eduardo-Pedro-Cristalli-ingeniero-agronomo-y-extensionista-del-INTA.-Archivo-familiar-edicion-digital.jpeg",
-        "autor": "infocampo",
-        "publicado": "2026-12-09T10:25-03:00",
-        "capturado": "2026-12-09T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "84bd93b314a341f3",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "1637bea6cd59",
-          "fuente": "Infocampo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.infocampo.com.ar/feed/",
-          "url": "https://www.infocampo.com.ar/dos-hermanos-crecieron-viendo-a-su-padre-asesorar-a-productores-y-bautizaron-con-su-nombre-una-ia-para-el-agro/",
-          "canonical_url": "https://infocampo.com.ar/dos-hermanos-crecieron-viendo-a-su-padre-asesorar-a-productores-y-bautizaron-con-su-nombre-una-ia-para-el-agro",
-          "titulo": "Dos hermanos crecieron viendo a su padre asesorar a productores y bautizaron con su nombre una IA para el agro",
-          "titulo_norm": "dos hermanos crecieron viendo a su padre asesorar a productores y bautizaron con su nombre una ia para el agro",
-          "descripcion": "Eduardo IA reúne los datos del campo con los del negocio. A un equipo que vende insumos a cosecha, por ejemplo, le permite estimar cuánto grano tendría disponible un cliente al vencimiento de su cuenta.",
-          "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/12/Eduardo-Pedro-Cristalli-ingeniero-agronomo-y-extensionista-del-INTA.-Archivo-familiar-edicion-digital.jpeg",
-          "autor": "infocampo",
-          "publicado": "2026-12-09T10:25-03:00",
-          "capturado": "2026-12-09T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "84bd93b314a341f3",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 14,
-        "cercania_pba": 10,
-        "interes_productores": 10,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 61,
-        "commercial_score": 50,
-        "subtema": "agtech",
-        "tema": "inteligencia artificial",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Dos hermanos crean una IA agraria basada en su padre; tiene buena historia humana y tecnológica para contar.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-09T12:05-03:00"
     },
     {
       "id": "541f7256ec8d",
@@ -31767,8 +31673,8 @@
       "cuando": "2026-12-09T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-09T22:11:54-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-09T22:55:01-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-12-02T07:40:00-03:00": {
       "bloque": "viral",
@@ -38564,7 +38470,8 @@
     "970b22648f05": "2026-12-09T19:40",
     "ee429f9bc886": "2026-12-09T20:30",
     "3e2f4ca379a0": "2026-12-09T20:30",
-    "048413ab07fd": "2026-12-09T21:35"
+    "048413ab07fd": "2026-12-09T21:35",
+    "11bc237c4c80": "2026-12-09T22:50"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
