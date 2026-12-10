@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""EL PRONÓSTICO DE CHIVILCOY, MERCEDES Y LA ZONA, en @diarioyradioagro (10/12/2026).
+"""EL PRONÓSTICO DE CHIVILCOY Y LA ZONA (con Mercedes), en @diarioyradioagro (10/12/2026).
 
 Pedido del editor: «informes de pronósticos de lluvias/clima de Chivilcoy y la zona también, fijate que me piden
 bastante Mercedes» y «ubicalos en el mejor horario posible en el mejor formato posible».
@@ -16,9 +16,10 @@ Por qué así (los números de la cuenta, del 14/11 al 8/12):
     (lluvia, tormenta, calor, frío, el fin de semana) y el mapa de lluvia va solo cuando llueve. El reel del mapa
     de las 11:25 (agro/reel_zona.py, tema «lluvia») y el de la tarde (agro/reel_clima.py) ya no salen: este lo trae.
 
-Las piezas: Chivilcoy 4 días (hoy y los 3 que siguen: cielo, máxima, mínima, milímetros, viento fuerte), MERCEDES
-4 días (lo piden), la tabla de 8 ciudades más de la zona, el mapa de lluvia de 72 h si en la zona se esperan
-LLUVIA_MAPA_MM o más, y el cierre con el WhatsApp. Sin IA: los números son de MET Norway (modelo ECMWF, CC BY 4.0).
+Las piezas: Chivilcoy 4 días (hoy y los 3 que siguen: cielo, máxima, mínima, milímetros, viento fuerte), la tabla
+de la zona ciudad por ciudad con MERCEDES primera (lo piden; el editor, 10/12: «Mercedes ponelo en la zona ciudad por
+ciudad, siempre priorizá Chivilcoy»: el título y la primera placa son de Chivilcoy), el mapa de lluvia de 72 h si en
+la zona se esperan LLUVIA_MAPA_MM o más, y el cierre con el WhatsApp. Sin IA: los números son de MET Norway (modelo ECMWF, CC BY 4.0).
 
     python -m agro.reel_tiempo --forzar pronostico   # lo arma ahora (simulando)
 
@@ -35,15 +36,15 @@ from agro import diseno as D
 
 TZ_AR = timezone(timedelta(hours=-3))
 CHIVILCOY = ("Chivilcoy", -34.897, -60.019)
-MERCEDES = ("Mercedes", -34.651, -59.431)
 # La zona (los partidos vecinos, los mismos de policiales) con sus centroides de georef (agro/mapa_lluvia.LOCALIDADES).
-ZONA = (("Suipacha", -34.769, -59.687), ("Bragado", -35.116, -60.490), ("Alberti", -35.032, -60.280),
+ZONA = (("Mercedes", -34.651, -59.431), ("Suipacha", -34.769, -59.687), ("Bragado", -35.116, -60.490),
+        ("Alberti", -35.032, -60.280),
         ("Chacabuco", -34.642, -60.471), ("Navarro", -35.006, -59.278), ("25 de Mayo", -35.434, -60.173),
         ("Carmen de Areco", -34.377, -59.823), ("Salto", -34.292, -60.255))
-LUGARES = (CHIVILCOY, MERCEDES) + ZONA
+LUGARES = (CHIVILCOY,) + ZONA
 DIAS = ("lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo")
 LLUVIA_MAPA_MM = 3.0          # en algún lugar de la zona, en 72 h, para sumar el mapa
-LLUVIA_GANCHO_MM = 5.0        # en Chivilcoy o Mercedes, en 72 h, para que el título sea la lluvia
+LLUVIA_GANCHO_MM = 5.0        # en Chivilcoy, en 72 h, para que el título sea la lluvia
 CALOR, FRIO, VIENTO = 33, 3, 40
 AMARILLO = (255, 214, 64)
 AZUL = (88, 160, 250)
@@ -274,11 +275,11 @@ def placa_zona(prons: dict, ahora: datetime, t: float) -> Image.Image:
 # El tema (para agro/reel_zona.armar, como los de la vigía)
 # ─────────────────────────────────────────────────────────────────────────────────────────────
 def gancho(prons: dict, ahora: datetime) -> tuple:
-    """(título SEO, hashtag): lo más llamativo del tiempo; Mercedes siempre en el título (lo piden)."""
-    chiv, merc = prons.get("Chivilcoy") or [], prons.get("Mercedes") or []
-    zona = "Chivilcoy, Mercedes y la zona"
-    mm = max(sum(x["mm"] for x in chiv[:3]), sum(x["mm"] for x in merc[:3]))
-    tormenta = any(x["tormenta"] and x["mm"] >= 1 for x in chiv[:3] + merc[:3])
+    """(título SEO, hashtag): lo más llamativo del tiempo EN CHIVILCOY (siempre primero)."""
+    chiv = prons.get("Chivilcoy") or []
+    zona = "Chivilcoy y la zona"
+    mm = sum(x["mm"] for x in chiv[:3])
+    tormenta = any(x["tormenta"] and x["mm"] >= 1 for x in chiv[:3])
     maxima = max([x["max"] for x in chiv[:3]] or [0])
     minima = min([x["min"] for x in chiv[:3]] or [99])
     wd = ahora.astimezone(TZ_AR).weekday()
@@ -311,9 +312,6 @@ def tema(prons: dict, ahora: datetime, mapa: dict | None = None) -> dict:
     sub = f"Pronóstico al {DIAS[hoy.weekday()]} {hoy.day}, {hoy:%H} h"
     diap = [("propia", {"fn": lambda t: placa_ciudad("Chivilcoy", prons["Chivilcoy"], titulo.upper(), sub, ahora, t),
                         "dur": 5.5, "titulo": titulo})]
-    if prons.get("Mercedes"):
-        diap.append(("propia", {"fn": lambda t: placa_ciudad("Mercedes", prons["Mercedes"], "Y EN MERCEDES…", sub,
-                                                              ahora, t), "dur": 5.0}))
     if any(prons.get(n) for n, *_ in ZONA):
         diap.append(("propia", {"fn": lambda t: placa_zona(prons, ahora, t), "dur": 6.5}))
     if mapa:
@@ -333,15 +331,14 @@ def tema(prons: dict, ahora: datetime, mapa: dict | None = None) -> dict:
             return im
         diap.append(("propia", {"fn": placa_mapa, "dur": 5.0}))
     diap.append(RZ._cierre(f"¿Cómo está el tiempo en tu pueblo? Contanos por WhatsApp al {WHATSAPP}"))
-    texto = [f"🌦️ {titulo}{'' if titulo.endswith(('?', '!')) else '.'} El pronóstico de hoy y los próximos días, ciudad por ciudad.",
+    texto = [f"🌦️ {titulo}{'' if titulo.endswith(('?', '!')) else '.'} Ciudad por ciudad: Chivilcoy, Mercedes y la zona.",
              _resumen("Chivilcoy", prons["Chivilcoy"], ahora)]
-    if prons.get("Mercedes"):
-        texto.append(_resumen("Mercedes", prons["Mercedes"], ahora))
     zona = [(n, sum(x["mm"] for x in prons[n][:3])) for n, *_ in ZONA if prons.get(n)]
     if zona:
-        con = [f"{n} {mm:.0f} mm" for n, mm in sorted(zona, key=lambda z: -z[1]) if mm >= 1]
+        con = [f"{n} {mm:.0f} mm" for n, mm in zona if mm >= 1]          # en el orden de la tabla: Mercedes primero
         texto.append("En la zona, lluvia prevista en 3 días: " + ", ".join(con) + "." if con
-                     else "En el resto de la zona no se espera lluvia en los próximos 3 días.")
+                     else "En " + ", ".join(n for n, _ in zona[:3]) + " y el resto de la zona no se espera lluvia "
+                          "en los próximos 3 días.")
     texto.append(f"📲 ¿De qué pueblo sos? Contanos cómo está el tiempo o mandanos tu foto por WhatsApp al {WHATSAPP}.")
     texto.append("Es un pronóstico (MET Norway, modelo ECMWF, CC BY 4.0): puede cambiar.")
     return {"tema": "pronostico", "gancho": titulo, "diapositivas": diap, "texto": texto,

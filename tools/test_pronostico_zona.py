@@ -57,25 +57,32 @@ chequear("máxima y mínima", dias[1]["max"] == 30 and dias[1]["min"] == 16)
 chequear("tormenta", PZ.dias_de(serie(12, tormenta=True), AHORA)[1]["cielo"] == "tormenta")
 
 prons = {n: PZ.dias_de(serie(), AHORA) for n, *_ in PZ.LUGARES}
-chequear("sin nada especial un jueves: «El tiempo en Chivilcoy, Mercedes y la zona»",
-         PZ.gancho(prons, AHORA)[0].startswith("El tiempo en Chivilcoy, Mercedes y la zona"))
-chequear("Mercedes siempre en el título", all("Mercedes" in PZ.gancho(
-    {n: PZ.dias_de(serie(x, b), AHORA) for n, *_ in PZ.LUGARES}, AHORA)[0] for x, b in ((0, 22), (12, 22), (0, 30), (0, 5))))
-lluvia = dict(prons, Mercedes=PZ.dias_de(serie(9), AHORA))
-chequear("con lluvia en Mercedes: «¿Cuándo llueve…?» y va el mapa",
-         PZ.gancho(lluvia, AHORA)[0].startswith("¿Cuándo llueve") and PZ.con_mapa(lluvia))
+chequear("sin nada especial un jueves: «El tiempo en Chivilcoy y la zona»",
+         PZ.gancho(prons, AHORA)[0].startswith("El tiempo en Chivilcoy y la zona"))
+chequear("10/12, el editor: Chivilcoy siempre primero en el título (Mercedes va en la tabla)", all(
+    PZ.gancho({n: PZ.dias_de(serie(x, b), AHORA) for n, *_ in PZ.LUGARES}, AHORA)[0].count("Chivilcoy") == 1
+    and "Mercedes" not in PZ.gancho({n: PZ.dias_de(serie(x, b), AHORA) for n, *_ in PZ.LUGARES}, AHORA)[0]
+    for x, b in ((0, 22), (12, 22), (0, 30), (0, 5))))
+chequear("Mercedes, primera de la tabla de la zona", PZ.ZONA[0][0] == "Mercedes" and PZ.LUGARES[0][0] == "Chivilcoy")
+solo_merc = dict(prons, Mercedes=PZ.dias_de(serie(9), AHORA))
+chequear("lluvia solo en Mercedes: el título sigue siendo de Chivilcoy, pero va el mapa",
+         not PZ.gancho(solo_merc, AHORA)[0].startswith("¿Cuándo llueve") and PZ.con_mapa(solo_merc))
+lluvia = dict(solo_merc, Chivilcoy=PZ.dias_de(serie(9), AHORA))
+chequear("con lluvia en Chivilcoy: «¿Cuándo llueve en Chivilcoy y la zona?»",
+         PZ.gancho(lluvia, AHORA)[0] == "¿Cuándo llueve en Chivilcoy y la zona?")
 chequear("sin lluvia no va el mapa", not PZ.con_mapa(prons))
 calor = {n: PZ.dias_de(serie(base=27), AHORA) for n, *_ in PZ.LUGARES}
-chequear("calor: «Calor en … hasta 35°»", PZ.gancho(calor, AHORA)[0] == "Calor en Chivilcoy, Mercedes y la zona: hasta 35°")
+chequear("calor: «Calor en … hasta 35°»", PZ.gancho(calor, AHORA)[0] == "Calor en Chivilcoy y la zona: hasta 35°")
 chequear("el viernes, el fin de semana", "fin de semana" in PZ.gancho(prons, AHORA + timedelta(days=1))[0])
 
 te = PZ.tema(lluvia, AHORA)
-chequear("el reel: Chivilcoy, Mercedes, la zona y el cierre (sin mapa si no se pasa)",
-         [t for t, _ in te["diapositivas"]] == ["propia", "propia", "propia", "cierre"])
-chequear("el texto nombra a Mercedes y la fuente", any(x.startswith("Mercedes:") for x in te["texto"])
+chequear("el reel: Chivilcoy, la zona (con Mercedes) y el cierre (sin mapa si no se pasa)",
+         [t for t, _ in te["diapositivas"]] == ["propia", "propia", "cierre"])
+chequear("el texto: Chivilcoy primero; Mercedes primera en la zona; la fuente",
+         te["texto"][1].startswith("Chivilcoy:") and "zona, lluvia prevista en 3 días: Mercedes 9 mm" in te["texto"][2]
          and "MET Norway" in te["texto"][-1] and "#Mercedes" in te["hashtags"])
 chequear("sin «?.» en el texto", "?." not in te["texto"][0])
-for i, (tipo, d) in enumerate(te["diapositivas"][:3]):
+for i, (tipo, d) in enumerate(te["diapositivas"][:2]):
     im = d["fn"](d["dur"])
     chequear(f"placa {i + 1} 1080x1350", im.size == (1080, 1350))
 
