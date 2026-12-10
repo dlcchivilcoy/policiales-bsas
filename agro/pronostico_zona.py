@@ -9,7 +9,10 @@ Por qué así (los números de la cuenta, del 14/11 al 8/12):
     y la zona?» hizo 14.195, 3.018, 2.797 y 2.655 vistas y «¿A qué hora llueve?» 705 a 2.366, contra 250 de mediana.
     Los carruseles de clima de otros medios, 275. Va REEL 4:5 con placas propias (sin videos ilustrativos: el
     pronóstico se muestra, no se ilustra) y, como todo reel de agro, también como historia y en Facebook.
-  - HORARIO: las 11 es la mejor hora de la cuenta (431 vistas de mediana, la siguiente 317). Sale a las 11:05, con
+  - HORARIO: las 11 es la mejor hora de la cuenta (431 vistas de mediana, la siguiente 317; sin contar los reels del
+    tiempo, 386 contra 284). SÁBADOS Y DOMINGOS a las 18:05 (el editor, 10/12: «los fines de semana ponelo a las 18»;
+    el reel de clima que más rindió, 14.195, salió un domingo a las 18): AGRO_PRONOSTICO_VENTANA_FINDE (18:00-20:00).
+    De lunes a viernes sale a las 11:05, con
     la vigía del tiempo (agro/reel_tiempo.py, cron-job.org a los :05), en la ventana AGRO_PRONOSTICO_VENTANA
     (11:00-13:00: GitHub a veces se atrasa; más tarde no sale).
   - QUE NO CANSE: el «¿cuándo llueve?» tres días seguidos cayó a 306. El título cambia con lo que trae el tiempo
@@ -57,18 +60,26 @@ def activo() -> bool:
     return (os.environ.get("AGRO_PRONOSTICO") or "1").strip() != "0"
 
 
-def ventana() -> tuple:
-    """((h, m), (h, m)) de AGRO_PRONOSTICO_VENTANA (11:00-13:00)."""
-    crudo = (os.environ.get("AGRO_PRONOSTICO_VENTANA") or "11:00-13:00").strip()
+def es_finde(ahora: datetime) -> bool:
+    return ahora.astimezone(TZ_AR).weekday() >= 5
+
+
+def ventana(ahora: datetime = None) -> tuple:
+    """((h, m), (h, m)): de lunes a viernes AGRO_PRONOSTICO_VENTANA (11:00-13:00); sábado y domingo
+    AGRO_PRONOSTICO_VENTANA_FINDE (18:00-20:00)."""
+    finde = ahora is not None and es_finde(ahora)
+    defecto = "18:00-20:00" if finde else "11:00-13:00"
+    crudo = (os.environ.get("AGRO_PRONOSTICO_VENTANA_FINDE" if finde else "AGRO_PRONOSTICO_VENTANA") or defecto).strip()
     try:
         a, b = crudo.split("-")
         return tuple(int(x) for x in a.split(":")), tuple(int(x) for x in b.split(":"))
     except ValueError:
-        return (11, 0), (13, 0)
+        a, b = defecto.split("-")
+        return tuple(int(x) for x in a.split(":")), tuple(int(x) for x in b.split(":"))
 
 
 def en_ventana(ahora: datetime) -> bool:
-    a, b = ventana()
+    a, b = ventana(ahora)
     t = ahora.astimezone(TZ_AR)
     return a <= (t.hour, t.minute) < b
 

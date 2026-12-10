@@ -28,6 +28,7 @@ from agro import banco_video as BV  # noqa: E402
 from agro import captura as CA  # noqa: E402
 from agro import diseno as DIS  # noqa: E402
 from agro import pasada as PA  # noqa: E402
+os.environ["AGRO_PRONOSTICO"] = "0"   # 10/12/2026: el reel de la tarde como antes del pronóstico de la zona
 from agro import reel_clima as RC  # noqa: E402
 from agro import seleccion as SE  # noqa: E402
 from tools import guardar_estado as GE  # noqa: E402

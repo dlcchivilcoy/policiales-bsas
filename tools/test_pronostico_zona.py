@@ -92,6 +92,14 @@ chequear("ventana de 11 a 13", PZ.en_ventana(AHORA) and not PZ.en_ventana(AHORA.
 series = {"Chivilcoy": serie()}
 chequear("a las 11:05 la vigía lo pide primero", RT.que_toca({"reels": []}, AHORA, series)[:1] == [
     ("pronostico", "el pronóstico de todos los días (11 h)")])
+SAB = datetime(2026, 12, 12, 18, 5, tzinfo=TZ)
+chequear("10/12, el editor: sábado y domingo a las 18 (no a las 11)",
+         PZ.en_ventana(SAB) and PZ.en_ventana(SAB + timedelta(days=1)) and not PZ.en_ventana(SAB.replace(hour=11))
+         and not PZ.en_ventana(SAB.replace(hour=20, minute=5)) and not PZ.en_ventana(AHORA.replace(hour=18)))
+chequear("el sábado a las 18:05 la vigía lo pide", RT.que_toca({"reels": []}, SAB, {"Chivilcoy": serie()})[:1] == [
+    ("pronostico", "el pronóstico de todos los días (18 h)")])
+from agro import reel_clima as RC  # noqa: E402
+chequear("el sábado la tarde no saca el mapa antes de las 18", RC.ya_hoy({"elegidas": []}, SAB.replace(hour=14)))
 chequear("a las 15:05 no", all(t != "pronostico" for t, _ in RT.que_toca({"reels": []}, AHORA.replace(hour=15), series)))
 mem = {"reels": [{"dia": "2026-12-10", "tipo": "lluvia_horas", "cuando": "2026-12-10T08:05-03:00", "publicado": {"x": 1}},
                  {"dia": "2026-12-10", "tipo": "llovio", "cuando": "2026-12-10T09:05-03:00", "publicado": {"x": 1}}]}

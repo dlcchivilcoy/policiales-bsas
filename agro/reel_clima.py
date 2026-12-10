@@ -64,9 +64,11 @@ def ya_hoy(mem: dict, ahora: datetime) -> bool:
         return True
     # 20/11/2026: si el reel de datos de la zona de las 11 fue el de la lluvia, la tarde no lo repite.
     # 10/12/2026: tampoco si salió el pronóstico de la zona (agro/pronostico_zona.py), que ya trae el mapa.
+    # Sábado y domingo el pronóstico sale a las 18: la tarde tampoco se le adelanta con el mapa.
+    from agro import pronostico_zona as PZ
     from agro import reel_tiempo as RT
     from agro import reel_zona as RZ
-    return RZ.lluvia_hoy(hoy) or RT.pronostico_hoy(hoy)
+    return RZ.lluvia_hoy(hoy) or RT.pronostico_hoy(hoy) or (PZ.activo() and PZ.es_finde(ahora))
 
 
 def toca(mem: dict, horario: datetime) -> bool:

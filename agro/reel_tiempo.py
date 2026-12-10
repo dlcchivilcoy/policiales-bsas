@@ -33,7 +33,7 @@ sirven para el reel de saturación de suelos).
 
 AGRO_TIEMPO=0 lo apaga; AGRO_TIEMPO_TIPOS="pronostico,lluvia_horas,llovio,calor,helada" elige cuáles.
 
-10/12/2026: «pronostico» (agro/pronostico_zona.py): TODOS LOS DÍAS a las 11:05, el pronóstico de Chivilcoy, Mercedes
+10/12/2026: «pronostico» (agro/pronostico_zona.py): TODOS LOS DÍAS (11:05; sáb y dom 18:05), el pronóstico de Chivilcoy, Mercedes
 y la zona. No cuenta en el TOPE_DIA de los reels por novedad y le alcanza con SEPARACION_PRONOSTICO_H de aire.
 """
 from __future__ import annotations
@@ -536,7 +536,7 @@ def que_toca(mem: dict, ahora: datetime, series: dict) -> list:
         return salida
     from agro import pronostico_zona as PZ
     if PZ.activo() and PZ.en_ventana(ahora):              # 10/12/2026: el pronóstico de la zona, todos los días
-        salida.append(("pronostico", "el pronóstico de todos los días (11 h)"))
+        salida.append(("pronostico", f"el pronóstico de todos los días ({PZ.ventana(ahora)[0][0]} h)"))
     h24 = horas_chivilcoy(chiv, ahora, 24)
     total = sum(h["mm"] for h in h24)
     tormenta = any(h["tormenta"] for h in h24[:18])
