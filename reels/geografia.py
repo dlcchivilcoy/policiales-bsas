@@ -50,6 +50,22 @@ PADRON = {
 PROVINCIA_BA = {"buenos aires", "provincia de buenos aires", "pba", "bs as", "bs. as.", "bsas", ""}
 
 
+# LAS CIUDADES QUE ENTRAN (10/12/2026, el editor: «sacar San Andrés de Giles, dejá ciudades cercanas a Chivilcoy»;
+# eligió «hasta 71 km»). Además del radio, el HECHO tiene que ser de uno de estos partidos (cualquier localidad o
+# paraje del partido). POL_PARTIDOS="Chivilcoy,Alberti,…" cambia la lista; «todos» la apaga (queda solo el radio).
+PARTIDOS_DEFAULT = ("Chivilcoy", "Alberti", "Suipacha", "Bragado", "Chacabuco", "Mercedes", "Carmen de Areco",
+                    "25 de Mayo", "Navarro", "Salto")
+
+
+def partidos_permitidos() -> set:
+    """Los partidos que entran, sin tildes y en minúscula; vacío = todos (solo cuenta el radio)."""
+    crudo = (os.environ.get("POL_PARTIDOS") or "").strip()
+    if crudo.lower() == "todos":
+        return set()
+    lista = [x for x in crudo.split(",") if x.strip()] if crudo else list(PARTIDOS_DEFAULT)
+    return {_plano(x) for x in lista}
+
+
 def radio_km() -> float:
     try:
         return float(os.environ.get("POLICE_RADIUS_KM") or 100)
@@ -187,6 +203,10 @@ def evaluar(lugar: dict) -> dict:
     if d > r:
         return {**base, "elegible": False, "estado": "fuera_de_radio", "banda": "fuera", "proximidad": 0,
                 "motivo": f"fuera del radio: {lugar['nombre']} está a {d:g} km de Chivilcoy (máximo {r:g})"}
+    permitidos = partidos_permitidos()
+    if permitidos and _plano(lugar.get("partido") or "") not in permitidos:
+        return {**base, "elegible": False, "estado": "fuera_de_radio", "banda": "fuera", "proximidad": 0,
+                "motivo": f"fuera de las ciudades elegidas: {lugar['nombre']} ({lugar.get('partido')}) a {d:g} km"}
     if lugar.get("precision") == "partido" and d > r - MARGEN_PARTIDO_KM:
         return {**base, "elegible": False, "estado": "pendiente", "banda": "", "proximidad": 0,
                 "motivo": f"pendiente: solo se sabe el partido ({lugar.get('partido')}) y su cabecera "

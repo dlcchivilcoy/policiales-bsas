@@ -49,5 +49,15 @@ viejo = G.descripcion_tiktok({"descripcion": str(FRASES), "hashtags": []}, {"loc
 chequear("y si algo llega con la lista pegada hasta el final, el posteo igual sale limpio",
          "[" not in viejo and viejo.startswith("Delincuentes"))
 
+# La portada sin frases cortadas (10/12/2026).
+chequear("portada: la frase de la IA va entera aunque pase de 60",
+         G.texto_portada("Ladrones chilenos acusados de robar a Travis Kelce apelaron su extradición", "T")
+         == "Ladrones chilenos acusados de robar a Travis Kelce apelaron su extradición")
+chequear("portada larga o colgando: va el titular entero",
+         G.texto_portada("Detuvieron en Cañuelas al presunto líder narco acusado de ordenar dos crímenes en Pilar y "
+                         "Recoleta", "Cayó el jefe narco acusado de dos crímenes") == "Cayó el jefe narco acusado de dos crímenes"
+         and G.texto_portada("Turista hallada muerta en El", "Hallaron muerta a la turista en El Calafate")
+         == "Hallaron muerta a la turista en El Calafate")
+
 print(f"\n--- {total - len(fallas)}/{total} correctos ---")
 sys.exit(1 if fallas else 0)

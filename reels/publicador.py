@@ -652,6 +652,15 @@ IG_PRUEBA_POLICIALES_DEFAULT = 11     # cuántos deja en la fila por noche, como
 HORAS_IG_PRUEBA = 12          # la tanda de la noche (19:00-22:00); la de ayer ya no cuenta
 
 
+# 10/12/2026 (el editor: «pasar todos policiales a reel de prueba»): en Instagram los policiales de la zona salen
+# como REEL DE PRUEBA (el mismo reel del Short, con su portada y la ubicación) en vez del carrusel. Facebook sigue
+# igual (foto con link). Como ya van de prueba, la fila de prueba de aparte (ig_prueba) no se usa. Instagram acepta
+# unos 11 reels de prueba por día: estos 6 van primero y los nacionales de prueba bajan a 5 (nacionales/prueba.py).
+# POL_IG_PRUEBA=0 vuelve al carrusel.
+def pol_ig_prueba() -> bool:
+    return (os.environ.get("POL_IG_PRUEBA") or "1").strip() != "0"
+
+
 def ig_prueba_policiales() -> int:
     try:
         return max(0, int((os.environ.get("IG_PRUEBA_POLICIALES") or "").strip() or IG_PRUEBA_POLICIALES_DEFAULT))
@@ -2054,7 +2063,12 @@ def _publicar_red(red: str, pieza: dict, mp4: Path, carpeta: Path, url_web: str)
             res["estado"] = "pendiente"
         return res
     if red == "instagram":
-        res = _intentar(publicar_instagram, pieza, mp4, f"{carpeta.name}_{mp4.name}")
+        if pol_ig_prueba():
+            res = _intentar(publicar_reel_prueba_instagram, pieza, mp4, f"{carpeta.name}_{mp4.name}")
+            if res.get("estado") == "ok":
+                res["formato"] = "reel de prueba"
+        else:
+            res = _intentar(publicar_instagram, pieza, mp4, f"{carpeta.name}_{mp4.name}")
         if res.get("estado") == "fallo" and _es_tope_de_prueba(res.get("detalle")):
             _ig_sin_prueba = True
             res = {"estado": "cupo", "detalle": "Instagram no acepta más reels de prueba por hoy (tope de la API)"}
@@ -2197,8 +2211,10 @@ def _simular(red: str, pieza: dict, mp4: Path, url_web: str = "") -> dict:
     elif red == "facebook" and fb_con_foto() and slides_de(pieza, Path(mp4).parent):
         info.update(formato="foto")
     if red in ("instagram", "ig_prueba"):
-        params = IG.contenedor_reel("https://ejemplo.invalid/reel.mp4", texto,
-                                    prueba=True if red == "ig_prueba" else None)
+        de_prueba = red == "ig_prueba" or pol_ig_prueba()
+        params = IG.contenedor_reel("https://ejemplo.invalid/reel.mp4", texto, prueba=True if de_prueba else None)
+        if red == "instagram" and pol_ig_prueba():
+            info["formato"] = "reel de prueba"
         info["prueba"] = json.loads(params.get("trial_params") or "null")
     elif red == "youtube":
         info["titulo"] = metadatos_youtube(pieza)["snippet"]["title"]
@@ -2255,7 +2271,7 @@ def publicar_lote(carpeta: Path, redes=REDES, publicar: bool = False) -> dict:
     if fb_link_on:
         informe["redes"].append("fb_youtube")
     # El reel de PRUEBA en Instagram (10/11/2026): hasta IG_PRUEBA_POLICIALES por noche.
-    ig_prueba_tope = ig_prueba_policiales() if "instagram" in redes else 0
+    ig_prueba_tope = ig_prueba_policiales() if "instagram" in redes and not pol_ig_prueba() else 0
     ig_prueba_hechos = _ig_prueba_recientes(ledger) if ig_prueba_tope else 0
     if ig_prueba_tope:
         informe["redes"].append("ig_prueba")

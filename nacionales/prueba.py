@@ -56,6 +56,11 @@ CUANTOS_DEFAULT = 5
 # 17/11/2026 (pedido del editor: «agregá el que falta del que encuentre»): 11 por día entre los dos grupos. Los
 # policiales van después de los virales y completan lo que falta (5 base, hasta 3 más). NAC_PRUEBA_TOTAL=0 apaga.
 TOTAL_DIA_DEFAULT = 11
+# 10/12/2026: los 6 policiales de la zona de las 23 también salen como reel de prueba (reels/publicador.pol_ig_prueba)
+# y van primero en el cupo de ~11 de Instagram: los nacionales de prueba quedan en 5 por día (3 a las 16 y 2 a las
+# 20, que completan si a la tarde faltó alguno). NAC_PRUEBA_TOTAL y NAC_PRUEBA_POLICIALES_CUANTOS los cambian.
+TOTAL_CON_ZONA = 5
+POLICIALES_CON_ZONA = 2
 EXTRA_MAX = 3                 # 24/11/2026: con 3 virales, los policiales llegan a 8
 PASO_MIN_DEFAULT = 25
 PASO_MIN_TARDE = 10           # si la corrida arrancó tarde, lo mínimo entre dos reels
@@ -78,8 +83,11 @@ ORDEN_VIDEO = {"TN": 4, "Infobae": 3, "Clarín": 2, "La Nación": 1}
 
 
 def _zona_cerca():
+    # 10/12/2026: solo las ciudades elegidas (reels/geografia.partidos_permitidos), sin San Andrés de Giles.
+    from reels import geografia as GEO
     from scraper.localidades import NOMBRES
-    return F.rx(sorted(NOMBRES))
+    permitidos = GEO.partidos_permitidos()
+    return F.rx(sorted(k for k, v in NOMBRES.items() if not permitidos or GEO._plano(v) in permitidos))
 
 
 PROVINCIA = F.rx(["provincia de buenos aires", "bonaerense", "bonaerenses", "conurbano", "gran buenos aires",
@@ -103,8 +111,12 @@ def cuantos() -> int:
     return _entero("NAC_PRUEBA_CUANTOS", CUANTOS_DEFAULT)
 
 
+def _zona_de_prueba() -> bool:
+    return (os.environ.get("POL_IG_PRUEBA") or "1").strip() != "0"
+
+
 def total_dia() -> int:
-    return _entero("NAC_PRUEBA_TOTAL", TOTAL_DIA_DEFAULT)
+    return _entero("NAC_PRUEBA_TOTAL", TOTAL_CON_ZONA if _zona_de_prueba() else TOTAL_DIA_DEFAULT)
 
 
 # 24/11/2026 (el editor: «fijate cuáles fueron los 5 mejores reels de prueba y replicá reels similares para conseguir
@@ -135,6 +147,8 @@ def cuantos_de(grupo: str, mem: dict, dia: str) -> int:
     if grupo == "tarde":
         return _entero("NAC_PRUEBA_TARDE_CUANTOS", TARDE_DEFAULT)
     base = cuantos()
+    if grupo == "policiales" and _zona_de_prueba():
+        base = _entero("NAC_PRUEBA_POLICIALES_CUANTOS", POLICIALES_CON_ZONA)
     if grupo != "policiales" or not total_dia():
         return base
     otros = hechos_hoy(mem, "virales", dia) + hechos_hoy(mem, "tarde", dia)

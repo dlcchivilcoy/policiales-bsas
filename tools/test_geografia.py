@@ -12,6 +12,9 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+# 10/12/2026: estas pruebas son de la mecánica de antes (radio solo / carrusel / cupo de 11);
+# lo nuevo (ciudades elegidas, policiales como reel de prueba) se prueba en test_ciudades_prueba.
+os.environ["POL_PARTIDOS"] = "todos"
 sys.stdout.reconfigure(encoding="utf-8")      # la consola de Windows es cp1252
 os.environ.pop("POLICE_RADIUS_KM", None)
 os.environ.pop("MAX_POLICE_REELS_PER_PASS", None)

@@ -72,7 +72,7 @@ para TikTok. Devolvés EXACTAMENTE estos campos en un JSON:
   "motivo": "SOLO si es_del_temario es false: en pocas palabras, de qué trata la nota",
   "volanta": "antetítulo de 2 a 6 palabras que NOMBRE LA LOCALIDAD, sin punto final",
   "titular": "titular claro y fiel al hecho, MÁXIMO 90 caracteres, sin punto final",
-  "portada": "el texto de la MINIATURA del reel: 3 a 8 palabras, MÁXIMO 55 caracteres, con la palabra clave que la gente busca (quién, qué o dónde) al principio, sin punto final",
+  "portada": "el texto de la MINIATURA del reel: una FRASE COMPLETA que se entienda sola (quién hizo qué, sin cortar la idea ni dejar palabras colgando al final), 4 a 11 palabras, MÁXIMO 75 caracteres, con la palabra clave que la gente busca (quién, qué o dónde) al principio, sin punto final",
   "bajada": "para redes, MÁXIMO 280 caracteres, cerrada SIEMPRE en punto",
   "zocalo": "MÁXIMO 5 PALABRAS, sin punto ni comillas",
   "pie": "una oración con el dato más fuerte del hecho, escrita con tus palabras, cerrada en punto",
@@ -362,6 +362,26 @@ def _acortar(texto: str, maximo: int) -> str:
     return " ".join(palabras).rstrip(" ,;:-–—")
 
 
+# EL TEXTO DE LA PORTADA (10/12/2026, el editor: «hay varios que salen con frases cortadas»). Se recortaba a 60
+# caracteres y quedaban cosas como «Ladrones chilenos acusados de robar a Travis Kelce apelaron» o «Detuvieron en
+# Cañuelas al presunto líder narco de crímenes». La placa de la portada (reels/portada.py) tiene lugar para unos 100
+# caracteres en 4 renglones: la frase de la IA va ENTERA hasta MAX_PORTADA; si es más larga o termina colgando,
+# va el titular entero; recién si los dos son largos se recorta, y por un corte de frase.
+MAX_PORTADA = 85
+MAX_PORTADA_TITULAR = 95
+
+
+def texto_portada(propuesta, titular: str) -> str:
+    p = " ".join(texto_ia(propuesta).split()).rstrip(" .,;:-–—") if propuesta else ""
+    t = " ".join((titular or "").split()).rstrip(" .")
+    colgando = bool(p) and _sin_tildes(p.split()[-1].lower()) in _SUELTAS
+    if p and len(p) <= MAX_PORTADA and not colgando:
+        return p
+    if t and len(t) <= MAX_PORTADA_TITULAR:
+        return t
+    return _acortar(p or t, MAX_PORTADA)
+
+
 # Lo que no puede quedar al final de un texto recortado.
 _SUELTAS = {"a", "al", "con", "contra", "de", "del", "desde", "e", "el", "en", "entre", "hasta",
             "la", "las", "lo", "los", "o", "para", "por", "que", "sin", "sobre", "su", "sus",
@@ -610,7 +630,7 @@ def _salida_ia(datos: dict, detalle: str, nota: dict) -> dict:
     # depende que el texto entre en la placa.
     salida["titular"] = _acortar(salida["titular"], MAX_TITULAR)
     # La miniatura del reel (reels/portada.py, 18/10/2026): pocas palabras con la palabra clave.
-    salida["portada"] = _acortar(" ".join(texto_ia(datos.get("portada")).split()) or salida["titular"], 60)
+    salida["portada"] = texto_portada(datos.get("portada"), salida["titular"])
     salida["bajada"] = _cerrar_en_punto(salida["bajada"], MAX_BAJADA)
     salida["zocalo"] = " ".join(salida["zocalo"].split()[:ZOCALO_PALABRAS]).rstrip(" ,.;:")
     tags = [t for t in (datos.get("hashtags") or []) if isinstance(t, str) and t.startswith("#")]

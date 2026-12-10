@@ -8,6 +8,10 @@ import sys
 from datetime import datetime, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+# 10/12/2026: estas pruebas son de la mecánica de antes (radio solo / carrusel / cupo de 11);
+# lo nuevo (ciudades elegidas, policiales como reel de prueba) se prueba en test_ciudades_prueba.
+os.environ["POL_IG_PRUEBA"] = "0"
+os.environ["POL_PARTIDOS"] = "todos"
 sys.stdout.reconfigure(encoding="utf-8")
 os.environ.setdefault("VIDEO_CONTROL", "0")
 
