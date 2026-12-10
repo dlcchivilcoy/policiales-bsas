@@ -31767,46 +31767,9 @@
       "cuando": "2026-12-09T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-09T21:43:45-03:00",
+  "actualizado": "2026-12-09T21:45:23-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-01T21:45:00-03:00": {
-      "dia": "2026-12-01",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué insumo te están pidiendo más en el mostrador?",
-          "opciones": [],
-          "publico": "acopios",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18213883450371345"
-            },
-            "facebook": {
-              "id": "5167593366800623"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18213883450371345"
-              },
-              "facebook": {
-                "id": "5167593366800623"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-01T22:10:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -34191,6 +34154,43 @@
         },
         "facebook": {
           "omitido": "el Facebook de agro ya tiene 4 posteos en 24 h (tope 6, 2 reservados para lo propio)"
+        }
+      }
+    },
+    "2026-12-09T21:45:00-03:00": {
+      "dia": "2026-12-09",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué es lo que más te están pidiendo?",
+          "opciones": [],
+          "publico": "acopios",
+          "via": "lista",
+          "publicado": {
+            "instagram": {
+              "id": "18117661157522755"
+            },
+            "facebook": {
+              "id": "3346072068934225"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18117661157522755"
+              },
+              "facebook": {
+                "id": "3346072068934225"
+              }
+            }
+          ]
         }
       }
     }
