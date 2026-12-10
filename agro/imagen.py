@@ -180,17 +180,27 @@ def _al_azar(lista: list, semilla: str):
 
 
 def del_banco(subtema: str, semilla: str) -> str:
-    """Una imagen del banco del subtema (o de cualquiera si ese no tiene), elegida por `semilla`
-    para que no salga siempre la misma."""
-    for carpeta in ([BANCO / subtema] if subtema else []) + [BANCO]:
+    """Una imagen del banco del subtema, elegida por `semilla` para que no salga siempre la misma. 10/12/2026, el editor: «que tengan sentido: si habla de abigeato o robos no pongas una cosechadora»:
+    NUNCA una de otro tema (antes, si el subtema no tenía, tomaba cualquiera); sin subtema, ninguna."""
+    for carpeta in ([BANCO / subtema] if subtema else []):
         fotos = sorted(carpeta.rglob("*.jpg")) if carpeta.exists() else []
         if fotos:
             return str(_al_azar(fotos, semilla))
     return ""
 
 
+def _del_tema(r: dict, rep: dict, tema_fn=None) -> dict:
+    """10/12/2026, el editor: «que tengan sentido: si habla de abigeato o robos no pongas una cosechadora»: la foto real elegida tiene que mostrar el tema de la nota (reels/control_video.foto_del_tema). Si no,
+    {motivo} y sigue la búsqueda (o la pieza no sale)."""
+    if not r.get("archivo"):
+        return r
+    from reels import control_video as CV
+    c = (tema_fn or CV.foto_del_tema)(r["archivo"], rep.get("titulo") or "", rep.get("resumen") or rep.get("texto") or "")
+    return r if c.get("ok") else {"motivo": c.get("motivo") or "la foto no muestra el tema de la nota"}
+
+
 def elegir(rep: dict, cuerpo_imagen: str, prompt: str, destino: Path, generar=None, bajar=None,
-           mirar=None, subtema: str = "", recrear_con=None) -> dict:
+           mirar=None, subtema: str = "", recrear_con=None, tema_fn=None) -> dict:
     """{archivo, origen: «fuente»|«recreada»|«ia»|«ninguna», url_original, motivo}. Primero la foto
     ORIGINAL (de la fuente oficial o del medio, tal cual); si no sirve, IA (recreada, escena, banco).
     Con AGRO_IMAGEN_IA=0, solo la original; si no hay, «ninguna» y la pieza no sale."""
@@ -216,14 +226,17 @@ def elegir(rep: dict, cuerpo_imagen: str, prompt: str, destino: Path, generar=No
         elif mirar(str(foto)):
             salida["motivo"] = "la foto de la fuente tiene letras (placa o gráfico)"
         else:
-            return dict(salida, archivo=str(foto), origen="fuente", credito=rep.get("fuente", ""),
-                        motivo=f"foto de una fuente {rep['tipo_fuente']}")
+            ok = _del_tema({"archivo": str(foto)}, rep, tema_fn)
+            if ok.get("archivo"):
+                return dict(salida, archivo=str(foto), origen="fuente", credito=rep.get("fuente", ""),
+                            motivo=f"foto de una fuente {rep['tipo_fuente']}")
+            salida["motivo"] = ok["motivo"]
     elif not url:
         salida["motivo"] = "la nota no trae foto"
     else:
         if bajar is None:
             from reels.flujo import _bajar_foto as bajar
-        orig = foto_original(rep, url, destino, bajar, mirar)
+        orig = _del_tema(foto_original(rep, url, destino, bajar, mirar), rep, tema_fn)
         if orig.get("archivo"):
             return dict(salida, **orig)
         salida["motivo"] = orig["motivo"]

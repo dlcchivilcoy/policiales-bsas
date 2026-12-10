@@ -458,6 +458,8 @@ def elegir_foto(con_foto: list, carpeta: Path, bajar=None, mirar=None, log=print
         url = ficha.get("imagen") or n.get("imagen") or ""
         rep = {"fuente": n.get("fuente") or "", "credito_foto": ficha.get("credito_foto") or ""}
         r = IM.foto_original(rep, url, carpeta / f"viral_foto_{i:02d}.jpg", bajar, mirar)
+        if r.get("archivo"):                           # 10/12/2026: y que muestre el tema de la nota
+            r = IM._del_tema(r, {"titulo": n.get("titulo") or "", "resumen": n.get("resumen") or ""})
         if r.get("archivo"):
             return n, ficha, r["archivo"]
         log(f"   sin foto usable en «{(n.get('titulo') or '')[:60]}»: {r.get('motivo')}")

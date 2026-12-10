@@ -4,7 +4,8 @@
     venv\\Scripts\\python.exe tools\\test_agro.py
 """
 import os
-os.environ.setdefault("VIDEO_CONTROL", "0")   # los videos de las pruebas son falsos: el control tiene sus pruebas (test_control_video)
+os.environ.setdefault("VIDEO_CONTROL", "0")
+os.environ.setdefault("FOTO_CONTROL", "0")    # 10/12/2026: el control de la foto tiene sus pruebas (test_coherencia)   # los videos de las pruebas son falsos: el control tiene sus pruebas (test_control_video)
 # Las pruebas de siempre corren con las imágenes IA prendidas; la regla del 18/10/2026 (sin IA, sin foto
 # real no sale) se prueba al final con AGRO_IMAGEN_IA=0.
 os.environ["AGRO_IMAGEN_IA"] = "1"
@@ -403,8 +404,9 @@ with tempfile.TemporaryDirectory() as tmp:
                  r["origen"] == "ia" and "/ganaderia/" in Path(r["archivo"]).as_posix() and "banco" in r["motivo"])
         r = IMG.elegir(rep, "", "soy", destino, generar=lambda *a, **k: {"motivo": "Cloudflare caído"},
                        bajar=bajar, mirar=lambda f: False, subtema="maquinaria")
-        chequear("la IA caída y el subtema sin banco → cualquier imagen del banco",
-                 r["origen"] == "ia" and r["archivo"] and "Cloudflare caído" in r["motivo"])
+        # 10/12/2026: nunca una imagen de OTRO tema («si habla de abigeato no pongas una cosechadora»).
+        chequear("la IA caída y el subtema sin banco → sin imagen (nunca una de otro tema)",
+                 r["origen"] == "ninguna" and not r["archivo"] and "Cloudflare caído" in r["motivo"])
     finally:
         IMG.BANCO = banco_real
     chequear("el banco real tiene imágenes de todos los subtemas",

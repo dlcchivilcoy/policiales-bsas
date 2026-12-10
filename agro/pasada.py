@@ -819,10 +819,19 @@ def _clip_de_la_fuente(rep: dict, completo: dict, base: Path):
         dur = float(R.motor().duration_seconds(clip) or 0)
     except Exception:                                  # noqa: BLE001
         dur = 0
-    if 4 <= dur <= video_max_seg():
-        return clip
-    Path(clip).unlink(missing_ok=True)
-    return None
+    if not 4 <= dur <= video_max_seg():
+        Path(clip).unlink(missing_ok=True)
+        return None
+    # 10/12/2026, el editor: «que tengan sentido: si habla de abigeato o robos no pongas una cosechadora». La página del medio trae también los videos de OTRAS notas (el reproductor de «relacionados»): el
+    # mismo control que @diarioyradio y los virales de agro (reels/control_video.py; VIDEO_CONTROL=0 lo apaga).
+    from reels import control_video as CV
+    control = CV.controlar(clip, rep.get("titulo") or "", completo.get("bajada") or rep.get("resumen") or "",
+                           completo.get("cuerpo") or "", completo.get("video_nombre") or "", carpeta=Path(clip).parent)
+    if not control.get("ok"):
+        print(f"   video descartado en «{(rep.get('titulo') or '')[:60]}»: {control.get('motivo')}", flush=True)
+        Path(clip).unlink(missing_ok=True)
+        return None
+    return clip
 
 
 def videos_a_revisar() -> int:

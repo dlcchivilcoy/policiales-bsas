@@ -340,6 +340,12 @@ def cuadros_llenos(clip, total: float):
         yield ultimo
 
 
+def subtitulos() -> bool:
+    """10/12/2026: APAGADOS de fábrica en todos los reels (finde, FADA e informes). FINDE_SUBTITULOS=1 los vuelve."""
+    import os
+    return (os.environ.get("FINDE_SUBTITULOS") or "0").strip() == "1"
+
+
 def video_del_campo(ficha: dict, carpeta: Path, log=print):
     """Un clip ilustrativo del banco de agro según el tema: (ruta, crédito) o (None, "") y el fondo va liso."""
     try:
@@ -1323,7 +1329,9 @@ def armar(ficha: dict, carpeta: Path, log=print, narrar=None, clip_fn=None) -> d
                "anio_txt": (ficha.get("anio_txt") or ("Censo 2022 · partido de Chivilcoy" if ficha["dia"] == "sabado"
                                                       else str(fu0.get("anio_dato") or ""))).strip()}
     planes, voces, subs, t, info_voz = [], [], [], 0.0, []
-    sin_subs = bool(ficha.get("sin_subtitulos"))
+    # 10/12/2026, el editor: «los reels que generes, sin audio de voz ni subtítulos» → de fábrica SIN subtítulos
+    # (cada escena dura lo que se tarda en leerla). FINDE_SUBTITULOS=1 los vuelve.
+    sin_subs = bool(ficha.get("sin_subtitulos")) or not subtitulos()
     escenas = _escenas(ficha)
     bloque_de = []
     for nombre, bloque in escenas:

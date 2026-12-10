@@ -125,9 +125,17 @@ def cargar_indice(ruta: Path = None) -> list:
         return []
 
 
+# 10/12/2026, el editor: «que tengan sentido: si habla de abigeato o robos no pongas una cosechadora»: un video ilustrativo NUNCA va debajo de un hecho policial (un robo no se ilustra con un lote).
+POLICIAL = re.compile(r"abigeat|\brob[oa]|robaron|\bhurt|delit|detenid|policia|faen[ao] clandestin|carneada|"
+                      r"\bestafa|\bmatar|asesin|crimen|allanamient|secuestr", re.I)
+
+
 def tags_de(texto: str, subtema: str = "") -> list:
-    """Los temas del banco que pide la noticia, del más al menos nombrado; al final el del subtema y «campo»."""
+    """Los temas del banco que pide la noticia, del más al menos nombrado; al final el del subtema y «campo».
+    Un policial no lleva video ilustrativo: []."""
     t = _norm(texto)
+    if POLICIAL.search(t):
+        return []
     cuenta = []
     for tag, (_b, palabras, _v) in TAGS.items():
         n = sum(len(re.findall(rf"\b{re.escape(p)}", t)) for p in palabras)

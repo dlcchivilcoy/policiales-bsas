@@ -64,6 +64,22 @@ UA = {"User-Agent": "Mozilla/5.0 (compatible; DiarioLaCampana-agro/1.0; +https:/
 MESES = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6, "julio": 7, "agosto": 8,
          "septiembre": 9, "setiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12}
 VIDEOS = ("campo", "cosecha", "trigo", "maiz", "ganado", "tambo", "maquinaria", "lluvia", "girasol", "pulverizacion")
+# Lo que tiene que nombrar el reel para que el video de fondo sea de su tema (10/12/2026).
+CAMPO_RX = r"\bcampo|agro|agricol|agropecuari|productor|rural|cultivo|siembra|cosecha|granos|hectarea|lote"
+
+
+def video_coherente(tag, texto: str) -> str:
+    """La etiqueta del video de fondo si el reel habla de eso (las palabras del banco de videos), o "" (fondo liso).
+    10/12/2026, el editor: «si habla de abigeato no pongas una cosechadora»: un informe de impuestos o del precio
+    del tomate no lleva un lote de soja de fondo."""
+    if tag not in VIDEOS:
+        return ""
+    from agro import banco_video as BVI
+    t = BVI._norm(texto)
+    if tag == "campo":
+        return tag if re.search(CAMPO_RX, t) else ""
+    palabras = BVI.TAGS.get(tag, ((), (), ""))[1]
+    return tag if any(re.search(rf"\b{re.escape(p)}", t) for p in palabras) else ""
 MATERIAL_MAX = 14000          # caracteres del PDF que se le pasan a la IA (el resumen ejecutivo y lo que sigue)
 LARGO_MAX = 45000             # el PDF entero (o casi) para LEER el informe antes de armar (28/11/2026)
 DURACION_TEXTO_MAX = 58.0     # el reel sin videos: menos de 1 minuto (el editor, 26/11/2026)
@@ -379,6 +395,10 @@ REGLAS DURAS:
   (podés decir por qué le importan a la zona, aparte). Una brecha entre precio de origen y destino NO es la ganancia
   del intermediario.
 - Si el material no trae números útiles, devolvé "apta": false con el motivo.
+- UN SOLO TEMA (10/12/2026, el editor: «no pegar por pegar, que un dato hable de agroindustria y otro del precio
+  del tomate»): elegí el tema más fuerte del informe y TODOS los bloques, la pregunta y el cierre hablan de ESE tema
+  y se conectan entre sí. Si el informe trae varios temas, los otros quedan afuera. Mejor 3 bloques del mismo tema
+  que 8 mezclados.
 
 Devolvé SOLO este JSON:
 {"apta": true, "motivo": "",
@@ -397,9 +417,13 @@ Devolvé SOLO este JSON:
  "cierre": "una pregunta para los comentarios relacionada con el informe, máximo 70 caracteres",
  "caption": ["párrafo 1 con el dato principal y la fuente", "párrafo 2", "párrafo 3 con lo que propone o advierte FADA"],
  "hashtags": ["#Agro", "...", "cinco en total"],
- "video": "uno de: campo, cosecha, trigo, maiz, ganado, tambo, maquinaria, lluvia, girasol, pulverizacion"}
-Entre 5 y 8 bloques, cada uno con un dato DISTINTO (mezclá: la mayoría con un número y como mucho 1 lista de 2 a 4
-filas cuando el informe compara cosas). Ordenalos para contar una historia: el problema, los números, la comparación,
+ "video": "uno de: campo, cosecha, trigo, maiz, ganado, tambo, maquinaria, lluvia, girasol, pulverizacion, ninguno"}
+"video" es el fondo del reel y tiene que MOSTRAR el tema: carne o hacienda → ganado; leche → tambo; trigo → trigo;
+cosecha o rindes → cosecha. Si el tema es impuestos, precios de los alimentos, empleo, comercio, salarios o
+cualquier cosa que esas escenas no muestren, "ninguno" (va el fondo liso, mejor que una imagen que no tiene nada
+que ver).
+Entre 3 y 7 bloques, todos del MISMO tema y cada uno con un dato DISTINTO (la mayoría con un número y como mucho 1
+lista de 2 a 4 filas cuando el informe compara cosas). Ordenalos para contar una historia: el problema, los números, la comparación,
 lo que propone FADA. Si no entran todos, se cortan los ÚLTIMOS: poné primero los más fuertes."""
 
 
@@ -540,7 +564,10 @@ def ficha(g: dict, redactar=None, log=print, institucion: str = "Fundación FADA
         # 26/11/2026, el editor: «hacelo sin voz» (AGRO_FADA_VOZ=1 la vuelve).
         "sin_voz": _var("AGRO_FADA_VOZ", "0") != "1",
         "sin_subtitulos": True,
-        "video_tag": j.get("video") if j.get("video") in VIDEOS else "campo",
+        # 10/12/2026: solo si la escena es del tema (video_coherente); si no, fondo liso (antes: «campo» siempre).
+        "video_tag": video_coherente(j.get("video"), " ".join(
+            [str(j.get(k) or "") for k in ("titulo", "volanta", "pregunta", "cierre")]
+            + [f"{b.get('volanta', '')} {b.get('texto', '')} {b.get('titulo', '')}" for b in bloques] + [g["titulo"]])),
         "fuentes": [{"fuente": institucion, "url": g["url"], "pdf": g.get("pdf") or "",
                      "anio_dato": fecha.year if fecha else "", "consultado": date.today().isoformat(),
                      "calculo": f"cifras tal como las publica {corto}"}],

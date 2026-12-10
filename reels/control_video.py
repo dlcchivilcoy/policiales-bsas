@@ -144,3 +144,49 @@ def controlar(clip, titulo: str, bajada: str = "", texto: str = "", nombre_video
     ok = (p["veredicto"] == "si") if duro else (p["titulo"] >= 1 or p["texto"] >= SIN_IA_TEXTO)
     return dict(base, ok=ok, via="palabras (sin la IA)",
                 motivo="" if ok else "no se pudo comprobar que el video sea de la nota")
+
+
+# ─────────────────────────────────────────────────────────────────────────────────────────────
+# La FOTO (10/12/2026, el editor: «que tengan sentido: si habla de abigeato o robos no pongas una cosechadora»)
+# ─────────────────────────────────────────────────────────────────────────────────────────────
+SISTEMA_FOTO = (
+    "Sos el control de calidad de un diario. Te paso una foto y la noticia que va a ilustrar en un reel o un "
+    "carrusel. La foto puede ser de archivo o ilustrativa, pero tiene que mostrar el TEMA de la noticia, de modo que "
+    "quien la vea entienda de qué se habla. Ejemplos: un robo de hacienda o abigeato va con vacas, un corral, un "
+    "camión jaula, la policía o los detenidos, NUNCA con una cosechadora, un lote de soja o un tractor; una nota del "
+    "precio de la leche va con un tambo o vacas lecheras, no con un campo de trigo; una nota de impuestos o precios "
+    "de los alimentos no va con una máquina agrícola. Si la foto muestra otra cosa que no tiene relación clara con "
+    "la noticia, NO corresponde. Ante la duda, NO. Respondé SOLO un JSON: "
+    '{"corresponde": true o false, "que_muestra": "qué se ve, en una frase", "motivo": "por qué, en una frase"}'
+)
+
+
+def foto_activo() -> bool:
+    """FOTO_CONTROL=0 apaga el control de la foto."""
+    return (os.environ.get("FOTO_CONTROL") or "1").strip() != "0"
+
+
+def mirar_foto(foto, titulo: str, texto: str = "") -> dict:
+    """Gemini mira la foto y dice si muestra el tema de la nota. Lanza si la IA no contesta."""
+    from reels import ia as IA
+    material = f"NOTICIA\nTítulo: {titulo}\nTexto: {(texto or '')[:1200]}\n\nArriba va la foto."
+    crudo, via = IA.redactar_gemini(SISTEMA_FOTO, material, max_tokens=300,
+                                    imagenes=[("image/jpeg", Path(foto).read_bytes())])
+    datos = IA._parsear(crudo)
+    return {"corresponde": bool(datos.get("corresponde")), "que_muestra": str(datos.get("que_muestra") or "")[:200],
+            "motivo": str(datos.get("motivo") or "")[:200], "via": via}
+
+
+def foto_del_tema(foto, titulo: str, texto: str = "", mirar_fn=None) -> dict:
+    """¿La foto muestra el tema de la nota? {"ok", "motivo", "ia"?}. Si la IA no contesta, pasa (sin la IA tampoco
+    hay guion: la pieza no sale igual) y queda anotado."""
+    if not foto_activo() or not foto:
+        return {"ok": True, "via": "apagado", "motivo": ""}
+    try:
+        r = (mirar_fn or mirar_foto)(foto, titulo, texto)
+    except Exception as e:                           # noqa: BLE001
+        return {"ok": True, "via": "sin la IA", "motivo": "",
+                "ia_error": re.sub(r"key=[^&\s]+", "key=…", str(e))[:160]}
+    ok = bool(r.get("corresponde"))
+    return {"ok": ok, "via": "ia", "ia": r,
+            "motivo": "" if ok else f"la foto no muestra el tema de la nota: {r.get('que_muestra') or r.get('motivo')}"}
