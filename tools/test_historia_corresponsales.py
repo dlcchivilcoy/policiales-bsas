@@ -108,7 +108,10 @@ chequear("si Gemini no contesta, se supone el sujeto abajo (lo que se pidió)", 
 
 # --- el reel de los sábados y domingos (pedido del 14/11/2026) --------------------------------------------
 os.environ.pop("HIST_CORRESPONSALES_REEL", None)
-chequear("sábado y domingo sale también como reel; de lunes a viernes, no",
+chequear("10/12: de fábrica, sin reel ningún día (solo la historia)",
+         not any(HC.lleva_reel(date(2026, 11, 14) + timedelta(days=k)) for k in range(7)))
+os.environ["HIST_CORRESPONSALES_REEL"] = "5,6"
+chequear("con «5,6», sábado y domingo sale también como reel; de lunes a viernes, no",
          HC.lleva_reel(date(2026, 11, 14)) and HC.lleva_reel(date(2026, 11, 15))
          and not any(HC.lleva_reel(date(2026, 11, 16) + timedelta(days=k)) for k in range(5)))
 os.environ["HIST_CORRESPONSALES_REEL"] = "no"
@@ -132,6 +135,10 @@ HC._reel_facebook = lambda mp4, cap: hechos.append("reel fb") or {"id": "4"}
 HC.generar_imagen = lambda *a, **k: ""
 HC.armar = lambda pregunta, imagen, salida, caja, log: Path(salida)
 silencio = lambda *a: None  # noqa: E731
+HC.correr(True, date(2026, 11, 15), tmp / "dom0", log=silencio)
+chequear("10/12: domingo de fábrica, solo la historia (sin reel en el feed)", hechos == ["historia ig", "historia fb"])
+hechos.clear()
+os.environ["HIST_CORRESPONSALES_REEL"] = "5,6"
 inf = HC.correr(True, date(2026, 11, 15), tmp / "dom", log=silencio)
 chequear("domingo: historia en IG y FB y además el reel en IG (con portada) y FB",
          hechos == ["historia ig", "historia fb", ("reel ig", True), "reel fb"] and inf["estado"] == "publicada")

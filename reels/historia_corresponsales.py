@@ -106,8 +106,10 @@ WHATSAPP_LINK = "https://wa.me/542346533450"
 HASHTAGS = "#Chivilcoy #Corresponsales #DiarioLaCampaña #RadioDelCentro #Noticias"
 
 
+# 10/12/2026 (el editor: «los reels de fin de semana del programa de corresponsales, dejalas como historias»): sin
+# reel de fábrica; HIST_CORRESPONSALES_REEL="5,6" lo vuelve el sábado y el domingo.
 def dias_reel() -> set:
-    crudo = (os.environ.get("HIST_CORRESPONSALES_REEL") or "5,6").strip().lower()
+    crudo = (os.environ.get("HIST_CORRESPONSALES_REEL") or "no").strip().lower()
     if crudo in ("0", "no", "off", "ninguno"):
         return set()
     return {int(x) for x in crudo.replace(" ", "").split(",") if x.isdigit() and int(x) <= 6}
