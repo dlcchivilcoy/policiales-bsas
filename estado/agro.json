@@ -27323,66 +27323,6 @@
   },
   "elegidas": [
     {
-      "id": "5241f5e64d6d",
-      "cuando": "2026-12-02T18:35-03:00",
-      "titulo_original": "Comenzó muy temprano el mercado de trigo de calidad y los precios que se están convalidando, ¡son zarpados!",
-      "descripcion": "Este miércoles, el valor promedio negociado por el trigo pan con entrega en el norte del Gran Rosario se ubica en 301.040 $/tonelada, pero se trata de una referencia general que no deja ver un negocio espectacular que empezó bien temprano debido al “incendio” registrado en Brasil. Con una campaña ar",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/comenzo-muy-temprano-el-mercado-de-trigo-de-calidad-y-los-precios-que-se-estan-convalidando-son-zarpados/",
-      "titular": "El trigo de calidad registra precios altos por baja oferta brasileña",
-      "volanta": "Mercados",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 79,
-        "commercial_score": 75,
-        "subtema": "mercados",
-        "tema": "trigo",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Los precios altos del trigo por la demanda de Brasil interesan directamente al productor local que está cosechando.",
-        "tema_doc": "precios",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": true,
-        "suceso": true,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-02T18:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "cd5ef1c6-f5f0-47ca-8e93-bd85254e809c",
-          "slug": "el-trigo-de-calidad-registra-precios-elevados-por-la-alta-c36bcf",
-          "url": "https://www.diariolacampaña.com.ar/n/el-trigo-de-calidad-registra-precios-elevados-por-la-alta-c36bcf",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "17968707060218593",
-          "diapositivas": 5,
-          "colab": "si"
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        },
-        "colab_aceptada": {
-          "estado": "aceptada"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_5241f5e64d6d_portada.jpg"
-    },
-    {
       "id": "d06c3c404de4",
       "cuando": "2026-12-02T19:40-03:00",
       "titulo_original": "Este: granizo en 25 de Mayo tras la alerta naranja y aviso por la crecida del Bermejo en la Ruta 141, entre Caucete y Chepes",
@@ -36037,50 +35977,9 @@
       "cuando": "2026-12-09T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-10T18:26:37-03:00",
+  "actualizado": "2026-12-10T19:00:25-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-02T19:00:00-03:00": {
-      "dia": "2026-12-02",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cómo arrancó el ordeñe?",
-          "opciones": [
-            "Bien",
-            "Regular",
-            "Mal"
-          ],
-          "publico": "tambos",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18172228849487272"
-            },
-            "facebook": {
-              "id": "954250014290100"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18172228849487272"
-              },
-              "facebook": {
-                "id": "954250014290100"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-02T19:05:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -38448,6 +38347,43 @@
       "publicado": {
         "instagram": {
           "id": "18132135886834856"
+        }
+      }
+    },
+    "2026-12-10T19:00:00-03:00": {
+      "dia": "2026-12-10",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿A qué hora arrancás el primer ordeñe?",
+          "opciones": [],
+          "publico": "tambos",
+          "via": "lista",
+          "publicado": {
+            "instagram": {
+              "id": "17983784592135131"
+            },
+            "facebook": {
+              "id": "1189561230691397"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "17983784592135131"
+              },
+              "facebook": {
+                "id": "1189561230691397"
+              }
+            }
+          ]
         }
       }
     }
