@@ -32265,50 +32265,9 @@
       "cuando": "2026-12-09T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-10T10:52:09-03:00",
+  "actualizado": "2026-12-10T11:00:24-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-02T11:00:00-03:00": {
-      "dia": "2026-12-02",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cómo está el trigo por tu zona?",
-          "opciones": [
-            "Bien",
-            "Regular",
-            "Mal"
-          ],
-          "publico": "agricultura",
-          "via": "lista",
-          "publicado": {
-            "instagram": {
-              "id": "18105841976430551"
-            },
-            "facebook": {
-              "id": "1471186135118393"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18105841976430551"
-              },
-              "facebook": {
-                "id": "1471186135118393"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-02T13:20:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -34703,6 +34662,47 @@
         },
         "facebook": {
           "omitido": "el Facebook de agro ya tiene 5 posteos en 24 h (tope 6, 2 reservados para lo propio)"
+        }
+      }
+    },
+    "2026-12-10T11:00:00-03:00": {
+      "dia": "2026-12-10",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cómo quedaron los caminos rurales?",
+          "opciones": [
+            "Bien",
+            "Regular",
+            "Mal"
+          ],
+          "publico": "agricultura",
+          "via": "lista",
+          "publicado": {
+            "instagram": {
+              "id": "18002676711025733"
+            },
+            "facebook": {
+              "id": "2204256623493664"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18002676711025733"
+              },
+              "facebook": {
+                "id": "2204256623493664"
+              }
+            }
+          ]
         }
       }
     }
