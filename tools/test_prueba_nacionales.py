@@ -80,6 +80,20 @@ import os as _os  # noqa: E402
 _os.environ["NAC_PRUEBA_GANCHOS"] = "0"
 chequear("NAC_PRUEBA_GANCHOS=0 los apaga", _p("Inician los alegatos por el crimen") == _p("Investigan el crimen"))
 _os.environ.pop("NAC_PRUEBA_GANCHOS")
+# 10/12/2026: lo que más seguidores trajo (narcos/droga, cayó una banda) y el medio que mejor rindió
+chequear("narcos o droga suma", _p("Secuestraron 105 kilos de cocaína en Dock Sud") > _p("Secuestraron un auto en Dock Sud"))
+chequear("cayó una banda suma", _p("Cayó la banda que robaba casas en Salta") > _p("Detuvieron a un hombre que robaba casas en Salta"))
+_pm = lambda u: PR.puntaje_policial({"titulo": "Robaron un kiosco", "url": u, "fecha": _ts}, 1, _ts)  # noqa: E731
+chequear("Clarín suma más que La Nación, TN e Infobae (lo que rindió)",
+         _pm("https://www.clarin.com/policiales/x.html")[0] > _pm("https://www.lanacion.com.ar/seguridad/x/")[0]
+         > _pm("https://tn.com.ar/policiales/x/")[0] > _pm("https://www.infobae.com/sociedad/policiales/x/")[0])
+chequear("la razón del medio queda anotada", any("Clarín" in r for r in _pm("https://www.clarin.com/policiales/x.html")[1]))
+_g = PR.candidatas_policiales(a("20:00"), notas=[
+    {"titulo": "Cayó la banda de los príncipes del corte en Lomas", "url": "https://www.infobae.com/sociedad/policiales/a/",
+     "fecha": _ts - 600, "fuente": "Infobae"},
+    {"titulo": "Cayó la banda de los príncipes del corte en Lomas de Zamora", "url": "https://www.clarin.com/policiales/a.html",
+     "fecha": _ts - 900, "fuente": "Clarín"}])[0]
+chequear("a igual hecho, la nota se toma de Clarín antes que de Infobae", len(_g) == 1 and _g[0]["fuente"] == "Clarín")
 _v, _ = PR.candidatas_virales(a("17:35"), notas=[])
 chequear("sin internacionales de fábrica (lista vacía no rompe)", _v == [])
 chequear("el sexto policial entra en la franja (22:05)",

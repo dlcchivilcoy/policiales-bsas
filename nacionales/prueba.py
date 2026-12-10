@@ -78,8 +78,20 @@ FUENTES_POLICIALES = (
     ("policiales", "Clarín", "rss", PO.CLARIN.format("policiales"), {}),
     ("policiales", "La Nación", "rss", PO.LANACION("seguridad"), {}),
 )
-# A igual noticia, de qué portal se toma la nota: el que más seguido trae su propio video.
-ORDEN_VIDEO = {"TN": 4, "Infobae": 3, "Clarín": 2, "La Nación": 1}
+# A igual noticia, de qué portal se toma la nota. Hasta el 10/12/2026, el que más seguido traía su propio video
+# (TN > Infobae > Clarín > La Nación). Desde el 10/12, el que mejor RINDIÓ (ver MEDIO_RINDE): si la nota elegida no
+# trae video, `_tiene_video` y `pasada.armar` lo buscan igual en las otras del mismo hecho.
+ORDEN_VIDEO = {"Clarín": 4, "La Nación": 3, "TN": 2, "Infobae": 1}
+# 10/12/2026 (el editor: «hacé un análisis de los mejores reels de prueba que sumaron más seguidores y priorizá ese
+# tipo de videos y los medios que mejores resultados dieron»). Meta no da los seguidores por reel; se estimaron con
+# los seguidores nuevos de cada día contra las vistas de los reels de prueba de ese día (15/11 al 9/12, 190 reels):
+# unos 55 por día de base y ~0,5 más por cada 1.000 vistas. Los seguidores los traen los reels que explotan: el de
+# «los príncipes del corte» (Clarín, 2,5 millones de vistas) sumó ~1.800 en dos días; «doce falsos operarios» (La
+# Nación, 172.000) ~130. Por medio, la mediana y cuántos pasaron las 10.000 vistas:
+#   Clarín 1.791 (5 de 24, 21 %) · La Nación 1.358 (3 de 35, 9 %) · TN 1.319 (3 de 33, 9 %) · Infobae 1.316 (4 de 98, 4 %)
+# Infobae era la mitad de lo publicado y el que menos pegó: ahora va último. El empujón es chico a propósito: un hecho
+# de la zona sigue yendo antes que uno de la provincia aunque venga de Clarín.
+MEDIO_RINDE = {"Clarín": 6, "La Nación": 4, "TN": 2, "Infobae": 0}
 
 
 def _zona_cerca():
@@ -240,18 +252,30 @@ def puntaje_policial(nota: dict, cobertura: int, ahora_ts: float) -> tuple:
             if rx.search(texto):
                 puntos += valor
                 razones.append(razon)
+        # 10/12/2026: el medio del video, según lo que rindió (MEDIO_RINDE). NAC_PRUEBA_GANCHOS=0 también lo apaga.
+        medio = PO.fuente_de(nota)
+        if MEDIO_RINDE.get(medio):
+            puntos += MEDIO_RINDE[medio]
+            razones.append(f"{medio} (de los medios que mejor rinden)")
     return puntos, razones
 
 
 GANCHOS = (
+    # 10/12/2026 (ver MEDIO_RINDE): por tema, los narcos y la droga tuvieron la mediana más alta, 3.710 vistas (el
+    # doble que el resto) y 5 de 16 pasaron las 10.000; «cayó la banda / desarticulan / operativo», 7 de 45, entre
+    # ellos los dos que más seguidores trajeron (los príncipes del corte, los falsos operarios).
+    (F.rx(["narco", "narcos", "narcotrafico", "narcotraficante", "cocaina", "marihuana", "droga", "drogas",
+           "kilos de", "cartel", "bunker", "cocina de droga"]), 20, "narcos o droga (lo que más rinde)"),
+    (F.rx(["cayo la banda", "cayo una banda", "cayeron", "desarticularon", "desarticulan", "desbarataron",
+           "desbaratan", "banda de", "red de", "megaoperativo", "allanamientos"]), 12, "cayó una banda"),
     (F.rx(["camara de seguridad", "camaras de seguridad", "quedo filmado", "quedo registrado", "quedo grabado",
            "fue filmado", "lo filmaron", "filmaron", "el video muestra", "se ve en el video", "las imagenes muestran",
            "el momento exacto", "el momento en que", "en vivo", "video viral"]), 20, "el hecho filmado"),
     (F.rx(["falsos", "falso operario", "se hacian pasar", "se hacia pasar", "haciendose pasar", "disfrazad",
-           "pirana", "modalidad", "insolito", "increible", "en segundos", "a plena luz del dia", "mecheras",
+           "pirana", "modalidad", "se disfrazaban", "disfrazados", "disfrazado", "insolito", "increible", "en segundos", "a plena luz del dia", "mecheras",
            "motochorros", "entradera", "salidera"]), 15, "modalidad llamativa"),
     (F.rx(["disparo", "disparos", "balazo", "balazos", "baleo", "le disparo", "ataco", "atacaron", "a golpes",
-           "apunalo", "mutilado", "cuerpo", "persecucion", "secuestro", "narco"]), 10, "acción"),
+           "apunalo", "mutilado", "cuerpo", "persecucion", "secuestro"]), 10, "acción"),
     (F.rx(["alegatos", "juicio", "condenado", "condena", "condenaron", "peritajes", "peritaje", "causa penal",
            "nuevas revelaciones", "giro en", "imputado", "indagatoria", "procesado", "elevan a juicio", "debate oral"]),
      -20, "trámite judicial (rinde poco)"),

@@ -536,6 +536,10 @@ def procesar(nota: dict, carpeta: Path, usar_ia: bool, idx: int,
     foto = None
     if clip and not R.cuadro_de_video(clip, tmp_dir / f"reel_cuadro_{idx}.jpg"):
         clip = None          # un video del que no sale ni un cuadro no se puede usar
+    if clip:
+        # 10/12/2026: sin la placa de cierre del medio (reels/placa_medio.py; VIDEO_SIN_PLACA_MEDIO=0).
+        from reels import placa_medio as PM
+        PM.quitar(clip, nota.get("medio") or "", nota.get("titulo") or "")
     # La foto se baja igual aunque haya video: si el motor no puede con el clip, el
     # reel se arma con la foto en vez de perder la pieza.
     foto, imagen_usada, sin_foto = _foto_usable(nota, tmp)

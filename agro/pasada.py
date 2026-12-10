@@ -831,6 +831,11 @@ def _clip_de_la_fuente(rep: dict, completo: dict, base: Path):
         print(f"   video descartado en «{(rep.get('titulo') or '')[:60]}»: {control.get('motivo')}", flush=True)
         Path(clip).unlink(missing_ok=True)
         return None
+    # 10/12/2026: sin la placa de cierre del medio que lo publicó (reels/placa_medio.py; VIDEO_SIN_PLACA_MEDIO=0).
+    from reels import placa_medio as PM
+    sin = PM.quitar(clip, rep.get("medio") or rep.get("fuente") or "", rep.get("titulo") or "")
+    if sin.get("cortado"):
+        print(f"   sin la placa del medio ({sin.get('placa_seg')} s): «{(rep.get('titulo') or '')[:60]}»", flush=True)
     return clip
 
 

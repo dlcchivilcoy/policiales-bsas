@@ -285,6 +285,13 @@ def armar(nota: dict, carpeta: Path, redactar=None, leer_pagina=None, solo_web: 
                 clip = None
         if clip:
             pieza["video_original"] = medios["video"]
+            # 10/12/2026: sin la placa de cierre del medio (la de Clarín, sobre todo): reels/placa_medio.py.
+            from reels import placa_medio as PM
+            pieza["placa_medio"] = PM.quitar(clip, PO.fuente_de({"url": medios.get("video_de") or nota["url"]}),
+                                             nota.get("titulo") or g["titular"])
+            if pieza["placa_medio"].get("cortado"):
+                print(f"  sin la placa del medio: «{g['titular'][:60]}» "
+                      f"(-{pieza['placa_medio'].get('placa_seg')} s)", flush=True)
     if clip and not foto:
         # Sin foto usable: la imagen fija (tapa del carrusel, placa de Facebook, portada) es un cuadro del
         # mismo video de la nota.
