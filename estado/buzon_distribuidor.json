@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T03:03:14.000Z",
+  "actualizado": "2026-12-10T03:16:48.000Z",
   "eventos": [
     {
       "id": "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html",
@@ -211,6 +211,30 @@
       "volanta": "Mechita",
       "categoria": "accidente_vial",
       "distancia_km": 40.8,
+      "radio_ok": true,
+      "plataformas": [
+        "x",
+        "tiktok"
+      ]
+    },
+    {
+      "id": "policiales:https://www.latrochadigital.com.ar/2026/12/09/alerta-amarilla-en-9-de-julio-tormentas-fuertes-granizo-y-rafagas-de-viento/",
+      "origen": "policiales",
+      "tipo": "video",
+      "generado": "2026-12-10T03:16:48.000Z",
+      "titulo": "Rige una alerta amarilla por tormentas fuertes, granizo y ráfagas",
+      "descripcion": "El Servicio Meteorológico Nacional emitió un aviso para la zona. Se esperan chaparrones intensos, actividad eléctrica y ocasional caída de granizo durante este miércoles.",
+      "texto_tiktok": "El Servicio Meteorológico Nacional mantiene vigente una alerta amarilla por tormentas fuertes para la ciudad de 9 de Julio y su zona de influencia durante este miércoles.\n\nEl pronóstico anticipa precipitaciones de variada intensidad con acumulados estimados entre 30 y 70 milímetros, además de actividad eléctrica frecuente y ocasional caída de granizo.\n\nLas autoridades aconsejan evitar desplazamientos innecesarios, asegurar elementos que puedan ser desplazados por el viento y mantenerse alejados de aberturas mientras dure el temporal.\n\n📲 Más noticias de 9 de Julio en www.diariolacampaña.com.ar\n\n#9DeJulio #AlertaMeteorologica #Clima #BuenosAires",
+      "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-10_0133_10_9-de-julio_rige-una-alerta-amarilla-por-t.mp4",
+      "duracion_seg": 13.0,
+      "nota_url": "https://www.diariolacampaña.com.ar/n/9-de-julio-rige-una-alerta-amarilla-por-tormentas-fuertes-0b9d17",
+      "youtube_url": "https://youtube.com/shorts/i456qeAxyUk",
+      "prioridad": 9,
+      "urgente": false,
+      "localidad": "9 de Julio",
+      "volanta": "Alerta meteorológica en 9 de Julio",
+      "categoria": "alerta_meteorologica",
+      "distancia_km": 99.4,
       "radio_ok": true,
       "plataformas": [
         "x",
