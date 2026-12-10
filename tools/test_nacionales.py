@@ -25,6 +25,11 @@ from PIL import Image
 os.environ["NAC_TODO_REEL"] = "0"
 # El resumen de la noche es un REEL a las 23 desde el 24/10/2026 (prueba propia al final); lo de antes, carrusel.
 os.environ["NAC_RESUMEN_FORMATO"] = "carrusel"
+# 10/12/2026: el carrusel de nacionales está APAGADO de fábrica; las pruebas de su mecánica lo prenden.
+from nacionales import pasada as _PA0  # noqa: E402
+_carrusel_de_fabrica = _PA0.carrusel_activo()
+_firma_de_fabrica = _PA0.firma_personal()
+os.environ["NAC_CARRUSEL"] = "1"
 
 from nacionales import filtro as F, guion as NG, infobae as IB, pasada as PA, placa as P
 from reels import publicador as PUB, turnos as TURNOS, web as WEB
@@ -1283,6 +1288,8 @@ os.environ["NAC_WEB_SERVICIOS"] = "0"
 chequear("NAC_WEB_SERVICIOS=0 apaga la fila de servicio", "servicios" not in AGE.topes(_lun(4)))
 os.environ.pop("NAC_WEB_SERVICIOS")
 
+chequear("10/12: de fábrica, sin carrusel de nacionales y sin firma personal en las notas de servicio",
+         _carrusel_de_fabrica is False and _firma_de_fabrica is False)
 _m_f = {}
 _firmas = [PA._firma_servicio(_m_f, True) for _ in range(5)]
 chequear("firma intercalada: Matías, Eduardo, Matías…",

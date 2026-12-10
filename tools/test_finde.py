@@ -136,7 +136,7 @@ inf = C.publicar_hoy(datetime(2026, 11, 26, 19, 0, tzinfo=C.TZ_AR), ruta_mem=mem
 chequear("un jueves no publica", inf["estado"] == "no_es_finde")
 inf = C.publicar_hoy(sab, ruta_mem=mem, armar_fn=armar_falso, publicador=publicador, dormir=dormido.append,
                      log=lambda *a: None)
-chequear("sábado 18:40: publica el de la ciudad en colab", inf["estado"] == "ok" and publicados[0]["colab_diario"]
+chequear("sábado 18:40: publica el de la ciudad, sin colab (10/12)", inf["estado"] == "ok" and not publicados[0]["colab_diario"]
          and publicados[0]["reel"]["alto"] == 1920)
 chequear("…y anota el resultado", C.cargar(mem)["historial"][-1]["estado"] == "publicado")
 inf = C.publicar_hoy(sab.replace(minute=55), ruta_mem=mem, armar_fn=armar_falso, publicador=publicador,
@@ -146,8 +146,8 @@ chequear("el texto lleva fuente con año y los hashtags", "Dato de 2022" in publ
          and "#ChivilcoyEnDatos" in publicados[0]["guion"]["descripcion"])
 chequear("próximo finde desde un jueves", C.proximo_finde(date(2026, 11, 26)) ==
          {"sabado": date(2026, 11, 28), "domingo": date(2026, 11, 29)})
-os.environ["FINDE_COLAB"] = "0"
-chequear("FINDE_COLAB=0 sale sin colaboración", not C.pieza(armar_falso("sabado", hoy, {}, "", print), sab)
+os.environ["FINDE_COLAB"] = "1"
+chequear("FINDE_COLAB=1 vuelve la colaboración", C.pieza(armar_falso("sabado", hoy, {}, "", print), sab)
          ["colab_diario"])
 os.environ.pop("FINDE_COLAB")
 

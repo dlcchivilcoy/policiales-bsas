@@ -107,8 +107,8 @@ with tempfile.TemporaryDirectory() as d:
     inf = RZ.corrida(True, ahora=HOY, **kw)
     chequear("a las 11:10 publica un reel", inf["estado"] == "ok" and len(publicados) == 1)
     p = publicados[0]
-    chequear("28/11: con colab del diario (solo zona y sucesos rurales), Facebook e Instagram de agro",
-             p.get("colab_diario") is True and not RZ.fb_diario() and tuple(p["redes"]) == ("facebook", "instagram") and p["youtube"] is False)
+    chequear("10/12: sin colab del diario, Facebook e Instagram de agro",
+             p.get("colab_diario") is False and not RZ.fb_diario() and tuple(p["redes"]) == ("facebook", "instagram") and p["youtube"] is False)
     chequear("el texto cita la fuente y no lleva link de nota",
              "ArgenFields" in p["guion"]["descripcion"] and "/n/" not in p["guion"]["descripcion"])
     inf2 = RZ.corrida(True, ahora=HOY + timedelta(minutes=15), **kw)

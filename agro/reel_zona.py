@@ -91,7 +91,7 @@ def activo() -> bool:
 # @diarioyradioagro, sin @diarioyradio de colaborador y sin la copia en la página de Facebook del diario.
 # AGRO_ZONA_COLAB=1 y AGRO_ZONA_FB_DIARIO=1 los vuelven.
 def con_colab() -> bool:
-    return _var("AGRO_ZONA_COLAB", "1") == "1"        # 28/11/2026: vuelve la colab (solo zona y sucesos rurales)
+    return _var("AGRO_ZONA_COLAB", "0") == "1"        # 10/12/2026: otra vez sin colab (pedido del editor)
 
 
 def fb_diario() -> bool:

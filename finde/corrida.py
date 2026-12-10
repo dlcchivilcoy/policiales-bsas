@@ -201,7 +201,8 @@ def pieza(a: dict, ahora: datetime) -> dict:
             "reel": {"archivo": reel["archivo"], "vista": reel["portada"], "duracion": reel["duracion"],
                      "ancho": reel["ancho"], "alto": reel["alto"]},
             "portada": reel["portada"], "imagen": {"origen": "datos"},
-            "colab_diario": _var("FINDE_COLAB", "1") != "0"}
+            # 10/12/2026 (el editor): sin colaboración con @diarioyradio; FINDE_COLAB=1 la vuelve.
+            "colab_diario": _var("FINDE_COLAB", "0") == "1"}
 
 
 def publicar(p: dict, log=print, publicar_reel=None, aceptar=None, fb_del_diario=None) -> dict:
@@ -216,7 +217,7 @@ def publicar(p: dict, log=print, publicar_reel=None, aceptar=None, fb_del_diario
             res["colab"] = (aceptar or PUB.aceptar_colab)(ig["id"], log=log)
         except Exception as e:                       # noqa: BLE001 — la colab se acepta a mano si hace falta
             res["colab"] = {"estado": "pendiente", "detalle": f"{type(e).__name__}: {str(e)[:200]}"}
-    if _var("FINDE_FB_DIARIO", "1") != "0":
+    if _var("FINDE_FB_DIARIO", "0") == "1":              # 10/12/2026: sin la copia en la página del diario
         try:
             res["facebook_diario"] = (fb_del_diario or RZ._facebook_diario)(p, log)
         except Exception as e:                       # noqa: BLE001

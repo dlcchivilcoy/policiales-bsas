@@ -993,10 +993,18 @@ def publicar_resumen_reel(mp4: Path, portada: Path, caption: str, texto_fb: str,
     return res
 
 
+def carrusel_activo() -> bool:
+    """10/12/2026 (el editor: «desactivá carruseles nacionales en Instagram y Facebook»): el carrusel/resumen de
+    nacionales no sale en ninguna red. NAC_CARRUSEL=1 lo vuelve."""
+    return (os.environ.get("NAC_CARRUSEL") or "0").strip() == "1"
+
+
 def carrusel(mem: dict, publicar: bool, carpeta: Path, ahora: datetime, elegidas: list = None,
              esperar: bool = False) -> dict:
     """El carrusel de Instagram (y, desde el 24/10/2026, el álbum de Facebook): una diapositiva por nota.
     `elegidas` [(url, registro)] (corrida_carrusel); sin eso, lo publicado desde el carrusel anterior."""
+    if not carrusel_activo():
+        return {"estado": "apagado", "motivo": "carruseles de nacionales apagados (NAC_CARRUSEL=1 los vuelve)"}
     dia = ahora.date().isoformat()
     if _ok(mem["carruseles"].get(dia)):
         return {"estado": "ya_estaba"}
@@ -1477,6 +1485,12 @@ def cola_servicios(generales: list, notas: list, ahora_ts: float) -> list:
 FIRMANTES_SERVICIO = ("Matías Zucchi", "Eduardo Beltramo")
 
 
+def firma_personal() -> bool:
+    """10/12/2026 (pedido del usuario): las notas de la web ya no llevan el nombre de Matías ni de Eduardo; firma
+    «Redacción» (diario_web, src/lib/autores.js). NAC_FIRMA_SERVICIO=1 vuelve a la firma intercalada."""
+    return os.environ.get("NAC_FIRMA_SERVICIO", "0").strip() == "1"
+
+
 def _firma_servicio(mem: dict, publicar: bool) -> str:
     """El que firma la próxima nota de servicio: uno y otro, intercalados (v14, 30/10/2026). El último que
     firmó queda en la memoria, así se alterna también de un día al otro."""
@@ -1517,7 +1531,7 @@ def _una_pieza_web(c: dict, mem: dict, publicar: bool, carpeta: Path, ahora: dat
             mem["descartadas"][c["url"]] = {"motivo": pieza["guion"]["motivo"],
                                             "cuando": ahora.isoformat(timespec="seconds")}
         return None
-    if con_firma:
+    if con_firma and firma_personal():
         firmar(pieza, _firma_servicio(mem, publicar))
     if con_short:
         con_youtube = _shorts_hoy(mem, dia) < PUB.tope_youtube() if publicar else True

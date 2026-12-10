@@ -505,8 +505,10 @@ def _carrusel_instagram(urls: list, caption: str, colab: str = "") -> dict:
 # 28/11/2026 (métricas 14-27/11: los sucesos rurales, 1.546 de vistas medianas, y los reels de datos de la zona, 3-4 mil,
 # son lo que más rinde): SOLO esas piezas salen en colaboración con @diarioyradio (las demás colabs siguen apagadas
 # desde el 25/11). AGRO_COLAB_SUCESOS=0 lo apaga.
+# 10/12/2026 (el editor: «desactivá compartir colaboraciones de @diarioyradioagro en @diarioyradio»): APAGADA;
+# AGRO_COLAB_SUCESOS=1 la vuelve.
 def colab_sucesos(score: dict) -> bool:
-    if (os.environ.get("AGRO_COLAB_SUCESOS") or "1").strip() == "0":
+    if (os.environ.get("AGRO_COLAB_SUCESOS") or "0").strip() != "1":
         return False
     s = score or {}
     return bool(s.get("policial_rural") or s.get("suceso"))
