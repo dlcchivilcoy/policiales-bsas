@@ -31,7 +31,10 @@ sirven para el reel de saturación de suelos).
     python -m agro.reel_tiempo --forzar lluvia_horas # arma ese reel aunque no toque (simulando)
     python -m agro.reel_tiempo --publicar           # en la nube
 
-AGRO_TIEMPO=0 lo apaga; AGRO_TIEMPO_TIPOS="lluvia_horas,llovio,calor,helada" elige cuáles.
+AGRO_TIEMPO=0 lo apaga; AGRO_TIEMPO_TIPOS="pronostico,lluvia_horas,llovio,calor,helada" elige cuáles.
+
+10/12/2026: «pronostico» (agro/pronostico_zona.py): TODOS LOS DÍAS a las 11:05, el pronóstico de Chivilcoy, Mercedes
+y la zona. No cuenta en el TOPE_DIA de los reels por novedad y le alcanza con SEPARACION_PRONOSTICO_H de aire.
 """
 from __future__ import annotations
 
@@ -82,7 +85,17 @@ def activo() -> bool:
 
 
 def tipos() -> set:
-    return {t.strip() for t in _var("AGRO_TIEMPO_TIPOS", "lluvia_horas,llovio,calor,helada").split(",") if t.strip()}
+    return {t.strip() for t in _var("AGRO_TIEMPO_TIPOS", "pronostico,lluvia_horas,llovio,calor,helada").split(",")
+            if t.strip()}
+
+
+SEPARACION_PRONOSTICO_H = 1.5
+
+
+def pronostico_hoy(dia: str, ruta: Path = None) -> bool:
+    """¿Ya salió hoy el pronóstico de la zona? (agro/reel_clima.py lo mira para no repetir el mapa a la tarde)."""
+    return any(r.get("tipo") == "pronostico" and r.get("dia") == dia and r.get("publicado")
+               for r in cargar(ruta).get("reels") or [])
 
 
 def _num(n, d):
@@ -168,17 +181,19 @@ def puede_publicar(mem: dict, ahora: datetime, tipo: str) -> str:
     hoy = publicados_hoy(mem, ahora)
     if any(r["tipo"] == tipo for r in hoy):
         return f"el de «{tipo}» ya salió hoy"
-    if len(hoy) >= TOPE_DIA:
-        return f"ya salieron {len(hoy)} hoy"
+    por_novedad = [r for r in hoy if r.get("tipo") != "pronostico"]       # el pronóstico diario no cuenta en el tope
+    if tipo != "pronostico" and len(por_novedad) >= TOPE_DIA:
+        return f"ya salieron {len(por_novedad)} hoy"
     if tipo == "llovio":
         ayer = [r for r in mem.get("reels") or [] if r.get("tipo") == "llovio" and r.get("publicado")
                 and r.get("cuando", "") >= (ahora - timedelta(hours=20)).isoformat()]
         if ayer:
             return "ya salió un «cuánto llovió» en las últimas 20 h"
+    aire = SEPARACION_PRONOSTICO_H if tipo == "pronostico" else SEPARACION_H
     for r in hoy:
         try:
-            if ahora - datetime.fromisoformat(r["cuando"]) < timedelta(hours=SEPARACION_H):
-                return f"salió otro hace menos de {SEPARACION_H} h"
+            if ahora - datetime.fromisoformat(r["cuando"]) < timedelta(hours=aire):
+                return f"salió otro hace menos de {aire:g} h"
         except (KeyError, ValueError):
             pass
     return ""
@@ -519,6 +534,9 @@ def que_toca(mem: dict, ahora: datetime, series: dict) -> list:
     chiv = series.get("Chivilcoy")
     if not chiv:
         return salida
+    from agro import pronostico_zona as PZ
+    if PZ.activo() and PZ.en_ventana(ahora):              # 10/12/2026: el pronóstico de la zona, todos los días
+        salida.append(("pronostico", "el pronóstico de todos los días (11 h)"))
     h24 = horas_chivilcoy(chiv, ahora, 24)
     total = sum(h["mm"] for h in h24)
     tormenta = any(h["tormenta"] for h in h24[:18])
@@ -590,7 +608,16 @@ def corrida(publicar: bool, forzar: str = "", ahora: datetime = None, ruta_mem: 
     tipo, motivo = elegido
     log(f"   → reel «{tipo}»: {motivo}")
     h24 = horas_chivilcoy(series["Chivilcoy"], ahora, 24)
-    if tipo == "lluvia_horas":
+    if tipo == "pronostico":
+        from agro import pronostico_zona as PZ
+        prons = PZ.pronosticos(ahora, get, log)
+        if not prons.get("Chivilcoy"):
+            inf["estado"] = "sin_pronostico"
+            guardar(mem, ruta_mem, ahora)
+            return inf
+        mapa = ML.lluvia(ahora, ML.HORAS, get, log) if PZ.con_mapa(prons) else None
+        tema = PZ.tema(prons, ahora, mapa)
+    elif tipo == "lluvia_horas":
         datos_ = grilla_horaria(ahora, HORAS, get, log)
         if not datos_:
             inf["estado"] = "sin_pronostico"
@@ -654,7 +681,7 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
     ap.add_argument("--publicar", action="store_true")
-    ap.add_argument("--forzar", default="", help="lluvia_horas, llovio, calor o helada")
+    ap.add_argument("--forzar", default="", help="pronostico, lluvia_horas, llovio, calor o helada")
     a = ap.parse_args()
     inf = corrida(a.publicar, a.forzar)
     print(informe(inf))

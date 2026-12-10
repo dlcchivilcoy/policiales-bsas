@@ -9,7 +9,8 @@ from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.stdout.reconfigure(encoding="utf-8")
-
+
+os.environ["AGRO_PRONOSTICO"] = "0"   # 10/12/2026: acá la mecánica de antes; el pronóstico, en test_pronostico_zona
 from agro import reel_tiempo as RT  # noqa: E402
 
 RT.SALIDA = Path(tempfile.mkdtemp()) / "salida"   # que la prueba no deje carpetas en salida_agro

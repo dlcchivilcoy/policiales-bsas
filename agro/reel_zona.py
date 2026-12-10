@@ -705,7 +705,10 @@ def temas_disponibles(af: dict, hoy) -> dict:
 def elegir_tema(mem: dict, disponibles: dict, hoy, lluvia_mm: float | None = None) -> str | None:
     """El tema de hoy: la lluvia si viene fuerte; si no, El Niño (cada DIAS_SIN_REPETIR días); si no, el de
     ArgenFields usado hace más tiempo (nunca antes de DIAS_SIN_REPETIR días)."""
-    if lluvia_mm is not None and lluvia_mm >= lluvia_min():
+    # 10/12/2026: con el pronóstico de la zona de las 11:05 (agro/pronostico_zona.py), que trae el mapa de lluvia,
+    # este reel ya no repite la lluvia: va un tema de datos.
+    from agro import pronostico_zona as PZ
+    if lluvia_mm is not None and lluvia_mm >= lluvia_min() and not PZ.activo():
         return "lluvia"
     usos = ultimo_uso(mem)
     # 24/11/2026: un informe semanal del MAGyP que todavía no salió va primero (es la novedad de la semana).
