@@ -25937,66 +25937,6 @@
   },
   "elegidas": [
     {
-      "id": "4a247d45a452",
-      "cuando": "2026-12-02T14:01-03:00",
-      "titulo_original": "Tras desprenderse de Vassalli, Las Camelias vuelve a apostar fuerte en la industria avícola: Adquirió el frigorífico entrerriano Fepasa, que fue recuperado por un piloto de rally y hoy faena 80.000 pollos a diario",
-      "descripcion": "En el año de su aniversario número 90, la avícola Las Camelias acaba de concretar la compra del Frigorífico Entrerriano de Productores Avícolas SA (Fepasa), otra entidad también histórica que opera en Concepción del Uruguay. Tras desprenderse recientemente de Vasalli, en lo que fue un intento de rec",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/tras-desprenderse-de-vassalli-las-camelias-vuelve-a-apostar-fuerte-en-la-industria-avicola-adquirio-el-frigorifico-entrerriano-fepasa-que-fue-recuperado-por-un-piloto-de-rally-y-hoy-faena-80-000-po/",
-      "titular": "Las Camelias compra el frigorífico avícola Fepasa en Entre Ríos",
-      "volanta": "Empresas",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 16,
-        "cercania_pba": 8,
-        "interes_productores": 10,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 64,
-        "commercial_score": 60,
-        "subtema": "empresas",
-        "tema": "frigorífico fepasa",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Compra importante en la industria avícola que afecta al sector ganadero y de carnes.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          57,
-          72
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": true
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-02T14:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "acaeaf44-86aa-46e0-b4f0-f7db27c75827",
-          "slug": "las-camelias-compro-el-frigorifico-fepasa-y-apuesta-fuerte-a-la-148905",
-          "url": "https://www.diariolacampaña.com.ar/n/las-camelias-compro-el-frigorifico-fepasa-y-apuesta-fuerte-a-la-148905",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "17969004090209140",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_4a247d45a452_portada.jpg"
-    },
-    {
       "id": "c34603e909e1",
       "cuando": "2026-12-02T16:30-03:00",
       "titulo_original": "El Niño se hará sentir en el verano: prevén lluvias abundantes en gran parte de la región agrícola para el próximo trimestre",
@@ -33370,46 +33310,9 @@
       "cuando": "2026-12-09T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-10T13:21:29-03:00",
+  "actualizado": "2026-12-10T14:01:07-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-02T14:00:00-03:00": {
-      "dia": "2026-12-02",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Por dónde anda laburando el equipo esta semana?",
-          "opciones": [],
-          "publico": "contratistas",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18386318128240451"
-            },
-            "facebook": {
-              "id": "3208479722693712"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18386318128240451"
-              },
-              "facebook": {
-                "id": "3208479722693712"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-02T14:40:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -35808,6 +35711,43 @@
         },
         "facebook": {
           "omitido": "el Facebook de agro ya tiene 5 posteos en 24 h (tope 6, 2 reservados para lo propio)"
+        }
+      }
+    },
+    "2026-12-10T14:00:00-03:00": {
+      "dia": "2026-12-10",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué lote te tocó arrancar primero?",
+          "opciones": [],
+          "publico": "contratistas",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18137661346829903"
+            },
+            "facebook": {
+              "id": "1499509762129295"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18137661346829903"
+              },
+              "facebook": {
+                "id": "1499509762129295"
+              }
+            }
+          ]
         }
       }
     }
