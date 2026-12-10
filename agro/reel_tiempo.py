@@ -106,6 +106,8 @@ def guardar(mem: dict, ruta: Path = None, ahora: datetime = None) -> None:
     ruta = Path(ruta or MEMORIA)
     ruta.parent.mkdir(parents=True, exist_ok=True)
     mem["reels"] = (mem.get("reels") or [])[-60:]
+    if mem.get("alertas_rojas"):                           # las últimas 30 alertas rojas (reels/alerta_roja.py)
+        mem["alertas_rojas"] = dict(list(mem["alertas_rojas"].items())[-30:])
     if ahora:                                              # el registro guarda 4 días
         limite = (ahora - timedelta(days=4)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H")
         mem["registro"] = {h: v for h, v in (mem.get("registro") or {}).items() if h >= limite}
@@ -542,17 +544,30 @@ def que_toca(mem: dict, ahora: datetime, series: dict) -> list:
 
 
 def corrida(publicar: bool, forzar: str = "", ahora: datetime = None, ruta_mem: Path = None, get=None,
-            log=print, publicador=None, armar=None, videos_fn=None) -> dict:
+            log=print, publicador=None, armar=None, videos_fn=None, alertas_fn=None, alerta_kw: dict = None) -> dict:
     ahora = ahora or datetime.now(TZ_AR)
     inf = {"cuando": ahora.isoformat(timespec="minutes"), "publicar": publicar, "estado": ""}
     if not activo():
         inf["estado"] = "apagado"
         return inf
     mem = cargar(ruta_mem)
+    # 10/12/2026: ALERTA ROJA del SMN para Chivilcoy → reel en @diarioyradio (reels/alerta_roja.py). Va primero y
+    # aparte: no depende de MET Norway ni cuenta en el tope de los reels de agro. Una falla no frena la vigía.
+    if alertas_fn is not None or get is None:
+        try:
+            from agro import mercado as M
+            from reels import alerta_roja as AR
+            alertas = (alertas_fn or M.alertas)()
+            inf["alerta_roja"] = AR.correr(mem, alertas, publicar, SALIDA / f"alerta_roja_{ahora:%Y-%m-%d_%H%M}",
+                                           ahora, log, **(alerta_kw or {}))
+        except Exception as e:                            # noqa: BLE001
+            inf["alerta_roja"] = {"estado": "fallo", "error": f"{type(e).__name__}: {str(e)[:200]}"}
+            log(f"   alerta roja: {inf['alerta_roja']['error']}")
     series = series_lugares(get)
     if not series.get("Chivilcoy"):
         inf["estado"] = "sin_pronostico"
         log("MET Norway no contestó")
+        guardar(mem, ruta_mem, ahora)
         return inf
     anotar(mem, series, ahora)
     llov = llovido(mem, ahora, 24)
@@ -623,6 +638,7 @@ def corrida(publicar: bool, forzar: str = "", ahora: datetime = None, ruta_mem: 
 
 def informe(inf: dict) -> str:
     l = [f"## Vigía del tiempo ({inf.get('cuando')})", "", f"- Estado: {inf.get('estado')}",
+         f"- Alerta roja (@diarioyradio): {(inf.get('alerta_roja') or {}).get('estado') or '—'}",
          f"- Candidatos: {', '.join(f'{t} ({m})' for t, m in inf.get('candidatos') or []) or '—'}"]
     if inf.get("reel"):
         l.append(f"- Reel «{inf.get('tipo')}»: {inf['reel']['duracion']:.0f} s")

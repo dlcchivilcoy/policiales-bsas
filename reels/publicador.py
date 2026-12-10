@@ -657,8 +657,10 @@ HORAS_IG_PRUEBA = 12          # la tanda de la noche (19:00-22:00); la de ayer y
 # igual (foto con link). Como ya van de prueba, la fila de prueba de aparte (ig_prueba) no se usa. Instagram acepta
 # unos 11 reels de prueba por día: estos 6 van primero y los nacionales de prueba bajan a 5 (nacionales/prueba.py).
 # POL_IG_PRUEBA=0 vuelve al carrusel.
+# 10/12/2026, a la noche (el editor: «pasame los policiales de la zona devuelta a feed en mismo horario que antes»):
+# APAGADO, vuelven al carrusel del feed a las 23. POL_IG_PRUEBA=1 los pasa a reel de prueba.
 def pol_ig_prueba() -> bool:
-    return (os.environ.get("POL_IG_PRUEBA") or "1").strip() != "0"
+    return (os.environ.get("POL_IG_PRUEBA") or "0").strip() == "1"
 
 
 def ig_prueba_policiales() -> int:

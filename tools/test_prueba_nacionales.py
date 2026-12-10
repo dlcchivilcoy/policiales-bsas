@@ -12,6 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 # lo nuevo (ciudades elegidas, policiales como reel de prueba) se prueba en test_ciudades_prueba.
 os.environ["POL_IG_PRUEBA"] = "0"
 os.environ["POL_PARTIDOS"] = "todos"
+os.environ["NAC_PRUEBA_TARDE_CUANTOS"] = "3"
 sys.stdout.reconfigure(encoding="utf-8")
 os.environ.setdefault("VIDEO_CONTROL", "0")
 

@@ -112,7 +112,7 @@ def cuantos() -> int:
 
 
 def _zona_de_prueba() -> bool:
-    return (os.environ.get("POL_IG_PRUEBA") or "1").strip() != "0"
+    return (os.environ.get("POL_IG_PRUEBA") or "0").strip() == "1"
 
 
 def total_dia() -> int:
@@ -138,6 +138,11 @@ VIRALES_DEFAULT = 0
 # policiales». Los virales quedan en 0 (NAC_PRUEBA_VIRALES_CUANTOS los vuelve) y sale la corrida «tarde»: policiales
 # nacionales con video y los mismos ganchos, 3 turnos (16:00, 16:25, 16:50). Las 20:00 completan hasta 8: 11 por día.
 TARDE_DEFAULT = 3
+# 10/12/2026 (informe del 30/11 al 6/12: a las 16 la mediana fue 1.842 vistas y ninguno quedó en cero; de 20 a 22,
+# 1.300 y 7 casi en cero). El editor: «aumentá reels de prueba nacionales en mejores horarios o probá mitad y
+# mitad»: con los policiales de la zona de vuelta en el feed, los 11 del día son nacionales, 6 a la tarde (16:00 a
+# 18:05, cada 25 min) y 5 a las 20.
+TARDE_MITAD = 6
 
 
 def cuantos_de(grupo: str, mem: dict, dia: str) -> int:
@@ -145,7 +150,7 @@ def cuantos_de(grupo: str, mem: dict, dia: str) -> int:
     if grupo == "virales":
         return _entero("NAC_PRUEBA_VIRALES_CUANTOS", VIRALES_DEFAULT)
     if grupo == "tarde":
-        return _entero("NAC_PRUEBA_TARDE_CUANTOS", TARDE_DEFAULT)
+        return _entero("NAC_PRUEBA_TARDE_CUANTOS", TARDE_DEFAULT if _zona_de_prueba() else TARDE_MITAD)
     base = cuantos()
     if grupo == "policiales" and _zona_de_prueba():
         base = _entero("NAC_PRUEBA_POLICIALES_CUANTOS", POLICIALES_CON_ZONA)

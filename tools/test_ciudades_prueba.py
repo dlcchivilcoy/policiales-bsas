@@ -47,8 +47,9 @@ os.environ.pop("POL_PARTIDOS")
 chequear("los nacionales de prueba priorizan solo las ciudades elegidas",
          PR._zona_cerca().search("robo en bragado") and not PR._zona_cerca().search("robo en san andres de giles"))
 
-# Policiales de la zona → reel de prueba en Instagram.
-chequear("de fábrica, policiales en Instagram como reel de prueba", PB.pol_ig_prueba())
+# Policiales de la zona → reel de prueba en Instagram (10/12 a la noche: de fábrica, de vuelta al feed).
+chequear("de fábrica, policiales de la zona en el feed (carrusel)", not PB.pol_ig_prueba())
+os.environ["POL_IG_PRUEBA"] = "1"
 llamadas = []
 PB.publicar_reel_prueba_instagram = lambda pz, mp4, n: llamadas.append("prueba") or {"id": "1", "prueba": {}}
 PB.publicar_instagram = lambda pz, mp4, n: llamadas.append("carrusel") or {"id": "2"}
@@ -57,14 +58,23 @@ from pathlib import Path  # noqa: E402
 res = PB._publicar_red("instagram", {}, Path("x.mp4"), Path("."), "")
 chequear("Instagram sale como reel de prueba, no como carrusel",
          llamadas == ["prueba"] and res.get("formato") == "reel de prueba")
-os.environ["POL_IG_PRUEBA"] = "0"
+os.environ.pop("POL_IG_PRUEBA")
 llamadas.clear()
 PB._publicar_red("instagram", {}, Path("x.mp4"), Path("."), "")
-chequear("POL_IG_PRUEBA=0 vuelve al carrusel", llamadas == ["carrusel"])
-os.environ.pop("POL_IG_PRUEBA")
+chequear("sin POL_IG_PRUEBA, al carrusel", llamadas == ["carrusel"])
 
-# El cupo de prueba: 6 de la zona + 5 nacionales (3 a la tarde y 2 a las 20).
+# Con la zona en el feed: los 11 de prueba son nacionales, mitad y mitad (6 a la tarde y 5 a las 20).
 mem = {"piezas": {}}
+_hechos = PR.hechos_hoy
+PR.hechos_hoy = lambda m, g, d: 6 if g == "tarde" else 0
+chequear("mitad y mitad: 6 a la tarde y 5 a las 20 (11 por día)",
+         PR.total_dia() == 11 and PR.cuantos_de("tarde", mem, "x") == 6 and PR.cuantos_de("policiales", mem, "x") == 5)
+PR.hechos_hoy = lambda m, g, d: 4 if g == "tarde" else 0
+chequear("si a la tarde salieron 4, a las 20 completan 7", PR.cuantos_de("policiales", mem, "x") == 7)
+PR.hechos_hoy = _hechos
+
+# El cupo de prueba con la zona como reel de prueba (POL_IG_PRUEBA=1): 6 de la zona + 5 nacionales.
+os.environ["POL_IG_PRUEBA"] = "1"
 chequear("nacionales de prueba: 5 por día (3 a la tarde, 2 a las 20)",
          PR.total_dia() == 5 and PR.cuantos_de("tarde", mem, "2026-12-10") == 3
          and PR.cuantos_de("policiales", mem, "2026-12-10") >= 2)
@@ -74,6 +84,7 @@ chequear("con los 3 de la tarde hechos, a las 20 salen 2", PR.cuantos_de("polici
 PR.hechos_hoy = lambda m, g, d: 1 if g == "tarde" else 0
 chequear("si a la tarde salió 1, a las 20 completan 4", PR.cuantos_de("policiales", mem, "2026-12-10") == 4)
 PR.hechos_hoy = _hechos
+os.environ.pop("POL_IG_PRUEBA")
 
 print(f"\n--- {total - len(fallas)}/{total} correctos ---")
 sys.exit(1 if fallas else 0)
