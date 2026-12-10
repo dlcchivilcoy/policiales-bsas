@@ -25,6 +25,11 @@ repite ni en estas corridas ni en las de nacionales.
 25/11/2026: los VIRALES quedan en 0 (rendían 0,03) y se suma la corrida TARDE (cron-job.org a las 15:35):
 policiales nacionales con video, turnos 16:00, 16:25 y 16:50.
 
+10/12/2026: cada reel de prueba sale además como SHORT de YouTube, programado para la noche (desde las 21, cada 20
+min; meta_short arma título, descripción y etiquetas para el buscador); los de las 20 vuelven a la página de Facebook
+(NAC_PRUEBA_FB_NOCHE), y la corrida de las 20 suma 3 policiales virales más, TN primero, solo para YouTube y Facebook
+(NAC_PRUEBA_NOCHE_EXTRA). El video va sin la placa de cierre del medio (reels/placa_medio.py).
+
 `python -m nacionales.prueba --grupo virales|policiales|tarde [--publicar]`. NAC_PRUEBA_CUANTOS (5),
 NAC_PRUEBA_PASO_MIN (25), NAC_PRUEBA_VIRALES_HORA (18:00), NAC_PRUEBA_POLICIALES_HORA (20:00).
 """
@@ -33,7 +38,8 @@ from __future__ import annotations
 import argparse
 import hashlib
 import os
-from datetime import datetime, timedelta
+import re
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from nacionales import agenda as AG
@@ -321,8 +327,9 @@ def _tiene_video(c: dict, leer) -> bool:
 
 
 def grupo_de(pieza: dict) -> str:
-    """El grupo de una pieza de la memoria: los de la tarde se anotan como «policiales» con su franja."""
-    return "tarde" if pieza.get("prueba_franja") == "tarde" else (pieza.get("prueba") or "")
+    """El grupo de una pieza de la memoria: los de la tarde y los extra de la noche se anotan como «policiales» con
+    su franja."""
+    return pieza["prueba_franja"] if pieza.get("prueba_franja") in ("tarde", "noche") else (pieza.get("prueba") or "")
 
 
 def hechos_hoy(mem: dict, grupo: str, dia: str) -> int:
@@ -331,8 +338,118 @@ def hechos_hoy(mem: dict, grupo: str, dia: str) -> int:
                and (p.get("ig_prueba") or {}).get("estado") in ("ok", "sin_confirmar", "simulado"))
 
 
-def publicar_prueba(pieza: dict, caption: str) -> dict:
-    """Sube el video (y la portada) al Release y lo publica como reel de prueba."""
+# =============================================================================
+# YouTube y Facebook a la NOCHE (10/12/2026)
+# =============================================================================
+# El editor: «priorizá la carga de Shorts de policiales de TN virales para sumar seguidores en mi YouTube; si hace
+# falta aumentá la cantidad y ponelo en el mejor horario, calculo que a la noche» y «alguna idea para sumar
+# seguidores en Facebook: quizás más reels virales policiales en el mejor horario, también nocturno».
+# Lo medido ese día:
+# - YouTube (Radio del Centro, 371 Shorts del 12/11 al 10/12): lo publicado de 22 a 00 tuvo medianas de 256 a 508
+#   vistas; de 13 a 17, de 4 a 21. El canal de referencia que pidió mirar el editor (8.470 suscriptores, solo se
+#   leyeron sus números públicos): sus Shorts que explotan son momentos filmados, cortos (12 a 30 s), con un título que
+#   cuenta la escena; los de policiales, ladrones filmados o atrapados por los vecinos.
+# - Facebook (@diarioyradio, 490 reels en 30 días): de 21 a 23 h las medianas más altas (543, 408, 737); el día que más
+#   seguidores sumó la página (146, el 30/11) vino detrás del reel nacional de «los príncipes del corte» (258.000
+#   vistas, publicado a las 22).
+# Por eso: (1) cada reel de prueba sale también como SHORT, programado para la noche (desde las 21, cada 20 min);
+# (2) los de las 20 a 22 vuelven a la página de Facebook; (3) la corrida de las 20 suma NOCHE_EXTRA policiales
+# virales más (TN primero, el hecho filmado) solo para YouTube y Facebook, que no tienen el tope de 11 de Instagram.
+NOCHE_EXTRA_DEFAULT = 3
+NOCHE_PASO_MIN = 15           # entre los extra de la noche
+NOCHE_FIN = "22:58"           # los policiales de la zona arrancan en Facebook a las 23
+YT_NOCHE_DESDE = "21:00"
+YT_NOCHE_PASO_MIN = 20
+
+
+def prueba_a_youtube() -> bool:
+    """NAC_PRUEBA_YT=0 apaga los Shorts de los reels de prueba."""
+    return (os.environ.get("NAC_PRUEBA_YT") or "1").strip() != "0"
+
+
+def noche_extra() -> int:
+    return _entero("NAC_PRUEBA_NOCHE_EXTRA", NOCHE_EXTRA_DEFAULT)
+
+
+def shorts_de_prueba_hoy(mem: dict, dia: str) -> int:
+    """Shorts de reels de prueba ya subidos (o programados) hoy: dan el lugar en la fila de la noche."""
+    return sum(1 for p in mem["piezas"].values()
+               if p.get("prueba") and p.get("dia") == dia and PA._ok(p.get("youtube")))
+
+
+def hora_short(ahora: datetime, orden: int) -> datetime | None:
+    """A qué hora sale el Short número `orden` (desde 0) del día: desde YT_NOCHE_DESDE, cada YT_NOCHE_PASO_MIN.
+    None = ya es de noche, sale en el momento."""
+    hhmm = (os.environ.get("NAC_PRUEBA_YT_DESDE") or "").strip() or YT_NOCHE_DESDE
+    try:
+        base = _a_las(ahora.date(), hhmm)
+    except ValueError:
+        base = _a_las(ahora.date(), YT_NOCHE_DESDE)
+    t = base + timedelta(minutes=_entero("NAC_PRUEBA_YT_PASO", YT_NOCHE_PASO_MIN) * orden)
+    return t if t > ahora + timedelta(minutes=15) else None
+
+
+# Palabras que no sirven de etiqueta de lugar (la volanta a veces es el tema: «Robo insólito»).
+_NO_LUGAR = F.rx(["robo", "insolito", "conmocion", "tragedia", "horror", "policiales", "video", "viral", "polemica",
+                  "drama", "escandalo", "crimen", "inseguridad", "urgente", "impactante", "increible"])
+
+
+def meta_short(pieza: dict, publicar_en: datetime | None = None) -> dict:
+    """Título, descripción y etiquetas del Short pensados para el buscador de YouTube. El título es el titular (ya
+    cuenta la escena, como los que explotan); la descripción arranca con la bajada (las palabras que se buscan),
+    sigue con el texto, invita a suscribirse y cierra con pocos hashtags (más de 15 hacen que YouTube los ignore
+    todos). Con `publicar_en`, el Short queda programado (privado hasta esa hora, como pide la API)."""
+    g = pieza["guion"]
+    titulo = " ".join(PUB._sin_angulos(g["titular"]).split()).rstrip(" .")
+    if len(titulo) > 100:
+        titulo = titulo[:99].rstrip() + "…"
+    volanta = " ".join((g.get("volanta") or "").split())
+    lugar = volanta if volanta and len(volanta) <= 30 and not _NO_LUGAR.search(F.norm(volanta)) else ""
+    frases = [f for f in (g.get("descripcion") or "").split("\n") if f.strip()]
+    partes = [g.get("bajada") or ""]
+    partes += [f for f in frases if F.norm(f) != F.norm(g.get("bajada") or "")][:3]
+    partes.append("🔔 Suscribite y activá la campanita para ver los videos policiales del día.")
+    partes.append(f"📲 Más noticias en {PA.WEB.SITIO}")
+    tags_hash = ["#Shorts", "#Policiales", "#NoticiasPoliciales"]
+    if lugar:
+        tags_hash.append("#" + re.sub(r"[^\w]", "", F.norm(lugar).title()))
+    tags_hash += [h for h in (g.get("hashtags") or []) if h.lower() not in {x.lower() for x in tags_hash}][:3]
+    tags_hash.append("#Argentina")
+    partes.append(" ".join(dict.fromkeys(tags_hash)))
+    desc = PUB._sin_angulos("\n\n".join(p.strip() for p in partes if p and p.strip()))[:4900]
+    etiquetas = []
+    for t in ([lugar] + [h.lstrip("#") for h in g.get("hashtags") or []]
+              + ["policiales", "noticias policiales", "inseguridad", "video viral", "noticias de hoy",
+                 "último momento", "Argentina"]):
+        if t and t.lower() not in {e.lower() for e in etiquetas} and sum(len(e) + 1 for e in etiquetas) + len(t) < 450:
+            etiquetas.append(t)
+    status = {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "embeddable": True,
+              "containsSyntheticMedia": False}
+    if publicar_en:
+        status.update(privacyStatus="private",
+                      publishAt=publicar_en.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"))
+    return {"snippet": {"title": titulo, "description": desc, "tags": etiquetas, "categoryId": PUB.YT_CATEGORIA,
+                        "defaultLanguage": "es", "defaultAudioLanguage": "es"},
+            "status": status}
+
+
+def publicar_short(pieza: dict, ahora: datetime, orden: int, subir=None) -> dict:
+    """El reel como Short de YouTube, programado para la noche. Respeta el tope de Shorts del día."""
+    largo = PUB.largo_para_short(pieza)
+    if largo:
+        return {"estado": "omitida", "detalle": largo}
+    cuando = hora_short(ahora, orden)
+    meta = meta_short(pieza, cuando)
+    res = PA._resultado(subir or PUB.publicar_youtube, pieza, Path(pieza["video"]["archivo"]), meta)
+    res["titulo"] = meta["snippet"]["title"]
+    res["sale"] = cuando.strftime("%H:%M") if cuando else "ya"
+    return res
+
+
+def publicar_prueba(pieza: dict, caption: str, grupo: str = "", orden_short: int | None = None,
+                    ahora: datetime | None = None) -> dict:
+    """Sube el video (y la portada) al Release y lo publica como reel de prueba. Además: el Short (programado para
+    la noche) y, si corresponde al grupo, el reel en Facebook."""
     marca = hashlib.sha1(pieza["url_original"].encode()).hexdigest()[:10]
     video = pieza.get("video") or {}
     subida = PA._resultado(PA.dejar_reel_prueba, Path(video["archivo"]), caption, marca, video.get("portada") or "")
@@ -340,15 +457,23 @@ def publicar_prueba(pieza: dict, caption: str) -> dict:
         return subida
     res = PA._resultado(PA.publicar_reel_prueba_url, subida["video_url"], caption, subida.get("portada_url") or "")
     salida = dict(subida, **res)
-    if prueba_a_facebook():
+    if prueba_a_facebook(grupo):
         salida["facebook"] = publicar_facebook(pieza, caption)
+    if orden_short is not None and prueba_a_youtube():
+        salida["youtube"] = publicar_short(pieza, ahora or PA._ahora(), orden_short)
     return salida
 
 
-def prueba_a_facebook() -> bool:
+def prueba_a_facebook(grupo: str = "") -> bool:
     """17/11/2026 (pedido del editor: «los reels de prueba de Instagram, ¿se pueden compartir al mismo tiempo en
     Facebook?»): cada reel de prueba sale también en la página de Facebook. Ahí es un reel NORMAL (Facebook no
-    tiene reels de prueba por la API): lo ven los seguidores de la página. NAC_PRUEBA_FB=0 lo apaga."""
+    tiene reels de prueba por la API): lo ven los seguidores de la página. NAC_PRUEBA_FB=0 lo apaga (el 25/11 quedó
+    en 0 como variable del repo, para dejarle lugar a las notas de la mañana en reel).
+    10/12/2026: los de la NOCHE (las 20 a 22 y los extra) van a Facebook con su propia llave, NAC_PRUEBA_FB_NOCHE
+    (prendida de fábrica): la página suma más seguidores con reels policiales de noche, y desde ese día las notas de
+    la mañana en Facebook volvieron a ser foto, así que hay lugar en el tope de 30 reels."""
+    if grupo in ("policiales", "noche"):
+        return (os.environ.get("NAC_PRUEBA_FB_NOCHE") or "1").strip() != "0"
     return (os.environ.get("NAC_PRUEBA_FB") or "1").strip() != "0"
 
 
@@ -365,27 +490,85 @@ def publicar_facebook(pieza: dict, caption: str, lugar=None, publicar_fn=None) -
     return PA._resultado(publicar_fn or PUB.publicar_facebook, pieza_fb, mp4, "")
 
 
+def publicar_noche(pieza: dict, caption: str, ahora: datetime, orden_short: int | None) -> dict:
+    """Un extra de la noche: Short (sale en el momento o programado) + reel en Facebook. Sin Instagram."""
+    res = {}
+    if prueba_a_youtube():
+        res["youtube"] = (publicar_short(pieza, ahora, orden_short) if orden_short is not None else
+                          {"estado": "cupo", "detalle": f"ya van {PUB.tope_youtube()} Shorts hoy"})
+    if prueba_a_facebook("noche"):
+        res["facebook"] = publicar_facebook(pieza, caption)
+    return res
+
+
+def orden_noche(cola: list) -> list:
+    """Los extra de la noche: TN primero (sus videos son cortos, verticales y del momento, como los Shorts que
+    explotan), después el hecho filmado, después los puntos."""
+    return sorted(cola, key=lambda c: ("TN" not in (c.get("fuentes") or [PO.fuente_de(c)]),
+                                       "el hecho filmado" not in (c.get("impacto_razones") or []),
+                                       -(c.get("puntos") or 0)))
+
+
+def _siguiente(cola: list, contadas: list, leer, carpeta, redactar, mem, publicar, ahora, informe, cuenta) -> tuple:
+    """(pieza armada, candidata) de la próxima nota de la cola que trae su video y pasa los controles, o (None, None)."""
+    while cola and cuenta[0] < INTENTOS_MAX:
+        c = cola.pop(0)
+        cuenta[0] += 1
+        if F.ya_contado(c, contadas):
+            continue
+        if not _tiene_video(c, leer):
+            informe["descartadas"].append({"titulo": c["titulo"], "motivo": "sin video propio"})
+            continue
+        try:
+            p = PA.armar(c, carpeta, redactar, leer)
+        except Exception as e:                       # noqa: BLE001 — la IA o el video: se sigue con otra
+            if PA.bloqueada_por_ia(e):
+                PA._descartar_bloqueada(c, mem, publicar, ahora, informe, e)
+            else:
+                informe["fallas"].append(f"no se pudo armar «{c['titulo'][:60]}»: {type(e).__name__}: {e}"[:300])
+            continue
+        motivo = ("" if p["guion"].get("apta") and p.get("formato") == "reel" and p.get("video_original")
+                  else (p["guion"].get("motivo") or (p.get("video_control") or {}).get("motivo")
+                        or "sin el video de la nota"))
+        if motivo:
+            informe["descartadas"].append({"titulo": c["titulo"], "motivo": motivo})
+            if publicar:
+                mem["descartadas"][c["url"]] = {"motivo": motivo, "cuando": ahora.isoformat(timespec="seconds")}
+            continue
+        return p, c
+    return None, None
+
+
 def corrida(grupo: str, publicar: bool, notas=None, leer_pagina=None, redactar=None, ahora_fn=None,
-            dormir=None, publicar_fn=None, guardia=None) -> dict:
+            dormir=None, publicar_fn=None, guardia=None, noche_fn=None) -> dict:
     ahora_fn = ahora_fn or PA._ahora
     dormir = dormir or PA._dormir
-    publicar_fn = publicar_fn or publicar_prueba
     ahora = ahora_fn()
     dia = ahora.date().isoformat()
     informe = {"modo": f"prueba_{grupo}", "cuando": ahora.isoformat(timespec="seconds"), "publicar": publicar,
                "piezas": [], "descartadas": [], "fallas": [], "avisos": []}
     mem = PA.cargar()
+    def orden_short():
+        """El lugar del próximo Short en la fila de la noche, o None si ya se llegó al tope de Shorts del día."""
+        return shorts_de_prueba_hoy(mem, dia) if PA._shorts_hoy(mem, dia) < PUB.tope_youtube() else None
+
+    if publicar_fn is None:
+        def publicar_fn(p, cap):
+            return publicar_prueba(p, cap, grupo, orden_short(), ahora_fn())
+    noche_fn = noche_fn or (lambda p, cap: publicar_noche(p, cap, ahora_fn(), orden_short()))
     total = cuantos_de(grupo, mem, dia)
     faltan = total - hechos_hoy(mem, grupo, dia)
     plan = turnos(grupo, ahora, max(0, faltan), total)
     informe["turnos"] = [t.strftime("%H:%M") for t in plan]
-    if not plan:
+    extra = (max(0, noche_extra() - hechos_noche(mem, dia)) if grupo == "policiales" else 0)
+    if not plan and not extra:
         informe["estado"] = "nada" if faltan <= 0 else "fuera_de_hora"
         return informe
-    if plan[0] - ahora > timedelta(minutes=anticipo_min()):
+    primero = plan[0] if plan else franja(grupo, ahora.date(), total)[0]
+    if primero - ahora > timedelta(minutes=anticipo_min()):
         informe["estado"] = "temprano"
-        informe["avisos"].append(f"llegó {(plan[0] - ahora).total_seconds() / 3600:.1f} h antes del primer turno "
-                                 f"({plan[0]:%H:%M}): no se hace nada")
+        informe["avisos"].append(f"llegó {(primero - ahora).total_seconds() / 3600:.1f} h antes del primer turno "
+                                 f"({primero:%H:%M}): no se hace nada")
         return informe
     # Una sola corrida por día y grupo: la de cron-job.org o la de respaldo de GitHub, la primera que llega.
     if guardia is None and publicar and os.environ.get("GITHUB_ACTIONS") == "true":
@@ -400,7 +583,7 @@ def corrida(grupo: str, publicar: bool, notas=None, leer_pagina=None, redactar=N
     informe["candidatas"] = len(cands)
     cola = PA.elegir(cands, mem, len(cands), ahora)
     print(f"Reels de prueba de {grupo}: {len(cands)} candidatas, {len(cola)} nuevas; turnos "
-          f"{', '.join(informe['turnos'])}", flush=True)
+          f"{', '.join(informe['turnos'])}" + (f" y {extra} extra de la noche" if extra else ""), flush=True)
     paginas = {}
 
     def leer(url):
@@ -409,35 +592,25 @@ def corrida(grupo: str, publicar: bool, notas=None, leer_pagina=None, redactar=N
         return paginas[url]
 
     carpeta = PA.SALIDA / f"prueba_{grupo}_{ahora:%Y-%m-%d_%H%M}"
-    contadas, intentos, ultimo = [], 0, None
+    contadas, cuenta, ultimo = [], [0], None
+
+    def anotar(pieza, c, registro, res):
+        nonlocal ultimo
+        informe["piezas"].append(registro)
+        contadas.append({"titulo": pieza["guion"]["titular"], "tema": c.get("tema") or []})
+        ultimo = ahora_fn()
+        fb, yt = res.get("facebook") or {}, registro.get("youtube") or {}
+        print(f"  [{registro.get('prueba_franja') or grupo}] {registro['titular'][:70]}: {res.get('estado') or ''} "
+              f"{res.get('id') or res.get('error') or ''}"
+              + (f" · Facebook: {fb.get('estado')} {fb.get('id') or fb.get('error') or fb.get('detalle') or ''}" if fb else "")
+              + (f" · YouTube: {yt.get('estado')} {yt.get('id') or yt.get('error') or yt.get('detalle') or ''}"
+                 f" (sale {yt.get('sale', '')})" if yt else ""), flush=True)
+        if publicar:
+            mem["piezas"][c["url"]] = registro
+            PA.guardar(mem)
+
     for turno in plan:
-        pieza = c = None
-        while cola and intentos < INTENTOS_MAX:
-            c = cola.pop(0)
-            intentos += 1
-            if F.ya_contado(c, contadas):
-                continue
-            if not _tiene_video(c, leer):
-                informe["descartadas"].append({"titulo": c["titulo"], "motivo": "sin video propio"})
-                continue
-            try:
-                p = PA.armar(c, carpeta, redactar, leer)
-            except Exception as e:                   # noqa: BLE001 — la IA o el video: se sigue con otra
-                if PA.bloqueada_por_ia(e):
-                    PA._descartar_bloqueada(c, mem, publicar, ahora, informe, e)
-                else:
-                    informe["fallas"].append(f"no se pudo armar «{c['titulo'][:60]}»: {type(e).__name__}: {e}"[:300])
-                continue
-            motivo = ("" if p["guion"].get("apta") and p.get("formato") == "reel" and p.get("video_original")
-                      else (p["guion"].get("motivo") or (p.get("video_control") or {}).get("motivo")
-                            or "sin el video de la nota"))
-            if motivo:
-                informe["descartadas"].append({"titulo": c["titulo"], "motivo": motivo})
-                if publicar:
-                    mem["descartadas"][c["url"]] = {"motivo": motivo, "cuando": ahora.isoformat(timespec="seconds")}
-                continue
-            pieza = p
-            break
+        pieza, c = _siguiente(cola, contadas, leer, carpeta, redactar, mem, publicar, ahora, informe, cuenta)
         if pieza is None:
             informe["avisos"].append(f"no hubo más notas con video: salieron {len(informe['piezas'])}")
             break
@@ -453,6 +626,10 @@ def corrida(grupo: str, publicar: bool, notas=None, leer_pagina=None, redactar=N
         caption = PA.caption_instagram(pieza["guion"])
         if not publicar:
             res = {"estado": "simulado", "texto": caption}
+            if prueba_a_youtube():
+                res["youtube"] = {"estado": "simulado", "titulo": meta_short(pieza)["snippet"]["title"],
+                                  "sale": (hora_short(ahora_fn(), shorts_de_prueba_hoy(mem, dia)
+                                                      + len(informe["piezas"])) or ahora_fn()).strftime("%H:%M")}
         elif (lugar := PA._lugar_ig()) and lugar[0] <= 0:
             informe["avisos"].append(f"la cuenta ya usó {lugar[1]} de sus {lugar[2]} posteos de 24 h")
             break
@@ -460,29 +637,59 @@ def corrida(grupo: str, publicar: bool, notas=None, leer_pagina=None, redactar=N
             res = publicar_fn(pieza, caption)
         res = dict(res, formato="reel de prueba", para=objetivo.strftime("%H:%M"),
                    cuando=res.get("cuando") or ahora_fn().isoformat(timespec="seconds"))
+        yt = res.pop("youtube", None)
         registro = PA._registro(pieza, {"ig_prueba": res}, dia, objetivo.strftime("%H:%M"))
+        if yt:
+            registro["youtube"] = yt
         registro["prueba"] = "policiales" if grupo == "tarde" else grupo
         if grupo == "tarde":
             registro["prueba_franja"] = "tarde"
-        informe["piezas"].append(registro)
-        contadas.append({"titulo": pieza["guion"]["titular"], "tema": c.get("tema") or []})
-        ultimo = ahora_fn()
-        fb = res.get("facebook") or {}
-        print(f"  [{grupo}] {registro['titular'][:70]}: {res.get('estado')} {res.get('id') or res.get('error') or ''}"
-              + (f" · Facebook: {fb.get('estado')} {fb.get('id') or fb.get('error') or fb.get('detalle') or ''}" if fb else ""),
-              flush=True)
-        if publicar:
-            mem["piezas"][c["url"]] = registro
-            PA.guardar(mem)
-            if res.get("estado") == "fallo" and PUB._es_tope_de_prueba(res.get("error")):
-                informe["avisos"].append("Instagram no acepta más reels de prueba por hoy (tope de la API)")
+        anotar(pieza, c, registro, res)
+        if publicar and res.get("estado") == "fallo" and PUB._es_tope_de_prueba(res.get("error")):
+            informe["avisos"].append("Instagram no acepta más reels de prueba por hoy (tope de la API)")
+            break
+
+    # Los EXTRA de la noche (solo la corrida de las 20): YouTube + Facebook, sin Instagram.
+    if extra and (prueba_a_youtube() or prueba_a_facebook("noche")):
+        cola = orden_noche(cola)
+        fin = _a_las(ahora.date(), (os.environ.get("NAC_PRUEBA_NOCHE_FIN") or "").strip() or NOCHE_FIN)
+        for k in range(extra):
+            pieza, c = _siguiente(cola, contadas, leer, carpeta, redactar, mem, publicar, ahora, informe, cuenta)
+            if pieza is None:
+                informe["avisos"].append(f"extra de la noche: no hubo más notas con video ({k} de {extra})")
                 break
+            objetivo = (ultimo + timedelta(minutes=NOCHE_PASO_MIN)) if ultimo else ahora_fn()
+            espera = (objetivo - ahora_fn()).total_seconds()
+            if espera > 0 and (publicar or dormir is not PA._dormir):
+                print(f"  esperando {espera / 60:.1f} min al extra de las {objetivo:%H:%M}…", flush=True)
+                dormir(espera)
+            if publicar and ahora_fn() > fin:
+                informe["avisos"].append(f"extra de la noche: se pasó de las {fin:%H:%M}")
+                break
+            caption = PA.caption_instagram(pieza["guion"])
+            if publicar:
+                res = noche_fn(pieza, caption)
+            else:
+                res = {"youtube": {"estado": "simulado", "titulo": meta_short(pieza)["snippet"]["title"]},
+                       "facebook": {"estado": "simulado", "texto": caption}}
+            registro = PA._registro(pieza, {k2: v for k2, v in res.items() if v}, dia, objetivo.strftime("%H:%M"))
+            registro.update(prueba="policiales", prueba_franja="noche")
+            anotar(pieza, c, registro, res)
     if publicar:
         PA.guardar(mem)
-    ok = sum(1 for p in informe["piezas"] if (p.get("ig_prueba") or {}).get("estado") in ("ok", "sin_confirmar",
-                                                                                          "simulado"))
+    ok = sum(1 for p in informe["piezas"]
+             if (p.get("ig_prueba") or {}).get("estado") in ("ok", "sin_confirmar", "simulado")
+             or (p.get("prueba_franja") == "noche" and (PA._ok(p.get("youtube")) or PA._ok(p.get("facebook"))
+                                                       or (p.get("youtube") or {}).get("estado") == "simulado")))
     informe["estado"] = "ok" if ok else "sin_piezas"
     return informe
+
+
+def hechos_noche(mem: dict, dia: str) -> int:
+    """Los extra de la noche que ya salieron hoy (a YouTube o a Facebook)."""
+    return sum(1 for p in mem["piezas"].values()
+               if p.get("prueba_franja") == "noche" and p.get("dia") == dia
+               and (PA._ok(p.get("youtube")) or PA._ok(p.get("facebook"))))
 
 
 def resumen(inf: dict) -> str:

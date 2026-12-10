@@ -15,6 +15,8 @@ os.environ["POL_PARTIDOS"] = "todos"
 os.environ["NAC_PRUEBA_TARDE_CUANTOS"] = "3"
 sys.stdout.reconfigure(encoding="utf-8")
 os.environ.setdefault("VIDEO_CONTROL", "0")
+# Los extra de la noche (10/12/2026) se prueban aparte, al final.
+os.environ["NAC_PRUEBA_NOCHE_EXTRA"] = "0"
 
 from nacionales import pasada as PA  # noqa: E402
 from nacionales import prueba as PR  # noqa: E402
@@ -273,6 +275,67 @@ os.environ["NAC_PRUEBA_FB"] = "0"
 chequear("NAC_PRUEBA_FB=0 lo apaga", not PR.prueba_a_facebook())
 os.environ.pop("NAC_PRUEBA_FB")
 chequear("viene prendido", PR.prueba_a_facebook())
+
+# --- 10/12/2026: Shorts a la noche, Facebook de noche y los extra de la noche ------------------------------
+_ahora = a("16:00")
+chequear("Short de la tarde: programado a las 21:00, el siguiente 21:20",
+         PR.hora_short(_ahora, 0).strftime("%H:%M") == "21:00" and PR.hora_short(_ahora, 1).strftime("%H:%M") == "21:20")
+chequear("Short de noche (ya pasaron las 21): sale en el momento", PR.hora_short(a("21:30"), 0) is None)
+chequear("el 8.º Short del día sale 23:20", PR.hora_short(a("20:00"), 7).strftime("%H:%M") == "23:20")
+_pz_seo = {"guion": {"titular": "Grabaron a un ladrón que se trepaba a robar cables en Quilmes", "volanta": "Quilmes",
+                     "bajada": "Las cámaras lo registraron cuatro noches seguidas.", "descripcion": "Lo atraparon los vecinos.",
+                     "hashtags": ["#Robo"], "seccion": "Policiales"}}
+_m = PR.meta_short(_pz_seo, _ahora.replace(hour=21))
+chequear("SEO: el título es el titular", _m["snippet"]["title"].startswith("Grabaron a un ladrón"))
+chequear("SEO: la descripción arranca con la bajada e invita a suscribirse",
+         _m["snippet"]["description"].startswith("Las cámaras") and "Suscribite" in _m["snippet"]["description"])
+chequear("SEO: hashtags pocos, con #Shorts y el lugar",
+         "#Shorts" in _m["snippet"]["description"] and "#Quilmes" in _m["snippet"]["description"]
+         and _m["snippet"]["description"].count("#") <= 8)
+chequear("SEO: etiquetas con el lugar y policiales", "Quilmes" in _m["snippet"]["tags"] and "policiales" in _m["snippet"]["tags"])
+chequear("programado: privado con publishAt en UTC (21 h de acá = 00 UTC)",
+         _m["status"]["privacyStatus"] == "private" and _m["status"]["publishAt"].endswith("T00:00:00.000Z"))
+chequear("sin hora: público", PR.meta_short(_pz_seo)["status"]["privacyStatus"] == "public")
+_pz_seo["guion"]["volanta"] = "Robo insólito"
+chequear("una volanta que no es lugar no va de etiqueta", "#RoboInsolito" not in PR.meta_short(_pz_seo)["snippet"]["description"])
+chequear("Facebook de noche prendido aunque NAC_PRUEBA_FB=0", (os.environ.__setitem__("NAC_PRUEBA_FB", "0") or True)
+         and PR.prueba_a_facebook("policiales") and not PR.prueba_a_facebook("tarde"))
+os.environ["NAC_PRUEBA_FB_NOCHE"] = "0"
+chequear("NAC_PRUEBA_FB_NOCHE=0 apaga el de la noche", not PR.prueba_a_facebook("policiales"))
+os.environ.pop("NAC_PRUEBA_FB_NOCHE"); os.environ.pop("NAC_PRUEBA_FB")
+_ord = PR.orden_noche([{"fuentes": ["Clarín"], "puntos": 90, "impacto_razones": []},
+                       {"fuentes": ["Infobae"], "puntos": 50, "impacto_razones": ["el hecho filmado"]},
+                       {"fuentes": ["TN", "Clarín"], "puntos": 10, "impacto_razones": []}])
+chequear("extra de la noche: TN primero, después el hecho filmado", [x["puntos"] for x in _ord] == [10, 50, 90])
+_largo = PR.publicar_short({"video": {"duracion": 400, "archivo": "x.mp4"}, "guion": _pz_seo["guion"]}, _ahora, 0)
+chequear("Short: un video largo no va (omitida)", _largo["estado"] == "omitida")
+_subido = []
+_r = PR.publicar_short({"video": {"duracion": 30, "archivo": "x.mp4"}, "guion": _pz_seo["guion"]}, _ahora, 2,
+                       subir=lambda p, m, meta: _subido.append(meta) or {"id": "yt1"})
+chequear("Short: se sube con su meta y queda anotado a qué hora sale",
+         _r["estado"] == "ok" and _r["id"] == "yt1" and _r["sale"] == "21:40" and _subido[0]["status"]["publishAt"])
+
+os.environ["NAC_PRUEBA_NOCHE_EXTRA"] = "3"
+os.environ["NAC_PRUEBA_TOTAL"] = "0"      # 5 de Instagram y los 3 extra con lo que queda
+mem["piezas"].clear()
+reloj[0] = a("19:50")
+publicados.clear()
+_noche = []
+otras = [nota(f"https://tn.com.ar/policiales/x{i}", t + " (otra)", "TN") for i, t in enumerate(TITULOS)]
+inf3 = PR.corrida("policiales", True, notas=otras, leer_pagina=lambda u: {"video": "x"}, ahora_fn=lambda: reloj[0],
+                  dormir=dormir, publicar_fn=publicar_falso, guardia=Guardia(),
+                  noche_fn=lambda p, cap: _noche.append(reloj[0].strftime("%H:%M")) or
+                  {"youtube": {"estado": "ok", "id": "y"}, "facebook": {"estado": "ok", "id": "f"}})
+chequear("extra de la noche: 3 más después de los de Instagram, cada 15 min", _noche == ["21:55", "22:10", "22:25"])
+chequear("extra de la noche: quedan como franja «noche», sin Instagram",
+         sum(1 for p in mem["piezas"].values() if p.get("prueba_franja") == "noche" and not p.get("ig_prueba")) == 3)
+chequear("los extra no cuentan como reels de prueba de Instagram", PR.hechos_hoy(mem, "policiales", _dia) == 5)
+_noche.clear()
+inf4 = PR.corrida("policiales", True, notas=otras, leer_pagina=lambda u: {"video": "x"}, ahora_fn=lambda: reloj[0],
+                  dormir=dormir, publicar_fn=publicar_falso, guardia=Guardia(), noche_fn=lambda p, cap: _noche.append(1) or {})
+chequear("extra de la noche: no se repiten en otra corrida del mismo día", not _noche)
+os.environ["NAC_PRUEBA_NOCHE_EXTRA"] = "0"
+os.environ.pop("NAC_PRUEBA_TOTAL")
 
 print(f"\n--- {total - len(fallas)}/{total} correctos ---")
 sys.exit(1 if fallas else 0)

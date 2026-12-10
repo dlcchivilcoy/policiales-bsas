@@ -113,6 +113,12 @@ jobs:
           NAC_PRUEBA_TARDE_HORA: ${{ vars.NAC_PRUEBA_TARDE_HORA }}
           NAC_PRUEBA_TARDE_CUANTOS: ${{ vars.NAC_PRUEBA_TARDE_CUANTOS }}
           NAC_PRUEBA_VIRALES_CUANTOS: ${{ vars.NAC_PRUEBA_VIRALES_CUANTOS }}
+          # 10/12/2026: Shorts de los reels de prueba (programados a la noche), Facebook de noche y extra de la noche
+          NAC_PRUEBA_YT: ${{ vars.NAC_PRUEBA_YT }}
+          NAC_PRUEBA_YT_DESDE: ${{ vars.NAC_PRUEBA_YT_DESDE }}
+          NAC_PRUEBA_FB_NOCHE: ${{ vars.NAC_PRUEBA_FB_NOCHE }}
+          NAC_PRUEBA_NOCHE_EXTRA: ${{ vars.NAC_PRUEBA_NOCHE_EXTRA }}
+          VIDEO_SIN_PLACA_MEDIO: ${{ vars.VIDEO_SIN_PLACA_MEDIO }}
           IG_PRUEBA_POR_DIA: ${{ vars.IG_PRUEBA_POR_DIA }}
           NAC_IG_PRUEBA_HORA: ${{ vars.NAC_IG_PRUEBA_HORA }}
           NAC_IG_PRUEBA_VIRALES_FIN: ${{ vars.NAC_IG_PRUEBA_VIRALES_FIN }}
