@@ -37,7 +37,9 @@ permissions:
 
 jobs:
   informes:
-    if: ${{ vars.INFORMES != '0' }}
+    # 10/12/2026: con la variable SIN crear, `vars.INFORMES != '0'` daba falso (GitHub compara el vacío como número 0)
+    # y las 24 corridas del 28/11 al 10/12 salieron «skipped». format() lo vuelve texto: solo INFORMES=0 lo apaga.
+    if: ${{ format('x{0}', vars.INFORMES) != 'x0' }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
