@@ -1,0 +1,87 @@
+name: Vigía de lo publicado y vencimientos
+
+# 11/12/2026: le pregunta a Instagram, Facebook y YouTube qué salió DE VERDAD en @diarioyradio,
+# @diarioyradioagro y el canal de Radio del Centro, y lo compara con lo normal de cada cuenta. A la noche
+# además mira las corridas de GitHub de los dos repos y los vencimientos (Meta, YouTube, Cloudflare,
+# Buffer, PAT de cron-job.org). Manda un mail SOLO si encuentra algo (vigia/run.py, vigia/README.md).
+#
+# Usa el `schedule:` de GitHub y no cron-job.org a propósito: si cron-job.org se cae, el vigía tiene que
+# seguir andando para avisarlo. Una demora de media hora acá no cambia nada.
+# Interruptor (variable del repo): VIGIA=0 lo apaga.
+
+on:
+  schedule:
+    - cron: "0 16 * * *"      # 13:00 de Argentina: ¿salió lo de la madrugada y la mañana?
+    - cron: "40 3 * * *"      # 00:40 de Argentina: el día que terminó + corridas + vencimientos
+  workflow_dispatch:
+    inputs:
+      args:
+        description: '--noche | --mediodia, y opcional --simular (no manda mail) y --dia AAAA-MM-DD'
+        required: true
+        default: '--noche --simular'
+
+concurrency:
+  group: vigia
+  cancel-in-progress: false
+
+permissions:
+  contents: write             # estado/vigia.json: las historias de cada noche y los avisos ya mandados
+  actions: read
+
+jobs:
+  vigia:
+    if: ${{ format('x{0}', vars.VIGIA) != 'x0' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: America/Argentina/Buenos_Aires
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar lo mínimo
+        run: pip install httpx python-dotenv
+
+      - name: Vigía
+        env:
+          ARGS: >-
+            ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.args
+            || (github.event.schedule == '0 16 * * *' && '--mediodia' || '--noche') }}
+          GH_TOKEN: ${{ github.token }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+          AGRO_INSTAGRAM_USER_ID: ${{ secrets.AGRO_INSTAGRAM_USER_ID }}
+          AGRO_FACEBOOK_PAGE_ID: ${{ secrets.AGRO_FACEBOOK_PAGE_ID }}
+          AGRO_FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.AGRO_FACEBOOK_PAGE_ACCESS_TOKEN }}
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+          YT_SHORTS_TOKEN_JSON: ${{ secrets.YT_SHORTS_TOKEN_JSON }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          MAIL_APP_PASSWORD: ${{ secrets.MAIL_APP_PASSWORD }}
+          VIGIA_MAIL_A: ${{ vars.VIGIA_MAIL_A }}
+        run: python -m vigia.run $ARGS
+
+      - name: Guardar la memoria del vigía
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          [ -e estado/vigia.json ] && git add estado/vigia.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+          else
+            git commit -m "Vigía: memoria [skip ci]"
+            ok=0
+            for intento in 1 2 3 4 5; do
+              if git pull --rebase --autostash && git push; then ok=1; break; fi
+              echo "Push rechazado, reintento $intento..."; sleep 5
+            done
+            [ "$ok" = "1" ] || echo "::warning::No se pudo guardar la memoria del vigía (se rehace sola)"
+          fi
