@@ -1,0 +1,80 @@
+name: Aprendiz de los reels de prueba
+
+# 11/12/2026: todos los días suma los reels de prueba nuevos (nacionales de las 16 y las 20, policiales de la zona
+# de las 23), lee sus números a las 72 h (Instagram: vistas, alcance, compartidos, guardados, tiempo visto; YouTube:
+# vistas) y vuelve a aprender cuánto rinde cada medio, tema, ciudad, hora y día (aprendiz/, ver su README). Lo
+# aprendido queda en estado/aprendiz_modelo.json y lo usan las corridas de prueba de ese mismo día: corre a las 12,
+# antes de la de las 15:35. Los lunes manda por mail lo que aprendió.
+# Interruptores (variables del repo): APRENDIZ=0 apaga el aprendizaje y las decisiones (vuelven las reglas a mano);
+# APRENDIZ_HORAS=0 deja que elija las notas pero no las horas.
+
+on:
+  schedule:
+    - cron: "0 15 * * *"      # 12:00 de Argentina
+  workflow_dispatch:
+    inputs:
+      args:
+        description: '"" (la del día) | --informe (manda el mail) | --informe --simular | --sin-medir'
+        required: false
+        default: ''
+
+concurrency:
+  group: aprendiz
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  aprendiz:
+    if: ${{ format('x{0}', vars.APRENDIZ) != 'x0' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60       # la primera vez mide ~700 reels viejos (~15 min); después, unos pocos por día
+    env:
+      TZ: America/Argentina/Buenos_Aires
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0        # la primera carga lee la historia de estado/nacionales.json (se poda a los días)
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar lo mínimo
+        run: pip install httpx python-dotenv numpy
+
+      - name: Aprender
+        env:
+          ARGS: ${{ github.event.inputs.args }}
+          ES_LUNES: ${{ github.event_name == 'schedule' }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          MAIL_APP_PASSWORD: ${{ secrets.MAIL_APP_PASSWORD }}
+          VIGIA_MAIL_A: ${{ vars.VIGIA_MAIL_A }}
+        run: |
+          if [ "$ES_LUNES" = "true" ] && [ "$(date +%u)" = "1" ]; then ARGS="$ARGS --informe"; fi
+          python -m aprendiz.run $ARGS
+
+      - name: Guardar lo aprendido
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for f in estado/aprendizaje.json estado/aprendiz_modelo.json estado/aprendiz_informe.md; do
+            [ -e "$f" ] && git add "$f"
+          done
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+          else
+            git commit -m "Aprendiz: lo aprendido hoy [skip ci]"
+            ok=0
+            for intento in 1 2 3 4 5; do
+              if git pull --rebase --autostash && git push; then ok=1; break; fi
+              echo "Push rechazado, reintento $intento..."; sleep 5
+            done
+            [ "$ok" = "1" ] || { echo "::error::No se pudo guardar lo aprendido"; exit 1; }
+          fi

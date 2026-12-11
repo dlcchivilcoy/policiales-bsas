@@ -1,6 +1,7 @@
 """Pruebas de los arreglos del 30/10/2026 (corridas en rojo por una sola nota o un guardado). Sin red."""
 import json
 import os
+os.environ["APRENDIZ"] = "0"   # 11/12/2026: acá se prueban las reglas; el aprendiz tiene sus pruebas (test_aprendiz)
 import subprocess
 import sys
 from pathlib import Path

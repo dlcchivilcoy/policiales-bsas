@@ -4,6 +4,7 @@
     venv\\Scripts\\python.exe tools\\test_prueba_nacionales.py
 """
 import os
+os.environ["APRENDIZ"] = "0"   # 11/12/2026: acá se prueban las reglas; el aprendiz tiene sus pruebas (test_aprendiz)
 import sys
 from datetime import datetime, timedelta
 

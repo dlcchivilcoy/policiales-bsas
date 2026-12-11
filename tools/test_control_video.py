@@ -7,6 +7,7 @@ Los casos son los de verdad: los tres reels de prueba que salieron con el video 
     venv\\Scripts\\python.exe tools\\test_control_video.py
 """
 import os
+os.environ["APRENDIZ"] = "0"   # 11/12/2026: acá se prueban las reglas; el aprendiz tiene sus pruebas (test_aprendiz)
 import sys
 from pathlib import Path
 

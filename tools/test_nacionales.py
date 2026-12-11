@@ -8,6 +8,7 @@ publica, dónde y cuántas veces.
 """
 import json
 import os
+os.environ["APRENDIZ"] = "0"   # 11/12/2026: acá se prueban las reglas; el aprendiz tiene sus pruebas (test_aprendiz)
 os.environ.setdefault("VIDEO_CONTROL", "0")   # los videos de las pruebas son falsos: el control tiene sus pruebas (test_control_video)
 import shutil
 import sys

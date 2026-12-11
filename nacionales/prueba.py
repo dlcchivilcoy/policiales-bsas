@@ -42,6 +42,7 @@ import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from aprendiz import decidir as APR
 from nacionales import agenda as AG
 from nacionales import categorias as CAT
 from nacionales import filtro as F
@@ -198,12 +199,21 @@ def franja(grupo: str, dia, total: int | None = None) -> tuple:
         primero = _a_las(dia, hhmm)
     except ValueError:
         primero = _a_las(dia, fabrica)
-    return primero, max(_a_las(dia, fin), primero + timedelta(minutes=paso_min() * ((total or cuantos()) - 1) + 5))
+    fin_t = max(_a_las(dia, fin), primero + timedelta(minutes=paso_min() * ((total or cuantos()) - 1) + 5))
+    # 11/12/2026: con el aprendiz eligiendo las horas, la franja llega hasta el fin de su ventana (aprendiz/decidir.py).
+    if APR.horas_activas() and APR.modelo("ig") and grupo in APR.VENTANAS_IG:
+        fin_t = max(fin_t, _a_las(dia, APR.VENTANAS_IG[grupo][1]))
+    return primero, fin_t
 
 
 def turnos(grupo: str, ahora: datetime, n: int, total: int | None = None) -> list:
     """Los `n` turnos que todavía entran en la franja: cada `paso_min()` desde el primero; los que ya pasaron
     se corren a partir de ahora, con PASO_MIN_TARDE entre uno y otro."""
+    # 11/12/2026: si el aprendiz ya sabe, él elige las horas dentro de la ventana de la corrida (muestreo de
+    # Thompson: casi siempre las que mejor rinden, a veces una poco probada). APRENDIZ_HORAS=0 vuelve a lo de abajo.
+    aprendidas = APR.horas_ig(grupo, ahora, n, paso_min())
+    if aprendidas:
+        return aprendidas
     primero, fin = franja(grupo, ahora.date(), total)
     salida, previo = [], None
     for k in range(n):
@@ -253,17 +263,23 @@ def puntaje_policial(nota: dict, cobertura: int, ahora_ts: float) -> tuple:
     horas = max(0.0, (ahora_ts - (nota.get("fecha") or 0)) / 3600)
     puntos += max(0, 10 - round(horas))
     # 24/11/2026: los ganchos de los reels de prueba que más rindieron (ver cuantos_de) y lo que no anduvo.
+    # 11/12/2026: las reglas a mano pesan menos a medida que el aprendiz mide más reels (aprendiz.decidir.peso_reglas).
+    peso = APR.peso_reglas()
     if (os.environ.get("NAC_PRUEBA_GANCHOS") or "1").strip() != "0":
         for rx, valor, razon in GANCHOS:
             if rx.search(texto):
-                puntos += valor
+                puntos += valor * peso
                 razones.append(razon)
         # 10/12/2026: el medio del video, según lo que rindió (MEDIO_RINDE). NAC_PRUEBA_GANCHOS=0 también lo apaga.
         medio = PO.fuente_de(nota)
         if MEDIO_RINDE.get(medio):
-            puntos += MEDIO_RINDE[medio]
+            puntos += MEDIO_RINDE[medio] * peso
             razones.append(f"{medio} (de los medios que mejor rinden)")
-    return puntos, razones
+    # 11/12/2026: lo que aprendió de los reels ya publicados (medio, tema, ámbito, ciudad), sorteado para explorar.
+    extra, por_que = APR.bonus(nota, PO.fuente_de(nota), datetime.fromtimestamp(ahora_ts, TZ_AR).date().isoformat(), "")
+    puntos += extra
+    razones += por_que
+    return round(puntos), razones
 
 
 GANCHOS = (
@@ -380,12 +396,20 @@ def shorts_de_prueba_hoy(mem: dict, dia: str) -> int:
 def hora_short(ahora: datetime, orden: int) -> datetime | None:
     """A qué hora sale el Short número `orden` (desde 0) del día: desde YT_NOCHE_DESDE, cada YT_NOCHE_PASO_MIN.
     None = ya es de noche, sale en el momento."""
+    paso = _entero("NAC_PRUEBA_YT_PASO", YT_NOCHE_PASO_MIN)
+    # 11/12/2026: si el aprendiz ya sabe, las horas de los Shorts del día salen de lo que mejor rindió en YouTube
+    # (el mismo sorteo para todas las corridas del día, así el Short número k siempre tiene la misma hora).
+    aprendidas = APR.horas_yt(ahora.date(), 12, paso)
+    if aprendidas:
+        t = (aprendidas[orden] if orden < len(aprendidas)
+             else aprendidas[-1] + timedelta(minutes=paso * (orden - len(aprendidas) + 1)))
+        return t if t > ahora + timedelta(minutes=15) else None
     hhmm = (os.environ.get("NAC_PRUEBA_YT_DESDE") or "").strip() or YT_NOCHE_DESDE
     try:
         base = _a_las(ahora.date(), hhmm)
     except ValueError:
         base = _a_las(ahora.date(), YT_NOCHE_DESDE)
-    t = base + timedelta(minutes=_entero("NAC_PRUEBA_YT_PASO", YT_NOCHE_PASO_MIN) * orden)
+    t = base + timedelta(minutes=paso * orden)
     return t if t > ahora + timedelta(minutes=15) else None
 
 
@@ -564,7 +588,9 @@ def corrida(grupo: str, publicar: bool, notas=None, leer_pagina=None, redactar=N
     if not plan and not extra:
         informe["estado"] = "nada" if faltan <= 0 else "fuera_de_hora"
         return informe
-    primero = plan[0] if plan else franja(grupo, ahora.date(), total)[0]
+    # 11/12/2026: con horas aprendidas el primer turno puede ser tarde en la ventana; el chequeo de «llegó muy temprano»
+    # mira el comienzo de la franja (si no, la corrida de las 15:35 con el primero a las 18:30 se iba sin hacer nada).
+    primero = min(plan[0], franja(grupo, ahora.date(), total)[0]) if plan else franja(grupo, ahora.date(), total)[0]
     if primero - ahora > timedelta(minutes=anticipo_min()):
         informe["estado"] = "temprano"
         informe["avisos"].append(f"llegó {(primero - ahora).total_seconds() / 3600:.1f} h antes del primer turno "

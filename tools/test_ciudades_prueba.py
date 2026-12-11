@@ -5,6 +5,7 @@ policiales de la zona como reel de prueba en Instagram, con el cupo de prueba re
     python tools/test_ciudades_prueba.py
 """
 import os
+os.environ["APRENDIZ"] = "0"   # 11/12/2026: acá se prueban las reglas; el aprendiz tiene sus pruebas (test_aprendiz)
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
