@@ -29172,66 +29172,6 @@
   },
   "elegidas": [
     {
-      "id": "bac35c36d4ca",
-      "cuando": "2026-12-03T18:35-03:00",
-      "titulo_original": "Murió en un tiroteo en la Panamericana un expiloto de TC que había sido detenido por un intento de robo en Junín",
-      "descripcion": "Ramiro Emmanuel De Bonis, de 29 años, había sido subcampeón del TC Pista Mouras en 2021. En junio pasado fue aprehendido en nuestra ciudad, acusado de integrar una banda que intentó cometer un robo boquetero en un comercio de maquinaria agrícola. Murió durante un enfrentamiento con la Policía Bonaer",
-      "fuente": "Junín Digital",
-      "url": "https://www.junindigital.com/policiales/2026-12-3-9-6-0-murio-en-un-tiroteo-en-la-panamericana-un-expiloto-de-tc-que-habia-sido-detenido-por-un-intento-de-robo-en-junin",
-      "titular": "Murió expiloto vinculado a causa por robo en comercio agrícola",
-      "volanta": "Policiales",
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 18,
-        "cercania_pba": 15,
-        "interes_productores": 8,
-        "impacto_economico": 3,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 74,
-        "commercial_score": 30,
-        "subtema": "agro",
-        "tema": "inseguridad rural",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Hecho policial fuerte vinculado a un intento de robo previo a una maquinaria en Junín.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 3,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": true,
-        "policial_rural": true,
-        "suceso": true,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-03T18:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "1e201523-ee43-433c-959d-218bf7164a1c",
-          "slug": "murio-un-expiloto-de-tc-vinculado-a-causa-por-robo-en-comercio-e3bbe6",
-          "url": "https://www.diariolacampaña.com.ar/n/murio-un-expiloto-de-tc-vinculado-a-causa-por-robo-en-comercio-e3bbe6",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18078723263783293",
-          "diapositivas": 6,
-          "colab": "si"
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        },
-        "colab_aceptada": {
-          "estado": "aceptada"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bac35c36d4ca_portada.jpg"
-    },
-    {
       "id": "f1b460c63f93",
       "cuando": "2026-12-03T19:40-03:00",
       "titulo_original": "El Mercado AgroGanadero de Cañuelas cerró su décimo remate de exportación y superó las 16.000 cabezas",
@@ -38163,46 +38103,9 @@
       "cuando": "2026-12-10T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-11T18:26:31-03:00",
+  "actualizado": "2026-12-11T19:00:27-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-03T19:00:00-03:00": {
-      "dia": "2026-12-03",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué maleza te está dando más trabajo?",
-          "opciones": [],
-          "publico": "agronomos",
-          "via": "lista",
-          "publicado": {
-            "instagram": {
-              "id": "17939623857407675"
-            },
-            "facebook": {
-              "id": "1529454665705503"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "17939623857407675"
-              },
-              "facebook": {
-                "id": "1529454665705503"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-03T19:05:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -40507,6 +40410,43 @@
       "publicado": {
         "instagram": {
           "id": "18150101038599910"
+        }
+      }
+    },
+    "2026-12-11T19:00:00-03:00": {
+      "dia": "2026-12-11",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué bicho te hizo gastar más suela en la recorrida?",
+          "opciones": [],
+          "publico": "agronomos",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18122112889801336"
+            },
+            "facebook": {
+              "id": "1732007828643706"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18122112889801336"
+              },
+              "facebook": {
+                "id": "1732007828643706"
+              }
+            }
+          ]
         }
       }
     }
