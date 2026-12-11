@@ -117,6 +117,13 @@ chequear("a la noche elige las 20 (la que rinde ×2,5)", all(h.hour == 20 for h 
 chequear("una corrida que llega tarde no elige horas pasadas", all(h >= dia.replace(hour=18) for h in DE.horas_ig("tarde", dia.replace(hour=18), 2, 25)))
 chequear("misma semilla = misma decisión", DE.horas_ig("tarde", dia, 3, 25) == hs)
 chequear("sin modelo de YouTube no decide los Shorts", DE.horas_yt(dia.date(), 5, 20) is None)
+DE._cache["modelos"] = {"ig": m, "yt": dict(m, red="yt")}
+DE._cache.pop(("yt", dia.date().isoformat(), "shorts"), None)
+hy = DE.horas_yt(dia.date(), 12, 20)
+chequear("Shorts: 12 horas entre las 20:00 y las 00:50 (cruza la medianoche)",
+         len(hy) == 12 and all(dia.replace(hour=20, minute=0) <= h <= dia.replace(hour=0, minute=50) + timedelta(days=1) for h in hy)
+         and any(h.date() > dia.date() for h in hy))
+DE._cache["modelos"] = {"ig": m}
 os.environ["APRENDIZ_HORAS"] = "0"
 chequear("APRENDIZ_HORAS=0 → las horas de siempre", DE.horas_ig("tarde", dia, 3, 25) is None)
 os.environ.pop("APRENDIZ_HORAS")

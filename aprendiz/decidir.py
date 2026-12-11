@@ -32,7 +32,9 @@ PUNTOS_POR_LOG = 25          # 1 unidad de log (×2,7 vistas) = 25 puntos del or
 # 19:45). La de la tarde termina a las 19:15 para no pisarse con la de las 19:45 en la fila de GitHub; la de la
 # noche, a las 21:55, para dejarles lugar a los extra de la noche (solo YouTube y Facebook, hasta las 22:58).
 VENTANAS_IG = {"tarde": ("16:00", "19:15"), "policiales": ("20:00", "21:55")}
-VENTANA_YT = ("18:00", "23:50")
+# 11/12/2026: en el canal, semana por semana, los Shorts de las 12 a las 20 h sacaron ~30 vistas y los de las 21 a la
+# 01 h entre 200 y 1.800: la ventana arranca a las 20 y cruza la medianoche hasta las 00:50.
+VENTANA_YT = ("20:00", "00:50")
 PASO_GRILLA_MIN = 5
 
 _cache: dict = {}
@@ -176,4 +178,7 @@ def horas_yt(dia, n: int, paso_min: int) -> list[datetime] | None:
     if s is None:
         return None
     a, b = VENTANA_YT
-    return _elegir(s, _a_las(dia, a), _a_las(dia, b), n, paso_min)
+    desde, hasta = _a_las(dia, a), _a_las(dia, b)
+    if hasta <= desde:  # la ventana cruza la medianoche
+        hasta += timedelta(days=1)
+    return _elegir(s, desde, hasta, n, paso_min)
