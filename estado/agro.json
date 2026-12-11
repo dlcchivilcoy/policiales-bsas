@@ -35552,46 +35552,9 @@
       "cuando": "2026-12-09T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-10T21:42:40-03:00",
+  "actualizado": "2026-12-10T21:45:31-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-02T21:45:00-03:00": {
-      "dia": "2026-12-02",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué tipo de campo consulta más la gente?",
-          "opciones": [],
-          "publico": "inmobiliarias",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18144070834619489"
-            },
-            "facebook": {
-              "id": "2141456916640628"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18144070834619489"
-              },
-              "facebook": {
-                "id": "2141456916640628"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-02T22:10:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -37949,6 +37912,43 @@
       "publicado": {
         "instagram": {
           "id": "17919693192588046"
+        }
+      }
+    },
+    "2026-12-10T21:45:00-03:00": {
+      "dia": "2026-12-10",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué tipo de campo busca más el que llama?",
+          "opciones": [],
+          "publico": "inmobiliarias",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18143055160730205"
+            },
+            "facebook": {
+              "id": "4786099928314508"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18143055160730205"
+              },
+              "facebook": {
+                "id": "4786099928314508"
+              }
+            }
+          ]
         }
       }
     }
