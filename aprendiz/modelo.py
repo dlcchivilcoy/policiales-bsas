@@ -31,7 +31,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 ARCHIVO = RAIZ / "estado" / "aprendiz_modelo.json"
 
 # Cuánto puede alejarse cada grupo de efectos de ×1 sin datos (en logaritmo: 0,5 ≈ ×1,65).
-PRIOR_SD = {"circuito": 1.0, "prueba_ig": 1.0, "medio": 0.6, "tema": 0.5, "ambito": 0.6, "ciudad": 0.4,
+PRIOR_SD = {"circuito": 1.0, "prueba_ig": 1.0, "formato": 1.0, "medio": 0.6, "tema": 0.5, "ambito": 0.6, "ciudad": 0.4,
             "hora": 0.5, "dia": 0.3, "semana": 0.15}
 CIUDAD_MIN = 3          # ciudades con menos reels van todas juntas a «otra»
 MIN_FILAS = 60          # con menos reels medidos no se decide nada: se sigue con las reglas de siempre
@@ -55,6 +55,8 @@ def nombres_de(fila: dict, red: str, ciudades_ok: set, t0: datetime) -> dict:
          f"ambito={fila.get('ambito')}": 1}
     if red == "ig":
         x[f"prueba_ig={bool(fila.get('prueba_ig'))}"] = 1
+        # 11/12/2026: los policiales de la zona salen como carrusel desde el 18/11 (las vistas no son comparables)
+        x[f"formato={((fila.get('redes', {}).get('ig') or {}).get('m') or {}).get('formato') or 'reel'}"] = 1
     for tema in fila.get("temas") or ["otro"]:
         x[f"tema={tema}"] = 1
     ciudad = fila.get("ciudad") or ""

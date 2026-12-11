@@ -216,22 +216,33 @@ def medir_instagram(base: dict, token: str, ahora: datetime, tope: int = 700, pa
             continue
         if hechos >= tope:
             break
-        try:
-            r = httpx.get(f"{F.GRAPH}/{ig['id']}/insights", timeout=30,
-                          params={"metric": ",".join(METRICAS_IG), "access_token": token})
-            d = r.json()
-        except Exception:  # noqa: BLE001
+        # 11/12/2026: desde el 18/11 los policiales de la zona salen en Instagram como CARRUSEL. A un carrusel no se le
+        # puede pedir el tiempo de visualización (es de reels) y Meta rechaza el pedido entero: se vuelve a pedir sin
+        # esa métrica y queda anotado el formato (el modelo no compara carruseles con reels como si fueran lo mismo).
+        formato, d = "reel", None
+        for metricas in (METRICAS_IG, tuple(x for x in METRICAS_IG if not x.startswith("ig_reels"))):
+            try:
+                d = httpx.get(f"{F.GRAPH}/{ig['id']}/insights", timeout=30,
+                              params={"metric": ",".join(metricas), "access_token": token}).json()
+            except Exception:  # noqa: BLE001
+                d = None
+                break
+            if "error" in d and "ig_reels" in str(d["error"].get("message", "")):
+                formato = "carrusel"
+                continue
+            break
+        if d is None:
             fallas += 1
             continue
         if "error" in d:
             fallas += 1
-            # un reel borrado o sin permisos no se vuelve a pedir
+            # un posteo borrado o sin permisos no se vuelve a pedir
             ig["m"] = {"final": True, "error": F._limpio(d["error"].get("message", ""))[:120]}
             continue
         m = {x["name"]: (x.get("values") or [{}])[0].get("value") for x in d.get("data", [])}
         ig["m"] = {"views": m.get("views"), "reach": m.get("reach"), "shares": m.get("shares"),
                    "saved": m.get("saved"), "likes": m.get("likes"), "comments": m.get("comments"),
-                   "watch_ms": m.get("ig_reels_avg_watch_time"), "edad_h": round(edad, 1),
+                   "watch_ms": m.get("ig_reels_avg_watch_time"), "edad_h": round(edad, 1), "formato": formato,
                    "medido": ahora.isoformat(timespec="seconds"), "final": True}
         hechos += 1
         time.sleep(pausa)
