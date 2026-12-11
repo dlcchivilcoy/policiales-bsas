@@ -34936,46 +34936,9 @@
       "cuando": "2026-12-10T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-11T10:51:39-03:00",
+  "actualizado": "2026-12-11T11:00:28-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-03T11:00:00-03:00": {
-      "dia": "2026-12-03",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cómo están saliendo los terneros este año?",
-          "opciones": [],
-          "publico": "ganaderia",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18133180510871505"
-            },
-            "facebook": {
-              "id": "1132034946288624"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18133180510871505"
-              },
-              "facebook": {
-                "id": "1132034946288624"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-03T13:20:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -37317,6 +37280,47 @@
       "publicado": {
         "instagram": {
           "id": "18179823142454749"
+        }
+      }
+    },
+    "2026-12-11T11:00:00-03:00": {
+      "dia": "2026-12-11",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cómo están aguantando las aguadas con el calor?",
+          "opciones": [
+            "Bien",
+            "Regular",
+            "Complicado"
+          ],
+          "publico": "ganaderia",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18119160281335869"
+            },
+            "facebook": {
+              "id": "1122568200759520"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18119160281335869"
+              },
+              "facebook": {
+                "id": "1122568200759520"
+              }
+            }
+          ]
         }
       }
     }
