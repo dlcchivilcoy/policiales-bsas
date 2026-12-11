@@ -231,12 +231,38 @@
           "miniatura": "propia"
         }
       }
+    },
+    {
+      "fecha": "2026-12-12",
+      "dia": "sabado",
+      "clave": "alquiler",
+      "estado": "generado",
+      "carpeta": "salida_finde/2026-12-12_alquiler",
+      "duracion": 31.5,
+      "voz": [
+        "sin voz ni subtítulos"
+      ],
+      "cuando": "2026-12-11T20:02-03:00"
+    },
+    {
+      "fecha": "2026-12-13",
+      "dia": "domingo",
+      "clave": "anegamiento",
+      "estado": "generado",
+      "carpeta": "salida_finde/2026-12-13_anegamiento",
+      "duracion": 31.1,
+      "voz": [
+        "sin voz ni subtítulos"
+      ],
+      "cuando": "2026-12-11T20:03-03:00"
     }
   ],
   "plan": {
     "2026-11-29": "tierra",
     "2026-11-28": "gas_red",
     "2026-12-05": "cloacas",
-    "2026-12-06": "soja_peor"
+    "2026-12-06": "soja_peor",
+    "2026-12-12": "alquiler",
+    "2026-12-13": "anegamiento"
   }
 }
