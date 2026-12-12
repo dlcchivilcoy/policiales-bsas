@@ -24743,6 +24743,66 @@
       "urgente": false,
       "potencial_carrusel": 3,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "721ccf19475ca84b": {
+      "conversacion": 3,
+      "historia_concreta": 2,
+      "cercania_pba": 0,
+      "interes_productores": 6,
+      "impacto_economico": 5,
+      "cercania_argentina": 2,
+      "potencial_reel": 0,
+      "ai_score": 18,
+      "commercial_score": 10,
+      "subtema": "mercados",
+      "tema": "maíz chicago",
+      "ambito": "internacional",
+      "sensible": true,
+      "explicacion": "A los productores de la zona les importa el precio del maíz, pero es un análisis de fondos de afuera y no cambia la coyuntura local hoy.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "ac38cb4f3ba51ed2": {
+      "conversacion": 10,
+      "historia_concreta": 10,
+      "cercania_pba": 15,
+      "interes_productores": 12,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 61,
+      "commercial_score": 45,
+      "subtema": "ganaderia",
+      "tema": "precios hacienda cañuelas",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Los precios del Mercado Agroganadero interesan mucho a los criadores y invernadores de la zona que venden hacienda.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "fcdd525c0f01b8c9": {
+      "conversacion": 12,
+      "historia_concreta": 15,
+      "cercania_pba": 20,
+      "interes_productores": 15,
+      "impacto_economico": 10,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 78,
+      "commercial_score": 50,
+      "subtema": "ganaderia",
+      "tema": "vacunación aftosa senasa",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un trámite obligatorio y con fecha límite que afecta directamente a todos los ganaderos de Chivilcoy y la zona.",
+      "tema_doc": "reglas",
+      "urgente": true,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -26308,7 +26368,10 @@
       "https://news.agrofy.com.ar/opinion/217186/tenes-us-100000-sembrar-podria-convenirte-pedir-prestado-7-lugar-usar-plata": "2026-12-11",
       "https://agroempresario.com/publicacion/124634/precio-del-novillo-acumula-cuatro-meses-consecutivos-de-caida": "2026-12-11",
       "https://agroempresario.com/publicacion/124631/zanahoria-identifican-dos-genes-ligados-a-la-floracion-prematura": "2026-12-11",
-      "https://agroempresario.com/publicacion/124648/girasol-en-la-clotilde-chaco-obtuvo-la-primera-cosecha-del-pais": "2026-12-11"
+      "https://agroempresario.com/publicacion/124648/girasol-en-la-clotilde-chaco-obtuvo-la-primera-cosecha-del-pais": "2026-12-11",
+      "https://bichosdecampo.com/los-fondos-agricolas-en-ee-uu-ya-no-tienen-expectativas-de-una-recuperacion-del-maiz-y-refuerzan-apuestas-bajistas": "2026-12-11",
+      "https://lanacion.com.ar/economia/campo/vacunos-cierre-de-semana-en-positivo-en-el-mercado-agroganadero-de-canuelas-nid11122026": "2026-12-11",
+      "https://argentina.gob.ar/noticias/vacunacion-antiaftosa-hasta-el-15-de-diciembre-se-podra-designar-al-veterinario-privado": "2026-12-11"
     },
     "titulo": {
       "clima hoy en tucuman el pronostico del tiempo para este 30 noviembre 2026": "2026-11-30",
@@ -27872,7 +27935,10 @@
       "tenes us 100 000 para sembrar por que podria convenirte pedir prestado al 7 en lugar de usar tu plata": "2026-12-11",
       "precio del novillo acumula cuatro meses consecutivos de caida": "2026-12-11",
       "zanahoria identifican dos genes ligados a la floracion prematura": "2026-12-11",
-      "girasol en la clotilde chaco obtuvo la primera cosecha del pais": "2026-12-11"
+      "girasol en la clotilde chaco obtuvo la primera cosecha del pais": "2026-12-11",
+      "los fondos agricolas en ee uu ya no tienen expectativas de una recuperacion del maiz y refuerzan apuestas bajistas": "2026-12-11",
+      "vacunos cierre de semana en positivo en el mercado agroganadero de canuelas": "2026-12-11",
+      "vacunacion antiaftosa hasta el 15 de diciembre se podra designar al veterinario privado acreditado": "2026-12-11"
     },
     "hash": {
       "8c36945642cd07c4": "2026-11-30",
@@ -29436,66 +29502,13 @@
       "48d2c528248d9956": "2026-12-11",
       "effe589d9c3d1077": "2026-12-11",
       "dcdb80f6ee7af8b6": "2026-12-11",
-      "e8bf543bfd56e489": "2026-12-11"
+      "e8bf543bfd56e489": "2026-12-11",
+      "721ccf19475ca84b": "2026-12-11",
+      "ac38cb4f3ba51ed2": "2026-12-11",
+      "fcdd525c0f01b8c9": "2026-12-11"
     }
   },
   "elegidas": [
-    {
-      "id": "c38b8315bcb0",
-      "cuando": "2026-12-03T21:35-03:00",
-      "titulo_original": "Un novillo compra 1,79 terneros y cae el poder de reposición ganadero",
-      "descripcion": "Un informe del INTA Bahía Blanca muestra que la relación de intercambio cayó 10,5% interanual. Aunque la hacienda registró subas nominales de hasta 28%, el novillo perdió 19,5% de su valor",
-      "fuente": "Agroempresario",
-      "url": "https://agroempresario.com/publicacion/124452/un-novillo-compra-179-terneros-y-cae-el-poder-de-reposicion-ganadero/",
-      "titular": "El poder de reposición ganadero cae a 1,79 terneros por novillo",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 14,
-        "cercania_pba": 12,
-        "interes_productores": 13,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 68,
-        "commercial_score": 55,
-        "subtema": "ganaderia",
-        "tema": "poder de reposición terneros",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Informe del INTA sobre la caída en la relación de compra entre novillo y ternero; crucial para ganaderos.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-03T21:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "1432a366-ef55-4e88-864c-3d33035b4493",
-          "slug": "el-poder-de-reposicion-ganadero-cae-a-1-79-terneros-por-novillo-4499ce",
-          "url": "https://www.diariolacampaña.com.ar/n/el-poder-de-reposicion-ganadero-cae-a-1-79-terneros-por-novillo-4499ce",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18018928184971943",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_c38b8315bcb0_portada.jpg"
-    },
     {
       "id": "cdaad8b0203b",
       "cuando": "2026-12-03T22:50-03:00",
@@ -33695,9 +33708,133 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_295f4997de43_portada.jpg"
+    },
+    {
+      "id": "02d8ee81a403",
+      "cuando": "2026-12-11T21:35-03:00",
+      "titulo_original": "Vacunación antiaftosa: Hasta el 15 de diciembre se podrá designar al veterinario privado acreditado",
+      "descripcion": "El Servicio Nacional de Sanidad y Calidad Agroalimentaria (SENASA) recuerda a los productores ganaderos que el martes 15 de diciembre es el último día para designar al veterinario privado acreditado (VPA) que tendrá a su cargo la vacunación contra la fiebre aftosa y la brucelosis bovina en sus estab",
+      "fuente": "Senasa",
+      "url": "https://www.argentina.gob.ar/noticias/vacunacion-antiaftosa-hasta-el-15-de-diciembre-se-podra-designar-al-veterinario-privado",
+      "titular": "Hacienda: hay tiempo hasta el 15 de diciembre para elegir vacunador",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 15,
+        "cercania_pba": 20,
+        "interes_productores": 15,
+        "impacto_economico": 10,
+        "cercania_argentina": 5,
+        "potencial_reel": 1,
+        "ai_score": 78,
+        "commercial_score": 50,
+        "subtema": "ganaderia",
+        "tema": "vacunación aftosa senasa",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Es un trámite obligatorio y con fecha límite que afecta directamente a todos los ganaderos de Chivilcoy y la zona.",
+        "tema_doc": "reglas",
+        "urgente": true,
+        "potencial_carrusel": 8,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-11T21:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "9aa07c5f-4aff-4476-80f9-f89db6f9270b",
+          "slug": "ganaderia-vence-el-plazo-para-designar-al-veterinario-de-81fdcf",
+          "url": "https://www.diariolacampaña.com.ar/n/ganaderia-vence-el-plazo-para-designar-al-veterinario-de-81fdcf",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18098663771186829",
+          "diapositivas": 5
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_02d8ee81a403_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "83527293c28c",
+      "rep": {
+        "id": "83527293c28c",
+        "fuente": "LA NACION Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
+        "url": "https://www.lanacion.com.ar/economia/campo/vacunos-cierre-de-semana-en-positivo-en-el-mercado-agroganadero-de-canuelas-nid11122026/",
+        "canonical_url": "https://lanacion.com.ar/economia/campo/vacunos-cierre-de-semana-en-positivo-en-el-mercado-agroganadero-de-canuelas-nid11122026",
+        "titulo": "Vacunos: cierre de semana en positivo en el Mercado Agroganadero de Cañuelas",
+        "titulo_norm": "vacunos cierre de semana en positivo en el mercado agroganadero de canuelas",
+        "descripcion": "Con una entrada de 4498 cabezas, se pagó $4500 por novillos; el Índice Novillo del Mercado Agroganadero quedó en $3881,955 con un promedio semanal de $3887,710",
+        "imagen_url": "https://resizer.glanacion.com/resizer/v2/RHE6GVELXBHXJMHY7UHFZRBOOU.jpg?auth=677f4b9787c448cd573c3ba2543d8b9a4ea0bcb47078ef6450041fd3031f72a6&smart=true",
+        "autor": "",
+        "publicado": "2026-12-11T19:42-03:00",
+        "capturado": "2026-12-11T21:35-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "ac38cb4f3ba51ed2",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "83527293c28c",
+          "fuente": "LA NACION Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
+          "url": "https://www.lanacion.com.ar/economia/campo/vacunos-cierre-de-semana-en-positivo-en-el-mercado-agroganadero-de-canuelas-nid11122026/",
+          "canonical_url": "https://lanacion.com.ar/economia/campo/vacunos-cierre-de-semana-en-positivo-en-el-mercado-agroganadero-de-canuelas-nid11122026",
+          "titulo": "Vacunos: cierre de semana en positivo en el Mercado Agroganadero de Cañuelas",
+          "titulo_norm": "vacunos cierre de semana en positivo en el mercado agroganadero de canuelas",
+          "descripcion": "Con una entrada de 4498 cabezas, se pagó $4500 por novillos; el Índice Novillo del Mercado Agroganadero quedó en $3881,955 con un promedio semanal de $3887,710",
+          "imagen_url": "https://resizer.glanacion.com/resizer/v2/RHE6GVELXBHXJMHY7UHFZRBOOU.jpg?auth=677f4b9787c448cd573c3ba2543d8b9a4ea0bcb47078ef6450041fd3031f72a6&smart=true",
+          "autor": "",
+          "publicado": "2026-12-11T19:42-03:00",
+          "capturado": "2026-12-11T21:35-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "ac38cb4f3ba51ed2",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 10,
+        "historia_concreta": 10,
+        "cercania_pba": 15,
+        "interes_productores": 12,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 1,
+        "ai_score": 61,
+        "commercial_score": 45,
+        "subtema": "ganaderia",
+        "tema": "precios hacienda cañuelas",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Los precios del Mercado Agroganadero interesan mucho a los criadores y invernadores de la zona que venden hacienda.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 4,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-11T21:35-03:00"
+    },
     {
       "id": "8ea2f0cd650a",
       "rep": {
@@ -38147,214 +38284,11 @@
         "empresa_agro": true
       },
       "cuando": "2026-12-10T10:10-03:00"
-    },
-    {
-      "id": "bda0a5c5d2c3",
-      "rep": {
-        "id": "bda0a5c5d2c3",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/si-la-garrapata-se-vuelve-mas-resistente-por-que-no-apostar-a-bovinos-que-tambien-lo-sean-desarrollaron-una-herramienta-genetica-para-seleccionar-animales-menos-susceptibles-a-ese-parasito/",
-        "canonical_url": "https://bichosdecampo.com/si-la-garrapata-se-vuelve-mas-resistente-por-que-no-apostar-a-bovinos-que-tambien-lo-sean-desarrollaron-una-herramienta-genetica-para-seleccionar-animales-menos-susceptibles-a-ese-parasito",
-        "titulo": "Si la garrapata se vuelve más resistente, ¿por qué no apostar a bovinos que también lo sean? Desarrollaron una herramienta genética para seleccionar animales menos susceptibles a ese parásito",
-        "titulo_norm": "si la garrapata se vuelve mas resistente por que no apostar a bovinos que tambien lo sean desarrollaron una herramienta genetica para seleccionar animales menos susceptibles a ese parasito",
-        "descripcion": "Mientras la garrapata muestra tener cada vez más cintura para resistir a los controles que realizan veterinarios y garrapateros, que lejos de escatimar esfuerzos apuestan a todo tipo de productos para combatirla, investigadores argentinos probaron otro enfoque. Un equipo integrado por especialistas del INTA, el Conicet, la Universidad de Buenos Aires (UBA) y la Universidad […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2017/09/brangus-e1731347311944.jpg",
-        "autor": "Bichos de campo",
-        "publicado": "2026-12-10T08:50-03:00",
-        "capturado": "2026-12-10T08:55-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "ad4b4715be3fa93f",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "bda0a5c5d2c3",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/si-la-garrapata-se-vuelve-mas-resistente-por-que-no-apostar-a-bovinos-que-tambien-lo-sean-desarrollaron-una-herramienta-genetica-para-seleccionar-animales-menos-susceptibles-a-ese-parasito/",
-          "canonical_url": "https://bichosdecampo.com/si-la-garrapata-se-vuelve-mas-resistente-por-que-no-apostar-a-bovinos-que-tambien-lo-sean-desarrollaron-una-herramienta-genetica-para-seleccionar-animales-menos-susceptibles-a-ese-parasito",
-          "titulo": "Si la garrapata se vuelve más resistente, ¿por qué no apostar a bovinos que también lo sean? Desarrollaron una herramienta genética para seleccionar animales menos susceptibles a ese parásito",
-          "titulo_norm": "si la garrapata se vuelve mas resistente por que no apostar a bovinos que tambien lo sean desarrollaron una herramienta genetica para seleccionar animales menos susceptibles a ese parasito",
-          "descripcion": "Mientras la garrapata muestra tener cada vez más cintura para resistir a los controles que realizan veterinarios y garrapateros, que lejos de escatimar esfuerzos apuestan a todo tipo de productos para combatirla, investigadores argentinos probaron otro enfoque. Un equipo integrado por especialistas del INTA, el Conicet, la Universidad de Buenos Aires (UBA) y la Universidad […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2017/09/brangus-e1731347311944.jpg",
-          "autor": "Bichos de campo",
-          "publicado": "2026-12-10T08:50-03:00",
-          "capturado": "2026-12-10T08:55-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "ad4b4715be3fa93f",
-          "localidad_medio": ""
-        },
-        {
-          "id": "12aafb188da4",
-          "fuente": "Noticias AgroPecuarias",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.noticiasagropecuarias.com/feed/",
-          "url": "https://www.noticiasagropecuarias.com/2026/12/10/desarrollan-una-herramienta-genetica-para-seleccionar-bovinos-mas-resistentes/",
-          "canonical_url": "https://noticiasagropecuarias.com/2026/12/10/desarrollan-una-herramienta-genetica-para-seleccionar-bovinos-mas-resistentes",
-          "titulo": "Garrapata: desarrollan una herramienta genética para seleccionar bovinos más resistentes",
-          "titulo_norm": "garrapata desarrollan una herramienta genetica para seleccionar bovinos mas resistentes",
-          "descripcion": "Es el resultado de varios años de investigación y articulación público-privada, que permitió incorporar esta característica a las evaluaciones genéticas de la raza Brangus. (NAP) Una metodología que permite identificar...",
-          "imagen_url": "",
-          "autor": "Eduardo Bustos",
-          "publicado": "2026-12-10T07:46-03:00",
-          "capturado": "2026-12-10T08:55-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "c8053919cd59e0bb",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 9,
-        "historia_concreta": 12,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 56,
-        "commercial_score": 42,
-        "subtema": "ganaderia",
-        "tema": "garrapata bovina",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Avance científico nacional sobre resistencia a la garrapata, útil para ganaderos aunque apunta más al norte.",
-        "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          57,
-          55
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-10T08:55-03:00"
-    },
-    {
-      "id": "1ba8fb9a6adb",
-      "rep": {
-        "id": "1ba8fb9a6adb",
-        "fuente": "TN Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-        "url": "https://tn.com.ar/campo/2026/12/10/abrieron-la-inscripcion-para-exportar-20000-toneladas-de-carne-vacuna-a-estados-unidos-en-2027/",
-        "canonical_url": "https://tn.com.ar/campo/2026/12/10/abrieron-la-inscripcion-para-exportar-20000-toneladas-de-carne-vacuna-a-estados-unidos-en-2027",
-        "titulo": "Abrieron la inscripción para exportar 20.000 toneladas de carne vacuna a Estados Unidos en 2027",
-        "titulo_norm": "abrieron la inscripcion para exportar 20 000 toneladas de carne vacuna a estados unidos en 2027",
-        "descripcion": "",
-        "imagen_url": "https://tn.com.ar/resizer/v2/HASZHLBJKVB7NCWTNUIHZPZBA4.jpeg?auth=70c06aede11b6de6c9c334b2f7684efb64f5f399d1fa7a885e5d7bc77cb21848",
-        "autor": "",
-        "publicado": "2026-12-10T08:44-03:00",
-        "capturado": "2026-12-10T08:55-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "1f484087ed7b4b51",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "1ba8fb9a6adb",
-          "fuente": "TN Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-          "url": "https://tn.com.ar/campo/2026/12/10/abrieron-la-inscripcion-para-exportar-20000-toneladas-de-carne-vacuna-a-estados-unidos-en-2027/",
-          "canonical_url": "https://tn.com.ar/campo/2026/12/10/abrieron-la-inscripcion-para-exportar-20000-toneladas-de-carne-vacuna-a-estados-unidos-en-2027",
-          "titulo": "Abrieron la inscripción para exportar 20.000 toneladas de carne vacuna a Estados Unidos en 2027",
-          "titulo_norm": "abrieron la inscripcion para exportar 20 000 toneladas de carne vacuna a estados unidos en 2027",
-          "descripcion": "",
-          "imagen_url": "https://tn.com.ar/resizer/v2/HASZHLBJKVB7NCWTNUIHZPZBA4.jpeg?auth=70c06aede11b6de6c9c334b2f7684efb64f5f399d1fa7a885e5d7bc77cb21848",
-          "autor": "",
-          "publicado": "2026-12-10T08:44-03:00",
-          "capturado": "2026-12-10T08:55-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "1f484087ed7b4b51",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 64,
-        "commercial_score": 60,
-        "subtema": "ganaderia",
-        "tema": "cuota carne eeuu",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Apertura de exportación de carne vacuna a Estados Unidos, de interés directo para ganaderos y frigoríficos.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-10T08:55-03:00"
     }
   ],
-  "actualizado": "2026-12-11T20:41:20-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-11T21:53:20-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-03T20:55:00-03:00": {
-      "bloque": "viral",
-      "items": [],
-      "publicado": {
-        "omitido": "ninguna del campo trae video ni foto original usable"
-      }
-    },
-    "2026-12-03T21:45:00-03:00": {
-      "dia": "2026-12-03",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cuánto tocó esperar para descargar?",
-          "opciones": [],
-          "publico": "transporte",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18149732050719466"
-            },
-            "facebook": {
-              "id": "1144109958516623"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18149732050719466"
-              },
-              "facebook": {
-                "id": "1144109958516623"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-03T22:10:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -45352,7 +45286,14 @@
     "82883073fe43": "2026-12-11T19:40",
     "19cb1b6eb2bc": "2026-12-11T19:40",
     "8ea2f0cd650a": "2026-12-11T19:40",
-    "4bc64f36bca7": "2026-12-11T19:40"
+    "4bc64f36bca7": "2026-12-11T19:40",
+    "02d8ee81a403": "2026-12-11T21:35",
+    "549e23ca3b06": "2026-12-11T12:05",
+    "42de56c940a1": "2026-12-11T17:45",
+    "83527293c28c": "2026-12-11T21:35",
+    "bb9e146a0d5d": "2026-12-11T19:40",
+    "ddebd0e8b6cc": "2026-12-11T17:45",
+    "fd961e145415": "2026-12-11T14:01"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
