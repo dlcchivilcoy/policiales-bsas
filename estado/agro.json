@@ -23343,6 +23343,30 @@
       "urgente": false,
       "potencial_carrusel": 4,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "d678c4ecf05e948d": {
+      "conversacion": 10,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 10,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 40,
+      "commercial_score": 35,
+      "subtema": "empresas",
+      "tema": "toyota hilux",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Habla de una camioneta clave para el campo pero es una entrevista institucional.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        43,
+        37
+      ]
     }
   },
   "indice": {
@@ -24830,7 +24854,8 @@
       "https://lanacion.com.ar/economia/campo/stella-maris-cvjetanovic-es-abogada-y-escribana-y-dejo-todo-para-regresar-a-un-oasis-volvi-por-amor-nid12122026": "2026-12-12",
       "https://tn.com.ar/campo/2026/12/12/la-faena-de-ganado-bovino-cayo-en-noviembre-y-acumula-un-importante-retroceso-en-lo-que-va-del-ano": "2026-12-12",
       "https://noticiasagropecuarias.com/2026/12/12/girasol-finalizo-la-siembra-y-comenzo-la-cosecha": "2026-12-12",
-      "https://agrobonaerense.com.ar/nota/4355/massa-en-chacabuco-visito-productores-y-conversaron-sobre-la-realidad-del-sector": "2026-12-12"
+      "https://agrobonaerense.com.ar/nota/4355/massa-en-chacabuco-visito-productores-y-conversaron-sobre-la-realidad-del-sector": "2026-12-12",
+      "https://news.agrofy.com.ar/noticia/217188/ya-competimos-muchas-marcas-chinas-presidente-toyota-ola-importaciones-hilux-pensada-campo": "2026-12-12"
     },
     "titulo": {
       "dolar blue hoy a cuanto cotiza el 1 diciembre 2026": "2026-12-01",
@@ -26316,7 +26341,8 @@
       "stella maris cvjetanovic es abogada y escribana y dejo todo para regresar a un oasis volvi por amor": "2026-12-12",
       "la faena de ganado bovino cayo en noviembre y acumula un importante retroceso en lo que va del ano": "2026-12-12",
       "girasol finalizo la siembra y comenzo la cosecha": "2026-12-12",
-      "massa en chacabuco visito productores y conversaron sobre la realidad del sector": "2026-12-12"
+      "massa en chacabuco visito productores y conversaron sobre la realidad del sector": "2026-12-12",
+      "ya competimos con muchas marcas chinas el presidente de toyota sobre la ola de importaciones y la hilux pensada para el campo": "2026-12-12"
     },
     "hash": {
       "c5a2f5c2520ed071": "2026-12-01",
@@ -27802,70 +27828,11 @@
       "ddc8b8cd4bdfb43f": "2026-12-12",
       "57139031b3103f7a": "2026-12-12",
       "9b585d60ab9f438d": "2026-12-12",
-      "5cd9626e18617a6b": "2026-12-12"
+      "5cd9626e18617a6b": "2026-12-12",
+      "d678c4ecf05e948d": "2026-12-12"
     }
   },
   "elegidas": [
-    {
-      "id": "2598a7315cc2",
-      "cuando": "2026-12-04T19:40-03:00",
-      "titulo_original": "Los corrales siguen cargados y anticipan abundante oferta de carne para fin de año",
-      "descripcion": "El estiramiento de los engordes es una de las razones por las que hay cerca de 2 millones de cabezas en terminación.",
-      "fuente": "Clarín Rural",
-      "url": "https://www.clarin.com/rural/corrales-siguen-cargados-anticipan-abundante-oferta-carne-fin-ano_0_9Kl4TymMEW.html",
-      "titular": "Feedlots retienen 2 millones de cabezas y frenan precios de carne",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 10,
-        "cercania_pba": 14,
-        "interes_productores": 12,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 62,
-        "commercial_score": 48,
-        "subtema": "ganaderia",
-        "tema": "feedlot",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Habla de la oferta de carne y los corrales llenos, algo que interesa mucho a los ganaderos de la zona.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          59,
-          63
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-04T19:40:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "18d0bb80-dd96-48e9-9260-763dffd9221c",
-          "slug": "feedlots-retienen-2-millones-de-cabezas-y-anticipan-abundante-fdf7f2",
-          "url": "https://www.diariolacampaña.com.ar/n/feedlots-retienen-2-millones-de-cabezas-y-anticipan-abundante-fdf7f2",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18118192703274712",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_2598a7315cc2_portada.jpg"
-    },
     {
       "id": "bc45fe755cf9",
       "cuando": "2026-12-04T20:30-03:00",
@@ -31833,6 +31800,76 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_9ca8006ea464_portada.jpg"
+    },
+    {
+      "id": "47c80d5d6d9d",
+      "cuando": "2026-12-12T19:40-03:00",
+      "titulo_original": "Tras un mes y medio paralizada, Pauny reanudó sus actividades de manera temporal para fabricar dos tractores y pagar sueldos atrasados",
+      "descripcion": "El martes comenzaron con los trabajos de pintura y ensamblaje de las unidades, labores que culminaron este viernes a la madrugada.Los ingresos por las futuras ventas servirán para cancelar parte de la deuda salarial que la empresa mantiene con sus 460 empleados.",
+      "fuente": "Clarín Rural",
+      "url": "https://www.clarin.com/rural/mes-medio-paralizada-pauny-reanudo-actividades-manera-temporal-fabricar-tractores-pagar-sueldos-atrasados_0_sMbpggS59j.html",
+      "titular": "Pauny fabricó dos tractores para pagar sueldos tras un largo parate",
+      "volanta": "Maquinaria",
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 18,
+        "cercania_pba": 10,
+        "interes_productores": 12,
+        "impacto_economico": 7,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 73,
+        "commercial_score": 60,
+        "subtema": "empresas",
+        "tema": "pauny",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Una fábrica emblemática de tractores que abre solo para pagar sueldos toca de cerca a todo el mundo del campo.",
+        "tema_doc": "tecnologia",
+        "urgente": false,
+        "potencial_carrusel": 4,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "con_video": true
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "reel",
+      "turno": "2026-12-12T19:40:00-03:00",
+      "publicado": {
+        "youtube": {
+          "id": "6SJ-AQY2k7o",
+          "url": "https://youtube.com/shorts/6SJ-AQY2k7o",
+          "privacidad": "public",
+          "subida": "uploaded",
+          "miniatura": "portada del reel"
+        },
+        "web": {
+          "id": "0c225380-4f6a-4549-822f-23624f4307b2",
+          "slug": "pauny-reactivo-su-planta-en-cordoba-para-armar-dos-tractores-y-6bc649",
+          "url": "https://www.diariolacampaña.com.ar/n/pauny-reactivo-su-planta-en-cordoba-para-armar-dos-tractores-y-6bc649",
+          "foto": true,
+          "video": true
+        },
+        "facebook": {
+          "omitido": "en Facebook de agro solo van los reels de datos y los sucesos (AGRO_FB_SOLO_DATOS=0 sube todo)"
+        },
+        "instagram": {
+          "id": "17972347997973859",
+          "portada": "propia"
+        },
+        "historia_instagram": {
+          "omitido": "el reel dura 60 s (la historia admite de 3 a 60 s)"
+        },
+        "historia_facebook": {
+          "omitido": "el reel dura 60 s (la historia admite de 3 a 60 s)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_47c80d5d6d9d_portada.jpg"
     }
   ],
   "pendientes": [
@@ -32400,74 +32437,6 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-12T14:00-03:00"
-    },
-    {
-      "id": "e60975b6adfa",
-      "rep": {
-        "id": "e60975b6adfa",
-        "fuente": "Agrositio",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-        "url": "https://www.agrositio.com.ar/noticia/249765-lecheria-argentina-recuperacion-productiva-en-un-escenario-economico-y-financiero-mas-exigente.html",
-        "canonical_url": "https://agrositio.com.ar/noticia/249765-lecheria-argentina-recuperacion-productiva-en-un-escenario-economico-y-financiero-mas-exigente.html",
-        "titulo": "Lechería argentina: recuperación productiva en un escenario económico y financiero más exigente",
-        "titulo_norm": "lecheria argentina recuperacion productiva en un escenario economico y financiero mas exigente",
-        "descripcion": "En 2026 la cadena láctea crece en producción, industria y exportaciones, pero con precios reales en baja que pegan sobre todo en el eslabón primario. Entre enero y octubre, la producción de leche cruda subió 3,7% y las exportaciones alcanzaron máximos históricos. Mientras tanto, el precio real que recibe el productor cayó 13,0% interanual en octubre y la rentabilidad promedio del tambo (INTA-OCLA) se ubicó en −0,01% en septiembre....",
-        "imagen_url": "https:/imagenesweb/contenidos/h_249765_40999067.jpg",
-        "autor": "info@agrositio.com (Agrositio)",
-        "publicado": "2026-12-12T00:02-03:00",
-        "capturado": "2026-12-12T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "71ac638b0b319d07",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "e60975b6adfa",
-          "fuente": "Agrositio",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-          "url": "https://www.agrositio.com.ar/noticia/249765-lecheria-argentina-recuperacion-productiva-en-un-escenario-economico-y-financiero-mas-exigente.html",
-          "canonical_url": "https://agrositio.com.ar/noticia/249765-lecheria-argentina-recuperacion-productiva-en-un-escenario-economico-y-financiero-mas-exigente.html",
-          "titulo": "Lechería argentina: recuperación productiva en un escenario económico y financiero más exigente",
-          "titulo_norm": "lecheria argentina recuperacion productiva en un escenario economico y financiero mas exigente",
-          "descripcion": "En 2026 la cadena láctea crece en producción, industria y exportaciones, pero con precios reales en baja que pegan sobre todo en el eslabón primario. Entre enero y octubre, la producción de leche cruda subió 3,7% y las exportaciones alcanzaron máximos históricos. Mientras tanto, el precio real que recibe el productor cayó 13,0% interanual en octubre y la rentabilidad promedio del tambo (INTA-OCLA) se ubicó en −0,01% en septiembre....",
-          "imagen_url": "https:/imagenesweb/contenidos/h_249765_40999067.jpg",
-          "autor": "info@agrositio.com (Agrositio)",
-          "publicado": "2026-12-12T00:02-03:00",
-          "capturado": "2026-12-12T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "71ac638b0b319d07",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 67,
-        "commercial_score": 60,
-        "subtema": "ganaderia",
-        "tema": "lechería",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Radiografía de la lechería nacional con datos duros sobre la caída del precio al tambero; interesa en cuencas lecheras.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-12T10:10-03:00"
     },
     {
       "id": "531f509630d2",
@@ -34270,75 +34239,6 @@
       "cuando": "2026-12-11T14:01-03:00"
     },
     {
-      "id": "47c80d5d6d9d",
-      "rep": {
-        "id": "47c80d5d6d9d",
-        "fuente": "Clarín Rural",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.clarin.com/rss/rural/",
-        "url": "https://www.clarin.com/rural/mes-medio-paralizada-pauny-reanudo-actividades-manera-temporal-fabricar-tractores-pagar-sueldos-atrasados_0_sMbpggS59j.html",
-        "canonical_url": "https://clarin.com/rural/mes-medio-paralizada-pauny-reanudo-actividades-manera-temporal-fabricar-tractores-pagar-sueldos-atrasados_0_sMbpggS59j.html",
-        "titulo": "Tras un mes y medio paralizada, Pauny reanudó sus actividades de manera temporal para fabricar dos tractores y pagar sueldos atrasados",
-        "titulo_norm": "tras un mes y medio paralizada pauny reanudo sus actividades de manera temporal para fabricar dos tractores y pagar sueldos atrasados",
-        "descripcion": "El martes comenzaron con los trabajos de pintura y ensamblaje de las unidades, labores que culminaron este viernes a la madrugada.Los ingresos por las futuras ventas servirán para cancelar parte de la deuda salarial que la empresa mantiene con sus 460 empleados.",
-        "imagen_url": "https://www.clarin.com/img/2026/12/11/UBRgkuugw_1200x630__1.jpg",
-        "autor": "Clarin.com - Home",
-        "publicado": "2026-12-11T12:50-03:00",
-        "capturado": "2026-12-11T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "01f8702e515431ae",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "47c80d5d6d9d",
-          "fuente": "Clarín Rural",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.clarin.com/rss/rural/",
-          "url": "https://www.clarin.com/rural/mes-medio-paralizada-pauny-reanudo-actividades-manera-temporal-fabricar-tractores-pagar-sueldos-atrasados_0_sMbpggS59j.html",
-          "canonical_url": "https://clarin.com/rural/mes-medio-paralizada-pauny-reanudo-actividades-manera-temporal-fabricar-tractores-pagar-sueldos-atrasados_0_sMbpggS59j.html",
-          "titulo": "Tras un mes y medio paralizada, Pauny reanudó sus actividades de manera temporal para fabricar dos tractores y pagar sueldos atrasados",
-          "titulo_norm": "tras un mes y medio paralizada pauny reanudo sus actividades de manera temporal para fabricar dos tractores y pagar sueldos atrasados",
-          "descripcion": "El martes comenzaron con los trabajos de pintura y ensamblaje de las unidades, labores que culminaron este viernes a la madrugada.Los ingresos por las futuras ventas servirán para cancelar parte de la deuda salarial que la empresa mantiene con sus 460 empleados.",
-          "imagen_url": "https://www.clarin.com/img/2026/12/11/UBRgkuugw_1200x630__1.jpg",
-          "autor": "Clarin.com - Home",
-          "publicado": "2026-12-11T12:50-03:00",
-          "capturado": "2026-12-11T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "01f8702e515431ae",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 18,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 73,
-        "commercial_score": 60,
-        "subtema": "empresas",
-        "tema": "pauny",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Una fábrica emblemática de tractores que abre solo para pagar sueldos toca de cerca a todo el mundo del campo.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "con_video": true
-      },
-      "cuando": "2026-12-11T14:01-03:00"
-    },
-    {
       "id": "fd961e145415",
       "rep": {
         "id": "fd961e145415",
@@ -34985,308 +34885,11 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-11T10:10-03:00"
-    },
-    {
-      "id": "d6eaf4b67e0e",
-      "rep": {
-        "id": "d6eaf4b67e0e",
-        "fuente": "Agro Bonaerense",
-        "tipo_fuente": "medio",
-        "source_url": "https://agrobonaerense.com.ar/rss",
-        "url": "https://agrobonaerense.com.ar/nota/4354/infraccionaron-a-dos-camiones-por-romper-un-camino-rural-en-chaves",
-        "canonical_url": "https://agrobonaerense.com.ar/nota/4354/infraccionaron-a-dos-camiones-por-romper-un-camino-rural-en-chaves",
-        "titulo": "Infraccionaron a dos camiones por romper un camino rural en Chaves",
-        "titulo_norm": "infraccionaron a dos camiones por romper un camino rural en chaves",
-        "descripcion": "Ocurrió en el Cuartel V, cerca de la Escuela N° 12, tras las recientes lluvias; los vehículos quedaron encajados y deterioraron unos 500 metros de calzada, por lo que intervino el CPR.",
-        "imagen_url": "http://agrobonaerense.com.ar/uploads/noticias/5/2026/12/20261211065113_captura-de-pantalla-2026-12-11-065050.png",
-        "autor": "agrobonaerenseweb@gmail.com (Agro Bonaerense)",
-        "publicado": "2026-12-11T06:46-03:00",
-        "capturado": "2026-12-11T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "99f0afd0dac99661",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "d6eaf4b67e0e",
-          "fuente": "Agro Bonaerense",
-          "tipo_fuente": "medio",
-          "source_url": "https://agrobonaerense.com.ar/rss",
-          "url": "https://agrobonaerense.com.ar/nota/4354/infraccionaron-a-dos-camiones-por-romper-un-camino-rural-en-chaves",
-          "canonical_url": "https://agrobonaerense.com.ar/nota/4354/infraccionaron-a-dos-camiones-por-romper-un-camino-rural-en-chaves",
-          "titulo": "Infraccionaron a dos camiones por romper un camino rural en Chaves",
-          "titulo_norm": "infraccionaron a dos camiones por romper un camino rural en chaves",
-          "descripcion": "Ocurrió en el Cuartel V, cerca de la Escuela N° 12, tras las recientes lluvias; los vehículos quedaron encajados y deterioraron unos 500 metros de calzada, por lo que intervino el CPR.",
-          "imagen_url": "http://agrobonaerense.com.ar/uploads/noticias/5/2026/12/20261211065113_captura-de-pantalla-2026-12-11-065050.png",
-          "autor": "agrobonaerenseweb@gmail.com (Agro Bonaerense)",
-          "publicado": "2026-12-11T06:46-03:00",
-          "capturado": "2026-12-11T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "99f0afd0dac99661",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 18,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 82,
-        "commercial_score": 65,
-        "subtema": "agro",
-        "tema": "caminos rurales rotos chaves",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Camiones infraccionados por romper caminos tras las lluvias, un clásico que genera bronca y debate local.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-11T07:00-03:00"
-    },
-    {
-      "id": "2a3d4dfd34fd",
-      "rep": {
-        "id": "2a3d4dfd34fd",
-        "fuente": "Agro Bonaerense",
-        "tipo_fuente": "medio",
-        "source_url": "https://agrobonaerense.com.ar/rss",
-        "url": "https://agrobonaerense.com.ar/nota/4353/reclaman-promulgar-la-ley-de-vandalismo-rural-tras-su-sancion-en-el-senado",
-        "canonical_url": "https://agrobonaerense.com.ar/nota/4353/reclaman-promulgar-la-ley-de-vandalismo-rural-tras-su-sancion-en-el-senado",
-        "titulo": "Reclaman promulgar la ley de vandalismo rural tras su sanción en el Senado",
-        "titulo_norm": "reclaman promulgar la ley de vandalismo rural tras su sancion en el senado",
-        "descripcion": "El Foro de Seguridad Rural Argentino pidió acelerar la publicación de la reforma penal que fija hasta 10 años de prisión en casos agravados, luego de enviar una carta sin respuesta el 2 de diciembre.",
-        "imagen_url": "http://agrobonaerense.com.ar/uploads/noticias/5/2026/12/20261211064535_20251223115438-silo-roto-entre-rios-urdinarrain-2003.jpg",
-        "autor": "agrobonaerenseweb@gmail.com (Agro Bonaerense)",
-        "publicado": "2026-12-11T06:42-03:00",
-        "capturado": "2026-12-11T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "f50876bdd370a96b",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "2a3d4dfd34fd",
-          "fuente": "Agro Bonaerense",
-          "tipo_fuente": "medio",
-          "source_url": "https://agrobonaerense.com.ar/rss",
-          "url": "https://agrobonaerense.com.ar/nota/4353/reclaman-promulgar-la-ley-de-vandalismo-rural-tras-su-sancion-en-el-senado",
-          "canonical_url": "https://agrobonaerense.com.ar/nota/4353/reclaman-promulgar-la-ley-de-vandalismo-rural-tras-su-sancion-en-el-senado",
-          "titulo": "Reclaman promulgar la ley de vandalismo rural tras su sanción en el Senado",
-          "titulo_norm": "reclaman promulgar la ley de vandalismo rural tras su sancion en el senado",
-          "descripcion": "El Foro de Seguridad Rural Argentino pidió acelerar la publicación de la reforma penal que fija hasta 10 años de prisión en casos agravados, luego de enviar una carta sin respuesta el 2 de diciembre.",
-          "imagen_url": "http://agrobonaerense.com.ar/uploads/noticias/5/2026/12/20261211064535_20251223115438-silo-roto-entre-rios-urdinarrain-2003.jpg",
-          "autor": "agrobonaerenseweb@gmail.com (Agro Bonaerense)",
-          "publicado": "2026-12-11T06:42-03:00",
-          "capturado": "2026-12-11T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "f50876bdd370a96b",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 70,
-        "commercial_score": 55,
-        "subtema": "agro",
-        "tema": "ley vandalismo rural",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Reclamo por penas más duras ante delitos rurales, un tema muy sensible para cualquier productor.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-11T07:00-03:00"
-    },
-    {
-      "id": "2167a0e7447e",
-      "rep": {
-        "id": "2167a0e7447e",
-        "fuente": "Noticias Alberti",
-        "tipo_fuente": "medio",
-        "source_url": "https://noticiasalberti.com/feed/",
-        "url": "https://noticiasalberti.com/analia-balaudo-apunto-contra-silvina-vaccarezza-se-acordo-ahora-que-tiene-que-trabajar-por-el-campo-porque-se-le-termina-la-banca/",
-        "canonical_url": "https://noticiasalberti.com/analia-balaudo-apunto-contra-silvina-vaccarezza-se-acordo-ahora-que-tiene-que-trabajar-por-el-campo-porque-se-le-termina-la-banca",
-        "titulo": "Analía Balaudo apuntó contra Silvina Vaccarezza: “Se acordó ahora que tiene que trabajar por el campo porque se le termina la banca”",
-        "titulo_norm": "analia balaudo apunto contra silvina vaccarezza se acordo ahora que tiene que trabajar por el campo porque se le termina la banca",
-        "descripcion": "La senadora provincial de La Libertad Avanza, Analía Balaudo, lanzó duras críticas contra la diputada bonaerense de Alberti, Silvina Vaccarezza, durante una entrevista en un streaming transmitido por Tejedor Noticias. En un tramo de la conversación, cuestionó sus recientes posicionamientos sobre la problemática agropecuaria y puso en duda sus motivaciones políticas. “Vaccarezza se acordó ahora […]",
-        "imagen_url": "",
-        "autor": "Moisés Vásquez",
-        "publicado": "2026-12-10T22:09-03:00",
-        "capturado": "2026-12-11T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "4f0d72192138a49e",
-        "localidad_medio": "Alberti"
-      },
-      "grupo": [
-        {
-          "id": "2167a0e7447e",
-          "fuente": "Noticias Alberti",
-          "tipo_fuente": "medio",
-          "source_url": "https://noticiasalberti.com/feed/",
-          "url": "https://noticiasalberti.com/analia-balaudo-apunto-contra-silvina-vaccarezza-se-acordo-ahora-que-tiene-que-trabajar-por-el-campo-porque-se-le-termina-la-banca/",
-          "canonical_url": "https://noticiasalberti.com/analia-balaudo-apunto-contra-silvina-vaccarezza-se-acordo-ahora-que-tiene-que-trabajar-por-el-campo-porque-se-le-termina-la-banca",
-          "titulo": "Analía Balaudo apuntó contra Silvina Vaccarezza: “Se acordó ahora que tiene que trabajar por el campo porque se le termina la banca”",
-          "titulo_norm": "analia balaudo apunto contra silvina vaccarezza se acordo ahora que tiene que trabajar por el campo porque se le termina la banca",
-          "descripcion": "La senadora provincial de La Libertad Avanza, Analía Balaudo, lanzó duras críticas contra la diputada bonaerense de Alberti, Silvina Vaccarezza, durante una entrevista en un streaming transmitido por Tejedor Noticias. En un tramo de la conversación, cuestionó sus recientes posicionamientos sobre la problemática agropecuaria y puso en duda sus motivaciones políticas. “Vaccarezza se acordó ahora […]",
-          "imagen_url": "",
-          "autor": "Moisés Vásquez",
-          "publicado": "2026-12-10T22:09-03:00",
-          "capturado": "2026-12-11T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "4f0d72192138a49e",
-          "localidad_medio": "Alberti"
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 8,
-        "cercania_pba": 20,
-        "interes_productores": 4,
-        "impacto_economico": 1,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 51,
-        "commercial_score": 22,
-        "subtema": "empresas",
-        "tema": "política agropecuaria",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Es una pelea política local entre funcionarias que no aporta soluciones ni datos duros para el productor.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 1,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          42,
-          59
-        ],
-        "de_zona": true,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-11T07:00-03:00"
-    },
-    {
-      "id": "d791c5f0408e",
-      "rep": {
-        "id": "d791c5f0408e",
-        "fuente": "El Regional Digital",
-        "tipo_fuente": "medio",
-        "source_url": "https://elregionaldigital.com.ar/feed/",
-        "url": "https://elregionaldigital.com.ar/un-nuevo-informe-sostiene-que-ya-es-la-super-campana-de-trigo-sube-a-258-mt/",
-        "canonical_url": "https://elregionaldigital.com.ar/un-nuevo-informe-sostiene-que-ya-es-la-super-campana-de-trigo-sube-a-258-mt",
-        "titulo": "Un nuevo informe sostiene que ya es la súper campaña de trigo sube a 25,8 Mt",
-        "titulo_norm": "un nuevo informe sostiene que ya es la super campana de trigo sube a 25 8 mt",
-        "descripcion": "La cosecha que comenzó sorprendiendo hace un mes atrás en el norte del país con rindes en Chaco que, con no mucho más que 40 mm en todo el ciclo, terminó promediando los 20 a 22 qq/ha. Aún más en Santiago del Estero, con rindes de 24 a 32 qq/ha, picos de hasta 60 y",
-        "imagen_url": "",
-        "autor": "ciri340043",
-        "publicado": "2026-12-11T00:04-03:00",
-        "capturado": "2026-12-11T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "1398a8ee8f56ce18",
-        "localidad_medio": "9 de Julio"
-      },
-      "grupo": [
-        {
-          "id": "d791c5f0408e",
-          "fuente": "El Regional Digital",
-          "tipo_fuente": "medio",
-          "source_url": "https://elregionaldigital.com.ar/feed/",
-          "url": "https://elregionaldigital.com.ar/un-nuevo-informe-sostiene-que-ya-es-la-super-campana-de-trigo-sube-a-258-mt/",
-          "canonical_url": "https://elregionaldigital.com.ar/un-nuevo-informe-sostiene-que-ya-es-la-super-campana-de-trigo-sube-a-258-mt",
-          "titulo": "Un nuevo informe sostiene que ya es la súper campaña de trigo sube a 25,8 Mt",
-          "titulo_norm": "un nuevo informe sostiene que ya es la super campana de trigo sube a 25 8 mt",
-          "descripcion": "La cosecha que comenzó sorprendiendo hace un mes atrás en el norte del país con rindes en Chaco que, con no mucho más que 40 mm en todo el ciclo, terminó promediando los 20 a 22 qq/ha. Aún más en Santiago del Estero, con rindes de 24 a 32 qq/ha, picos de hasta 60 y",
-          "imagen_url": "",
-          "autor": "ciri340043",
-          "publicado": "2026-12-11T00:04-03:00",
-          "capturado": "2026-12-11T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "1398a8ee8f56ce18",
-          "localidad_medio": "9 de Julio"
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 67,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "trigo",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Informe nacional de cosecha de trigo que interesa por los volúmenes, aunque le falta arraigo local específico.",
-        "tema_doc": "campana",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-11T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-12T19:00:37-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-12T19:46:48-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-04T19:05:00-03:00": {
-      "bloque": "viral",
-      "items": [
-        {
-          "titular": "Un toro de 700 kilos copó una escuela isleña por la crecida",
-          "url": "https://tn.com.ar/campo/2026/12/03/un-toro-se-metio-en-una-escuela-de-una-isla-frente-a-rosario-y-no-hubo-clases/",
-          "fuente": "TN",
-          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-12-04_1905_viral/viral.mp4",
-          "duracion": 22.0,
-          "con": "foto"
-        }
-      ],
-      "publicado": {
-        "instagram": {
-          "id": "18080462945769154"
-        },
-        "facebook": {
-          "id": "29372415635719507"
-        }
-      }
-    },
     "2026-12-04T20:55:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -42450,7 +42053,8 @@
     "44fbd2c8649c": "2026-12-12T17:45",
     "9eb623550614": "2026-12-12T17:45",
     "2f0c8e3d16b0": "2026-12-12T17:45",
-    "d8ff83ce3f8a": "2026-12-12T17:45"
+    "d8ff83ce3f8a": "2026-12-12T17:45",
+    "2df4033308b2": "2026-12-12T19:40"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
