@@ -22895,6 +22895,106 @@
         48,
         51
       ]
+    },
+    "cacdbec93a434669": {
+      "conversacion": 5,
+      "historia_concreta": 5,
+      "cercania_pba": 5,
+      "interes_productores": 5,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 30,
+      "commercial_score": 30,
+      "subtema": "ganaderia",
+      "tema": "concurso lacteos",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un concurso nacional general sin nombres concretos de la zona ni impacto directo local.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "6a03fa96d64d64a6": {
+      "conversacion": 2,
+      "historia_concreta": 2,
+      "cercania_pba": 0,
+      "interes_productores": 5,
+      "impacto_economico": 5,
+      "cercania_argentina": 3,
+      "potencial_reel": 0,
+      "ai_score": 17,
+      "commercial_score": 20,
+      "subtema": "ganaderia",
+      "tema": "lecheria uk",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Opinión general de un extranjero sobre la lechería argentina sin aplicación práctica local.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "708aa980978016ee": {
+      "conversacion": 2,
+      "historia_concreta": 3,
+      "cercania_pba": 0,
+      "interes_productores": 5,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 20,
+      "commercial_score": 25,
+      "subtema": "agro",
+      "tema": "mercado de carbono",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Debate político nacional sobre ley de carbono, lejano al día a día del productor de la zona.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "67011b6663bf25fb": {
+      "conversacion": 22,
+      "historia_concreta": 20,
+      "cercania_pba": 15,
+      "interes_productores": 15,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 83,
+      "commercial_score": 60,
+      "subtema": "ganaderia",
+      "tema": "abigeato",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Delito rural directo y cotidiano que genera indignación y preocupación en toda la región.",
+      "tema_doc": "ganaderia",
+      "urgente": true,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "63afc6ee1eed9645": {
+      "conversacion": 18,
+      "historia_concreta": 15,
+      "cercania_pba": 20,
+      "interes_productores": 15,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 80,
+      "commercial_score": 70,
+      "subtema": "agro",
+      "tema": "lluvias cosecha",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Afecta directamente la cosecha local en Chacabuco y la zona con nombre y apellido.",
+      "tema_doc": "clima",
+      "urgente": true,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -24353,7 +24453,19 @@
       "https://tn.com.ar/campo/2026/12/12/girasol-el-usda-recorta-la-produccion-y-la-molienda-mundiales-y-tambien-baja-la-estimacion-de-las-exportaciones-argentinas": "2026-12-12",
       "https://tn.com.ar/campo/2026/12/12/panorama-agricola-suben-la-estimacion-de-produccion-de-trigo-finalizo-la-siembra-de-girasol-y-se-inicio-la-cosecha-de-cebada": "2026-12-12",
       "https://25digital.com.ar/index.php/2026/12/12/12-de-diciembre-se-conmemora-el-dia-de-la-maquinaria-agricola": "2026-12-12",
-      "https://elregionaldigital.com.ar/carbap-cuestiono-a-visec-y-alerto-por-nuevas-barreras-para-la-produccion-y-las-exportaciones-argentinas": "2026-12-12"
+      "https://elregionaldigital.com.ar/carbap-cuestiono-a-visec-y-alerto-por-nuevas-barreras-para-la-produccion-y-las-exportaciones-argentinas": "2026-12-12",
+      "https://infocampo.com.ar/euro-blue-euro-hoy-euro-oficial-12-diciembre-2026": "2026-12-12",
+      "https://infocampo.com.ar/dolar-blue-dolar-hoy-dolar-mep-en-mendoza-12-diciembre-2026": "2026-12-12",
+      "https://infocampo.com.ar/concurso-nacional-cuales-son-los-mejores-quesos-mantecas-y-dulces-de-leche-de-argentina": "2026-12-12",
+      "https://infocampo.com.ar/precio-del-maiz-hoy-12-diciembre-2026": "2026-12-12",
+      "https://infocampo.com.ar/precio-del-trigo-hoy-12-diciembre-2026": "2026-12-12",
+      "https://infocampo.com.ar/precio-del-girasol-hoy-12-diciembre-2026": "2026-12-12",
+      "https://infocampo.com.ar/precio-de-la-soja-hoy-12-diciembre-2026": "2026-12-12",
+      "https://infocampo.com.ar/precio-del-sorgo-hoy-12-diciembre-2026": "2026-12-12",
+      "https://infocampo.com.ar/robert-el-jefe-de-granjas-del-reino-unido-que-recorrio-argentina-y-ve-un-enorme-potencial-para-la-lecheria": "2026-12-12",
+      "https://bichosdecampo.com/falsas-soluciones-en-medio-del-debate-por-la-ley-de-mercados-de-carbono-cali-villalonga-pone-en-duda-la-lluvia-de-dolares-para-el-agro-y-advierte-que-avanzar": "2026-12-12",
+      "https://tn.com.ar/campo/2026/12/12/lo-detuvieron-con-un-ternero-vivo-y-otro-faenado-en-el-baul-de-un-auto": "2026-12-12",
+      "https://chacabucoenred.com/las-lluvias-retrasan-la-cosecha": "2026-12-12"
     },
     "titulo": {
       "dolar blue hoy a cuanto cotiza el 1 diciembre 2026": "2026-12-01",
@@ -25810,7 +25922,19 @@
       "girasol el usda recorta la produccion y la molienda mundiales y tambien baja la estimacion de las exportaciones argentinas": "2026-12-12",
       "panorama agricola suben la estimacion de produccion de trigo finalizo la siembra de girasol y se inicio la cosecha de cebada 126 130 caracteres": "2026-12-12",
       "12 de diciembre se conmemora el dia de la maquinaria agricola": "2026-12-12",
-      "carbap cuestiono a visec y alerto por nuevas barreras para la produccion y las exportaciones argentinas": "2026-12-12"
+      "carbap cuestiono a visec y alerto por nuevas barreras para la produccion y las exportaciones argentinas": "2026-12-12",
+      "euro blue hoy precio y cotizacion de este 12 diciembre 2026": "2026-12-12",
+      "dolar blue a cuanto cotizan hoy en mendoza 12 diciembre 2026": "2026-12-12",
+      "concurso nacional cuales son los mejores quesos mantecas y dulces de leche de argentina": "2026-12-12",
+      "precio del maiz en rosario hoy 12 diciembre 2026": "2026-12-12",
+      "precio del trigo en rosario hoy 12 diciembre 2026": "2026-12-12",
+      "precio del girasol en rosario hoy 12 diciembre 2026": "2026-12-12",
+      "precio de la soja en rosario hoy 12 diciembre 2026": "2026-12-12",
+      "precio del sorgo en rosario hoy 12 diciembre 2026": "2026-12-12",
+      "robert el jefe de granjas del reino unido que recorrio argentina y ve un enorme potencial para la lecheria": "2026-12-12",
+      "falsas soluciones en medio del debate por la ley de mercados de carbono cali villalonga pone en duda la lluvia de dolares para el agro y advierte que avanzar con un estado desmantelado es suicida": "2026-12-12",
+      "lo detuvieron con un ternero vivo y otro faenado en el baul de un auto": "2026-12-12",
+      "las lluvias retrasan la cosecha": "2026-12-12"
     },
     "hash": {
       "c5a2f5c2520ed071": "2026-12-01",
@@ -27267,66 +27391,22 @@
       "7ffa8cab80e87cf0": "2026-12-12",
       "5b213668d38b0d01": "2026-12-12",
       "697a164745426fe9": "2026-12-12",
-      "2e9ed455f52a2370": "2026-12-12"
+      "2e9ed455f52a2370": "2026-12-12",
+      "4418ffe12fc87c4f": "2026-12-12",
+      "fe41e08a239cc513": "2026-12-12",
+      "cacdbec93a434669": "2026-12-12",
+      "cd6ae96c0c5c7fb6": "2026-12-12",
+      "8e11e252f8e6ca5a": "2026-12-12",
+      "af8f70d9d771ce7d": "2026-12-12",
+      "2521154513385814": "2026-12-12",
+      "a54fcbd5fcc5f9d5": "2026-12-12",
+      "6a03fa96d64d64a6": "2026-12-12",
+      "708aa980978016ee": "2026-12-12",
+      "67011b6663bf25fb": "2026-12-12",
+      "63afc6ee1eed9645": "2026-12-12"
     }
   },
   "elegidas": [
-    {
-      "id": "8d3ecf82b8b5",
-      "cuando": "2026-12-04T12:05-03:00",
-      "titulo_original": "Lluvia, viento y frío en pocas horas: qué es una ciclogénesis y cuándo se forma",
-      "descripcion": "La ciclogénesis es la formación de sistemas de baja presión que generan lluvias, viento y frío en Argentina. Descubrí cómo afecta al agro y las zonas más impactadas.",
-      "fuente": "Infocampo",
-      "url": "https://www.infocampo.com.ar/ciclogenesis-que-es-efectos-argentina/",
-      "titular": "Ciclogénesis en Buenos Aires: cómo impacta en el agro",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 12,
-        "cercania_pba": 18,
-        "interes_productores": 14,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 76,
-        "commercial_score": 70,
-        "subtema": "agro",
-        "tema": "ciclogénesis",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Alerta meteorológica por ciclogénesis que afecta de lleno a la zona productiva.",
-        "tema_doc": "clima",
-        "urgente": true,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-04T12:05:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "182da494-62f1-408f-baa9-f0174a216275",
-          "slug": "ciclogenesis-en-buenos-aires-y-la-pampa-humeda-que-es-y-como-4d2089",
-          "url": "https://www.diariolacampaña.com.ar/n/ciclogenesis-en-buenos-aires-y-la-pampa-humeda-que-es-y-como-4d2089",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18156653125550221",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_8d3ecf82b8b5_portada.jpg"
-    },
     {
       "id": "4eb781bcd7d9",
       "cuando": "2026-12-04T14:01-03:00",
@@ -31466,9 +31546,133 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_82883073fe43_portada.jpg"
+    },
+    {
+      "id": "544ed6130ddd",
+      "cuando": "2026-12-12T12:05-03:00",
+      "titulo_original": "Las lluvias retrasan la cosecha",
+      "descripcion": "Es muy poca la superficie recolectada en Chacabuco. Source",
+      "fuente": "Chacabuco en Red",
+      "url": "https://chacabucoenred.com/las-lluvias-retrasan-la-cosecha/",
+      "titular": "Lluvias y humedad frenan la cosecha de trigo en Chacabuco",
+      "volanta": "Agricultura",
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 15,
+        "cercania_pba": 20,
+        "interes_productores": 15,
+        "impacto_economico": 7,
+        "cercania_argentina": 5,
+        "potencial_reel": 0,
+        "ai_score": 80,
+        "commercial_score": 70,
+        "subtema": "agro",
+        "tema": "lluvias cosecha",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Afecta directamente la cosecha local en Chacabuco y la zona con nombre y apellido.",
+        "tema_doc": "clima",
+        "urgente": true,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": true,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-12T12:05:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "f965fcd0-7c5a-4f8d-9b7f-c4cd23c57455",
+          "slug": "lluvias-y-alta-humedad-frenan-el-avance-de-la-cosecha-de-trigo-324025",
+          "url": "https://www.diariolacampaña.com.ar/n/lluvias-y-alta-humedad-frenan-el-avance-de-la-cosecha-de-trigo-324025",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18423343174083045",
+          "diapositivas": 5
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_544ed6130ddd_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "91b2b7a60a4b",
+      "rep": {
+        "id": "91b2b7a60a4b",
+        "fuente": "TN Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
+        "url": "https://tn.com.ar/campo/2026/12/12/lo-detuvieron-con-un-ternero-vivo-y-otro-faenado-en-el-baul-de-un-auto/",
+        "canonical_url": "https://tn.com.ar/campo/2026/12/12/lo-detuvieron-con-un-ternero-vivo-y-otro-faenado-en-el-baul-de-un-auto",
+        "titulo": "Lo detuvieron con un ternero vivo y otro faenado en el baúl de un auto",
+        "titulo_norm": "lo detuvieron con un ternero vivo y otro faenado en el baul de un auto",
+        "descripcion": "",
+        "imagen_url": "https://tn.com.ar/resizer/v2/FYHE53ZC7JFJ5PV43DIFYVOVDY.jpg?auth=93b66443a66642ac8e2b2784fbe3c34aaa04d7ea90cb9d662d44e457c47a2a0e",
+        "autor": "",
+        "publicado": "2026-12-12T11:00-03:00",
+        "capturado": "2026-12-12T12:05-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "67011b6663bf25fb",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "91b2b7a60a4b",
+          "fuente": "TN Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
+          "url": "https://tn.com.ar/campo/2026/12/12/lo-detuvieron-con-un-ternero-vivo-y-otro-faenado-en-el-baul-de-un-auto/",
+          "canonical_url": "https://tn.com.ar/campo/2026/12/12/lo-detuvieron-con-un-ternero-vivo-y-otro-faenado-en-el-baul-de-un-auto",
+          "titulo": "Lo detuvieron con un ternero vivo y otro faenado en el baúl de un auto",
+          "titulo_norm": "lo detuvieron con un ternero vivo y otro faenado en el baul de un auto",
+          "descripcion": "",
+          "imagen_url": "https://tn.com.ar/resizer/v2/FYHE53ZC7JFJ5PV43DIFYVOVDY.jpg?auth=93b66443a66642ac8e2b2784fbe3c34aaa04d7ea90cb9d662d44e457c47a2a0e",
+          "autor": "",
+          "publicado": "2026-12-12T11:00-03:00",
+          "capturado": "2026-12-12T12:05-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "67011b6663bf25fb",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 22,
+        "historia_concreta": 20,
+        "cercania_pba": 15,
+        "interes_productores": 15,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 0,
+        "ai_score": 83,
+        "commercial_score": 60,
+        "subtema": "ganaderia",
+        "tema": "abigeato",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Delito rural directo y cotidiano que genera indignación y preocupación en toda la región.",
+        "tema_doc": "ganaderia",
+        "urgente": true,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-12T12:05-03:00"
+    },
     {
       "id": "e60975b6adfa",
       "rep": {
@@ -34679,8 +34883,8 @@
       "cuando": "2026-12-11T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-12T11:00:27-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-12T12:11:11-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-12-04T13:20:00-03:00": {
       "bloque": "viral",
@@ -41845,7 +42049,9 @@
     "030ad37e8738": "2026-12-12T10:10",
     "54f5695c1843": "2026-12-12T10:10",
     "4fefeed89c68": "2026-12-12T10:10",
-    "734f6fac4d6b": "2026-12-12T10:10"
+    "734f6fac4d6b": "2026-12-12T10:10",
+    "544ed6130ddd": "2026-12-12T12:05",
+    "91b2b7a60a4b": "2026-12-12T12:05"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
