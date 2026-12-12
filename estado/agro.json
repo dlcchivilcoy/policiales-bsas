@@ -38286,7 +38286,7 @@
       "cuando": "2026-12-10T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-11T21:53:20-03:00",
+  "actualizado": "2026-12-11T21:53:52-03:00",
   "tema_ultimo": "grafito",
   "historias": {
     "2026-12-03T22:10:00-03:00": {
@@ -40597,6 +40597,43 @@
       "publicado": {
         "instagram": {
           "id": "18612463714067536"
+        }
+      }
+    },
+    "2026-12-11T21:45:00-03:00": {
+      "dia": "2026-12-11",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cuánto te tocó esperar para descargar?",
+          "opciones": [],
+          "publico": "transporte",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18109764971626785"
+            },
+            "facebook": {
+              "id": "1190178830427018"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18109764971626785"
+              },
+              "facebook": {
+                "id": "1190178830427018"
+              }
+            }
+          ]
         }
       }
     }
