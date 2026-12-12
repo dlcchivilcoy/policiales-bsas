@@ -104,6 +104,14 @@ def revisar_publicaciones(dia: date, modo: str, ahora: datetime, memoria: dict, 
     desde_dato = (desde + timedelta(days=1)).date()
     franjas = ["madrugada", "mañana"] if modo == "mediodia" else ["tarde", "noche"]
     con_total = modo == "noche"
+    # 12/12/2026: GitHub disparó la pasada de las 13:00 a las 04:59 y avisó que agro «no sacó nada a la
+    # mañana» cuando la mañana todavía no había empezado. Solo se juzgan las franjas que ya terminaron.
+    fin_franja = {n: b for _, b, n in A.FRANJAS}
+    if dia == ahora.date():
+        franjas = [f for f in franjas if fin_franja[f] <= ahora.hour]
+    if not franjas and not con_total:
+        resumen.append(f"Publicaciones: es temprano ({ahora:%H:%M}), todavía no terminó ninguna franja; no se revisan")
+        return
 
     def _una(nombre, fechas):
         conteo = A.contar(fechas, F.TZ_AR)

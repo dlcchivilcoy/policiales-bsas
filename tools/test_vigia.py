@@ -141,6 +141,23 @@ chequear("asunto con fallas y avisos", "1 falla" in asunto and "1 aviso" in asun
 chequear("el cuerpo separa lo urgente", cuerpo.index("HAY QUE MIRARLO HOY") < cuerpo.index("PARA TENER EN CUENTA"))
 chequear("el mail no lleva tokens", "EAA" not in cuerpo and "token=" not in cuerpo)
 
+# ─── La pasada del mediodía disparada de madrugada no juzga la mañana (12/12/2026) ─
+HOY = date(2026, 12, 11)   # viernes: la mañana normal tiene 17
+vacia = [{"nombre": "Instagram agro", "leer": lambda d: [{"cuando": t} for t in historia(HOY - timedelta(days=1), 28)]}]
+cuentas_orig, yt_orig = R.cuentas, os.environ.pop("YT_TOKEN_JSON", None)
+R.cuentas = lambda: vacia
+try:
+    hz, rs = [], []
+    R.revisar_publicaciones(HOY, "mediodia", datetime(2026, 12, 11, 4, 59, tzinfo=TZ), {}, hz, rs)
+    chequear("a las 04:59 no avisa nada de la mañana", hz == [] and any("temprano" in r for r in rs))
+    hz, rs = [], []
+    R.revisar_publicaciones(HOY, "mediodia", datetime(2026, 12, 11, 13, 0, tzinfo=TZ), {}, hz, rs)
+    chequear("a las 13:00 con la mañana vacía sí avisa", any("mañana" in h.texto for h in hz))
+finally:
+    R.cuentas = cuentas_orig
+    if yt_orig is not None:
+        os.environ["YT_TOKEN_JSON"] = yt_orig
+
 # ─── Sin credenciales no inventa cuentas ────────────────────────────────────
 guardadas = {k: os.environ.pop(k, None) for k in list(os.environ) if "TOKEN" in k or k.endswith("_ID")}
 chequear("sin claves no hay cuentas que leer", R.cuentas() == [])
