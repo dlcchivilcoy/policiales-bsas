@@ -27807,62 +27807,6 @@
   },
   "elegidas": [
     {
-      "id": "8d3543d4efd8",
-      "cuando": "2026-12-04T18:35-03:00",
-      "titulo_original": "La ‘hermana seca’ de El Niño: qué es La Niña y por qué el campo la sigue de cerca",
-      "descripcion": "La Niña es una fase fría del ENOS que provoca sequía en Argentina, afectando al campo y la producción agrícola. Descubrí cómo se forma y sus diferencias con El Niño.",
-      "fuente": "Infocampo",
-      "url": "https://www.infocampo.com.ar/la-nina-impacto-campo/",
-      "titular": "La Niña: qué es el fenómeno climático que golpea al agro",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 5,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 65,
-        "commercial_score": 40,
-        "subtema": "agro",
-        "tema": "la niña",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Es una nota conceptual sobre el clima que preocupa a todos los productores de la zona.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-04T18:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "7e13b28f-67f4-4039-9df4-ff06c8df5e1e",
-          "slug": "la-nina-y-su-impacto-en-el-agro-por-que-preocupa-la-falta-de-a4826b",
-          "url": "https://www.diariolacampaña.com.ar/n/la-nina-y-su-impacto-en-el-agro-por-que-preocupa-la-falta-de-a4826b",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "17921094192555463",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_8d3543d4efd8_portada.jpg"
-    },
-    {
       "id": "2598a7315cc2",
       "cuando": "2026-12-04T19:40-03:00",
       "titulo_original": "Los corrales siguen cargados y anticipan abundante oferta de carne para fin de año",
@@ -35319,50 +35263,9 @@
       "cuando": "2026-12-11T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-12T18:26:50-03:00",
+  "actualizado": "2026-12-12T19:00:37-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-04T19:00:00-03:00": {
-      "dia": "2026-12-04",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué queso sale más?",
-          "opciones": [
-            "Muzzarella",
-            "Sardo",
-            "Cremoso"
-          ],
-          "publico": "lacteos",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18142200571723930"
-            },
-            "facebook": {
-              "id": "1549607053887367"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18142200571723930"
-              },
-              "facebook": {
-                "id": "1549607053887367"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-04T19:05:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -37691,6 +37594,43 @@
       "publicado": {
         "instagram": {
           "id": "18042230831654330"
+        }
+      }
+    },
+    "2026-12-12T19:00:00-03:00": {
+      "dia": "2026-12-12",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué producto está saliendo más en la planta?",
+          "opciones": [],
+          "publico": "lacteos",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "17914947582656562"
+            },
+            "facebook": {
+              "id": "1941730030518823"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "17914947582656562"
+              },
+              "facebook": {
+                "id": "1941730030518823"
+              }
+            }
+          ]
         }
       }
     }
