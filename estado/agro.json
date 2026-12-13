@@ -21527,6 +21527,90 @@
       "urgente": false,
       "potencial_carrusel": 4,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "2eeb969ca953b2a3": {
+      "conversacion": 5,
+      "historia_concreta": 10,
+      "cercania_pba": 0,
+      "interes_productores": 2,
+      "impacto_economico": 3,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 27,
+      "commercial_score": 20,
+      "subtema": "empresas",
+      "tema": "durazno",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una nota de color sobre economías regionales en Mendoza que no afecta al productor de Chivilcoy.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "06b489cbe35bb226": {
+      "conversacion": 18,
+      "historia_concreta": 15,
+      "cercania_pba": 20,
+      "interes_productores": 15,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 5,
+      "ai_score": 86,
+      "commercial_score": 85,
+      "subtema": "maquinaria",
+      "tema": "toyota hilux",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "La Hilux es la camioneta del campo y este lanzamiento genera charla segura entre productores y vecinos de la zona.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "00bbce349935f3a3": {
+      "conversacion": 8,
+      "historia_concreta": 5,
+      "cercania_pba": 12,
+      "interes_productores": 8,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 42,
+      "commercial_score": 30,
+      "subtema": "empresas",
+      "tema": "renatre",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "A los productores y empleadores rurales de la zona les interesa saber sobre fiscalización y controles laborales.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        58,
+        30
+      ]
+    },
+    "cbf64fea9fdc73d7": {
+      "conversacion": 0,
+      "historia_concreta": 0,
+      "cercania_pba": 0,
+      "interes_productores": 0,
+      "impacto_economico": 0,
+      "cercania_argentina": 0,
+      "potencial_reel": 0,
+      "ai_score": 0,
+      "commercial_score": 0,
+      "subtema": "empresas",
+      "tema": "policiales",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un hecho policial ajeno por completo al sector agropecuario y a la zona de influencia.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -22909,7 +22993,11 @@
       "https://lanacion.com.ar/economia/campo/el-secreto-detras-de-las-retenciones-bajaron-un-30-las-alicuotas-y-la-recaudacion-resistio-nid13122026": "2026-12-13",
       "https://tn.com.ar/campo/2026/12/30/las-exportaciones-del-campo-a-europa-crecieron-23-en-valor-y-superaron-los-us4800-millones": "2026-12-13",
       "https://lamanana.com.ar/agroindustria-argentina-exporto-us19-533-millones-a-oriente-el-40-de-la-produccion-total": "2026-12-13",
-      "https://chacabuquero.com.ar/2026/12/se-supo-que-le-plantearon-massa-los.html": "2026-12-13"
+      "https://chacabuquero.com.ar/2026/12/se-supo-que-le-plantearon-massa-los.html": "2026-12-13",
+      "https://infocampo.com.ar/desde-perfume-hasta-un-spritz-en-mendoza-el-durazno-encuentra-nuevas-formas-de-agregar-valor": "2026-12-13",
+      "https://infocampo.com.ar/la-pick-up-mas-vendida-de-argentina-ya-tiene-su-9-generacion-como-es-la-nueva-toyota-hilux": "2026-12-13",
+      "https://noticiasagropecuarias.com/2026/12/13/la-oit-y-el-renatre-capacitaron-a-inspectores-para-fiscalizar-el-trabajo-rural": "2026-12-13",
+      "https://infobae.com/sociedad/policiales/2026/12/13/sos-un-depravado-de-mierda-vecinos-golpearon-con-un-lazo-a-un-acusado-de-abusar-de-una-nena-en-misiones": "2026-12-13"
     },
     "titulo": {
       "clima hoy en corrientes el pronostico del tiempo para este 2 diciembre 2026": "2026-12-02",
@@ -24290,7 +24378,11 @@
       "el secreto detras de las retenciones bajaron un 30 las alicuotas y la recaudacion resistio": "2026-12-13",
       "las exportaciones del campo a europa crecieron 23 en valor y superaron los us 4800 millones": "2026-12-13",
       "agroindustria argentina exporto us 19 533 millones a oriente el 40 de la produccion total": "2026-12-13",
-      "se supo que le plantearon a massa los ruralistas de chacabuco": "2026-12-13"
+      "se supo que le plantearon a massa los ruralistas de chacabuco": "2026-12-13",
+      "desde perfume hasta un spritz en mendoza el durazno encuentra nuevas formas de agregar valor": "2026-12-13",
+      "la pick up mas vendida de argentina ya tiene su 9 generacion como es la nueva toyota hilux": "2026-12-13",
+      "la oit y el renatre capacitaron a inspectores para fiscalizar el trabajo rural": "2026-12-13",
+      "sos un depravado de mierda vecinos golpearon con un lazo a un acusado de abusar de una nena en misiones": "2026-12-13"
     },
     "hash": {
       "cc3d009fbc68b177": "2026-12-02",
@@ -25671,7 +25763,11 @@
       "d4f725c98e483b09": "2026-12-13",
       "9b5a961c40197403": "2026-12-13",
       "ea80f6070d5d8407": "2026-12-13",
-      "d0b00be5a5913a8d": "2026-12-13"
+      "d0b00be5a5913a8d": "2026-12-13",
+      "2eeb969ca953b2a3": "2026-12-13",
+      "06b489cbe35bb226": "2026-12-13",
+      "00bbce349935f3a3": "2026-12-13",
+      "cbf64fea9fdc73d7": "2026-12-13"
     }
   },
   "elegidas": [
@@ -29441,6 +29537,66 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_7a9a5b3db7ca_portada.jpg"
+    },
+    {
+      "id": "ca1469bbbf8b",
+      "cuando": "2026-12-13T14:01-03:00",
+      "titulo_original": "El cuervo porteño que abrazó a los peces patagónicos como bandera",
+      "descripcion": "Lucas Maglio salió de Boedo hace 30 años en busca de conocimientos sobre acuicultura. Hoy lidera un proyecto que produce y exporta unas 10.000 toneladas de truchas desde Piedra del Aguila. Este año recibió el Testimonio Clarín Rural en la categoría Innovación en la Agroindustria.",
+      "fuente": "Clarín Rural",
+      "url": "https://www.clarin.com/rural/cuervo-porteno-abrazo-peces-patagonicos-bandera_0_MYGwuLuVg4.html",
+      "titular": "Truchas patagónicas: producción nacional alcanza 10.000 toneladas anuales",
+      "volanta": "Agroindustria",
+      "score": {
+        "conversacion": 11,
+        "historia_concreta": 16,
+        "cercania_pba": 5,
+        "interes_productores": 6,
+        "impacto_economico": 5,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 52,
+        "commercial_score": 45,
+        "subtema": "ganaderia",
+        "tema": "acuicultura truchas",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Buena historia de vida y emprendimiento, pero pasa en la Patagonia y no toca la producción local.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          49,
+          52
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-13T14:00:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "30e02a42-79ce-49ad-8b5f-9410a268b90c",
+          "slug": "truchas-en-la-patagonia-como-un-proyecto-argentino-produce-10-fab8b1",
+          "url": "https://www.diariolacampaña.com.ar/n/truchas-en-la-patagonia-como-un-proyecto-argentino-produce-10-fab8b1",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18045816536644246",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_ca1469bbbf8b_portada.jpg"
     }
   ],
   "pendientes": [
@@ -29942,78 +30098,6 @@
       "cuando": "2026-12-12T17:45-03:00"
     },
     {
-      "id": "ca1469bbbf8b",
-      "rep": {
-        "id": "ca1469bbbf8b",
-        "fuente": "Clarín Rural",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.clarin.com/rss/rural/",
-        "url": "https://www.clarin.com/rural/cuervo-porteno-abrazo-peces-patagonicos-bandera_0_MYGwuLuVg4.html",
-        "canonical_url": "https://clarin.com/rural/cuervo-porteno-abrazo-peces-patagonicos-bandera_0_MYGwuLuVg4.html",
-        "titulo": "El cuervo porteño que abrazó a los peces patagónicos como bandera",
-        "titulo_norm": "el cuervo porteno que abrazo a los peces patagonicos como bandera",
-        "descripcion": "Lucas Maglio salió de Boedo hace 30 años en busca de conocimientos sobre acuicultura. Hoy lidera un proyecto que produce y exporta unas 10.000 toneladas de truchas desde Piedra del Aguila. Este año recibió el Testimonio Clarín Rural en la categoría Innovación en la Agroindustria.",
-        "imagen_url": "https://www.clarin.com/img/2025/12/17/B2lA9qlQa_1200x630__1.jpg",
-        "autor": "Clarin.com - Home",
-        "publicado": "2026-12-12T05:35-03:00",
-        "capturado": "2026-12-12T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "dd37f404fdc01da4",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "ca1469bbbf8b",
-          "fuente": "Clarín Rural",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.clarin.com/rss/rural/",
-          "url": "https://www.clarin.com/rural/cuervo-porteno-abrazo-peces-patagonicos-bandera_0_MYGwuLuVg4.html",
-          "canonical_url": "https://clarin.com/rural/cuervo-porteno-abrazo-peces-patagonicos-bandera_0_MYGwuLuVg4.html",
-          "titulo": "El cuervo porteño que abrazó a los peces patagónicos como bandera",
-          "titulo_norm": "el cuervo porteno que abrazo a los peces patagonicos como bandera",
-          "descripcion": "Lucas Maglio salió de Boedo hace 30 años en busca de conocimientos sobre acuicultura. Hoy lidera un proyecto que produce y exporta unas 10.000 toneladas de truchas desde Piedra del Aguila. Este año recibió el Testimonio Clarín Rural en la categoría Innovación en la Agroindustria.",
-          "imagen_url": "https://www.clarin.com/img/2025/12/17/B2lA9qlQa_1200x630__1.jpg",
-          "autor": "Clarin.com - Home",
-          "publicado": "2026-12-12T05:35-03:00",
-          "capturado": "2026-12-12T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "dd37f404fdc01da4",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 11,
-        "historia_concreta": 16,
-        "cercania_pba": 5,
-        "interes_productores": 6,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 52,
-        "commercial_score": 45,
-        "subtema": "ganaderia",
-        "tema": "acuicultura truchas",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Buena historia de vida y emprendimiento, pero pasa en la Patagonia y no toca la producción local.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          49,
-          52
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-12T10:10-03:00"
-    },
-    {
       "id": "c7f8ee9d6062",
       "rep": {
         "id": "c7f8ee9d6062",
@@ -30230,8 +30314,8 @@
       "cuando": "2026-12-12T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-13T14:01:14-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-13T14:06:22-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-12-05T14:40:00-03:00": {
       "bloque": "viral",
@@ -37414,7 +37498,9 @@
     "6686959742e7": "2026-12-13T12:05",
     "6a187ed5af7e": "2026-12-13T12:05",
     "83156618b0c9": "2026-12-13T12:05",
-    "ac76f99b4cce": "2026-12-13T12:05"
+    "ac76f99b4cce": "2026-12-13T12:05",
+    "6e00a23cd9ad": "2026-12-13T14:01",
+    "87ce1c8b1b02": "2026-12-13T14:01"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
