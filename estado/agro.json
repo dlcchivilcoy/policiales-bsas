@@ -34872,7 +34872,7 @@
       "cuando": "2026-12-11T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-12T21:49:56-03:00",
+  "actualizado": "2026-12-12T21:50:17-03:00",
   "tema_ultimo": "grafito",
   "historias": {
     "2026-12-04T22:10:00-03:00": {
@@ -37183,6 +37183,43 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2026-12-12T21:45:00-03:00": {
+      "dia": "2026-12-12",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué fierro entró primero al taller?",
+          "opciones": [],
+          "publico": "talleres",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18149389591612237"
+            },
+            "facebook": {
+              "id": "2782720708809208"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18149389591612237"
+              },
+              "facebook": {
+                "id": "2782720708809208"
+              }
+            }
+          ]
+        }
       }
     }
   },
