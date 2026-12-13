@@ -23367,6 +23367,86 @@
         43,
         37
       ]
+    },
+    "ea50671744ff9beb": {
+      "conversacion": 2,
+      "historia_concreta": 2,
+      "cercania_pba": 0,
+      "interes_productores": 2,
+      "impacto_economico": 2,
+      "cercania_argentina": 1,
+      "potencial_reel": 1,
+      "ai_score": 10,
+      "commercial_score": 10,
+      "subtema": "empresas",
+      "tema": "elders australia",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Es una empresa de Australia que no le cambia nada al productor de Chivilcoy.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "b47567d3d5d64339": {
+      "conversacion": 2,
+      "historia_concreta": 5,
+      "cercania_pba": 0,
+      "interes_productores": 1,
+      "impacto_economico": 2,
+      "cercania_argentina": 2,
+      "potencial_reel": 2,
+      "ai_score": 14,
+      "commercial_score": 15,
+      "subtema": "empresas",
+      "tema": "vino hungría",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Una historia de un argentino en el exterior que no tiene relación con la producción local de la zona.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "fdb13bd5bbe9f779": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 5,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 31,
+      "commercial_score": 30,
+      "subtema": "mercados",
+      "tema": "exportaciones",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un dato macroeconómico nacional de exportaciones, sin impacto directo ni cercanía con el día a día de los pueblos.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "1854a66b983de4d1": {
+      "conversacion": 25,
+      "historia_concreta": 20,
+      "cercania_pba": 20,
+      "interes_productores": 15,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 5,
+      "ai_score": 98,
+      "commercial_score": 85,
+      "subtema": "agro",
+      "tema": "alerta tormenta",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Alerta meteorológica naranja y amarilla que afecta directamente a Chacabuco y la zona, clave para productores y vecinos.",
+      "tema_doc": "clima",
+      "urgente": true,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -24855,7 +24935,11 @@
       "https://tn.com.ar/campo/2026/12/12/la-faena-de-ganado-bovino-cayo-en-noviembre-y-acumula-un-importante-retroceso-en-lo-que-va-del-ano": "2026-12-12",
       "https://noticiasagropecuarias.com/2026/12/12/girasol-finalizo-la-siembra-y-comenzo-la-cosecha": "2026-12-12",
       "https://agrobonaerense.com.ar/nota/4355/massa-en-chacabuco-visito-productores-y-conversaron-sobre-la-realidad-del-sector": "2026-12-12",
-      "https://news.agrofy.com.ar/noticia/217188/ya-competimos-muchas-marcas-chinas-presidente-toyota-ola-importaciones-hilux-pensada-campo": "2026-12-12"
+      "https://news.agrofy.com.ar/noticia/217188/ya-competimos-muchas-marcas-chinas-presidente-toyota-ola-importaciones-hilux-pensada-campo": "2026-12-12",
+      "https://bichosdecampo.com/quien-es-elders-la-historica-empresa-australiana-de-servicios-agropecuarios-que-factura-casi-2-800-millones-de-dolares-al-ano": "2026-12-12",
+      "https://lanacion.com.ar/economia/campo/carlos-alberto-coelho-llego-a-un-pais-que-era-comunista-aposto-us1-millon-y-hoy-produce-mas-de-nid12122026": "2026-12-12",
+      "https://infobae.com/economia/2026/12/12/record-historico-agroindustria-energia-y-mineria-ingresaron-mas-de-usd-53000-millones-en-solo-diez-meses": "2026-12-12",
+      "https://chacabuquero.com.ar/2026/12/se-eleva-el-grado-de-la-alerta-por.html": "2026-12-12"
     },
     "titulo": {
       "dolar blue hoy a cuanto cotiza el 1 diciembre 2026": "2026-12-01",
@@ -26342,7 +26426,11 @@
       "la faena de ganado bovino cayo en noviembre y acumula un importante retroceso en lo que va del ano": "2026-12-12",
       "girasol finalizo la siembra y comenzo la cosecha": "2026-12-12",
       "massa en chacabuco visito productores y conversaron sobre la realidad del sector": "2026-12-12",
-      "ya competimos con muchas marcas chinas el presidente de toyota sobre la ola de importaciones y la hilux pensada para el campo": "2026-12-12"
+      "ya competimos con muchas marcas chinas el presidente de toyota sobre la ola de importaciones y la hilux pensada para el campo": "2026-12-12",
+      "quien es elders la historica empresa australiana de servicios agropecuarios que factura casi 2 800 millones de dolares al ano": "2026-12-12",
+      "carlos alberto coelho llego a un pais que era comunista aposto us 1 millon y hoy produce mas de 500 000 botellas de vino al ano": "2026-12-12",
+      "record historico agroindustria energia y mineria ingresaron mas de usd 53 000 millones en solo diez meses": "2026-12-12",
+      "se eleva el grado de la alerta por tormentas para chacabuco": "2026-12-12"
     },
     "hash": {
       "c5a2f5c2520ed071": "2026-12-01",
@@ -27829,66 +27917,14 @@
       "57139031b3103f7a": "2026-12-12",
       "9b585d60ab9f438d": "2026-12-12",
       "5cd9626e18617a6b": "2026-12-12",
-      "d678c4ecf05e948d": "2026-12-12"
+      "d678c4ecf05e948d": "2026-12-12",
+      "ea50671744ff9beb": "2026-12-12",
+      "b47567d3d5d64339": "2026-12-12",
+      "fdb13bd5bbe9f779": "2026-12-12",
+      "1854a66b983de4d1": "2026-12-12"
     }
   },
   "elegidas": [
-    {
-      "id": "3c4c0842aab2",
-      "cuando": "2026-12-04T21:35-03:00",
-      "titulo_original": "La presencia de chicharritas sigue a la baja en el cierre del año, pero alertan que se debe mantener el control",
-      "descripcion": "",
-      "fuente": "TN Campo",
-      "url": "https://tn.com.ar/campo/2026/12/04/la-presencia-de-chicharritas-sigue-a-la-baja-en-el-cierre-del-ano-pero-alertan-que-se-debe-mantener-el-control/",
-      "titular": "Chicharrita del maíz: poblaciones a la baja pero piden mantener controles",
-      "volanta": "Agricultura",
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 66,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "chicharrita maíz",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Evolución de la chicharrita del maíz, tema clave que preocupa al productor de la región en plena campaña.",
-        "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-04T21:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "3dc210be-0220-4043-bb69-662401fed3ac",
-          "slug": "chicharrita-del-maiz-poblaciones-a-la-baja-a-fin-de-ano-pero-eaee99",
-          "url": "https://www.diariolacampaña.com.ar/n/chicharrita-del-maiz-poblaciones-a-la-baja-a-fin-de-ano-pero-eaee99",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "17907616185605209",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_3c4c0842aab2_portada.jpg"
-    },
     {
       "id": "8bfa9351f696",
       "cuando": "2026-12-04T22:50-03:00",
@@ -31831,6 +31867,62 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_47c80d5d6d9d_portada.jpg"
+    },
+    {
+      "id": "19cb1b6eb2bc",
+      "cuando": "2026-12-12T21:35-03:00",
+      "titulo_original": "Precio del novillo: acumula cuatro meses consecutivos de caída",
+      "descripcion": "El Índice Novillo del Mercado AgroGanadero retrocedió 0,5% en noviembre y acumuló una baja nominal del 5% desde agosto",
+      "fuente": "Agroempresario",
+      "url": "https://agroempresario.com/publicacion/124634/precio-del-novillo-acumula-cuatro-meses-consecutivos-de-caida/",
+      "titular": "El precio del novillo acumula cuatro meses consecutivos de caída",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 12,
+        "cercania_pba": 15,
+        "interes_productores": 14,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 74,
+        "commercial_score": 70,
+        "subtema": "ganaderia",
+        "tema": "precio novillo mag",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "La caída sostenida del precio del novillo preocupa directamente a los ganaderos de la zona.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-12T21:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "55aadecf-bc8c-4f38-be4d-89fdc30f1594",
+          "slug": "el-precio-del-novillo-acumula-cuatro-meses-consecutivos-de-c47495",
+          "url": "https://www.diariolacampaña.com.ar/n/el-precio-del-novillo-acumula-cuatro-meses-consecutivos-de-c47495",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18143760265618912",
+          "diapositivas": 5
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_19cb1b6eb2bc_portada.jpg"
     }
   ],
   "pendientes": [
@@ -33227,74 +33319,6 @@
         "tema_doc": "costos",
         "urgente": false,
         "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-11T19:40-03:00"
-    },
-    {
-      "id": "19cb1b6eb2bc",
-      "rep": {
-        "id": "19cb1b6eb2bc",
-        "fuente": "Agroempresario",
-        "tipo_fuente": "medio",
-        "source_url": "https://agroempresario.com/news-sitemap.xml/",
-        "url": "https://agroempresario.com/publicacion/124634/precio-del-novillo-acumula-cuatro-meses-consecutivos-de-caida/",
-        "canonical_url": "https://agroempresario.com/publicacion/124634/precio-del-novillo-acumula-cuatro-meses-consecutivos-de-caida",
-        "titulo": "Precio del novillo: acumula cuatro meses consecutivos de caída",
-        "titulo_norm": "precio del novillo acumula cuatro meses consecutivos de caida",
-        "descripcion": "El Índice Novillo del Mercado AgroGanadero retrocedió 0,5% en noviembre y acumuló una baja nominal del 5% desde agosto",
-        "imagen_url": "https://cdn.agroempresario.com/images/posts/91f0e36b873a39b955ceb34fa7a29c2bfc7122dba0672c2b_840.jpg",
-        "autor": "",
-        "publicado": "2026-12-11T16:00-03:00",
-        "capturado": "2026-12-11T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "effe589d9c3d1077",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "19cb1b6eb2bc",
-          "fuente": "Agroempresario",
-          "tipo_fuente": "medio",
-          "source_url": "https://agroempresario.com/news-sitemap.xml/",
-          "url": "https://agroempresario.com/publicacion/124634/precio-del-novillo-acumula-cuatro-meses-consecutivos-de-caida/",
-          "canonical_url": "https://agroempresario.com/publicacion/124634/precio-del-novillo-acumula-cuatro-meses-consecutivos-de-caida",
-          "titulo": "Precio del novillo: acumula cuatro meses consecutivos de caída",
-          "titulo_norm": "precio del novillo acumula cuatro meses consecutivos de caida",
-          "descripcion": "El Índice Novillo del Mercado AgroGanadero retrocedió 0,5% en noviembre y acumuló una baja nominal del 5% desde agosto",
-          "imagen_url": "https://cdn.agroempresario.com/images/posts/91f0e36b873a39b955ceb34fa7a29c2bfc7122dba0672c2b_840.jpg",
-          "autor": "",
-          "publicado": "2026-12-11T16:00-03:00",
-          "capturado": "2026-12-11T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "effe589d9c3d1077",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 74,
-        "commercial_score": 70,
-        "subtema": "ganaderia",
-        "tema": "precio novillo mag",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "La caída sostenida del precio del novillo preocupa directamente a los ganaderos de la zona.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
@@ -34848,53 +34872,9 @@
       "cuando": "2026-12-11T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-12T20:40:36-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-12T21:49:56-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-04T20:55:00-03:00": {
-      "bloque": "viral",
-      "items": [],
-      "publicado": {
-        "omitido": "el guion no la dio por apta (nombra al medio de origen (El Litoral))"
-      }
-    },
-    "2026-12-04T21:45:00-03:00": {
-      "dia": "2026-12-04",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué soldadura te tocó arrancar primero?",
-          "opciones": [],
-          "publico": "talleres",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18121764335145527"
-            },
-            "facebook": {
-              "id": "2662792237479791"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18121764335145527"
-              },
-              "facebook": {
-                "id": "2662792237479791"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-04T22:10:00-03:00": {
       "bloque": "viral",
       "items": [],
