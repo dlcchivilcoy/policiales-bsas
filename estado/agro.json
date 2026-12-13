@@ -25676,66 +25676,6 @@
   },
   "elegidas": [
     {
-      "id": "c6bb77201d54",
-      "cuando": "2026-12-05T14:01-03:00",
-      "titulo_original": "Desesperado pedido de una productora santafesina, por el descontrol de una jauría de perros y la falta de respuestas de la policía",
-      "descripcion": "Lo que muchas veces contamos como una problemática de la Patagonia (este sábado Bichos de Campo dedicó su programa de tele a la crisis de los perros asilvestrados en Tierra del Fuego) se repite en otras zonas productivas y complica la actividad, el bienestar animal y la tranquilidad del día a día. C",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/desesperado-pedido-de-una-productora-santafesina-por-el-descontrol-de-una-jauria-de-perros-y-la-falta-de-respuestas-de-la-policia/",
-      "titular": "Santa Fe: jauría mata más de 11 animales en campo ganadero",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 18,
-        "cercania_pba": 5,
-        "interes_productores": 14,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 69,
-        "commercial_score": 45,
-        "subtema": "ganaderia",
-        "tema": "jauría de perros",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "El drama de los perros cazadores afecta a productores de cualquier zona y genera mucha indignación.",
-        "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": true,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-05T14:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "dcabf536-864d-4f62-a0bf-fa3dd6aa815a",
-          "slug": "santa-fe-jauria-mata-mas-de-11-animales-en-campo-ganadero-y-dfc79b",
-          "url": "https://www.diariolacampaña.com.ar/n/santa-fe-jauria-mata-mas-de-11-animales-en-campo-ganadero-y-dfc79b",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18124071896104858",
-          "diapositivas": 6,
-          "colab": "si"
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        },
-        "colab_aceptada": {
-          "estado": "aceptada"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_c6bb77201d54_portada.jpg"
-    },
-    {
       "id": "267263d5cd62",
       "cuando": "2026-12-05T16:30-03:00",
       "titulo_original": "Atiende un negocio en la ciudad y recuperó un campo familiar degradado: la apuesta que cambió la rentabilidad en cuatro años",
@@ -30290,46 +30230,9 @@
       "cuando": "2026-12-12T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-13T13:20:39-03:00",
+  "actualizado": "2026-12-13T14:01:14-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-05T14:00:00-03:00": {
-      "dia": "2026-12-05",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué lote te tocó recorrer primero?",
-          "opciones": [],
-          "publico": "peones",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18098022743285111"
-            },
-            "facebook": {
-              "id": "1221846953746269"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18098022743285111"
-              },
-              "facebook": {
-                "id": "1221846953746269"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-05T14:40:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -32618,6 +32521,43 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2026-12-13T14:00:00-03:00": {
+      "dia": "2026-12-13",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué animal te hizo dar más vueltas hoy?",
+          "opciones": [],
+          "publico": "peones",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18207431203388072"
+            },
+            "facebook": {
+              "id": "2347002276133278"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18207431203388072"
+              },
+              "facebook": {
+                "id": "2347002276133278"
+              }
+            }
+          ]
+        }
       }
     }
   },
