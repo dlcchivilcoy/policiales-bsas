@@ -21715,6 +21715,98 @@
       "urgente": true,
       "potencial_carrusel": 3,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "4911347287ce1c21": {
+      "conversacion": 14,
+      "historia_concreta": 11,
+      "cercania_pba": 12,
+      "interes_productores": 14,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 65,
+      "commercial_score": 50,
+      "subtema": "ganaderia",
+      "tema": "hacienda y visec",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Explica la caída del precio del ternero y el impacto del Visec, clave para ganaderos de la zona.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        57,
+        72
+      ]
+    },
+    "7008eeba83c04cae": {
+      "conversacion": 6,
+      "historia_concreta": 4,
+      "cercania_pba": 10,
+      "interes_productores": 11,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 43,
+      "commercial_score": 35,
+      "subtema": "agro",
+      "tema": "créditos agropecuarios",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Análisis financiero general sobre créditos en dólares que le interesa al productor que debe endeudarse.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        40,
+        46
+      ]
+    },
+    "f6573a66f7d8aab2": {
+      "conversacion": 12,
+      "historia_concreta": 6,
+      "cercania_pba": 8,
+      "interes_productores": 11,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 52,
+      "commercial_score": 58,
+      "subtema": "maquinaria",
+      "tema": "toyota hilux",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "La nueva Hilux es un tema que genera charla obligada entre productores y contratistas rurales.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        59,
+        43
+      ]
+    },
+    "719e67833fce489d": {
+      "conversacion": 4,
+      "historia_concreta": 5,
+      "cercania_pba": 0,
+      "interes_productores": 3,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 22,
+      "commercial_score": 20,
+      "subtema": "mercados",
+      "tema": "exportación de vino",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es una economía regional muy alejada de la zona núcleo bonaerense y de poco interés local.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -23106,7 +23198,11 @@
       "https://bichosdecampo.com/un-grafico-contundente-para-entender-por-que-el-premio-por-diferir-ventas-de-trigo-es-tan-significativo": "2026-12-13",
       "https://lanacion.com.ar/economia/campo/inversion-ganadera-sigue-firme-el-momento-de-las-forrajeras-nid13122026": "2026-12-13",
       "https://clarin.com/rural/rigi-mineria-rigi-campo_0_Btl5zqIkpT.html": "2026-12-13",
-      "https://presentenoticias.com/noticias/2026/12/13/23797-investigan-una-fumigacion-con-agroquimicos-en-urdampilleta-cinco-personas-debieron-recibir-asistencia-medica": "2026-12-13"
+      "https://presentenoticias.com/noticias/2026/12/13/23797-investigan-una-fumigacion-con-agroquimicos-en-urdampilleta-cinco-personas-debieron-recibir-asistencia-medica": "2026-12-13",
+      "https://agrositio.com.ar/canal-agrositio/30-online/249772-pablo-tarasido-el-visec-vino-para-quedarse-y-los-precios-del-ternero-y-el-gordoi.html": "2026-12-13",
+      "https://agrositio.com.ar/canal-agrositio/entrevistas/249773-por-que-los-productores-eligen-financiarse-en-dolares-y-que-puede-cambiar-el-ano-electoral.html": "2026-12-13",
+      "https://lanacion.com.ar/economia/campo/primera-opcion-el-presidente-de-toyota-hablo-de-la-nueva-hilux-para-el-campo-el-mercado-y-los-planes-nid13122026": "2026-12-13",
+      "https://lacapital.com.ar/agro/el-vino-argentino-gana-terreno-el-exterior-pero-enfrenta-una-caida-los-precios-n10296864.html": "2026-12-13"
     },
     "titulo": {
       "clima hoy en corrientes el pronostico del tiempo para este 2 diciembre 2026": "2026-12-02",
@@ -24496,7 +24592,11 @@
       "un grafico contundente para entender por que el premio por diferir ventas de trigo es tan significativo": "2026-12-13",
       "inversion ganadera sigue firme el momento de las forrajeras": "2026-12-13",
       "si hay rigi para la mineria que haya rigi para el campo": "2026-12-13",
-      "investigan una fumigacion con agroquimicos en urdampilleta cinco personas debieron recibir asistencia medica": "2026-12-13"
+      "investigan una fumigacion con agroquimicos en urdampilleta cinco personas debieron recibir asistencia medica": "2026-12-13",
+      "pablo tarasido el visec vino para quedarse por que dejaron de subir el ternero y el gordo": "2026-12-13",
+      "por que los productores eligen financiarse en dolares y que puede cambiar el ano electoral": "2026-12-13",
+      "primera opcion el presidente de toyota hablo de la nueva hilux para el campo el mercado y los planes para 2027": "2026-12-13",
+      "el vino argentino gana terreno en el exterior pero enfrenta una caida de los precios": "2026-12-13"
     },
     "hash": {
       "cc3d009fbc68b177": "2026-12-02",
@@ -25886,70 +25986,14 @@
       "66ab330d1e274d29": "2026-12-13",
       "68a0d56b5cfadc58": "2026-12-13",
       "b740fedb3fbf49fe": "2026-12-13",
-      "2835ff9d9735bff0": "2026-12-13"
+      "2835ff9d9735bff0": "2026-12-13",
+      "4911347287ce1c21": "2026-12-13",
+      "7008eeba83c04cae": "2026-12-13",
+      "f6573a66f7d8aab2": "2026-12-13",
+      "719e67833fce489d": "2026-12-13"
     }
   },
   "elegidas": [
-    {
-      "id": "5e8c45a4429d",
-      "cuando": "2026-12-05T19:40-03:00",
-      "titulo_original": "Comienza a afianzarse un nuevo modelo para la ganadería argentina",
-      "descripcion": "El consultor Víctor Tonelli sostiene que hay un ciclo de crecimiento de la demanda “como nunca vimos”",
-      "fuente": "LA NACION Campo",
-      "url": "https://www.lanacion.com.ar/economia/campo/comienza-a-afianzarse-un-nuevo-modelo-para-la-ganaderia-argentina-nid05122026/",
-      "titular": "Ganadería: la demanda global impulsa un nuevo ciclo de crecimiento",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 4,
-        "cercania_pba": 12,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 52,
-        "commercial_score": 48,
-        "subtema": "ganaderia",
-        "tema": "demanda carne",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Perspectiva ganadera de Víctor Tonelli sobre la demanda, de relevancia para criadores y invernadores.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          57,
-          47
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-05T19:40:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "11670506-094e-4ddd-bc48-ad7d9fb9b72b",
-          "slug": "ganaderia-anticipan-un-ciclo-record-de-demanda-externa-y-20c1a1",
-          "url": "https://www.diariolacampaña.com.ar/n/ganaderia-anticipan-un-ciclo-record-de-demanda-externa-y-20c1a1",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18123195526788573",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_5e8c45a4429d_portada.jpg"
-    },
     {
       "id": "c1fcd7d85c81",
       "cuando": "2026-12-05T20:30-03:00",
@@ -29569,9 +29613,209 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_6a187ed5af7e_portada.jpg"
+    },
+    {
+      "id": "4562daa87388",
+      "cuando": "2026-12-13T19:40-03:00",
+      "titulo_original": "Inversión ganadera: sigue firme el momento de las forrajeras",
+      "descripcion": "En Carlos Tejedor, en el oeste bonaerense, para la próxima campaña la inversión en una pastura es un 4% menor",
+      "fuente": "LA NACION Campo",
+      "url": "https://www.lanacion.com.ar/economia/campo/inversion-ganadera-sigue-firme-el-momento-de-las-forrajeras-nid13122026/",
+      "titular": "Inversión en pasturas baja 4% en Carlos Tejedor pero requiere más novillos",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 15,
+        "cercania_pba": 15,
+        "interes_productores": 14,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 71,
+        "commercial_score": 60,
+        "subtema": "ganaderia",
+        "tema": "pasturas",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Muestra costos de inversión en pasturas en Carlos Tejedor, un dato muy práctico para ganaderos de la región.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 8,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-13T19:40:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "d4ef201f-0ba1-4f83-80f2-b7e6a3991594",
+          "slug": "ganaderia-la-inversion-en-pasturas-baja-4-en-carlos-tejedor-6323d3",
+          "url": "https://www.diariolacampaña.com.ar/n/ganaderia-la-inversion-en-pasturas-baja-4-en-carlos-tejedor-6323d3",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18019204457990953",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_4562daa87388_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "ab4878c2fbad",
+      "rep": {
+        "id": "ab4878c2fbad",
+        "fuente": "Agrositio",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
+        "url": "https://www.agrositio.com.ar/canal-agrositio/30-online/249772-pablo-tarasido-el-visec-vino-para-quedarse-y-los-precios-del-ternero-y-el-gordoi.html",
+        "canonical_url": "https://agrositio.com.ar/canal-agrositio/30-online/249772-pablo-tarasido-el-visec-vino-para-quedarse-y-los-precios-del-ternero-y-el-gordoi.html",
+        "titulo": "Pablo Tarasido: “El Visec vino para quedarse”. ¿Por qué dejaron de subir el ternero y el gordo?",
+        "titulo_norm": "pablo tarasido el visec vino para quedarse por que dejaron de subir el ternero y el gordo",
+        "descripcion": "Los productores esperaban que los precios siguieran por la escalera ascedente, pero ni el consumoni la exportación pudieron sostenerlos. Una charla con el Ing. P. Agr. Pablo Tarasido, operador del mercado ganadero de Colombo & Colombo Consignatarios. Analiza el cierre del año en el mercado de hacienda: precios bajos, consumo frenado y el impacto del Visec, el nuevo certificado de sustentabilidad que Europa exige desde el 31 de diciembre. Qué esperan los operadores y por qué el sector ganadero enfrenta desafíos inéditos...",
+        "imagen_url": "https://agrotv.agrositio.com/placas/CrO-VrPHwDk.jpg",
+        "autor": "info@agrositio.com (Canal Agrositio)",
+        "publicado": "2026-12-13T19:03-03:00",
+        "capturado": "2026-12-13T19:40-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "4911347287ce1c21",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "ab4878c2fbad",
+          "fuente": "Agrositio",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
+          "url": "https://www.agrositio.com.ar/canal-agrositio/30-online/249772-pablo-tarasido-el-visec-vino-para-quedarse-y-los-precios-del-ternero-y-el-gordoi.html",
+          "canonical_url": "https://agrositio.com.ar/canal-agrositio/30-online/249772-pablo-tarasido-el-visec-vino-para-quedarse-y-los-precios-del-ternero-y-el-gordoi.html",
+          "titulo": "Pablo Tarasido: “El Visec vino para quedarse”. ¿Por qué dejaron de subir el ternero y el gordo?",
+          "titulo_norm": "pablo tarasido el visec vino para quedarse por que dejaron de subir el ternero y el gordo",
+          "descripcion": "Los productores esperaban que los precios siguieran por la escalera ascedente, pero ni el consumoni la exportación pudieron sostenerlos. Una charla con el Ing. P. Agr. Pablo Tarasido, operador del mercado ganadero de Colombo & Colombo Consignatarios. Analiza el cierre del año en el mercado de hacienda: precios bajos, consumo frenado y el impacto del Visec, el nuevo certificado de sustentabilidad que Europa exige desde el 31 de diciembre. Qué esperan los operadores y por qué el sector ganadero enfrenta desafíos inéditos...",
+          "imagen_url": "https://agrotv.agrositio.com/placas/CrO-VrPHwDk.jpg",
+          "autor": "info@agrositio.com (Canal Agrositio)",
+          "publicado": "2026-12-13T19:03-03:00",
+          "capturado": "2026-12-13T19:40-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "4911347287ce1c21",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 14,
+        "historia_concreta": 11,
+        "cercania_pba": 12,
+        "interes_productores": 14,
+        "impacto_economico": 7,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 65,
+        "commercial_score": 50,
+        "subtema": "ganaderia",
+        "tema": "hacienda y visec",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Explica la caída del precio del ternero y el impacto del Visec, clave para ganaderos de la zona.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          57,
+          72
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-13T19:40-03:00"
+    },
+    {
+      "id": "1e1cd6ecede4",
+      "rep": {
+        "id": "1e1cd6ecede4",
+        "fuente": "LA NACION Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
+        "url": "https://www.lanacion.com.ar/economia/campo/primera-opcion-el-presidente-de-toyota-hablo-de-la-nueva-hilux-para-el-campo-el-mercado-y-los-planes-nid13122026/",
+        "canonical_url": "https://lanacion.com.ar/economia/campo/primera-opcion-el-presidente-de-toyota-hablo-de-la-nueva-hilux-para-el-campo-el-mercado-y-los-planes-nid13122026",
+        "titulo": "“Primera opción”: el presidente de Toyota habló de la nueva Hilux para el campo, el mercado y los planes para 2027",
+        "titulo_norm": "primera opcion el presidente de toyota hablo de la nueva hilux para el campo el mercado y los planes para 2027",
+        "descripcion": "En el lanzamiento de la novena generación de la pickup, Gustavo Salinas, titular de la empresa en la Argentina, se refirió al producto y a la realidad del mercado",
+        "imagen_url": "https://resizer.glanacion.com/resizer/v2/RG3JVLR3GNFNFLQSBFPWFOSRN4.jpg?auth=7714054ab641c3d955cd4594ef84eb48fe31c476f7aa2e0d67b34edaf89640c7&smart=true",
+        "autor": "Fernando Bertello",
+        "publicado": "2026-12-13T18:21-03:00",
+        "capturado": "2026-12-13T19:40-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "f6573a66f7d8aab2",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "1e1cd6ecede4",
+          "fuente": "LA NACION Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
+          "url": "https://www.lanacion.com.ar/economia/campo/primera-opcion-el-presidente-de-toyota-hablo-de-la-nueva-hilux-para-el-campo-el-mercado-y-los-planes-nid13122026/",
+          "canonical_url": "https://lanacion.com.ar/economia/campo/primera-opcion-el-presidente-de-toyota-hablo-de-la-nueva-hilux-para-el-campo-el-mercado-y-los-planes-nid13122026",
+          "titulo": "“Primera opción”: el presidente de Toyota habló de la nueva Hilux para el campo, el mercado y los planes para 2027",
+          "titulo_norm": "primera opcion el presidente de toyota hablo de la nueva hilux para el campo el mercado y los planes para 2027",
+          "descripcion": "En el lanzamiento de la novena generación de la pickup, Gustavo Salinas, titular de la empresa en la Argentina, se refirió al producto y a la realidad del mercado",
+          "imagen_url": "https://resizer.glanacion.com/resizer/v2/RG3JVLR3GNFNFLQSBFPWFOSRN4.jpg?auth=7714054ab641c3d955cd4594ef84eb48fe31c476f7aa2e0d67b34edaf89640c7&smart=true",
+          "autor": "Fernando Bertello",
+          "publicado": "2026-12-13T18:21-03:00",
+          "capturado": "2026-12-13T19:40-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "f6573a66f7d8aab2",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 6,
+        "cercania_pba": 8,
+        "interes_productores": 11,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 52,
+        "commercial_score": 58,
+        "subtema": "maquinaria",
+        "tema": "toyota hilux",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "La nueva Hilux es un tema que genera charla obligada entre productores y contratistas rurales.",
+        "tema_doc": "tecnologia",
+        "urgente": false,
+        "potencial_carrusel": 4,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          59,
+          43
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-13T19:40-03:00"
+    },
     {
       "id": "1a7ded6ec831",
       "rep": {
@@ -29632,74 +29876,6 @@
         "tema_doc": "precios",
         "urgente": false,
         "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-13T17:45-03:00"
-    },
-    {
-      "id": "4562daa87388",
-      "rep": {
-        "id": "4562daa87388",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/inversion-ganadera-sigue-firme-el-momento-de-las-forrajeras-nid13122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/inversion-ganadera-sigue-firme-el-momento-de-las-forrajeras-nid13122026",
-        "titulo": "Inversión ganadera: sigue firme el momento de las forrajeras",
-        "titulo_norm": "inversion ganadera sigue firme el momento de las forrajeras",
-        "descripcion": "En Carlos Tejedor, en el oeste bonaerense, para la próxima campaña la inversión en una pastura es un 4% menor",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/TNFCSGU2I5EPZFJ5KWAQN3WI7A.jpeg?auth=fe7cb5bdf3d743915d7f7e3222cbf9d4e547ddc91a694f28197fe39629a9fecc&smart=true",
-        "autor": "Dante Garciandía",
-        "publicado": "2026-12-13T15:56-03:00",
-        "capturado": "2026-12-13T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "68a0d56b5cfadc58",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "4562daa87388",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/inversion-ganadera-sigue-firme-el-momento-de-las-forrajeras-nid13122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/inversion-ganadera-sigue-firme-el-momento-de-las-forrajeras-nid13122026",
-          "titulo": "Inversión ganadera: sigue firme el momento de las forrajeras",
-          "titulo_norm": "inversion ganadera sigue firme el momento de las forrajeras",
-          "descripcion": "En Carlos Tejedor, en el oeste bonaerense, para la próxima campaña la inversión en una pastura es un 4% menor",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/TNFCSGU2I5EPZFJ5KWAQN3WI7A.jpeg?auth=fe7cb5bdf3d743915d7f7e3222cbf9d4e547ddc91a694f28197fe39629a9fecc&smart=true",
-          "autor": "Dante Garciandía",
-          "publicado": "2026-12-13T15:56-03:00",
-          "capturado": "2026-12-13T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "68a0d56b5cfadc58",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 71,
-        "commercial_score": 60,
-        "subtema": "ganaderia",
-        "tema": "pasturas",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Muestra costos de inversión en pasturas en Carlos Tejedor, un dato muy práctico para ganaderos de la región.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 8,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
@@ -30140,90 +30316,11 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-12T10:10-03:00"
-    },
-    {
-      "id": "1e1866bd52da",
-      "rep": {
-        "id": "1e1866bd52da",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/recomiendan-asegurar-precios-para-la-cosecha-de-soja-nid12122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/recomiendan-asegurar-precios-para-la-cosecha-de-soja-nid12122026",
-        "titulo": "Recomiendan asegurar precios para la cosecha de soja",
-        "titulo_norm": "recomiendan asegurar precios para la cosecha de soja",
-        "descripcion": "Para el especialista David Miazzo, con los valores actuales se pueden cerrar los márgenes en buena parte de las zonas productivas",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/QRBHVI6MYZHHVG55HCEN2DEUMI.jpeg?auth=e1798fd7ebc47f58bbe68d0ff838418f394b3d8de5465a5ad56ed6f0c7d4bd17&smart=true",
-        "autor": "Carlos Marin Moreno",
-        "publicado": "2026-12-12T05:10-03:00",
-        "capturado": "2026-12-12T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "0764b7844bd13daa",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "1e1866bd52da",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/recomiendan-asegurar-precios-para-la-cosecha-de-soja-nid12122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/recomiendan-asegurar-precios-para-la-cosecha-de-soja-nid12122026",
-          "titulo": "Recomiendan asegurar precios para la cosecha de soja",
-          "titulo_norm": "recomiendan asegurar precios para la cosecha de soja",
-          "descripcion": "Para el especialista David Miazzo, con los valores actuales se pueden cerrar los márgenes en buena parte de las zonas productivas",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/QRBHVI6MYZHHVG55HCEN2DEUMI.jpeg?auth=e1798fd7ebc47f58bbe68d0ff838418f394b3d8de5465a5ad56ed6f0c7d4bd17&smart=true",
-          "autor": "Carlos Marin Moreno",
-          "publicado": "2026-12-12T05:10-03:00",
-          "capturado": "2026-12-12T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "0764b7844bd13daa",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 9,
-        "historia_concreta": 6,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 50,
-        "commercial_score": 50,
-        "subtema": "mercados",
-        "tema": "soja",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Recomendación concreta sobre asegurar precios de soja que le importa directamente al agricultor local.",
-        "tema_doc": "precios",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          49,
-          51
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-12T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-13T19:00:21-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-13T19:44:52-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-05T19:05:00-03:00": {
-      "bloque": "viral",
-      "items": [],
-      "publicado": {
-        "omitido": "ninguna del campo trae video ni foto original usable"
-      }
-    },
     "2026-12-05T20:55:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -37365,7 +37462,10 @@
     "7a69974aba0e": "2026-12-13T17:45",
     "4562daa87388": "2026-12-13T17:45",
     "1a7ded6ec831": "2026-12-13T17:45",
-    "c62c7c67c2c1": "2026-12-13T17:45"
+    "c62c7c67c2c1": "2026-12-13T17:45",
+    "ab4878c2fbad": "2026-12-13T19:40",
+    "1e1cd6ecede4": "2026-12-13T19:40",
+    "da130e27fb03": "2026-12-13T19:40"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
