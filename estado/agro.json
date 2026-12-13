@@ -21611,6 +21611,110 @@
       "urgente": false,
       "potencial_carrusel": 0,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "847f9e06ea4fe2cb": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 2,
+      "impacto_economico": 0,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 21,
+      "commercial_score": 10,
+      "subtema": "agro",
+      "tema": "folklore",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una nota de color sobre peñas porteñas que no le cambia nada al productor de la zona.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 1,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "66ab330d1e274d29": {
+      "conversacion": 10,
+      "historia_concreta": 10,
+      "cercania_pba": 15,
+      "interes_productores": 12,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 63,
+      "commercial_score": 50,
+      "subtema": "mercados",
+      "tema": "trigo",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Analiza la logística y el momento de comercialización del trigo por los puertos, de utilidad para cerealistas.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 7,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "68a0d56b5cfadc58": {
+      "conversacion": 12,
+      "historia_concreta": 15,
+      "cercania_pba": 15,
+      "interes_productores": 14,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 71,
+      "commercial_score": 60,
+      "subtema": "ganaderia",
+      "tema": "pasturas",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Muestra costos de inversión en pasturas en Carlos Tejedor, un dato muy práctico para ganaderos de la región.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "b740fedb3fbf49fe": {
+      "conversacion": 12,
+      "historia_concreta": 4,
+      "cercania_pba": 10,
+      "interes_productores": 8,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 44,
+      "commercial_score": 32,
+      "subtema": "agro",
+      "tema": "rigi",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es una columna de opinión sobre pedidos impositivos y reglas para el sector que genera debate pero sin hechos locales.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        51,
+        37
+      ]
+    },
+    "2835ff9d9735bff0": {
+      "conversacion": 22,
+      "historia_concreta": 20,
+      "cercania_pba": 15,
+      "interes_productores": 12,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 80,
+      "commercial_score": 30,
+      "subtema": "agro",
+      "tema": "fumigacion",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Un hecho policial e institucional grave sobre una fumigación con vecinos afectados en Bolívar, genera mucha conversación.",
+      "tema_doc": "sanidad",
+      "urgente": true,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -22997,7 +23101,12 @@
       "https://infocampo.com.ar/desde-perfume-hasta-un-spritz-en-mendoza-el-durazno-encuentra-nuevas-formas-de-agregar-valor": "2026-12-13",
       "https://infocampo.com.ar/la-pick-up-mas-vendida-de-argentina-ya-tiene-su-9-generacion-como-es-la-nueva-toyota-hilux": "2026-12-13",
       "https://noticiasagropecuarias.com/2026/12/13/la-oit-y-el-renatre-capacitaron-a-inspectores-para-fiscalizar-el-trabajo-rural": "2026-12-13",
-      "https://infobae.com/sociedad/policiales/2026/12/13/sos-un-depravado-de-mierda-vecinos-golpearon-con-un-lazo-a-un-acusado-de-abusar-de-una-nena-en-misiones": "2026-12-13"
+      "https://infobae.com/sociedad/policiales/2026/12/13/sos-un-depravado-de-mierda-vecinos-golpearon-con-un-lazo-a-un-acusado-de-abusar-de-una-nena-en-misiones": "2026-12-13",
+      "https://bichosdecampo.com/el-folklore-no-ha-muerto-mientras-explotan-las-penas-bailables-en-buenos-aires-una-de-ellas-llamada-la-portena-paso-del-gomero-de-la-rural-a-montar-festivales-masivos-en-el-hipodromo-de-palermo": "2026-12-13",
+      "https://bichosdecampo.com/un-grafico-contundente-para-entender-por-que-el-premio-por-diferir-ventas-de-trigo-es-tan-significativo": "2026-12-13",
+      "https://lanacion.com.ar/economia/campo/inversion-ganadera-sigue-firme-el-momento-de-las-forrajeras-nid13122026": "2026-12-13",
+      "https://clarin.com/rural/rigi-mineria-rigi-campo_0_Btl5zqIkpT.html": "2026-12-13",
+      "https://presentenoticias.com/noticias/2026/12/13/23797-investigan-una-fumigacion-con-agroquimicos-en-urdampilleta-cinco-personas-debieron-recibir-asistencia-medica": "2026-12-13"
     },
     "titulo": {
       "clima hoy en corrientes el pronostico del tiempo para este 2 diciembre 2026": "2026-12-02",
@@ -24382,7 +24491,12 @@
       "desde perfume hasta un spritz en mendoza el durazno encuentra nuevas formas de agregar valor": "2026-12-13",
       "la pick up mas vendida de argentina ya tiene su 9 generacion como es la nueva toyota hilux": "2026-12-13",
       "la oit y el renatre capacitaron a inspectores para fiscalizar el trabajo rural": "2026-12-13",
-      "sos un depravado de mierda vecinos golpearon con un lazo a un acusado de abusar de una nena en misiones": "2026-12-13"
+      "sos un depravado de mierda vecinos golpearon con un lazo a un acusado de abusar de una nena en misiones": "2026-12-13",
+      "el folklore no ha muerto mientras explotan las penas bailables en buenos aires una de ellas llamada la portena paso del gomero de la rural a montar festivales masivos en el hipodromo de palermo": "2026-12-13",
+      "un grafico contundente para entender por que el premio por diferir ventas de trigo es tan significativo": "2026-12-13",
+      "inversion ganadera sigue firme el momento de las forrajeras": "2026-12-13",
+      "si hay rigi para la mineria que haya rigi para el campo": "2026-12-13",
+      "investigan una fumigacion con agroquimicos en urdampilleta cinco personas debieron recibir asistencia medica": "2026-12-13"
     },
     "hash": {
       "cc3d009fbc68b177": "2026-12-02",
@@ -25767,122 +25881,15 @@
       "2eeb969ca953b2a3": "2026-12-13",
       "06b489cbe35bb226": "2026-12-13",
       "00bbce349935f3a3": "2026-12-13",
-      "cbf64fea9fdc73d7": "2026-12-13"
+      "cbf64fea9fdc73d7": "2026-12-13",
+      "847f9e06ea4fe2cb": "2026-12-13",
+      "66ab330d1e274d29": "2026-12-13",
+      "68a0d56b5cfadc58": "2026-12-13",
+      "b740fedb3fbf49fe": "2026-12-13",
+      "2835ff9d9735bff0": "2026-12-13"
     }
   },
   "elegidas": [
-    {
-      "id": "267263d5cd62",
-      "cuando": "2026-12-05T16:30-03:00",
-      "titulo_original": "Atiende un negocio en la ciudad y recuperó un campo familiar degradado: la apuesta que cambió la rentabilidad en cuatro años",
-      "descripcion": "El lote estaba compactado y los cultivos rendían poco; se inspiró en Estados Unidos y Nueva Zelanda",
-      "fuente": "Agrofy News",
-      "url": "https://news.agrofy.com.ar/noticia/217124/atiende-negocio-ciudad-recupero-campo-familiar-degradado-apuesta-cambio-rentabilidad-cuatro-anos",
-      "titular": "Modelo regenerativo recuperó un campo degradado y duplicó la rentabilidad",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 18,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 68,
-        "commercial_score": 65,
-        "subtema": "agro",
-        "tema": "suelos",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Historia humana de recuperación de un campo que inspira a otros.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-05T16:30:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "2e5389d9-40ec-40b3-b7ec-2dc69458ce49",
-          "slug": "recupero-un-campo-degradado-con-un-modelo-ganadero-regenerativo-267263",
-          "url": "https://www.diariolacampaña.com.ar/n/recupero-un-campo-degradado-con-un-modelo-ganadero-regenerativo-267263",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18120643859332473",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_267263d5cd62_portada.jpg"
-    },
-    {
-      "id": "4d6c8665f31d",
-      "cuando": "2026-12-05T17:45-03:00",
-      "titulo_original": "Pese a caer en Chicago, la soja se mantuvo en $575 mil por tonelada en la previa del fin de semana largo",
-      "descripcion": "",
-      "fuente": "TN Campo",
-      "url": "https://tn.com.ar/campo/2026/12/04/pese-a-caer-en-chicago-la-soja-se-mantuvo-en-575-mil-por-tonelada-en-la-previa-del-fin-de-semana-largo/",
-      "titular": "Soja sin cambios a $575.000 por tonelada en Rosario",
-      "volanta": "Mercados",
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 10,
-        "cercania_pba": 10,
-        "interes_productores": 14,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 61,
-        "commercial_score": 65,
-        "subtema": "mercados",
-        "tema": "precio soja local",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "El precio local de la soja interesa de forma directa a cualquier productor de la región antes del fin de semana.",
-        "tema_doc": "precios",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-05T17:45:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "1341e3a9-5890-466e-a830-2eb09db10803",
-          "slug": "la-soja-se-mantuvo-a-575-000-por-tonelada-en-rosario-pese-a-las-ce00c3",
-          "url": "https://www.diariolacampaña.com.ar/n/la-soja-se-mantuvo-a-575-000-por-tonelada-en-rosario-pese-a-las-ce00c3",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18055571150820458",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_4d6c8665f31d_portada.jpg"
-    },
     {
       "id": "e2e316bb1c0a",
       "cuando": "2026-12-05T18:35-03:00",
@@ -29597,51 +29604,16 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_ca1469bbbf8b_portada.jpg"
-    }
-  ],
-  "pendientes": [
+    },
     {
       "id": "6a187ed5af7e",
-      "rep": {
-        "id": "6a187ed5af7e",
-        "fuente": "Infocampo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.infocampo.com.ar/feed/",
-        "url": "https://www.infocampo.com.ar/los-paganti-una-charla-inspiradora-una-semilla-y-30-anos-practicando-la-siembra-directa/",
-        "canonical_url": "https://infocampo.com.ar/los-paganti-una-charla-inspiradora-una-semilla-y-30-anos-practicando-la-siembra-directa",
-        "titulo": "Los Paganti: una charla inspiradora, una semilla y 30 años practicando la siembra directa",
-        "titulo_norm": "los paganti una charla inspiradora una semilla y 30 anos practicando la siembra directa",
-        "descripcion": "Con su padre y su hermano, Carlos Paganti escuchó una conferencia del experto Carlos Crovetto en los inicios del Congreso Aapresid y allí comenzó una historia con la siembra directa que nunca más dejó de practicar.",
-        "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/12/foto-familiar.jpeg",
-        "autor": "infocampo",
-        "publicado": "2026-12-13T12:01-03:00",
-        "capturado": "2026-12-13T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "85c61f7ab0ebe380",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "6a187ed5af7e",
-          "fuente": "Infocampo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.infocampo.com.ar/feed/",
-          "url": "https://www.infocampo.com.ar/los-paganti-una-charla-inspiradora-una-semilla-y-30-anos-practicando-la-siembra-directa/",
-          "canonical_url": "https://infocampo.com.ar/los-paganti-una-charla-inspiradora-una-semilla-y-30-anos-practicando-la-siembra-directa",
-          "titulo": "Los Paganti: una charla inspiradora, una semilla y 30 años practicando la siembra directa",
-          "titulo_norm": "los paganti una charla inspiradora una semilla y 30 anos practicando la siembra directa",
-          "descripcion": "Con su padre y su hermano, Carlos Paganti escuchó una conferencia del experto Carlos Crovetto en los inicios del Congreso Aapresid y allí comenzó una historia con la siembra directa que nunca más dejó de practicar.",
-          "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/12/foto-familiar.jpeg",
-          "autor": "infocampo",
-          "publicado": "2026-12-13T12:01-03:00",
-          "capturado": "2026-12-13T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "85c61f7ab0ebe380",
-          "localidad_medio": ""
-        }
-      ],
+      "cuando": "2026-12-13T17:45-03:00",
+      "titulo_original": "Los Paganti: una charla inspiradora, una semilla y 30 años practicando la siembra directa",
+      "descripcion": "Con su padre y su hermano, Carlos Paganti escuchó una conferencia del experto Carlos Crovetto en los inicios del Congreso Aapresid y allí comenzó una historia con la siembra directa que nunca más dejó de practicar.",
+      "fuente": "Infocampo",
+      "url": "https://www.infocampo.com.ar/los-paganti-una-charla-inspiradora-una-semilla-y-30-anos-practicando-la-siembra-directa/",
+      "titular": "Trascendental historia de 30 años de siembra directa en Pehuajó",
+      "volanta": "Agricultura",
       "score": {
         "conversacion": 14,
         "historia_concreta": 16,
@@ -29670,75 +29642,166 @@
         "suceso": false,
         "empresa_agro": false
       },
-      "cuando": "2026-12-13T12:05-03:00"
-    },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-13T17:45:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "f80100f5-9b68-47df-b55c-150f53564d15",
+          "slug": "treinta-anos-de-siembra-directa-en-pehuajo-tandil-y-balcarce-a0fc4a",
+          "url": "https://www.diariolacampaña.com.ar/n/treinta-anos-de-siembra-directa-en-pehuajo-tandil-y-balcarce-a0fc4a",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "17926933848461473",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_6a187ed5af7e_portada.jpg"
+    }
+  ],
+  "pendientes": [
     {
-      "id": "0447be65badc",
+      "id": "1a7ded6ec831",
       "rep": {
-        "id": "0447be65badc",
+        "id": "1a7ded6ec831",
         "fuente": "Bichos de Campo",
         "tipo_fuente": "medio",
         "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/los-caprichos-de-la-historia-gestiono-el-camino-mas-importante-en-la-historia-de-su-pueblo-y-diez-anos-despues-el-agua-no-lo-deja-entrar-a-su-propio-campo/",
-        "canonical_url": "https://bichosdecampo.com/los-caprichos-de-la-historia-gestiono-el-camino-mas-importante-en-la-historia-de-su-pueblo-y-diez-anos-despues-el-agua-no-lo-deja-entrar-a-su-propio-campo",
-        "titulo": "Los caprichos de la historia: Gestionó el camino más importante en la historia de su pueblo y, diez años después, el agua no lo deja entrar a su propio campo",
-        "titulo_norm": "los caprichos de la historia gestiono el camino mas importante en la historia de su pueblo y diez anos despues el agua no lo deja entrar a su propio campo",
-        "descripcion": "Bruno Rodríguez tiene una historia atravesada por el agua. El y muchos otros vecinos del pueblo de Timote, una localidad de 500 habitantes en el partido bonaerense de Carlos Tejedor. De chico, cuando el único camino de acceso al pueblo se inundaba, reemplazaba al colectivo por el tren o recurría a la zorrita para ir […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/timote-cartel.jpg",
-        "autor": "Lucas Torsiglieri",
-        "publicado": "2026-12-13T12:00-03:00",
-        "capturado": "2026-12-13T12:05-03:00",
+        "url": "https://bichosdecampo.com/un-grafico-contundente-para-entender-por-que-el-premio-por-diferir-ventas-de-trigo-es-tan-significativo/",
+        "canonical_url": "https://bichosdecampo.com/un-grafico-contundente-para-entender-por-que-el-premio-por-diferir-ventas-de-trigo-es-tan-significativo",
+        "titulo": "Un gráfico contundente para entender por qué el “premio” por diferir ventas de trigo es tan significativo",
+        "titulo_norm": "un grafico contundente para entender por que el premio por diferir ventas de trigo es tan significativo",
+        "descripcion": "El “premio” por esperar al momento de comercializar trigo es significativo debido al atolladero logístico presente en los puertos argentinos. Si bien aún no finalizó la primera quincena del presente mes de diciembre, ya se registraron Declaraciones Juradas de Ventas Externas (DJVE) por 5,13 millones de toneladas. En plena temporada de cosecha, los embarques de […]",
+        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/djve-1.png",
+        "autor": "Valor Soja",
+        "publicado": "2026-12-13T14:27-03:00",
+        "capturado": "2026-12-13T17:45-03:00",
         "idioma": "es",
         "pais": "AR",
-        "hash": "e58cfa7ffb606f27",
+        "hash": "66ab330d1e274d29",
         "localidad_medio": ""
       },
       "grupo": [
         {
-          "id": "0447be65badc",
+          "id": "1a7ded6ec831",
           "fuente": "Bichos de Campo",
           "tipo_fuente": "medio",
           "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/los-caprichos-de-la-historia-gestiono-el-camino-mas-importante-en-la-historia-de-su-pueblo-y-diez-anos-despues-el-agua-no-lo-deja-entrar-a-su-propio-campo/",
-          "canonical_url": "https://bichosdecampo.com/los-caprichos-de-la-historia-gestiono-el-camino-mas-importante-en-la-historia-de-su-pueblo-y-diez-anos-despues-el-agua-no-lo-deja-entrar-a-su-propio-campo",
-          "titulo": "Los caprichos de la historia: Gestionó el camino más importante en la historia de su pueblo y, diez años después, el agua no lo deja entrar a su propio campo",
-          "titulo_norm": "los caprichos de la historia gestiono el camino mas importante en la historia de su pueblo y diez anos despues el agua no lo deja entrar a su propio campo",
-          "descripcion": "Bruno Rodríguez tiene una historia atravesada por el agua. El y muchos otros vecinos del pueblo de Timote, una localidad de 500 habitantes en el partido bonaerense de Carlos Tejedor. De chico, cuando el único camino de acceso al pueblo se inundaba, reemplazaba al colectivo por el tren o recurría a la zorrita para ir […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/timote-cartel.jpg",
-          "autor": "Lucas Torsiglieri",
-          "publicado": "2026-12-13T12:00-03:00",
-          "capturado": "2026-12-13T12:05-03:00",
+          "url": "https://bichosdecampo.com/un-grafico-contundente-para-entender-por-que-el-premio-por-diferir-ventas-de-trigo-es-tan-significativo/",
+          "canonical_url": "https://bichosdecampo.com/un-grafico-contundente-para-entender-por-que-el-premio-por-diferir-ventas-de-trigo-es-tan-significativo",
+          "titulo": "Un gráfico contundente para entender por qué el “premio” por diferir ventas de trigo es tan significativo",
+          "titulo_norm": "un grafico contundente para entender por que el premio por diferir ventas de trigo es tan significativo",
+          "descripcion": "El “premio” por esperar al momento de comercializar trigo es significativo debido al atolladero logístico presente en los puertos argentinos. Si bien aún no finalizó la primera quincena del presente mes de diciembre, ya se registraron Declaraciones Juradas de Ventas Externas (DJVE) por 5,13 millones de toneladas. En plena temporada de cosecha, los embarques de […]",
+          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/djve-1.png",
+          "autor": "Valor Soja",
+          "publicado": "2026-12-13T14:27-03:00",
+          "capturado": "2026-12-13T17:45-03:00",
           "idioma": "es",
           "pais": "AR",
-          "hash": "e58cfa7ffb606f27",
+          "hash": "66ab330d1e274d29",
           "localidad_medio": ""
         }
       ],
       "score": {
-        "conversacion": 20,
-        "historia_concreta": 20,
+        "conversacion": 10,
+        "historia_concreta": 10,
         "cercania_pba": 15,
         "interes_productores": 12,
-        "impacto_economico": 6,
+        "impacto_economico": 8,
         "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 82,
-        "commercial_score": 70,
-        "subtema": "agro",
-        "tema": "inundaciones",
+        "potencial_reel": 3,
+        "ai_score": 63,
+        "commercial_score": 50,
+        "subtema": "mercados",
+        "tema": "trigo",
         "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Una historia humana y trágica con nombre y apellido sobre caminos rurales anegados en un pueblo cercano.",
-        "tema_doc": "clima",
+        "sensible": true,
+        "explicacion": "Analiza la logística y el momento de comercialización del trigo por los puertos, de utilidad para cerealistas.",
+        "tema_doc": "precios",
         "urgente": false,
-        "potencial_carrusel": 6,
+        "potencial_carrusel": 7,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false
       },
-      "cuando": "2026-12-13T12:05-03:00"
+      "cuando": "2026-12-13T17:45-03:00"
+    },
+    {
+      "id": "4562daa87388",
+      "rep": {
+        "id": "4562daa87388",
+        "fuente": "LA NACION Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
+        "url": "https://www.lanacion.com.ar/economia/campo/inversion-ganadera-sigue-firme-el-momento-de-las-forrajeras-nid13122026/",
+        "canonical_url": "https://lanacion.com.ar/economia/campo/inversion-ganadera-sigue-firme-el-momento-de-las-forrajeras-nid13122026",
+        "titulo": "Inversión ganadera: sigue firme el momento de las forrajeras",
+        "titulo_norm": "inversion ganadera sigue firme el momento de las forrajeras",
+        "descripcion": "En Carlos Tejedor, en el oeste bonaerense, para la próxima campaña la inversión en una pastura es un 4% menor",
+        "imagen_url": "https://resizer.glanacion.com/resizer/v2/TNFCSGU2I5EPZFJ5KWAQN3WI7A.jpeg?auth=fe7cb5bdf3d743915d7f7e3222cbf9d4e547ddc91a694f28197fe39629a9fecc&smart=true",
+        "autor": "Dante Garciandía",
+        "publicado": "2026-12-13T15:56-03:00",
+        "capturado": "2026-12-13T17:45-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "68a0d56b5cfadc58",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "4562daa87388",
+          "fuente": "LA NACION Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
+          "url": "https://www.lanacion.com.ar/economia/campo/inversion-ganadera-sigue-firme-el-momento-de-las-forrajeras-nid13122026/",
+          "canonical_url": "https://lanacion.com.ar/economia/campo/inversion-ganadera-sigue-firme-el-momento-de-las-forrajeras-nid13122026",
+          "titulo": "Inversión ganadera: sigue firme el momento de las forrajeras",
+          "titulo_norm": "inversion ganadera sigue firme el momento de las forrajeras",
+          "descripcion": "En Carlos Tejedor, en el oeste bonaerense, para la próxima campaña la inversión en una pastura es un 4% menor",
+          "imagen_url": "https://resizer.glanacion.com/resizer/v2/TNFCSGU2I5EPZFJ5KWAQN3WI7A.jpeg?auth=fe7cb5bdf3d743915d7f7e3222cbf9d4e547ddc91a694f28197fe39629a9fecc&smart=true",
+          "autor": "Dante Garciandía",
+          "publicado": "2026-12-13T15:56-03:00",
+          "capturado": "2026-12-13T17:45-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "68a0d56b5cfadc58",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 15,
+        "cercania_pba": 15,
+        "interes_productores": 14,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 71,
+        "commercial_score": 60,
+        "subtema": "ganaderia",
+        "tema": "pasturas",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Muestra costos de inversión en pasturas en Carlos Tejedor, un dato muy práctico para ganaderos de la región.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 8,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-13T17:45-03:00"
     },
     {
       "id": "ac76f99b4cce",
@@ -29878,74 +29941,6 @@
           49
         ],
         "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-13T12:05-03:00"
-    },
-    {
-      "id": "6686959742e7",
-      "rep": {
-        "id": "6686959742e7",
-        "fuente": "Chacabuquero",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.chacabuquero.com.ar/feeds/posts/default",
-        "url": "https://www.chacabuquero.com.ar/2026/12/se-supo-que-le-plantearon-massa-los.html",
-        "canonical_url": "https://chacabuquero.com.ar/2026/12/se-supo-que-le-plantearon-massa-los.html",
-        "titulo": "Se supo qué le plantearon a Massa los ruralistas de Chacabuco",
-        "titulo_norm": "se supo que le plantearon a massa los ruralistas de chacabuco",
-        "descripcion": "Reunión.Este sábado el ex ministro de Economía Sergio Massa realizó una visita secreta a Chacabuco para reunirse con ruralistas. Volver a Chacabuquero. Estuvo en un campo escoltado por el intendente Rubén Darío Golía y el presidente de la Cámara de Diputados de la provincia, Alexis Guerrera. Los interlocutores fueron integrantes de la Federación Agraria y otros productores rurales. El planteo, según una gacetilla de prensa, fue el siguiente: \"Los costos fijos del sector crecieron sin que los ingresos mejoraran en igual proporción, un desfasaje que ya tiene consecuencias visibles sobre la economía de toda la región\". Luego de esto hubo fotos. No parece haberse tratado de una visita institucional porque la Municipalidad de Chacabuco no brindó ninguna información al respecto. Contacto por Whatsapp con Chacabuquero: 2352470278Recibir las noticias de Chacabuquero por Whatsapp: Canal de Notici",
-        "imagen_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVzdoczrW23p2ciNexaU6r1vKNmf1j1liRk7dzsObzTEqNzDtILdVp34v5GgMIEjEw0p1fQ40hL3qQHuGUkK8zXSy5SL5MwRiRnvCoCBuMEh8-meezFtJmeeNkaBlyYI-fo58DsCgDCY2iUgUAmGFx1l3vpMZRvKqbrrn0hyPZn_c5TL8NC5m3PkUJ9QM/s1600/1001745280.webp",
-        "autor": "Cristian Otegui (noreply@blogger.com)",
-        "publicado": "2026-12-13T12:03-03:00",
-        "capturado": "2026-12-13T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "d0b00be5a5913a8d",
-        "localidad_medio": "Chacabuco"
-      },
-      "grupo": [
-        {
-          "id": "6686959742e7",
-          "fuente": "Chacabuquero",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.chacabuquero.com.ar/feeds/posts/default",
-          "url": "https://www.chacabuquero.com.ar/2026/12/se-supo-que-le-plantearon-massa-los.html",
-          "canonical_url": "https://chacabuquero.com.ar/2026/12/se-supo-que-le-plantearon-massa-los.html",
-          "titulo": "Se supo qué le plantearon a Massa los ruralistas de Chacabuco",
-          "titulo_norm": "se supo que le plantearon a massa los ruralistas de chacabuco",
-          "descripcion": "Reunión.Este sábado el ex ministro de Economía Sergio Massa realizó una visita secreta a Chacabuco para reunirse con ruralistas. Volver a Chacabuquero. Estuvo en un campo escoltado por el intendente Rubén Darío Golía y el presidente de la Cámara de Diputados de la provincia, Alexis Guerrera. Los interlocutores fueron integrantes de la Federación Agraria y otros productores rurales. El planteo, según una gacetilla de prensa, fue el siguiente: \"Los costos fijos del sector crecieron sin que los ingresos mejoraran en igual proporción, un desfasaje que ya tiene consecuencias visibles sobre la economía de toda la región\". Luego de esto hubo fotos. No parece haberse tratado de una visita institucional porque la Municipalidad de Chacabuco no brindó ninguna información al respecto. Contacto por Whatsapp con Chacabuquero: 2352470278Recibir las noticias de Chacabuquero por Whatsapp: Canal de Notici",
-          "imagen_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVzdoczrW23p2ciNexaU6r1vKNmf1j1liRk7dzsObzTEqNzDtILdVp34v5GgMIEjEw0p1fQ40hL3qQHuGUkK8zXSy5SL5MwRiRnvCoCBuMEh8-meezFtJmeeNkaBlyYI-fo58DsCgDCY2iUgUAmGFx1l3vpMZRvKqbrrn0hyPZn_c5TL8NC5m3PkUJ9QM/s1600/1001745280.webp",
-          "autor": "Cristian Otegui (noreply@blogger.com)",
-          "publicado": "2026-12-13T12:03-03:00",
-          "capturado": "2026-12-13T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "d0b00be5a5913a8d",
-          "localidad_medio": "Chacabuco"
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 15,
-        "cercania_pba": 20,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 77,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "reunión política",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Pasa en Chacabuco con productores locales y dirigentes políticos conocidos, generando debate entre los vecinos.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": true,
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false
@@ -30314,30 +30309,9 @@
       "cuando": "2026-12-12T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-13T16:20:24-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-13T17:50:46-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-05T17:10:00-03:00": {
-      "bloque": "viral",
-      "items": [
-        {
-          "titular": "Virus de Shamonda: Europa prevé expansión en ganado y riesgo humano bajo",
-          "url": "https://www.infobae.com/salud/ciencia/2026/12/05/europa-evalua-como-bajo-el-riesgo-humano-del-virus-de-shamonda-y-preve-su-expansion-entre-el-ganado/",
-          "fuente": "Infobae",
-          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-12-05_1710_viral/viral.mp4",
-          "duracion": 22.0,
-          "con": "foto"
-        }
-      ],
-      "publicado": {
-        "instagram": {
-          "id": "17920618791537400"
-        },
-        "facebook": {
-          "omitido": "el Facebook de agro ya tiene 4 posteos en 24 h (tope 6, 2 reservados para lo propio)"
-        }
-      }
-    },
     "2026-12-05T18:10:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -37500,7 +37474,11 @@
     "83156618b0c9": "2026-12-13T12:05",
     "ac76f99b4cce": "2026-12-13T12:05",
     "6e00a23cd9ad": "2026-12-13T14:01",
-    "87ce1c8b1b02": "2026-12-13T14:01"
+    "87ce1c8b1b02": "2026-12-13T14:01",
+    "7a69974aba0e": "2026-12-13T17:45",
+    "4562daa87388": "2026-12-13T17:45",
+    "1a7ded6ec831": "2026-12-13T17:45",
+    "c62c7c67c2c1": "2026-12-13T17:45"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
