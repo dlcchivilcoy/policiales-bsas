@@ -820,87 +820,104 @@
       ],
       "motivo": "temas ['bolsillo', 'carne']; fuente 8; 2 días; tema repetido ['bolsillo']",
       "motivo_descarte": "la IA lo descartó: El informe trata sobre el Presupuesto 2027 y las transferencias a universidades nacionales, un tema que no está vinculado directamente con la producción agropecuaria o la agroindust"
+    },
+    "6f54b57835ee19": {
+      "url": "https://idesa.org/liberar-el-cepo-para-eliminar-la-apreciacion-cambiaria",
+      "fuente": "idesa",
+      "institucion": "IDESA",
+      "titulo": "Liberar el cepo para eliminar la apreciación cambiaria",
+      "fecha": "2026-12-13",
+      "consultado": "2026-12-13",
+      "estado": "en_cola",
+      "hash": "f0a73981c1463a51f51f",
+      "pdf": "https://idesa.org/wp-content/uploads/2026/12/Informe-Nacional-13-12-26.docx.pdf",
+      "puntaje": 20,
+      "temas": [
+        "bolsillo",
+        "exportaciones"
+      ],
+      "motivo": "temas ['bolsillo', 'exportaciones']; fuente 6; 0 días; tema repetido ['bolsillo', 'exportaciones']"
     }
   },
   "fuentes": {
     "fada": {
-      "ultima": "2026-12-13T07:00-03:00",
+      "ultima": "2026-12-13T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 1
     },
     "came": {
-      "ultima": "2026-12-13T07:00-03:00",
+      "ultima": "2026-12-13T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 1
     },
     "iaraf": {
-      "ultima": "2026-12-13T07:00-03:00",
+      "ultima": "2026-12-13T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 5
     },
     "ieral": {
-      "ultima": "2026-12-13T07:00-03:00",
+      "ultima": "2026-12-13T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "coninagro": {
-      "ultima": "2026-12-13T07:00-03:00",
+      "ultima": "2026-12-13T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "bcr": {
-      "ultima": "2026-12-13T07:00-03:00",
+      "ultima": "2026-12-13T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 5
     },
     "ipcva": {
-      "ultima": "2026-12-13T07:00-03:00",
+      "ultima": "2026-12-13T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 2
     },
     "ocla": {
-      "ultima": "2026-12-13T07:00-03:00",
+      "ultima": "2026-12-13T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "crea": {
-      "ultima": "2026-12-13T07:00-03:00",
+      "ultima": "2026-12-13T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 4
     },
     "crea_agroseries": {
-      "ultima": "2026-12-13T07:00-03:00",
+      "ultima": "2026-12-13T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "bcba": {
-      "ultima": "2026-12-13T07:00-03:00",
+      "ultima": "2026-12-13T19:30-03:00",
       "ok": false,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.bolsadecereales.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "ciara": {
-      "ultima": "2026-12-13T07:00-03:00",
+      "ultima": "2026-12-13T19:30-03:00",
       "ok": false,
       "error": "RuntimeError: pendiente: la página se arma con JavaScript: hace falta un navegador"
     },
     "idesa": {
-      "ultima": "2026-12-13T07:00-03:00",
+      "ultima": "2026-12-13T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "cepa": {
-      "ultima": "2026-12-13T07:00-03:00",
+      "ultima": "2026-12-13T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 15
