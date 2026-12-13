@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T02:32:47.000Z",
+  "actualizado": "2026-12-13T02:46:27.000Z",
   "eventos": [
     {
       "id": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html",
@@ -115,6 +115,30 @@
       "volanta": "Controles viales en Salto",
       "categoria": "operativo_policial",
       "distancia_km": 70.7,
+      "radio_ok": true,
+      "plataformas": [
+        "x",
+        "tiktok"
+      ]
+    },
+    {
+      "id": "policiales:https://www.chacabuquero.com.ar/2026/12/salida-de-bomberos-en-chacabuco-incendio.html",
+      "origen": "policiales",
+      "tipo": "video",
+      "generado": "2026-12-13T02:46:27.000Z",
+      "titulo": "Feroz incendio en una obra en construcción dejó daños y una mujer hospitalizada",
+      "descripcion": "Una mujer debió ser trasladada al hospital tras sufrir una crisis nerviosa al ver el fuego que afectó una dependencia ubicada en los fondos de un terreno. Bomberos y policía trabajaron en el lugar.",
+      "texto_tiktok": "Un incendio de importantes dimensiones se registró este jueves por la mañana en una obra en construcción emplazada en una quinta de esta ciudad.\n\nLas llamas afectaron una dependencia situada en la parte trasera del predio y provocaron daños materiales significativos.\n\nUna vecina propietaria del lugar debió ser hospitalizada luego de sufrir una fuerte crisis nerviosa al llegar y observar la escena.\n\nPersonal policial y una dotación de bomberos voluntarios acudieron de inmediato tras el alerta emitido por los vecinos.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Incendio #BomberosVoluntarios #Policiales #BuenosAires",
+      "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-13_0132_09_chacabuco_feroz-incendio-en-una-obra-en-.mp4",
+      "duracion_seg": 13.0,
+      "nota_url": "https://www.diariolacampaña.com.ar/n/incendio-en-una-obra-en-construccion-en-chacabuco-una-mujer-fue-6b3455",
+      "youtube_url": "https://youtube.com/shorts/PFLTwnYLzbk",
+      "prioridad": 6,
+      "urgente": false,
+      "localidad": "Chacabuco",
+      "volanta": "Incendio en Chacabuco",
+      "categoria": "incendio",
+      "distancia_km": 50.1,
       "radio_ok": true,
       "plataformas": [
         "x",
