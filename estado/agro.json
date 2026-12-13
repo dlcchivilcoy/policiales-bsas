@@ -21243,6 +21243,54 @@
         57,
         18
       ]
+    },
+    "d93b6e478c2f10ae": {
+      "conversacion": 6,
+      "historia_concreta": 14,
+      "cercania_pba": 10,
+      "interes_productores": 6,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 47,
+      "commercial_score": 30,
+      "subtema": "agro",
+      "tema": "bioinsumos",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una investigación curiosa del INTA con pescadores bonaerenses, pero queda lejos de la realidad agrícola de nuestra zona.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        46,
+        48
+      ]
+    },
+    "1c85d6064b031578": {
+      "conversacion": 11,
+      "historia_concreta": 16,
+      "cercania_pba": 0,
+      "interes_productores": 6,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 45,
+      "commercial_score": 22,
+      "subtema": "ganaderia",
+      "tema": "ovejas",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Tiene un relato humano fuerte sobre el drama de las majadas en la Patagonia, pero geográficamente está muy lejos de nuestra zona.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        52,
+        40
+      ]
     }
   },
   "indice": {
@@ -22604,7 +22652,10 @@
       "https://bichosdecampo.com/se-eliminaron-los-cupos-de-exportacion-y-la-argentina-pudo-lograr-un-record-de-embarques-agroindustriales-quien-lo-hubiera-dicho": "2026-12-13",
       "https://lacapital.com.ar/agro/la-ganaderia-modifica-el-ritmo-los-feedlots-y-los-precios-se-vuelven-menos-previsibles-n10297252.html": "2026-12-13",
       "https://futurefarming.com/crop-solutions/irigation/irrigation-gets-smarter-and-increasingly-autonomous": "2026-12-13",
-      "https://tn.com.ar/campo/2026/12/13/la-sequia-y-la-chicharrita-en-el-maiz-obligaron-a-reducir-los-rodeos-en-santiago-del-estero": "2026-12-13"
+      "https://tn.com.ar/campo/2026/12/13/la-sequia-y-la-chicharrita-en-el-maiz-obligaron-a-reducir-los-rodeos-en-santiago-del-estero": "2026-12-13",
+      "https://infocampo.com.ar/dolar-blue-dolar-hoy-dolar-mep-en-cordoba-13-diciembre-2026": "2026-12-13",
+      "https://bichosdecampo.com/que-no-se-desperdicie-ni-una-espina-despues-de-la-experiencia-con-residuos-porcinos-el-inta-ensaya-una-tecnica-para-convertir-los-descartes-de-la-pesca-artesanal-en-bioinsumos": "2026-12-13",
+      "https://bichosdecampo.com/jaurias-del-fin-del-mundo-a-carlos-peschiutta-que-se-formo-como-ovejero-en-tierra-del-fuego-le-toco-sacar-las-ultimas-ovejas-de-mas-de-20-estancias-castigadas-por-los-perros-asilvestrados": "2026-12-13"
     },
     "titulo": {
       "clima hoy en corrientes el pronostico del tiempo para este 2 diciembre 2026": "2026-12-02",
@@ -23964,7 +24015,10 @@
       "se eliminaron los cupos de exportacion y la argentina pudo lograr un record de embarques agroindustriales quien lo hubiera dicho": "2026-12-13",
       "la ganaderia modifica el ritmo de los feedlots y los precios se vuelven menos previsibles": "2026-12-13",
       "irrigation gets smarter and increasingly autonomous": "2026-12-13",
-      "la sequia y la chicharrita en el maiz obligaron a reducir los rodeos en santiago del estero": "2026-12-13"
+      "la sequia y la chicharrita en el maiz obligaron a reducir los rodeos en santiago del estero": "2026-12-13",
+      "dolar blue a cuanto cotizan hoy en cordoba 13 diciembre 2026": "2026-12-13",
+      "que no se desperdicie ni una espina despues de la experiencia con residuos porcinos el inta ensaya una tecnica para convertir los descartes de la pesca artesanal en bioinsumos": "2026-12-13",
+      "jaurias del fin del mundo a carlos peschiutta que se formo como ovejero en tierra del fuego le toco sacar las ultimas ovejas de mas de 20 estancias castigadas por los perros asilvestrados": "2026-12-13"
     },
     "hash": {
       "cc3d009fbc68b177": "2026-12-02",
@@ -25324,122 +25378,13 @@
       "c733430bcf958522": "2026-12-13",
       "100121a80b74718f": "2026-12-13",
       "7dec7a6a4bf324a0": "2026-12-13",
-      "9e5bdae0513e7890": "2026-12-13"
+      "9e5bdae0513e7890": "2026-12-13",
+      "a615a3446015b6f3": "2026-12-13",
+      "d93b6e478c2f10ae": "2026-12-13",
+      "1c85d6064b031578": "2026-12-13"
     }
   },
   "elegidas": [
-    {
-      "id": "5a8c23f878a7",
-      "cuando": "2026-12-05T08:55-03:00",
-      "titulo_original": "Valenzuela impulsa una ley para eliminar Ingresos Brutos a las pequeñas empresas bonaerenses",
-      "descripcion": "El senador continúa promoviendo el alivio fiscal en la Provincia con una iniciativa que establece una alícuota cero para quienes facturen hasta 2.400 millones de pesos anuales. El objetivo es acompañar a las micro y pequeñas empresas en su esfuerzo por crecer y generar empleo....",
-      "fuente": "Agrositio",
-      "url": "https://www.agrositio.com.ar/noticia/249655-valenzuela-impulsa-una-ley-para-eliminar-ingresos-brutos-a-las-pequenas-empresas-bonaerenses.html",
-      "titular": "Impulsan ley para eliminar Ingresos Brutos a pymes bonaerenses",
-      "volanta": "Empresas",
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 10,
-        "cercania_pba": 18,
-        "interes_productores": 10,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 64,
-        "commercial_score": 50,
-        "subtema": "empresas",
-        "tema": "ingresos brutos",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Proyecto de ley para eliminar Ingresos Brutos a pymes bonaerenses, toca directo a comercios y talleres rurales.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-05T08:55:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "34a373ab-5566-4fb4-aa4c-7b7fb5730ea9",
-          "slug": "avanza-un-proyecto-para-eliminar-ingresos-brutos-a-pymes-en-la-0eaaad",
-          "url": "https://www.diariolacampaña.com.ar/n/avanza-un-proyecto-para-eliminar-ingresos-brutos-a-pymes-en-la-0eaaad",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18113242544210881",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_5a8c23f878a7_portada.jpg"
-    },
-    {
-      "id": "b9cd3a0681c3",
-      "cuando": "2026-12-05T10:10-03:00",
-      "titulo_original": "Caminos rurales de Olavarría: licitan $3.788 millones",
-      "descripcion": "Los caminos rurales de Olavarría tendrán mantenimiento por 16 meses: el Municipio licita $3.788 millones para 1.119 km",
-      "fuente": "Agroempresario",
-      "url": "https://agroempresario.com/publicacion/124491/caminos-rurales-de-olavarria-licitan-3-788-millones/",
-      "titular": "Olavarría licita $3.788 millones para mantener caminos rurales",
-      "volanta": "Infraestructura rural",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 18,
-        "cercania_pba": 10,
-        "interes_productores": 14,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 72,
-        "commercial_score": 75,
-        "subtema": "agro",
-        "tema": "caminos rurales",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Licitación millonaria para caminos rurales en Olavarría; al vecino de la zona le interesa por la gestión vial aunque sea otro partido.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-05T10:10:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "f5b16c48-c2f2-486d-9fef-af2ff50ebd9e",
-          "slug": "olavarria-destina-3-788-millones-para-el-mantenimiento-de-sus-18b0cd",
-          "url": "https://www.diariolacampaña.com.ar/n/olavarria-destina-3-788-millones-para-el-mantenimiento-de-sus-18b0cd",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18106248839644822",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_b9cd3a0681c3_portada.jpg"
-    },
     {
       "id": "c6bb77201d54",
       "cuando": "2026-12-05T14:01-03:00",
@@ -29210,67 +29155,32 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_19cb1b6eb2bc_portada.jpg"
-    }
-  ],
-  "pendientes": [
+    },
     {
-      "id": "4d4f2d5ca0de",
-      "rep": {
-        "id": "4d4f2d5ca0de",
-        "fuente": "Agroclave (La Capital)",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lacapital.com.ar/sitemap-news.xml",
-        "url": "https://www.lacapital.com.ar/agro/la-ganaderia-modifica-el-ritmo-los-feedlots-y-los-precios-se-vuelven-menos-previsibles-n10297252.html",
-        "canonical_url": "https://lacapital.com.ar/agro/la-ganaderia-modifica-el-ritmo-los-feedlots-y-los-precios-se-vuelven-menos-previsibles-n10297252.html",
-        "titulo": "La ganadería modifica el ritmo de los feedlots y los precios se vuelven menos previsibles",
-        "titulo_norm": "la ganaderia modifica el ritmo de los feedlots y los precios se vuelven menos previsibles",
-        "descripcion": "Con la recría integrada, los corrales sostienen un encierre alto todo el año, pero terneros y novillitos ya no siguen su estacionalidad de precios",
-        "imagen_url": "https://media.lacapital.com.ar/p/71392d52b79da46b86b969572fb70049/adjuntos/203/imagenes/029/750/0029750209/1200x675/smart/economia-vacas-carne-cm-1249835jpg.jpg",
-        "autor": "",
-        "publicado": "2026-12-13T06:15-03:00",
-        "capturado": "2026-12-13T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "100121a80b74718f",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "4d4f2d5ca0de",
-          "fuente": "Agroclave (La Capital)",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lacapital.com.ar/sitemap-news.xml",
-          "url": "https://www.lacapital.com.ar/agro/la-ganaderia-modifica-el-ritmo-los-feedlots-y-los-precios-se-vuelven-menos-previsibles-n10297252.html",
-          "canonical_url": "https://lacapital.com.ar/agro/la-ganaderia-modifica-el-ritmo-los-feedlots-y-los-precios-se-vuelven-menos-previsibles-n10297252.html",
-          "titulo": "La ganadería modifica el ritmo de los feedlots y los precios se vuelven menos previsibles",
-          "titulo_norm": "la ganaderia modifica el ritmo de los feedlots y los precios se vuelven menos previsibles",
-          "descripcion": "Con la recría integrada, los corrales sostienen un encierre alto todo el año, pero terneros y novillitos ya no siguen su estacionalidad de precios",
-          "imagen_url": "https://media.lacapital.com.ar/p/71392d52b79da46b86b969572fb70049/adjuntos/203/imagenes/029/750/0029750209/1200x675/smart/economia-vacas-carne-cm-1249835jpg.jpg",
-          "autor": "",
-          "publicado": "2026-12-13T06:15-03:00",
-          "capturado": "2026-12-13T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "100121a80b74718f",
-          "localidad_medio": ""
-        }
-      ],
+      "id": "7a9a5b3db7ca",
+      "cuando": "2026-12-13T10:10-03:00",
+      "titulo_original": "Panorama agrícola: suben la estimación de producción de trigo, finalizó la siembra de girasol y se inició la cosecha de cebada 126/130 caracteres",
+      "descripcion": "",
+      "fuente": "TN Campo",
+      "url": "https://tn.com.ar/campo/2026/12/12/panorama-agricola-suben-la-estimacion-de-produccion-de-trigo-finalizo-la-siembra-de-girasol-y-se-inicio-la-cosecha-de-cebada/",
+      "titular": "Trigo: elevan la cosecha a 25,8 millones de toneladas",
+      "volanta": "Mercados",
       "score": {
         "conversacion": 12,
-        "historia_concreta": 8,
+        "historia_concreta": 10,
         "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 7,
+        "interes_productores": 14,
+        "impacto_economico": 8,
         "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 62,
-        "commercial_score": 60,
-        "subtema": "ganaderia",
-        "tema": "feedlots",
+        "potencial_reel": 2,
+        "ai_score": 66,
+        "commercial_score": 40,
+        "subtema": "agro",
+        "tema": "trigo y cebada",
         "ambito": "argentina",
         "sensible": true,
-        "explicacion": "Interesa a los ganaderos de la zona por los cambios en la recría y los precios de la hacienda.",
-        "tema_doc": "ganaderia",
+        "explicacion": "Panorama de cosecha y siembra que le importa al productor bonaerense por los rindes de la campaña.",
+        "tema_doc": "campana",
         "urgente": false,
         "potencial_carrusel": 7,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
@@ -29279,8 +29189,31 @@
         "suceso": false,
         "empresa_agro": false
       },
-      "cuando": "2026-12-13T07:00-03:00"
-    },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-13T10:10:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "a0b53a69-832e-4e15-bd1d-9adf5d1fa9fa",
+          "slug": "trigo-nacional-elevan-la-cosecha-a-25-8-millones-de-toneladas-y-13f202",
+          "url": "https://www.diariolacampaña.com.ar/n/trigo-nacional-elevan-la-cosecha-a-25-8-millones-de-toneladas-y-13f202",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "17995235115077811",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_7a9a5b3db7ca_portada.jpg"
+    }
+  ],
+  "pendientes": [
     {
       "id": "9eb623550614",
       "rep": {
@@ -29855,74 +29788,6 @@
       "cuando": "2026-12-12T10:10-03:00"
     },
     {
-      "id": "7a9a5b3db7ca",
-      "rep": {
-        "id": "7a9a5b3db7ca",
-        "fuente": "TN Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-        "url": "https://tn.com.ar/campo/2026/12/12/panorama-agricola-suben-la-estimacion-de-produccion-de-trigo-finalizo-la-siembra-de-girasol-y-se-inicio-la-cosecha-de-cebada/",
-        "canonical_url": "https://tn.com.ar/campo/2026/12/12/panorama-agricola-suben-la-estimacion-de-produccion-de-trigo-finalizo-la-siembra-de-girasol-y-se-inicio-la-cosecha-de-cebada",
-        "titulo": "Panorama agrícola: suben la estimación de producción de trigo, finalizó la siembra de girasol y se inició la cosecha de cebada 126/130 caracteres",
-        "titulo_norm": "panorama agricola suben la estimacion de produccion de trigo finalizo la siembra de girasol y se inicio la cosecha de cebada 126 130 caracteres",
-        "descripcion": "",
-        "imagen_url": "https://tn.com.ar/resizer/v2/MUA7X2YXV5EUFPIM4Y3KVZNSHY.jpg?auth=b96e24cf62496a4e8256c7aa7053e12c4ea7d69828f6a60a98aed81710e75e05",
-        "autor": "",
-        "publicado": "2026-12-12T09:11-03:00",
-        "capturado": "2026-12-12T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "5b213668d38b0d01",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "7a9a5b3db7ca",
-          "fuente": "TN Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-          "url": "https://tn.com.ar/campo/2026/12/12/panorama-agricola-suben-la-estimacion-de-produccion-de-trigo-finalizo-la-siembra-de-girasol-y-se-inicio-la-cosecha-de-cebada/",
-          "canonical_url": "https://tn.com.ar/campo/2026/12/12/panorama-agricola-suben-la-estimacion-de-produccion-de-trigo-finalizo-la-siembra-de-girasol-y-se-inicio-la-cosecha-de-cebada",
-          "titulo": "Panorama agrícola: suben la estimación de producción de trigo, finalizó la siembra de girasol y se inició la cosecha de cebada 126/130 caracteres",
-          "titulo_norm": "panorama agricola suben la estimacion de produccion de trigo finalizo la siembra de girasol y se inicio la cosecha de cebada 126 130 caracteres",
-          "descripcion": "",
-          "imagen_url": "https://tn.com.ar/resizer/v2/MUA7X2YXV5EUFPIM4Y3KVZNSHY.jpg?auth=b96e24cf62496a4e8256c7aa7053e12c4ea7d69828f6a60a98aed81710e75e05",
-          "autor": "",
-          "publicado": "2026-12-12T09:11-03:00",
-          "capturado": "2026-12-12T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "5b213668d38b0d01",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 66,
-        "commercial_score": 40,
-        "subtema": "agro",
-        "tema": "trigo y cebada",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Panorama de cosecha y siembra que le importa al productor bonaerense por los rindes de la campaña.",
-        "tema_doc": "campana",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-12T10:10-03:00"
-    },
-    {
       "id": "fc919ef071be",
       "rep": {
         "id": "fc919ef071be",
@@ -30137,236 +30002,11 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-12T07:00-03:00"
-    },
-    {
-      "id": "83527293c28c",
-      "rep": {
-        "id": "83527293c28c",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/vacunos-cierre-de-semana-en-positivo-en-el-mercado-agroganadero-de-canuelas-nid11122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/vacunos-cierre-de-semana-en-positivo-en-el-mercado-agroganadero-de-canuelas-nid11122026",
-        "titulo": "Vacunos: cierre de semana en positivo en el Mercado Agroganadero de Cañuelas",
-        "titulo_norm": "vacunos cierre de semana en positivo en el mercado agroganadero de canuelas",
-        "descripcion": "Con una entrada de 4498 cabezas, se pagó $4500 por novillos; el Índice Novillo del Mercado Agroganadero quedó en $3881,955 con un promedio semanal de $3887,710",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/RHE6GVELXBHXJMHY7UHFZRBOOU.jpg?auth=677f4b9787c448cd573c3ba2543d8b9a4ea0bcb47078ef6450041fd3031f72a6&smart=true",
-        "autor": "",
-        "publicado": "2026-12-11T19:42-03:00",
-        "capturado": "2026-12-11T21:35-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "ac38cb4f3ba51ed2",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "83527293c28c",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/vacunos-cierre-de-semana-en-positivo-en-el-mercado-agroganadero-de-canuelas-nid11122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/vacunos-cierre-de-semana-en-positivo-en-el-mercado-agroganadero-de-canuelas-nid11122026",
-          "titulo": "Vacunos: cierre de semana en positivo en el Mercado Agroganadero de Cañuelas",
-          "titulo_norm": "vacunos cierre de semana en positivo en el mercado agroganadero de canuelas",
-          "descripcion": "Con una entrada de 4498 cabezas, se pagó $4500 por novillos; el Índice Novillo del Mercado Agroganadero quedó en $3881,955 con un promedio semanal de $3887,710",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/RHE6GVELXBHXJMHY7UHFZRBOOU.jpg?auth=677f4b9787c448cd573c3ba2543d8b9a4ea0bcb47078ef6450041fd3031f72a6&smart=true",
-          "autor": "",
-          "publicado": "2026-12-11T19:42-03:00",
-          "capturado": "2026-12-11T21:35-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "ac38cb4f3ba51ed2",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 61,
-        "commercial_score": 45,
-        "subtema": "ganaderia",
-        "tema": "precios hacienda cañuelas",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Los precios del Mercado Agroganadero interesan mucho a los criadores y invernadores de la zona que venden hacienda.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-11T21:35-03:00"
-    },
-    {
-      "id": "8ea2f0cd650a",
-      "rep": {
-        "id": "8ea2f0cd650a",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/esto-mas-fuerte-que-lula-y-milei-los-precios-del-trigo-se-independizaron-de-chicago-para-cotizar-en-funcion-de-la-realidad-del-mercosur/",
-        "canonical_url": "https://bichosdecampo.com/esto-mas-fuerte-que-lula-y-milei-los-precios-del-trigo-se-independizaron-de-chicago-para-cotizar-en-funcion-de-la-realidad-del-mercosur",
-        "titulo": "Esto más fuerte que Lula y Milei: Los precios del trigo se independizaron de Chicago para cotizar en función de la realidad del Mercosur",
-        "titulo_norm": "esto mas fuerte que lula y milei los precios del trigo se independizaron de chicago para cotizar en funcion de la realidad del mercosur",
-        "descripcion": "Ya ingresaron al mercado argentino 12,8 millones de toneladas de trigo del presente ciclo 2026/27 sobre un total estimado por la Bolsa de Cereales de Buenos Aires de 25,0 millones y los precios del cereal, lejos de caer –como ocurriría en una situación normal–, siguen muy firmes. La razón de ese fenómeno, tal como viene […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/A3-2.png",
-        "autor": "Valor Soja",
-        "publicado": "2026-12-11T18:31-03:00",
-        "capturado": "2026-12-11T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "6b9b70b41b0af5d7",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "8ea2f0cd650a",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/esto-mas-fuerte-que-lula-y-milei-los-precios-del-trigo-se-independizaron-de-chicago-para-cotizar-en-funcion-de-la-realidad-del-mercosur/",
-          "canonical_url": "https://bichosdecampo.com/esto-mas-fuerte-que-lula-y-milei-los-precios-del-trigo-se-independizaron-de-chicago-para-cotizar-en-funcion-de-la-realidad-del-mercosur",
-          "titulo": "Esto más fuerte que Lula y Milei: Los precios del trigo se independizaron de Chicago para cotizar en función de la realidad del Mercosur",
-          "titulo_norm": "esto mas fuerte que lula y milei los precios del trigo se independizaron de chicago para cotizar en funcion de la realidad del mercosur",
-          "descripcion": "Ya ingresaron al mercado argentino 12,8 millones de toneladas de trigo del presente ciclo 2026/27 sobre un total estimado por la Bolsa de Cereales de Buenos Aires de 25,0 millones y los precios del cereal, lejos de caer –como ocurriría en una situación normal–, siguen muy firmes. La razón de ese fenómeno, tal como viene […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/A3-2.png",
-          "autor": "Valor Soja",
-          "publicado": "2026-12-11T18:31-03:00",
-          "capturado": "2026-12-11T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "6b9b70b41b0af5d7",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 72,
-        "commercial_score": 60,
-        "subtema": "mercados",
-        "tema": "trigo regional",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Explica un fenómeno clave de precios del trigo regional que interesa directamente al productor.",
-        "tema_doc": "precios",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-11T19:40-03:00"
-    },
-    {
-      "id": "bb9e146a0d5d",
-      "rep": {
-        "id": "bb9e146a0d5d",
-        "fuente": "Agrofy News",
-        "tipo_fuente": "medio",
-        "source_url": "https://news.agrofy.com.ar/rss.xml",
-        "url": "https://news.agrofy.com.ar/opinion/217186/tenes-us-100000-sembrar-podria-convenirte-pedir-prestado-7-lugar-usar-plata",
-        "canonical_url": "https://news.agrofy.com.ar/opinion/217186/tenes-us-100000-sembrar-podria-convenirte-pedir-prestado-7-lugar-usar-plata",
-        "titulo": "¿Tenés US$ 100.000 para sembrar? Por qué podría convenirte pedir prestado al 7% en lugar de usar tu plata",
-        "titulo_norm": "tenes us 100 000 para sembrar por que podria convenirte pedir prestado al 7 en lugar de usar tu plata",
-        "descripcion": "Una tasa del 8% anual no es lo mismo a 180 días, y el CFT puede esconder sorpresas; cómo leer cada propuesta de financiamiento y por qué no siempre conviene usar el capital propio",
-        "imagen_url": "https://news.agrofystatic.com/portadas/siembra_e_inversion_en_el_campo-ffyki.jpg",
-        "autor": "Fernando Mauro",
-        "publicado": "2026-12-11T18:25-03:00",
-        "capturado": "2026-12-11T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "48d2c528248d9956",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "bb9e146a0d5d",
-          "fuente": "Agrofy News",
-          "tipo_fuente": "medio",
-          "source_url": "https://news.agrofy.com.ar/rss.xml",
-          "url": "https://news.agrofy.com.ar/opinion/217186/tenes-us-100000-sembrar-podria-convenirte-pedir-prestado-7-lugar-usar-plata",
-          "canonical_url": "https://news.agrofy.com.ar/opinion/217186/tenes-us-100000-sembrar-podria-convenirte-pedir-prestado-7-lugar-usar-plata",
-          "titulo": "¿Tenés US$ 100.000 para sembrar? Por qué podría convenirte pedir prestado al 7% en lugar de usar tu plata",
-          "titulo_norm": "tenes us 100 000 para sembrar por que podria convenirte pedir prestado al 7 en lugar de usar tu plata",
-          "descripcion": "Una tasa del 8% anual no es lo mismo a 180 días, y el CFT puede esconder sorpresas; cómo leer cada propuesta de financiamiento y por qué no siempre conviene usar el capital propio",
-          "imagen_url": "https://news.agrofystatic.com/portadas/siembra_e_inversion_en_el_campo-ffyki.jpg",
-          "autor": "Fernando Mauro",
-          "publicado": "2026-12-11T18:25-03:00",
-          "capturado": "2026-12-11T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "48d2c528248d9956",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 70,
-        "commercial_score": 65,
-        "subtema": "agro",
-        "tema": "financiamiento siembra",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Consejo financiero práctico sobre tomar créditos para sembrar que interesa al productor local.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-11T19:40-03:00"
     }
   ],
-  "actualizado": "2026-12-13T08:21:04-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-13T10:15:18-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-05T09:30:00-03:00": {
-      "bloque": "viral",
-      "items": [
-        {
-          "titular": "Exejecutivo lidera bodega en Mendoza y produce espumantes",
-          "url": "https://www.clarin.com/rural/ejecutivo-multinacional-vivio-estados-unidos-periodos-ahora-maneja-propia-bodega-boutique_0_LNedOIs3Bu.html",
-          "fuente": "Clarín",
-          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-12-05_0930_viral/viral.mp4",
-          "duracion": 22.0,
-          "con": "foto"
-        }
-      ],
-      "publicado": {
-        "instagram": {
-          "id": "18000438147109850"
-        },
-        "facebook": {
-          "omitido": "el Facebook de agro ya tiene 5 posteos en 24 h (tope 6, 2 reservados para lo propio)"
-        }
-      }
-    },
     "2026-12-05T10:50:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -37551,7 +37191,9 @@
     "d8ff83ce3f8a": "2026-12-12T17:45",
     "2df4033308b2": "2026-12-12T19:40",
     "4d4f2d5ca0de": "2026-12-13T07:00",
-    "8f069f2a261c": "2026-12-13T07:00"
+    "8f069f2a261c": "2026-12-13T07:00",
+    "634fcfcf6a39": "2026-12-13T10:10",
+    "671ec6fd3b15": "2026-12-13T10:10"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
