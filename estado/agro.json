@@ -29702,46 +29702,9 @@
       "cuando": "2026-12-13T17:45-03:00"
     }
   ],
-  "actualizado": "2026-12-14T13:20:48-03:00",
+  "actualizado": "2026-12-14T14:01:34-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-06T14:00:00-03:00": {
-      "dia": "2026-12-06",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Por dónde anda saliendo la máquina esta semana?",
-          "opciones": [],
-          "publico": "contratistas",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18127244548932844"
-            },
-            "facebook": {
-              "id": "1473681404869523"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18127244548932844"
-              },
-              "facebook": {
-                "id": "1473681404869523"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-06T14:40:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -31996,6 +31959,43 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2026-12-14T14:00:00-03:00": {
+      "dia": "2026-12-14",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Por dónde anda laburando la máquina esta semana?",
+          "opciones": [],
+          "publico": "contratistas",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18111229574358593"
+            },
+            "facebook": {
+              "id": "1841884730190020"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18111229574358593"
+              },
+              "facebook": {
+                "id": "1841884730190020"
+              }
+            }
+          ]
+        }
       }
     }
   },
