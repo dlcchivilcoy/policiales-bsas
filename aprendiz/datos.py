@@ -202,12 +202,15 @@ def _edad_h(cuando: str, ahora: datetime) -> float:
     return (ahora - t).total_seconds() / 3600 if t else -1
 
 
-def medir_instagram(base: dict, token: str, ahora: datetime, tope: int = 700, pausa: float = 0.15) -> dict:
-    """Lee los números de Instagram de los reels que ya cumplieron EDAD_FINAL_H y todavía no se midieron."""
+def medir_instagram(base: dict, token: str, ahora: datetime, tope: int = 700, pausa: float = 0.15,
+                    recientes_primero: bool = False) -> dict:
+    """Lee los números de Instagram de los reels que ya cumplieron EDAD_FINAL_H y todavía no se midieron.
+    recientes_primero: en una primera carga con más reels que el tope, mide primero los nuevos (son los que se cruzan
+    con los seguidores de los últimos 30 días y los que muestra el informe)."""
     from vigia import fuentes as F
     import httpx
     hechos, fallas = 0, 0
-    for k, f in sorted(base["reels"].items(), key=lambda kv: kv[1].get("cuando", "")):
+    for k, f in sorted(base["reels"].items(), key=lambda kv: kv[1].get("cuando", ""), reverse=recientes_primero):
         ig = f.get("redes", {}).get("ig")
         if not ig or (ig.get("m") and ig["m"].get("final")):
             continue

@@ -357,7 +357,7 @@ def _bajar_todo(log=print) -> list:
     return salida
 
 
-def candidatas(ahora: datetime, notas=None, mem: dict = None, log=print) -> list:
+def candidatas(ahora: datetime, notas=None, mem: dict = None, log=print, bonus=None) -> list:
     """Una por hecho, del campo, de las últimas HORAS y sin lo ya publicado (acá o en el feed): primero los policiales
     del campo, después los virales del campo, después cualquier nota del campo; dentro de cada nivel, las más
     compartidas. Cada una trae `otras_urls` (el mismo hecho en otros portales: ahí se busca el video si la elegida
@@ -384,8 +384,10 @@ def candidatas(ahora: datetime, notas=None, mem: dict = None, log=print) -> list
         mejor = max(grupo, key=lambda x: (nivel(x) is not None, NP.ORDEN_VIDEO.get(PO.fuente_de(x), 0),
                                           x.get("categoria") == "virales", x.get("fecha") or 0))
         otras = [x["url"] for x in grupo if x is not mejor]
+        puntos = puntaje(mejor, len(grupo), ts)
+        extra, razones = bonus(mejor) if bonus else (0.0, [])
         salida.append(dict(mejor, nivel=min(niveles), cobertura=len(grupo), otras_urls=otras[:3],
-                           puntos=puntaje(mejor, len(grupo), ts)))
+                           puntos=round(puntos + extra), aprendido=razones))
     salida.sort(key=lambda c: (c["nivel"], -c["puntos"], -(c.get("fecha") or 0)))
     return salida
 
@@ -483,7 +485,7 @@ def como_prueba() -> bool:
 
 
 def publicar_prueba(mp4: Path, caption: str, portada: str, marca: str, alto: int = 1350, duracion: float = 0,
-                    titular: str = "") -> dict:
+                    titular: str = "", prueba: bool | None = None) -> dict:
     """El reel en el Instagram de agro (común; de prueba si AGRO_VIRALES_PRUEBA=1) y el mismo reel en la página de
     Facebook de agro. Una falla en una red no frena la otra."""
     import os
@@ -498,10 +500,10 @@ def publicar_prueba(mp4: Path, caption: str, portada: str, marca: str, alto: int
         except Exception:                                  # noqa: BLE001
             portada_url = ""
     salida = {}
+    prueba = como_prueba() if prueba is None else prueba
     with PUB.credenciales_agro():
         uid, tok = os.environ.get("INSTAGRAM_USER_ID", ""), os.environ.get("INSTAGRAM_ACCESS_TOKEN", "")
         try:
-            prueba = como_prueba()
             params = IG.contenedor_reel(url, caption, prueba=prueba, portada=portada_url)
             try:
                 cid = PB._contenedor_listo(uid, tok, params)
@@ -511,7 +513,7 @@ def publicar_prueba(mp4: Path, caption: str, portada: str, marca: str, alto: int
             salida["instagram_prueba" if prueba else "instagram"] = {
                 "id": PB._publicar_contenedor(uid, tok, cid, caption) or None}
         except Exception as e:                             # noqa: BLE001
-            salida["instagram_prueba" if como_prueba() else "instagram"] = {
+            salida["instagram_prueba" if prueba else "instagram"] = {
                 "error": f"{type(e).__name__}: {str(e)[:200]}"}
         if a_facebook():
             salida["facebook"] = publicar_facebook(Path(mp4), caption, alto, duracion, titular)
@@ -541,20 +543,30 @@ def publicar_facebook(mp4: Path, caption: str, alto: int = 1350, duracion: float
 
 def pasada(publicar: bool, horario: datetime, log=print, publicador=None, carpeta: Path = None, ahora: datetime = None,
            notas=None, leer=None, bajar=None, generar=None, armar_reel=None, juez=None, bajar_foto=None,
-           mirar=None) -> Path:
+           mirar=None, modo: str = "viral") -> Path:
+    """Un viral del campo (modo «viral», el de la grilla del día) o un REEL DE PRUEBA de agro (modo «prueba»,
+    agro/prueba.py: siempre como reel de prueba, con más fuentes y el orden que aprende aprendiz/agro.py)."""
     from agro import captura as CA
     from agro import guion as GU
     from agro import informe as INF
     from agro import pasada as PA
     from agro import seleccion as SE
     ahora = ahora or datetime.now(PA.TZ_AR)
-    carpeta = Path(carpeta or PA.SALIDA / ahora.strftime("%Y-%m-%d_%H%M_viral"))
+    prueba = modo == "prueba"
+    carpeta = Path(carpeta or PA.SALIDA / ahora.strftime(f"%Y-%m-%d_%H%M_{modo}"))
     carpeta.mkdir(parents=True, exist_ok=True)
     ruta_mem = PA.MEMORIA_REAL if publicar else PA.MEMORIA
     mem = PA.cargar(ruta_mem)
     conteos = {}
-    log(f"[agro] VIRAL DEL CAMPO (reel de prueba) {'REAL' if publicar else 'SIMULADO'} {ahora:%d/%m %H:%M}")
-    cands = candidatas(ahora, notas, mem, log)
+    log(f"[agro] {'REEL DE PRUEBA' if prueba else 'VIRAL DEL CAMPO'} {'REAL' if publicar else 'SIMULADO'} "
+        f"{ahora:%d/%m %H:%M}")
+    bonus = None
+    if prueba:
+        from agro import prueba as PR
+        if notas is None:
+            notas = PR.notas(ahora, log)
+        bonus = PR.bonus(ahora)
+    cands = candidatas(ahora, notas, mem, log, bonus=bonus)
     conteos["Notas del campo encontradas"] = len(cands)
     conteos["Policiales / virales / otras del campo"] = " / ".join(
         str(sum(1 for c in cands if c.get("nivel", 1) == k)) for k in (0, 1, 2))
@@ -566,7 +578,7 @@ def pasada(publicar: bool, horario: datetime, log=print, publicador=None, carpet
         log(f"   del campo según la IA: {len(cands)} de {min(antes, REVISAR)}")
     con_foto = []
     elegida = elegir(cands, carpeta, leer, bajar, log, con_foto=con_foto) if cands else None
-    entrada = {"bloque": "viral", "items": []}
+    entrada = {"bloque": modo, "items": []}
     foto = None
     if not elegida and con_foto and foto_activa():
         con_imagen = elegir_foto(con_foto, carpeta, bajar_foto, mirar, log)
@@ -592,7 +604,9 @@ def pasada(publicar: bool, horario: datetime, log=print, publicador=None, carpet
                                               n.get("fuente") or "", clip=clip, tema=PA.tema_siguiente(mem))
             caption = GU.texto_red(g, "instagram")
             item = {"titular": g["titular"], "url": n["url"], "fuente": n.get("fuente"), "reel": reel.get("archivo"),
-                    "duracion": reel.get("duracion"), "con": "video" if clip else "foto"}
+                    "duracion": reel.get("duracion"), "con": "video" if clip else "foto",
+                    "titulo_original": (n.get("titulo") or "")[:200], "nivel": n.get("nivel"),
+                    "aprendido": n.get("aprendido") or []}
             entrada["items"].append(item)
             conteos["Reel"] = (f"{g['titular']} ({n.get('fuente')}, {reel.get('duracion', 0):.0f} s, "
                                f"{'video' if clip else 'foto original'})")
@@ -611,7 +625,7 @@ def pasada(publicar: bool, horario: datetime, log=print, publicador=None, carpet
                     else:
                         res = publicar_prueba(Path(reel["archivo"]), caption, reel.get("vista") or "", rep["id"],
                                               alto=reel.get("alto") or 1350, duracion=reel.get("duracion") or 0,
-                                              titular=g["titular"])
+                                              titular=g["titular"], prueba=True if prueba else None)
                 except Exception as e:                     # noqa: BLE001
                     res = {"instagram_prueba": {"error": f"{type(e).__name__}: {str(e)[:200]}"}}
                 entrada["publicado"] = res
@@ -627,7 +641,8 @@ def pasada(publicar: bool, horario: datetime, log=print, publicador=None, carpet
     mem["virales_juicio"] = {k: v for k, v in (mem.get("virales_juicio") or {}).items()
                              if (v.get("cuando") or "9") >= lim_j}
     PA.guardar(mem, ahora, ruta_mem)
-    inf = {"cuando": f"{ahora:%d/%m/%Y %H:%M}", "formato": "viral del campo (reel de prueba)", "conteos": conteos,
+    inf = {"cuando": f"{ahora:%d/%m/%Y %H:%M}", "conteos": conteos,
+           "formato": "reel de prueba de agro" if prueba else "viral del campo (reel común)",
            "fuentes": [], "piezas": [], "descartadas": [], "grupos_duplicados": [], "publicar": publicar,
            "config": {"score_min": SE.score_min(), "max_dia": SE.max_dia(), "horas": HORAS}}
     (carpeta / "informe.json").write_text(json.dumps(inf, ensure_ascii=False, indent=1, default=str), encoding="utf-8")

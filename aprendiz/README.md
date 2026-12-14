@@ -52,3 +52,20 @@ Los límites los pone el código; lo aprendido no puede cambiarlos:
 python -m aprendiz.run --informe --simular   # aprende e imprime el informe, sin guardar ni mandar
 python tools/test_aprendiz.py                # pruebas sin red
 ```
+
+## @diarioyradioagro (desde el 14/12/2026)
+
+El mismo sistema, con su propia base y su propio modelo (`aprendiz/agro.py`). Lo corre la misma pasada diaria.
+
+- **De qué aprende.** De todos los posteos de Instagram de agro que están en `estado/agro.json`: las noticias del feed (reel o carrusel), los virales del campo y los reels de prueba. La primera vez lee la historia de git de esa memoria, que guarda solo 7 días.
+- **Rasgos.**
+  - **Temas de agro:** policial, suceso, clima, plaga, ganadería, granos, mercados, maquinaria, empresa y animales.
+  - **El resto:** medio, lugar del hecho, hora, día, formato, tipo de posteo y si salió de prueba.
+- **Qué decide.** Ordena las candidatas de los 11 reels de prueba del día (`agro/prueba.py`) y elige sus horarios entre los lugares libres de la grilla. Los horarios del día quedan fijos en `estado/agro.json` («prueba_horas») desde la primera corrida.
+- **Informe.** Los lunes, otro mail: «Lo que aprendió el sistema de @diarioyradioagro».
+- **Archivos.** `estado/aprendizaje_agro.json`, `estado/aprendiz_agro_modelo.json` y `estado/aprendiz_agro_informe.md`.
+- **Interruptores.**
+  - `APRENDIZ_AGRO=0`: apaga solo lo de agro.
+  - `AGRO_PRUEBA_CUANTOS=0`: apaga los reels de prueba de agro.
+  - `AGRO_PRUEBA_HORAS`: fija sus horarios a mano.
+- **Pruebas.** `python tools/test_agro_prueba.py`.

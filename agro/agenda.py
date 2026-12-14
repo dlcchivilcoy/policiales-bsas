@@ -123,13 +123,13 @@ def horas_virales_grilla() -> list:
 # 22:30. Más los de datos (08:00 datos, 11:10 zona, vigía del tiempo, perfil mar/vie). Antes: ((10, 0), (13, 0), (18, 0)).
 CON_DOS_POSTEOS = ((7, 0), (10, 0), (13, 0), (16, 0), (18, 0), (21, 0))
 INTERVALO_MIN = 90           # entre un posteo y el siguiente de la misma corrida
-TIPOS = ("reel", "carrusel", "historias", "reel_datos", "participa", "viral")
+TIPOS = ("reel", "carrusel", "historias", "reel_datos", "participa", "viral", "prueba")
 # 23/10/2026: el REEL DE DATOS de cada mañana (agro/reel_datos.py), con su propia corrida. AGRO_REEL_DATOS
 # cambia la hora; "0" lo apaga.
 # 06/11/2026: a las 08:00 (a las 5 casi no hay nadie conectado). Hay que mover también la tarea 8709629 de cron-job.org.
 REEL_DATOS_DEFECTO = "08:00"
 # Lo que no va al feed: no cuenta para los 90 minutos entre posteos.
-FUERA_DEL_FEED = ("historias", "participa", "viral")   # «viral»: reel de PRUEBA (no llega a los seguidores)
+FUERA_DEL_FEED = ("historias", "participa", "viral", "prueba")   # «prueba»: reel de PRUEBA (agro/prueba.py)
 # 06/11/2026: la historia que invita a participar (agro/participa.py). AGRO_PARTICIPA: otras horas, o "0" la apaga.
 # 07/11/2026 («más historias interactivas por día»): 4, cada una para un oficio. Todas caen en una corrida que ya
 # está esperando su segundo posteo, salvo la de las 21:30, que estira media hora la de las 21.
@@ -159,7 +159,7 @@ def intervalo_min() -> int:
 def cuenta_para_el_margen(tipo: str) -> bool:
     """¿Este posteo va al feed (y cuenta para el intervalo entre posteos)? Las historias no; desde el 25/11/2026 los
     virales sí (salen como reels comunes)."""
-    if tipo in ("historias", "participa"):
+    if tipo in ("historias", "participa", "prueba"):      # 14/12/2026: los reels de prueba no van al feed
         return False
     return tipo != "viral" or grilla_dia()
 
@@ -192,6 +192,7 @@ def agenda_texto_defecto() -> str:
         partes += [f"{h:02d}:{m:02d} participa" for h, m in horas_participa()]
         from agro import virales as VI
         partes += [f"{h:02d}:{m:02d} viral" for h, m in VI.horas_virales()]
+        partes += _prueba()
         noticias = [h * 60 + m for h, m in _grilla("noticia")]
         partes += [f"{t // 60:02d}:{t % 60:02d} {tipo}" for t, tipo in tipos_intercalados(
             noticias, datos[0] * 60 + datos[1] if datos else None)]
@@ -210,6 +211,15 @@ def agenda_texto_defecto() -> str:
     partes += [f"{t // 60:02d}:{t % 60:02d} {tipo}" for t, tipo in tipos_intercalados(
         noticias, datos[0] * 60 + datos[1] if datos else None)]
     return ", ".join(partes)
+
+
+def _prueba() -> list:
+    """14/12/2026: los 11 reels de prueba del día (agro/prueba.py)."""
+    try:
+        from agro import prueba as PR
+        return [f"{h:02d}:{m:02d} prueba" for h, m in PR.horas_agenda()]
+    except Exception:  # noqa: BLE001 — la agenda de siempre no se cae por los de prueba
+        return []
 
 
 def grilla() -> bool:

@@ -28,6 +28,7 @@ from aprendiz import modelo as M  # noqa: E402
 from aprendiz import rasgos as R  # noqa: E402
 
 INFORME = RAIZ / "estado" / "aprendiz_informe.md"
+INFORME_AGRO = RAIZ / "estado" / "aprendiz_agro_informe.md"
 VIRAL = 10_000
 
 
@@ -181,6 +182,21 @@ def main(argv=None) -> int:
             if a.informe:
                 from vigia.run import mandar_mail
                 mandar_mail(asunto, cuerpo)
+    # 14/12/2026: el aprendiz de @diarioyradioagro (aprendiz/agro.py), con su base y su modelo. Una falla no frena
+    # lo del diario (que ya quedó guardado).
+    try:
+        from aprendiz import agro as AA
+        sal = AA.correr(ahora, simular=a.simular, medir=not a.sin_medir, con_informe=a.informe)
+        if sal.get("informe"):
+            asunto_a, cuerpo_a = sal["informe"]
+            print("\n" + cuerpo_a)
+            if not a.simular:
+                INFORME_AGRO.write_text(cuerpo_a, encoding="utf-8")
+                if a.informe:
+                    from vigia.run import mandar_mail
+                    mandar_mail(asunto_a, cuerpo_a)
+    except Exception as e:  # noqa: BLE001
+        print(f"Agro: el aprendiz falló ({type(e).__name__}: {str(e)[:200]})")
     return 0
 
 

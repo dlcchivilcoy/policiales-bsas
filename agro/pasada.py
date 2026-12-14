@@ -235,6 +235,9 @@ def correr_corrida(log=print, publicador=None, ahora: datetime = None, max_pieza
         log(f"No se publica: fuera de horario (la próxima corrida: {inicio:%d/%m %H:%M})")
         return [_informe_vacio(carpeta, ahora, f"fuera de horario: la próxima corrida es la de las "
                                                f"{inicio:%d/%m %H:%M}", True, horas)]
+    if any(tipo == "prueba" for _, tipo in turnos):
+        from agro import prueba as PR
+        PR.fijar_hoy(inicio)                           # 14/12/2026: los horarios de prueba del día quedan fijos
     log(f"[agro] CORRIDA de las {inicio:%H:%M}: " + ", ".join(f"{t:%H:%M} {tipo}" for t, tipo in turnos))
     # 17/11/2026: la máquina corta el paso a los 150 min. La corrida de las 18 esperó el viral de las 20:45 y la
     # mataron a las 20:30 (falló sin avisar qué faltaba). Lo que no llega a tiempo se saltea y se avisa.
@@ -296,6 +299,9 @@ def _un_turno(publicar: bool, tipo: str, horario: datetime, ahora: datetime, car
         from agro import virales as VI
         # El publicador de las piezas no sirve acá: el viral va como reel de PRUEBA (VI.publicar_prueba).
         return VI.pasada(publicar=publicar, horario=horario, log=_con_reloj(log), carpeta=carpeta, ahora=ahora)
+    if tipo == "prueba":
+        from agro import prueba as PR
+        return PR.pasada(publicar=publicar, horario=horario, log=_con_reloj(log), carpeta=carpeta, ahora=ahora)
     if tipo == "participa":
         from agro import participa as PT
         return PT.pasada(publicar=publicar, horario=horario, log=_con_reloj(log), publicador=publicador,
