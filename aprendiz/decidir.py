@@ -31,7 +31,9 @@ PUNTOS_POR_LOG = 25          # 1 unidad de log (×2,7 vistas) = 25 puntos del or
 # Hasta dónde puede mover las horas de Instagram cada corrida (la corrida arranca antes: cron-job.org 15:35 y
 # 19:45). La de la tarde termina a las 19:15 para no pisarse con la de las 19:45 en la fila de GitHub; la de la
 # noche, a las 21:55, para dejarles lugar a los extra de la noche (solo YouTube y Facebook, hasta las 22:58).
-VENTANAS_IG = {"tarde": ("16:00", "19:15"), "policiales": ("20:00", "21:55")}
+# 14/12/2026 (informe: las 22 rinden ×1,52 y las 20/21 ×1,22/×1,16): la de la noche llega hasta las 22:45, 15 min
+# antes de la zona de las 23. Los extra de la noche que ya no entran antes de las 22:58 salen solo como Short.
+VENTANAS_IG = {"tarde": ("16:00", "19:15"), "policiales": ("20:00", "22:45")}
 # 11/12/2026: en el canal, semana por semana, los Shorts de las 12 a las 20 h sacaron ~30 vistas y los de las 21 a la
 # 01 h entre 200 y 1.800: la ventana arranca a las 20 y cruza la medianoche hasta las 00:50.
 VENTANA_YT = ("20:00", "00:50")
@@ -181,4 +183,28 @@ def horas_yt(dia, n: int, paso_min: int) -> list[datetime] | None:
     desde, hasta = _a_las(dia, a), _a_las(dia, b)
     if hasta <= desde:  # la ventana cruza la medianoche
         hasta += timedelta(days=1)
-    return _elegir(s, desde, hasta, n, paso_min)
+    lugares = [k for k in LUGARES_MANANA_YT[:manana_yt()] if k < n]
+    noche = _elegir(s, desde, hasta, n - len(lugares), paso_min)
+    if not lugares:
+        return noche
+    # Los Shorts de la mañana salen al día siguiente, desde las MANANA_YT, cada `paso_min`.
+    manana = [_a_las(dia + timedelta(days=1), MANANA_YT) + timedelta(minutes=paso_min * i) for i in range(len(lugares))]
+    salida = list(noche)
+    for k, t in zip(lugares, manana):
+        salida.insert(k, t)
+    return salida
+
+
+# 14/12/2026 (informe del aprendiz: en YouTube las 9 de la mañana rinden ×1,81 en 65 Shorts, contra ×0,35-0,55 del
+# resto del día; eran de la zona, de fines de septiembre y octubre): prueba de 2 Shorts por día a la mañana siguiente.
+# Van en los lugares 2 y 5 de la fila del día, así hay uno de la corrida de la tarde y otro de la noche.
+# NAC_PRUEBA_YT_MANANA=0 apaga la prueba (vuelven todos a la noche).
+MANANA_YT = "09:00"
+LUGARES_MANANA_YT = (2, 5)
+
+
+def manana_yt() -> int:
+    try:
+        return max(0, min(len(LUGARES_MANANA_YT), int((os.environ.get("NAC_PRUEBA_YT_MANANA") or "2").strip())))
+    except ValueError:
+        return len(LUGARES_MANANA_YT)

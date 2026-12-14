@@ -335,6 +335,28 @@ _noche.clear()
 inf4 = PR.corrida("policiales", True, notas=otras, leer_pagina=lambda u: {"video": "x"}, ahora_fn=lambda: reloj[0],
                   dormir=dormir, publicar_fn=publicar_falso, guardia=Guardia(), noche_fn=lambda p, cap: _noche.append(1) or {})
 chequear("extra de la noche: no se repiten en otra corrida del mismo día", not _noche)
+
+# 14/12/2026: Instagram llega hasta las 22:45; los extra que no entran antes de las 22:58 salen solo como Short.
+os.environ["NAC_PRUEBA_NOCHE_EXTRA"] = "5"
+mem["piezas"].clear()
+reloj[0] = a("22:20")
+_noche.clear()
+_solo_short, _ps_orig = [], PR.publicar_short
+PR.publicar_short = lambda p, ahora, orden: _solo_short.append(reloj[0].strftime("%H:%M")) or {"estado": "ok", "id": "ys"}
+try:
+    PR.corrida("policiales", True, notas=[nota(f"https://tn.com.ar/policiales/z{i}", t + " (tarde)", "TN")
+                                          for i, t in enumerate(TITULOS)],
+               leer_pagina=lambda u: {"video": "x"}, ahora_fn=lambda: reloj[0], dormir=dormir,
+               publicar_fn=publicar_falso, guardia=Guardia(),
+               noche_fn=lambda p, cap: _noche.append(reloj[0].strftime("%H:%M")) or
+               {"youtube": {"estado": "ok", "id": "y"}, "facebook": {"estado": "ok", "id": "f"}})
+finally:
+    PR.publicar_short = _ps_orig
+chequear("extra de la noche: hasta las 22:58 con Facebook", _noche == ["22:20", "22:35", "22:50"])
+chequear("extra de la noche: los que no entran salen solo como Short, sin esperar", len(_solo_short) == 2)
+chequear("extra solo Short: sin Facebook en el registro",
+         sum(1 for p in mem["piezas"].values() if p.get("prueba_franja") == "noche"
+             and p.get("youtube") and not p.get("facebook")) == 2)
 os.environ["NAC_PRUEBA_NOCHE_EXTRA"] = "0"
 os.environ.pop("NAC_PRUEBA_TOTAL")
 

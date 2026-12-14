@@ -120,9 +120,17 @@ chequear("sin modelo de YouTube no decide los Shorts", DE.horas_yt(dia.date(), 5
 DE._cache["modelos"] = {"ig": m, "yt": dict(m, red="yt")}
 DE._cache.pop(("yt", dia.date().isoformat(), "shorts"), None)
 hy = DE.horas_yt(dia.date(), 12, 20)
-chequear("Shorts: 12 horas entre las 20:00 y las 00:50 (cruza la medianoche)",
-         len(hy) == 12 and all(dia.replace(hour=20, minute=0) <= h <= dia.replace(hour=0, minute=50) + timedelta(days=1) for h in hy)
-         and any(h.date() > dia.date() for h in hy))
+_man = dia.replace(hour=9, minute=0) + timedelta(days=1)
+chequear("Shorts: los lugares 2 y 5 salen a las 9:00 y 9:20 del día siguiente",
+         len(hy) == 12 and hy[2] == _man and hy[5] == _man + timedelta(minutes=20))
+_noc = [h for k, h in enumerate(hy) if k not in (2, 5)]
+chequear("Shorts: los otros 10 entre las 20:00 y las 00:50 (cruza la medianoche)",
+         len(_noc) == 10 and all(dia.replace(hour=20, minute=0) <= h <= dia.replace(hour=0, minute=50) + timedelta(days=1) for h in _noc)
+         and any(h.date() > dia.date() for h in _noc))
+os.environ["NAC_PRUEBA_YT_MANANA"] = "0"
+DE._cache.pop(("yt", dia.date().isoformat(), "shorts"), None)
+chequear("NAC_PRUEBA_YT_MANANA=0: los 12 a la noche", all(h.hour >= 20 or h.hour == 0 for h in DE.horas_yt(dia.date(), 12, 20)))
+os.environ.pop("NAC_PRUEBA_YT_MANANA")
 DE._cache["modelos"] = {"ig": m}
 os.environ["APRENDIZ_HORAS"] = "0"
 chequear("APRENDIZ_HORAS=0 → las horas de siempre", DE.horas_ig("tarde", dia, 3, 25) is None)

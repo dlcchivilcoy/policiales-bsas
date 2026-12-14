@@ -24,8 +24,8 @@ alcance, con autonomía para aprender por sí mismo».
    - Lo aprendido queda en `estado/aprendiz_modelo.json`.
 4. **Decide.** `decidir.py` se usa en las corridas de prueba (`nacionales/prueba.py`). Usa muestreo de Thompson: en cada corrida sortea los efectos cerca de lo medido, con la duda de cada uno. Con ese sorteo:
    - **ordena las candidatas** con un bonus de medio, tema, ámbito y ciudad. A medida que mide más reels nacionales, las reglas a mano (`GANCHOS`, `MEDIO_RINDE`) pesan menos, hasta un mínimo del 30 %;
-   - **elige la hora de cada reel de Instagram** dentro de la ventana de su corrida: tarde de 16:00 a 19:15, noche de 20:00 a 21:55;
-   - **elige la hora de cada Short** de YouTube, entre las 20:00 y las 00:50 (de 12 a 20 h los Shorts del canal sacaban ~30 vistas).
+   - **elige la hora de cada reel de Instagram** dentro de la ventana de su corrida: tarde de 16:00 a 19:15, noche de 20:00 a 22:45 (desde el 14/12; los extra de la noche que no entran antes de las 22:58 salen solo como Short);
+   - **elige la hora de cada Short** de YouTube, entre las 20:00 y las 00:50 (de 12 a 20 h los Shorts del canal sacaban ~30 vistas). Desde el 14/12, prueba: los Shorts 3.º y 6.º del día salen a las 9:00 y 9:20 de la mañana siguiente (`NAC_PRUEBA_YT_MANANA=0` la apaga).
 
    Lo que rinde y está probado sale casi siempre. Lo poco probado (una hora, un medio nuevo) a veces sale sorteado arriba y se prueba. Así aprende solo sin dejar de aprovechar lo que ya sabe.
 5. **Cuenta.** Los lunes manda por mail lo que aprendió (`estado/aprendiz_informe.md`):

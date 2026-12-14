@@ -685,19 +685,32 @@ def corrida(grupo: str, publicar: bool, notas=None, leer_pagina=None, redactar=N
                 informe["avisos"].append(f"extra de la noche: no hubo más notas con video ({k} de {extra})")
                 break
             objetivo = (ultimo + timedelta(minutes=NOCHE_PASO_MIN)) if ultimo else ahora_fn()
-            espera = (objetivo - ahora_fn()).total_seconds()
-            if espera > 0 and (publicar or dormir is not PA._dormir):
-                print(f"  esperando {espera / 60:.1f} min al extra de las {objetivo:%H:%M}…", flush=True)
-                dormir(espera)
-            if publicar and ahora_fn() > fin:
+            # 14/12/2026: con Instagram hasta las 22:45 los extra pueden no entrar antes de la zona de las 23 en
+            # Facebook. Esos salen igual, solo como Short (el Short va programado: no hace falta esperar).
+            solo_short = max(objetivo, ahora_fn()) > fin
+            if solo_short and not prueba_a_youtube():
                 informe["avisos"].append(f"extra de la noche: se pasó de las {fin:%H:%M}")
                 break
+            espera = (objetivo - ahora_fn()).total_seconds()
+            if not solo_short and espera > 0 and (publicar or dormir is not PA._dormir):
+                print(f"  esperando {espera / 60:.1f} min al extra de las {objetivo:%H:%M}…", flush=True)
+                dormir(espera)
+            if publicar and not solo_short and ahora_fn() > fin:
+                solo_short = True
+                if not prueba_a_youtube():
+                    informe["avisos"].append(f"extra de la noche: se pasó de las {fin:%H:%M}")
+                    break
             caption = PA.caption_instagram(pieza["guion"])
-            if publicar:
+            if publicar and solo_short:
+                orden = orden_short()
+                res = {"youtube": (publicar_short(pieza, ahora_fn(), orden) if orden is not None else
+                                   {"estado": "cupo", "detalle": f"ya van {PUB.tope_youtube()} Shorts hoy"})}
+            elif publicar:
                 res = noche_fn(pieza, caption)
             else:
-                res = {"youtube": {"estado": "simulado", "titulo": meta_short(pieza)["snippet"]["title"]},
-                       "facebook": {"estado": "simulado", "texto": caption}}
+                res = {"youtube": {"estado": "simulado", "titulo": meta_short(pieza)["snippet"]["title"]}}
+                if not solo_short:
+                    res["facebook"] = {"estado": "simulado", "texto": caption}
             registro = PA._registro(pieza, {k2: v for k2, v in res.items() if v}, dia, objetivo.strftime("%H:%M"))
             registro.update(prueba="policiales", prueba_franja="noche")
             anotar(pieza, c, registro, res)
