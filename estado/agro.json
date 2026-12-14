@@ -21807,6 +21807,94 @@
       "urgente": false,
       "potencial_carrusel": 3,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "ecbb49abfe34ce0b": {
+      "conversacion": 6,
+      "historia_concreta": 6,
+      "cercania_pba": 10,
+      "interes_productores": 11,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 47,
+      "commercial_score": 40,
+      "subtema": "mercados",
+      "tema": "trigo",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un informe macroeconómico nacional sobre estimaciones de cosecha, sin impacto local directo o historia humana.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        43,
+        51
+      ]
+    },
+    "1d93d62f9ae7aeef": {
+      "conversacion": 2,
+      "historia_concreta": 2,
+      "cercania_pba": 0,
+      "interes_productores": 4,
+      "impacto_economico": 2,
+      "cercania_argentina": 0,
+      "potencial_reel": 1,
+      "ai_score": 11,
+      "commercial_score": 10,
+      "subtema": "maquinaria",
+      "tema": "tractores",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Trata sobre una medida de subsidio en Italia, totalmente ajena a la realidad y bolsillo de los productores de la zona.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "5e1ca6f072e56b42": {
+      "conversacion": 6,
+      "historia_concreta": 4,
+      "cercania_pba": 10,
+      "interes_productores": 8,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 40,
+      "commercial_score": 35,
+      "subtema": "empresas",
+      "tema": "biocombustibles",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Informa sobre un tratamiento legislativo nacional que afecta al mercado de granos, pero sin anclaje directo en el partido.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        42,
+        39
+      ]
+    },
+    "89fa0583500cb703": {
+      "conversacion": 22,
+      "historia_concreta": 18,
+      "cercania_pba": 20,
+      "interes_productores": 14,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 91,
+      "commercial_score": 75,
+      "subtema": "ganaderia",
+      "tema": "duraznos",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Afecta directo a productores vecinos de Mercedes por heladas tardías, con nombres propios y declaración oficial de emergencia.",
+      "tema_doc": "clima",
+      "urgente": true,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -23202,7 +23290,11 @@
       "https://agrositio.com.ar/canal-agrositio/30-online/249772-pablo-tarasido-el-visec-vino-para-quedarse-y-los-precios-del-ternero-y-el-gordoi.html": "2026-12-13",
       "https://agrositio.com.ar/canal-agrositio/entrevistas/249773-por-que-los-productores-eligen-financiarse-en-dolares-y-que-puede-cambiar-el-ano-electoral.html": "2026-12-13",
       "https://lanacion.com.ar/economia/campo/primera-opcion-el-presidente-de-toyota-hablo-de-la-nueva-hilux-para-el-campo-el-mercado-y-los-planes-nid13122026": "2026-12-13",
-      "https://lacapital.com.ar/agro/el-vino-argentino-gana-terreno-el-exterior-pero-enfrenta-una-caida-los-precios-n10296864.html": "2026-12-13"
+      "https://lacapital.com.ar/agro/el-vino-argentino-gana-terreno-el-exterior-pero-enfrenta-una-caida-los-precios-n10296864.html": "2026-12-13",
+      "https://bichosdecampo.com/el-norte-argentino-escapando-del-fantasma-de-la-chicharrita-resulto-clave-para-volver-a-lograr-otro-cosechon-de-trigo": "2026-12-13",
+      "https://maquinac.com/2026/12/la-formula-italiana-para-vender-mas-tractores-nuevos-destruir-los-usados": "2026-12-13",
+      "https://noticiasagropecuarias.com/2026/12/13/diputados-tratara-el-miercoles-el-proyecto-que-eleva-los-cortes-de-biocombustibles": "2026-12-13",
+      "https://sprotagonistas.com.ar/ustarroz-declaro-la-emergencia-agropecuaria-en-mercedes-activando-respaldo-a-los-productores-de-durazno": "2026-12-13"
     },
     "titulo": {
       "clima hoy en corrientes el pronostico del tiempo para este 2 diciembre 2026": "2026-12-02",
@@ -24596,7 +24688,11 @@
       "pablo tarasido el visec vino para quedarse por que dejaron de subir el ternero y el gordo": "2026-12-13",
       "por que los productores eligen financiarse en dolares y que puede cambiar el ano electoral": "2026-12-13",
       "primera opcion el presidente de toyota hablo de la nueva hilux para el campo el mercado y los planes para 2027": "2026-12-13",
-      "el vino argentino gana terreno en el exterior pero enfrenta una caida de los precios": "2026-12-13"
+      "el vino argentino gana terreno en el exterior pero enfrenta una caida de los precios": "2026-12-13",
+      "el norte argentino escapando del fantasma de la chicharrita resulto clave para volver a lograr otro cosechon de trigo": "2026-12-13",
+      "la formula italiana para vender mas tractores nuevos destruir los usados": "2026-12-13",
+      "diputados tratara el miercoles el proyecto que eleva los cortes de biocombustibles": "2026-12-13",
+      "ustarroz declaro la emergencia agropecuaria en mercedes activando respaldo a los productores de durazno": "2026-12-13"
     },
     "hash": {
       "cc3d009fbc68b177": "2026-12-02",
@@ -25990,70 +26086,14 @@
       "4911347287ce1c21": "2026-12-13",
       "7008eeba83c04cae": "2026-12-13",
       "f6573a66f7d8aab2": "2026-12-13",
-      "719e67833fce489d": "2026-12-13"
+      "719e67833fce489d": "2026-12-13",
+      "ecbb49abfe34ce0b": "2026-12-13",
+      "1d93d62f9ae7aeef": "2026-12-13",
+      "5e1ca6f072e56b42": "2026-12-13",
+      "89fa0583500cb703": "2026-12-13"
     }
   },
   "elegidas": [
-    {
-      "id": "fe7b4963f305",
-      "cuando": "2026-12-05T21:35-03:00",
-      "titulo_original": "La empresa forestal de Celulosa Argentina pidió su propia quiebra: debe $ 13.670 millones",
-      "descripcion": "Se trata de Forestadora Tapebicuá, una reconocida empresa ubicada en Gobernador Virasoro que se encuentra inactiva desde agosto del año pasado.La compañía, una de las más reconocidas del sector, tiene alrededor de 400 empleados que no cobran desde marzo.",
-      "fuente": "Clarín Rural",
-      "url": "https://www.clarin.com/rural/empresa-forestal-celulosa-argentina-pidio-propia-quiebra-debe-13670-millones_0_x0oPupFX2L.html",
-      "titular": "Forestadora Tapebicuá solicitó su propia quiebra acumulando una millonaria deuda",
-      "volanta": "Empresas",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 18,
-        "cercania_pba": 5,
-        "interes_productores": 8,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 64,
-        "commercial_score": 50,
-        "subtema": "empresas",
-        "tema": "quiebra forestal",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Una quiebra importante con 400 empleados sin cobrar genera impacto, aunque queda lejos geográficamente.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          53,
-          72
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-05T21:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "0ee2a4a3-1817-46e0-abdd-41e8ec2895f8",
-          "slug": "forestadora-tapebicua-pidio-su-propia-quiebra-y-profundiza-la-bdb7aa",
-          "url": "https://www.diariolacampaña.com.ar/n/forestadora-tapebicua-pidio-su-propia-quiebra-y-profundiza-la-bdb7aa",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18130758767512744",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_fe7b4963f305_portada.jpg"
-    },
     {
       "id": "8d32de78f75e",
       "cuando": "2026-12-05T22:50-03:00",
@@ -29613,6 +29653,66 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_4562daa87388_portada.jpg"
+    },
+    {
+      "id": "fc919ef071be",
+      "cuando": "2026-12-13T21:35-03:00",
+      "titulo_original": "CARBAP cuestionó a VISEC y alertó por nuevas barreras para la producción y las exportaciones argentinas",
+      "descripcion": "La Confederación de Asociaciones Rurales de Buenos Aires y La Pampa (CARBAP) expresó su preocupación por las condiciones promovidas por VISEC, la plataforma vinculada con los sistemas de trazabilidad y cumplimiento de exigencias ambientales para las cadenas agroindustriales. La entidad advirtió que ",
+      "fuente": "El Regional Digital",
+      "url": "https://elregionaldigital.com.ar/carbap-cuestiono-a-visec-y-alerto-por-nuevas-barreras-para-la-produccion-y-las-exportaciones-argentinas/",
+      "titular": "CARBAP advierte que VISEC genera nuevas trabas para la exportación",
+      "volanta": "Mercados",
+      "score": {
+        "conversacion": 10,
+        "historia_concreta": 5,
+        "cercania_pba": 15,
+        "interes_productores": 9,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 0,
+        "ai_score": 50,
+        "commercial_score": 40,
+        "subtema": "agro",
+        "tema": "visec",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Es un reclamo gremial abstracto sobre trazabilidad que no afecta de forma directa e inmediata al día a día del productor.",
+        "tema_doc": "reglas",
+        "urgente": false,
+        "potencial_carrusel": 4,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          48,
+          51
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-13T21:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "e22543c4-b2e6-4a7a-b6b4-4faa7cb25078",
+          "slug": "carbap-cuestiono-a-visec-y-alerto-por-nuevas-barreras-para-la-0d7cf7",
+          "url": "https://www.diariolacampaña.com.ar/n/carbap-cuestiono-a-visec-y-alerto-por-nuevas-barreras-para-la-0d7cf7",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18234496039326753",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_fc919ef071be_portada.jpg"
     }
   ],
   "pendientes": [
@@ -29689,78 +29789,6 @@
       "cuando": "2026-12-13T19:40-03:00"
     },
     {
-      "id": "1e1cd6ecede4",
-      "rep": {
-        "id": "1e1cd6ecede4",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/primera-opcion-el-presidente-de-toyota-hablo-de-la-nueva-hilux-para-el-campo-el-mercado-y-los-planes-nid13122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/primera-opcion-el-presidente-de-toyota-hablo-de-la-nueva-hilux-para-el-campo-el-mercado-y-los-planes-nid13122026",
-        "titulo": "“Primera opción”: el presidente de Toyota habló de la nueva Hilux para el campo, el mercado y los planes para 2027",
-        "titulo_norm": "primera opcion el presidente de toyota hablo de la nueva hilux para el campo el mercado y los planes para 2027",
-        "descripcion": "En el lanzamiento de la novena generación de la pickup, Gustavo Salinas, titular de la empresa en la Argentina, se refirió al producto y a la realidad del mercado",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/RG3JVLR3GNFNFLQSBFPWFOSRN4.jpg?auth=7714054ab641c3d955cd4594ef84eb48fe31c476f7aa2e0d67b34edaf89640c7&smart=true",
-        "autor": "Fernando Bertello",
-        "publicado": "2026-12-13T18:21-03:00",
-        "capturado": "2026-12-13T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "f6573a66f7d8aab2",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "1e1cd6ecede4",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/primera-opcion-el-presidente-de-toyota-hablo-de-la-nueva-hilux-para-el-campo-el-mercado-y-los-planes-nid13122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/primera-opcion-el-presidente-de-toyota-hablo-de-la-nueva-hilux-para-el-campo-el-mercado-y-los-planes-nid13122026",
-          "titulo": "“Primera opción”: el presidente de Toyota habló de la nueva Hilux para el campo, el mercado y los planes para 2027",
-          "titulo_norm": "primera opcion el presidente de toyota hablo de la nueva hilux para el campo el mercado y los planes para 2027",
-          "descripcion": "En el lanzamiento de la novena generación de la pickup, Gustavo Salinas, titular de la empresa en la Argentina, se refirió al producto y a la realidad del mercado",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/RG3JVLR3GNFNFLQSBFPWFOSRN4.jpg?auth=7714054ab641c3d955cd4594ef84eb48fe31c476f7aa2e0d67b34edaf89640c7&smart=true",
-          "autor": "Fernando Bertello",
-          "publicado": "2026-12-13T18:21-03:00",
-          "capturado": "2026-12-13T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "f6573a66f7d8aab2",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 6,
-        "cercania_pba": 8,
-        "interes_productores": 11,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 52,
-        "commercial_score": 58,
-        "subtema": "maquinaria",
-        "tema": "toyota hilux",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "La nueva Hilux es un tema que genera charla obligada entre productores y contratistas rurales.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          59,
-          43
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-13T19:40-03:00"
-    },
-    {
       "id": "1a7ded6ec831",
       "rep": {
         "id": "1a7ded6ec831",
@@ -29827,150 +29855,6 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-13T17:45-03:00"
-    },
-    {
-      "id": "ac76f99b4cce",
-      "rep": {
-        "id": "ac76f99b4cce",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/la-expoagro-de-los-humildes-ni-la-nacion-ni-clarin-pero-el-otro-campo-tambien-tiene-su-propio-suplemento-agropecuario-dentro-de-un-diario-nacional/",
-        "canonical_url": "https://bichosdecampo.com/la-expoagro-de-los-humildes-ni-la-nacion-ni-clarin-pero-el-otro-campo-tambien-tiene-su-propio-suplemento-agropecuario-dentro-de-un-diario-nacional",
-        "titulo": "La Expoagro de los humildes: Ni La Nación, ni Clarín, pero el “otro campo” también tiene su propio suplemento agropecuario dentro de un diario nacional",
-        "titulo_norm": "la expoagro de los humildes ni la nacion ni clarin pero el otro campo tambien tiene su propio suplemento agropecuario dentro de un diario nacional",
-        "descripcion": "Los pequeños productores hortícolas del Gran La Plata realizaron, con modestia evidente, su propia exposición de tecnología agropecuaria. La organizó a principios de diciembre la Unión de Trabajadores de la Tierra (UTT) y Bichos de Campo viene contando como -a escala reducida- se reprodujeron allí varios de los conceptos que sustentan todos los años a […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/Pablo-Solana.00_01_04_13.Imagen-fija001-e1796911547290.jpg",
-        "autor": "Bichos de campo",
-        "publicado": "2026-12-13T11:25-03:00",
-        "capturado": "2026-12-13T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "a80fbcfe6b4fa4d2",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "ac76f99b4cce",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/la-expoagro-de-los-humildes-ni-la-nacion-ni-clarin-pero-el-otro-campo-tambien-tiene-su-propio-suplemento-agropecuario-dentro-de-un-diario-nacional/",
-          "canonical_url": "https://bichosdecampo.com/la-expoagro-de-los-humildes-ni-la-nacion-ni-clarin-pero-el-otro-campo-tambien-tiene-su-propio-suplemento-agropecuario-dentro-de-un-diario-nacional",
-          "titulo": "La Expoagro de los humildes: Ni La Nación, ni Clarín, pero el “otro campo” también tiene su propio suplemento agropecuario dentro de un diario nacional",
-          "titulo_norm": "la expoagro de los humildes ni la nacion ni clarin pero el otro campo tambien tiene su propio suplemento agropecuario dentro de un diario nacional",
-          "descripcion": "Los pequeños productores hortícolas del Gran La Plata realizaron, con modestia evidente, su propia exposición de tecnología agropecuaria. La organizó a principios de diciembre la Unión de Trabajadores de la Tierra (UTT) y Bichos de Campo viene contando como -a escala reducida- se reprodujeron allí varios de los conceptos que sustentan todos los años a […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/Pablo-Solana.00_01_04_13.Imagen-fija001-e1796911547290.jpg",
-          "autor": "Bichos de campo",
-          "publicado": "2026-12-13T11:25-03:00",
-          "capturado": "2026-12-13T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "a80fbcfe6b4fa4d2",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 12,
-        "cercania_pba": 11,
-        "interes_productores": 9,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 54,
-        "commercial_score": 42,
-        "subtema": "agro",
-        "tema": "horticultura",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Exposición de pequeños productores hortícolas en La Plata; atractivo pero fuera del foco principal de la zona.",
-        "tema_doc": "",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          52,
-          56
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-13T12:05-03:00"
-    },
-    {
-      "id": "83156618b0c9",
-      "rep": {
-        "id": "83156618b0c9",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/el-secreto-detras-de-las-retenciones-bajaron-un-30-las-alicuotas-y-la-recaudacion-resistio-nid13122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/el-secreto-detras-de-las-retenciones-bajaron-un-30-las-alicuotas-y-la-recaudacion-resistio-nid13122026",
-        "titulo": "El secreto detrás de las retenciones: bajaron un 30% las alícuotas y la recaudación resistió",
-        "titulo_norm": "el secreto detras de las retenciones bajaron un 30 las alicuotas y la recaudacion resistio",
-        "descripcion": "La cosecha récord, los precios internacionales, el tipo de cambio y la evolución de los costos internos explican por qué los derechos de exportación conservaron peso fiscal aun con tasas menores con el actual gobierno. Los números muestran también un dato relevante: desde fines de 2023 los valores internos crecieron muy por encima del dólar oficial",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/HVQKK6OPRZAGLPXELZT3PPPM6Q.jpg?auth=a25af3a7c89db86b13ece03397b9247ebbb1b6420f9d30b4ba36eef724ba36da&smart=true",
-        "autor": "Héctor Tristán",
-        "publicado": "2026-12-13T11:29-03:00",
-        "capturado": "2026-12-13T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "d4f725c98e483b09",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "83156618b0c9",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/el-secreto-detras-de-las-retenciones-bajaron-un-30-las-alicuotas-y-la-recaudacion-resistio-nid13122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/el-secreto-detras-de-las-retenciones-bajaron-un-30-las-alicuotas-y-la-recaudacion-resistio-nid13122026",
-          "titulo": "El secreto detrás de las retenciones: bajaron un 30% las alícuotas y la recaudación resistió",
-          "titulo_norm": "el secreto detras de las retenciones bajaron un 30 las alicuotas y la recaudacion resistio",
-          "descripcion": "La cosecha récord, los precios internacionales, el tipo de cambio y la evolución de los costos internos explican por qué los derechos de exportación conservaron peso fiscal aun con tasas menores con el actual gobierno. Los números muestran también un dato relevante: desde fines de 2023 los valores internos crecieron muy por encima del dólar oficial",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/HVQKK6OPRZAGLPXELZT3PPPM6Q.jpg?auth=a25af3a7c89db86b13ece03397b9247ebbb1b6420f9d30b4ba36eef724ba36da&smart=true",
-          "autor": "Héctor Tristán",
-          "publicado": "2026-12-13T11:29-03:00",
-          "capturado": "2026-12-13T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "d4f725c98e483b09",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 5,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 55,
-        "commercial_score": 55,
-        "subtema": "agro",
-        "tema": "retenciones",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Informe económico sobre la recaudación de retenciones y costos internos que afecta directamente el bolsillo del productor.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          59,
-          49
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-13T12:05-03:00"
     },
     {
       "id": "9eb623550614",
@@ -30188,90 +30072,11 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-12T10:10-03:00"
-    },
-    {
-      "id": "fc919ef071be",
-      "rep": {
-        "id": "fc919ef071be",
-        "fuente": "El Regional Digital",
-        "tipo_fuente": "medio",
-        "source_url": "https://elregionaldigital.com.ar/feed/",
-        "url": "https://elregionaldigital.com.ar/carbap-cuestiono-a-visec-y-alerto-por-nuevas-barreras-para-la-produccion-y-las-exportaciones-argentinas/",
-        "canonical_url": "https://elregionaldigital.com.ar/carbap-cuestiono-a-visec-y-alerto-por-nuevas-barreras-para-la-produccion-y-las-exportaciones-argentinas",
-        "titulo": "CARBAP cuestionó a VISEC y alertó por nuevas barreras para la producción y las exportaciones argentinas",
-        "titulo_norm": "carbap cuestiono a visec y alerto por nuevas barreras para la produccion y las exportaciones argentinas",
-        "descripcion": "La Confederación de Asociaciones Rurales de Buenos Aires y La Pampa (CARBAP) expresó su preocupación por las condiciones promovidas por VISEC, la plataforma vinculada con los sistemas de trazabilidad y cumplimiento de exigencias ambientales para las cadenas agroindustriales. La entidad advirtió que estos mecanismos podrían convertirse en nuevas obligaciones para los productores, aumentar los costos",
-        "imagen_url": "",
-        "autor": "ciri340043",
-        "publicado": "2026-12-12T09:30-03:00",
-        "capturado": "2026-12-12T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "2e9ed455f52a2370",
-        "localidad_medio": "9 de Julio"
-      },
-      "grupo": [
-        {
-          "id": "fc919ef071be",
-          "fuente": "El Regional Digital",
-          "tipo_fuente": "medio",
-          "source_url": "https://elregionaldigital.com.ar/feed/",
-          "url": "https://elregionaldigital.com.ar/carbap-cuestiono-a-visec-y-alerto-por-nuevas-barreras-para-la-produccion-y-las-exportaciones-argentinas/",
-          "canonical_url": "https://elregionaldigital.com.ar/carbap-cuestiono-a-visec-y-alerto-por-nuevas-barreras-para-la-produccion-y-las-exportaciones-argentinas",
-          "titulo": "CARBAP cuestionó a VISEC y alertó por nuevas barreras para la producción y las exportaciones argentinas",
-          "titulo_norm": "carbap cuestiono a visec y alerto por nuevas barreras para la produccion y las exportaciones argentinas",
-          "descripcion": "La Confederación de Asociaciones Rurales de Buenos Aires y La Pampa (CARBAP) expresó su preocupación por las condiciones promovidas por VISEC, la plataforma vinculada con los sistemas de trazabilidad y cumplimiento de exigencias ambientales para las cadenas agroindustriales. La entidad advirtió que estos mecanismos podrían convertirse en nuevas obligaciones para los productores, aumentar los costos",
-          "imagen_url": "",
-          "autor": "ciri340043",
-          "publicado": "2026-12-12T09:30-03:00",
-          "capturado": "2026-12-12T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "2e9ed455f52a2370",
-          "localidad_medio": "9 de Julio"
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 5,
-        "cercania_pba": 15,
-        "interes_productores": 9,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 0,
-        "ai_score": 50,
-        "commercial_score": 40,
-        "subtema": "agro",
-        "tema": "visec",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Es un reclamo gremial abstracto sobre trazabilidad que no afecta de forma directa e inmediata al día a día del productor.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          48,
-          51
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-12T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-13T20:40:34-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-13T21:41:09-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-05T20:55:00-03:00": {
-      "bloque": "viral",
-      "items": [],
-      "publicado": {
-        "omitido": "ninguna del campo trae video ni foto original usable"
-      }
-    },
     "2026-12-05T21:45:00-03:00": {
       "dia": "2026-12-05",
       "bloque": "participa",
@@ -37416,7 +37221,10 @@
     "c62c7c67c2c1": "2026-12-13T17:45",
     "ab4878c2fbad": "2026-12-13T19:40",
     "1e1cd6ecede4": "2026-12-13T19:40",
-    "da130e27fb03": "2026-12-13T19:40"
+    "da130e27fb03": "2026-12-13T19:40",
+    "3e3f87f49fe1": "2026-12-13T21:35",
+    "648da00d2c18": "2026-12-13T21:35",
+    "68c7c5de66e3": "2026-12-13T21:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
