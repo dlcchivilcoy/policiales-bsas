@@ -23711,62 +23711,6 @@
   },
   "elegidas": [
     {
-      "id": "d5beb54119c7",
-      "cuando": "2026-12-07T14:01-03:00",
-      "titulo_original": "“El suelo está como una piedra”: en el campo esperan las lluvias que el Niño aún no mostró en varias zonas",
-      "descripcion": "",
-      "fuente": "TN Campo",
-      "url": "https://tn.com.ar/campo/2026/12/07/el-suelo-esta-como-una-piedra-en-el-campo-esperan-las-lluvias-que-el-nino-aun-no-mostro-en-varias-zonas/",
-      "titular": "Esperan lluvias en Buenos Aires y Santa Fe",
-      "volanta": "Clima y Cultivos",
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 15,
-        "cercania_pba": 20,
-        "interes_productores": 15,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 87,
-        "commercial_score": 80,
-        "subtema": "agro",
-        "tema": "sequía",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Toca de lleno la preocupación por la faltante de agua y el suelo seco que sufren los productores locales.",
-        "tema_doc": "clima",
-        "urgente": true,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-07T14:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "4005ad85-1a57-47a4-85fa-0e9b6d904bca",
-          "slug": "productores-esperan-lluvias-de-hasta-30-milimetros-para-e6615f",
-          "url": "https://www.diariolacampaña.com.ar/n/productores-esperan-lluvias-de-hasta-30-milimetros-para-e6615f",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18653093659040564",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_d5beb54119c7_portada.jpg"
-    },
-    {
       "id": "edcd75610c76",
       "cuando": "2026-12-07T16:30-03:00",
       "titulo_original": "El Niño: Santa Fe define los caminos rurales prioritarios para que pueda salir la producción láctea",
@@ -31113,50 +31057,9 @@
       "cuando": "2026-12-14T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-15T13:21:58-03:00",
+  "actualizado": "2026-12-15T14:01:11-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-07T14:00:00-03:00": {
-      "dia": "2026-12-07",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cuántas horas le metés a la cabina por día?",
-          "opciones": [
-            "Pocas",
-            "Normal",
-            "Muchas"
-          ],
-          "publico": "maquinistas",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "17997976091849064"
-            },
-            "facebook": {
-              "id": "1840172170523665"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "17997976091849064"
-              },
-              "facebook": {
-                "id": "1840172170523665"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-07T14:40:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -33490,6 +33393,43 @@
       "publicado": {
         "instagram": {
           "id": "18093251564279532"
+        }
+      }
+    },
+    "2026-12-15T14:00:00-03:00": {
+      "dia": "2026-12-15",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué te tocó repasarle a la máquina antes de salir?",
+          "opciones": [],
+          "publico": "maquinistas",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "17918593104483789"
+            },
+            "facebook": {
+              "id": "1497921328976868"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "17918593104483789"
+              },
+              "facebook": {
+                "id": "1497921328976868"
+              }
+            }
+          ]
         }
       }
     }
