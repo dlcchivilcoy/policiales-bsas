@@ -21295,6 +21295,50 @@
         45,
         26
       ]
+    },
+    "49aab5460096c2dd": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 10,
+      "interes_productores": 5,
+      "impacto_economico": 2,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 30,
+      "commercial_score": 15,
+      "subtema": "agro",
+      "tema": "juventud rural",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una entrevista de opinión y debate institucional sin un hecho puntual ni nombres locales.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "eaffae0c3e44116b": {
+      "conversacion": 4,
+      "historia_concreta": 9,
+      "cercania_pba": 5,
+      "interes_productores": 10,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 40,
+      "commercial_score": 40,
+      "subtema": "agro",
+      "tema": "bioinsumos",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Trata sobre ensayos técnicos de bioinsumos del INTA en Córdoba, útiles pero lejanos a Chivilcoy.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        41,
+        40
+      ]
     }
   },
   "indice": {
@@ -22677,7 +22721,9 @@
       "https://news.agrofy.com.ar/noticia/217201/son-productores-recibieron-massa-campo": "2026-12-14",
       "https://agroempresario.com/publicacion/124692/ganaderia-en-curuzu-cuatia-el-plan-de-corrientes-para-sumar-industria-y-rutas": "2026-12-14",
       "https://argentina.gob.ar/noticias/entre-rios-se-certifico-exportacion-guatemala-de-mas-de-22-toneladas-de-proteina-de-soja": "2026-12-14",
-      "https://elregionaldigital.com.ar/incumplimiento-de-ordenanza-municipal-un-productor-un-agronomo-y-un-aplicador-con-dron-fueron-denunciados": "2026-12-14"
+      "https://elregionaldigital.com.ar/incumplimiento-de-ordenanza-municipal-un-productor-un-agronomo-y-un-aplicador-con-dron-fueron-denunciados": "2026-12-14",
+      "https://agrositio.com.ar/canal-agrositio/mujeres-de-campo/249812-por-que-en-otros-paises-el-trabajo-rural-es-mas-atractivo-para-los-jovenes-que-en-argentina-con-a-sarnari-faa.html": "2026-12-14",
+      "https://clarin.com/rural/inta-marcos-juarez-puso-marcha-ensayos-campo-evaluar-bioinsumos-cultivos-extensivos_0_79pilHzTKU.html": "2026-12-14"
     },
     "titulo": {
       "dolar blue hoy a cuanto cotiza el 3 diciembre 2026": "2026-12-03",
@@ -24057,7 +24103,9 @@
       "quienes son los productores que recibieron a massa en el campo": "2026-12-14",
       "ganaderia en curuzu cuatia el plan de corrientes para sumar industria y rutas": "2026-12-14",
       "entre rios se certifico exportacion a guatemala de mas de 22 toneladas de proteina de soja texturizada": "2026-12-14",
-      "incumplimiento de ordenanza municipal un productor un agronomo y un aplicador con dron fueron denunciados": "2026-12-14"
+      "incumplimiento de ordenanza municipal un productor un agronomo y un aplicador con dron fueron denunciados": "2026-12-14",
+      "por que el campo argentino no atrae a los jovenes andrea sarnari de faa analiza que esta faltando": "2026-12-14",
+      "el inta marcos juarez puso en marcha ensayos a campo para evaluar bioinsumos en cultivos extensivos": "2026-12-14"
     },
     "hash": {
       "15f20d4e9790d6b4": "2026-12-03",
@@ -25437,7 +25485,9 @@
       "287827bb990e9d80": "2026-12-14",
       "d4c71ce3c7eb0586": "2026-12-14",
       "c1c02d907cb642da": "2026-12-14",
-      "f556c60368351049": "2026-12-14"
+      "f556c60368351049": "2026-12-14",
+      "49aab5460096c2dd": "2026-12-14",
+      "eaffae0c3e44116b": "2026-12-14"
     }
   },
   "elegidas": [
@@ -29160,6 +29210,62 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_2a3d2a94415c_portada.jpg"
+    },
+    {
+      "id": "e2aa25667b38",
+      "cuando": "2026-12-14T21:35-03:00",
+      "titulo_original": "Desastroso: Productores de Facundo Quiroga reclaman que el Municipio arregle el camino. Analizan movilizarse",
+      "descripcion": "Desde hace mas de un mes, productores rurales que utilizan el camino entre la localidad de Facundo Quiroga y en dirección a La Niña estan reclamando al municipio de 9 de Julio se arreglen tres pozos de magnitud que se han formado producto de la presencia de agua, esto debido a que no hay corrimiento",
+      "fuente": "El Regional Digital",
+      "url": "https://elregionaldigital.com.ar/desastroso-productores-de-facundo-quiroga-reclaman-que-el-municipio-arregle-el-camino-analizan-movilizarse/",
+      "titular": "Productores de 9 de Julio reclaman arreglos viales y analizan protestas",
+      "volanta": "Infraestructura Rural",
+      "score": {
+        "conversacion": 20,
+        "historia_concreta": 18,
+        "cercania_pba": 15,
+        "interes_productores": 15,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 83,
+        "commercial_score": 60,
+        "subtema": "agro",
+        "tema": "caminos 9 de julio",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Reclamo concreto de productores vecinos por caminos rotos con amenaza de protesta.",
+        "tema_doc": "clima",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": true,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-14T21:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "6cee3fc1-ac6a-4b67-b55c-fd70d9a732e1",
+          "slug": "productores-de-9-de-julio-reclaman-arreglos-viales-y-analizan-7a9f7a",
+          "url": "https://www.diariolacampaña.com.ar/n/productores-de-9-de-julio-reclaman-arreglos-viales-y-analizan-7a9f7a",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18148690723606552",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_e2aa25667b38_portada.jpg"
     }
   ],
   "pendientes": [
@@ -29440,74 +29546,6 @@
           49,
           53
         ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-14T17:45-03:00"
-    },
-    {
-      "id": "26cbd04e4409",
-      "rep": {
-        "id": "26cbd04e4409",
-        "fuente": "Agrositio",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-        "url": "https://www.agrositio.com.ar/noticia/249801-una-semana-confortable-pero-con-episodios-pluviales-ccaagrositio.html",
-        "canonical_url": "https://agrositio.com.ar/noticia/249801-una-semana-confortable-pero-con-episodios-pluviales-ccaagrositio.html",
-        "titulo": "Las lluvias recargaron los suelos, pero diciembre trae nuevos riesgos para el campo – CCA/Agrositio",
-        "titulo_norm": "las lluvias recargaron los suelos pero diciembre trae nuevos riesgos para el campo cca agrositio",
-        "descripcion": "Una semana confortable, pero con episodios pluviales. Se ha concretado una muy importante recarga de reservas a nivel generalizado. Incluso en zonas donde las reservas aun muestran alguna tensión respecto de la situación ideal, la disponibilidad de humedad para la etapa actual del desarrollo de los cultivos o la que era necesaria para sembrar, ha quedado cubierta. Todo parece indicar que la provisión de agua ira más pareja y sostenida para el resto del mes....",
-        "imagen_url": "https:/imagenesweb/contenidos/h_249801_68333215.jpg",
-        "autor": "info@agrositio.com (Germán Heinzenknecht (CCA))",
-        "publicado": "2026-12-14T16:01-03:00",
-        "capturado": "2026-12-14T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "9266a5a9312cdff7",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "26cbd04e4409",
-          "fuente": "Agrositio",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-          "url": "https://www.agrositio.com.ar/noticia/249801-una-semana-confortable-pero-con-episodios-pluviales-ccaagrositio.html",
-          "canonical_url": "https://agrositio.com.ar/noticia/249801-una-semana-confortable-pero-con-episodios-pluviales-ccaagrositio.html",
-          "titulo": "Las lluvias recargaron los suelos, pero diciembre trae nuevos riesgos para el campo – CCA/Agrositio",
-          "titulo_norm": "las lluvias recargaron los suelos pero diciembre trae nuevos riesgos para el campo cca agrositio",
-          "descripcion": "Una semana confortable, pero con episodios pluviales. Se ha concretado una muy importante recarga de reservas a nivel generalizado. Incluso en zonas donde las reservas aun muestran alguna tensión respecto de la situación ideal, la disponibilidad de humedad para la etapa actual del desarrollo de los cultivos o la que era necesaria para sembrar, ha quedado cubierta. Todo parece indicar que la provisión de agua ira más pareja y sostenida para el resto del mes....",
-          "imagen_url": "https:/imagenesweb/contenidos/h_249801_68333215.jpg",
-          "autor": "info@agrositio.com (Germán Heinzenknecht (CCA))",
-          "publicado": "2026-12-14T16:01-03:00",
-          "capturado": "2026-12-14T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "9266a5a9312cdff7",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 12,
-        "cercania_pba": 20,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 82,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "lluvias",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Informe sobre la recarga de perfiles y estado de humedad de los suelos para la campaña, clave para toda la zona.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
@@ -31087,74 +31125,6 @@
       "cuando": "2026-12-14T10:10-03:00"
     },
     {
-      "id": "e2aa25667b38",
-      "rep": {
-        "id": "e2aa25667b38",
-        "fuente": "El Regional Digital",
-        "tipo_fuente": "medio",
-        "source_url": "https://elregionaldigital.com.ar/feed/",
-        "url": "https://elregionaldigital.com.ar/desastroso-productores-de-facundo-quiroga-reclaman-que-el-municipio-arregle-el-camino-analizan-movilizarse/",
-        "canonical_url": "https://elregionaldigital.com.ar/desastroso-productores-de-facundo-quiroga-reclaman-que-el-municipio-arregle-el-camino-analizan-movilizarse",
-        "titulo": "Desastroso: Productores de Facundo Quiroga reclaman que el Municipio arregle el camino. Analizan movilizarse",
-        "titulo_norm": "desastroso productores de facundo quiroga reclaman que el municipio arregle el camino analizan movilizarse",
-        "descripcion": "Desde hace mas de un mes, productores rurales que utilizan el camino entre la localidad de Facundo Quiroga y en dirección a La Niña estan reclamando al municipio de 9 de Julio se arreglen tres pozos de magnitud que se han formado producto de la presencia de agua, esto debido a que no hay corrimiento",
-        "imagen_url": "",
-        "autor": "ciri340043",
-        "publicado": "2026-12-14T09:00-03:00",
-        "capturado": "2026-12-14T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "ce1bf8a0c7dffd57",
-        "localidad_medio": "9 de Julio"
-      },
-      "grupo": [
-        {
-          "id": "e2aa25667b38",
-          "fuente": "El Regional Digital",
-          "tipo_fuente": "medio",
-          "source_url": "https://elregionaldigital.com.ar/feed/",
-          "url": "https://elregionaldigital.com.ar/desastroso-productores-de-facundo-quiroga-reclaman-que-el-municipio-arregle-el-camino-analizan-movilizarse/",
-          "canonical_url": "https://elregionaldigital.com.ar/desastroso-productores-de-facundo-quiroga-reclaman-que-el-municipio-arregle-el-camino-analizan-movilizarse",
-          "titulo": "Desastroso: Productores de Facundo Quiroga reclaman que el Municipio arregle el camino. Analizan movilizarse",
-          "titulo_norm": "desastroso productores de facundo quiroga reclaman que el municipio arregle el camino analizan movilizarse",
-          "descripcion": "Desde hace mas de un mes, productores rurales que utilizan el camino entre la localidad de Facundo Quiroga y en dirección a La Niña estan reclamando al municipio de 9 de Julio se arreglen tres pozos de magnitud que se han formado producto de la presencia de agua, esto debido a que no hay corrimiento",
-          "imagen_url": "",
-          "autor": "ciri340043",
-          "publicado": "2026-12-14T09:00-03:00",
-          "capturado": "2026-12-14T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "ce1bf8a0c7dffd57",
-          "localidad_medio": "9 de Julio"
-        }
-      ],
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 18,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 83,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "caminos 9 de julio",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Reclamo concreto de productores vecinos por caminos rotos con amenaza de protesta.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": true,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-14T10:10-03:00"
-    },
-    {
       "id": "9c049402cca2",
       "rep": {
         "id": "9c049402cca2",
@@ -31575,30 +31545,9 @@
       "cuando": "2026-12-13T17:45-03:00"
     }
   ],
-  "actualizado": "2026-12-14T20:40:35-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-14T21:40:55-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-06T20:55:00-03:00": {
-      "bloque": "viral",
-      "items": [
-        {
-          "titular": "Incendios rurales en Salta y Santa Cruz movilizan operativos de emergencia",
-          "url": "https://www.clarin.com/sociedad/incendio-control-salta-bomberos-trabajan-zona-rural-evacuados_0_oCHDBq1B4J.html",
-          "fuente": "Clarín",
-          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-12-06_2055_viral/viral.mp4",
-          "duracion": 23.36,
-          "con": "video"
-        }
-      ],
-      "publicado": {
-        "instagram": {
-          "id": "18123131711096008"
-        },
-        "facebook": {
-          "omitido": "el Facebook de agro ya tiene 4 posteos en 24 h (tope 6, 2 reservados para lo propio)"
-        }
-      }
-    },
     "2026-12-06T21:45:00-03:00": {
       "dia": "2026-12-06",
       "bloque": "participa",
@@ -38889,7 +38838,8 @@
     "07c3eca95dad": "2026-12-14T19:40",
     "c3ac3e0feea5": "2026-12-14T19:40",
     "5d9d9310a907": "2026-12-14T19:40",
-    "3112dd298323": "2026-12-14T19:40"
+    "3112dd298323": "2026-12-14T19:40",
+    "99be87881dab": "2026-12-14T21:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
