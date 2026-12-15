@@ -32687,46 +32687,9 @@
       "cuando": "2026-12-14T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-15T18:45:36-03:00",
+  "actualizado": "2026-12-15T19:00:27-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-07T19:00:00-03:00": {
-      "dia": "2026-12-07",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué te está pidiendo más atención en la recorrida?",
-          "opciones": [],
-          "publico": "agronomos",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18128852315517070"
-            },
-            "facebook": {
-              "id": "1196656983046956"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18128852315517070"
-              },
-              "facebook": {
-                "id": "1196656983046956"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-07T19:05:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -35159,6 +35122,43 @@
       "publicado": {
         "instagram_prueba": {
           "id": "18340844920302537"
+        }
+      }
+    },
+    "2026-12-15T19:00:00-03:00": {
+      "dia": "2026-12-15",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué maleza te está dando más trabajo?",
+          "opciones": [],
+          "publico": "agronomos",
+          "via": "lista",
+          "publicado": {
+            "instagram": {
+              "id": "18130706974894992"
+            },
+            "facebook": {
+              "id": "2076334996389399"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18130706974894992"
+              },
+              "facebook": {
+                "id": "2076334996389399"
+              }
+            }
+          ]
         }
       }
     }
