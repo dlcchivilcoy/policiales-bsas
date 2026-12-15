@@ -24604,66 +24604,6 @@
   },
   "elegidas": [
     {
-      "id": "f4fa27ee8327",
-      "cuando": "2026-12-07T18:35-03:00",
-      "titulo_original": "La nube que anticipa la tormenta: cómo identificar un cumulonimbus en el cielo",
-      "descripcion": "Descubrí qué es un cumulonimbus, cómo identificar esta nube de tormenta y su impacto en el campo argentino. Tipos de nubes, granizo y tormenta eléctrica.",
-      "fuente": "Infocampo",
-      "url": "https://www.infocampo.com.ar/cumulonimbus-nube-tormenta-reconocer/",
-      "titular": "Cumulonimbus: cómo identificar la nube de tormenta en el campo",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 6,
-        "cercania_pba": 15,
-        "interes_productores": 11,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 56,
-        "commercial_score": 45,
-        "subtema": "agro",
-        "tema": "tormentas",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Nota educativa sobre clima y nubes que le interesa a cualquiera en el campo por el riesgo de tormentas.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          51,
-          61
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-07T18:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "4d0d28d9-b37c-4f95-ae6b-f69f910e284f",
-          "slug": "cumulonimbus-en-el-campo-como-identificar-la-nube-de-tormenta-y-5edb85",
-          "url": "https://www.diariolacampaña.com.ar/n/cumulonimbus-en-el-campo-como-identificar-la-nube-de-tormenta-y-5edb85",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18136182892784645",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_f4fa27ee8327_portada.jpg"
-    },
-    {
       "id": "a389970e2fdf",
       "cuando": "2026-12-07T19:40-03:00",
       "titulo_original": "Las ventas de maquinaria agrícola cayeron 12,2% en unidades y 23,9% en facturación entre enero y septiembre",
@@ -32747,7 +32687,7 @@
       "cuando": "2026-12-14T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-15T18:26:56-03:00",
+  "actualizado": "2026-12-15T18:45:36-03:00",
   "tema_ultimo": "blanco",
   "historias": {
     "2026-12-07T19:00:00-03:00": {
@@ -35196,6 +35136,29 @@
       "publicado": {
         "instagram": {
           "id": "18108909107548797"
+        }
+      }
+    },
+    "2026-12-15T18:40:00-03:00": {
+      "bloque": "prueba",
+      "items": [
+        {
+          "titular": "Miel en Chacabuco: otorgan fondos para cooperativa apícola",
+          "url": "https://www.chacabuquero.com.ar/2026/12/subsidio-para-un-proyecto-productivo-en.html",
+          "fuente": "Chacabuquero",
+          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-12-15_1840_prueba/viral.mp4",
+          "duracion": 22.0,
+          "con": "foto",
+          "titulo_original": "Subsidio para un proyecto productivo en Chacabuco",
+          "nivel": 2,
+          "aprendido": [
+            "aprendido +8 (zona ×1.51, empresa ×1.18)"
+          ]
+        }
+      ],
+      "publicado": {
+        "instagram_prueba": {
+          "id": "18340844920302537"
         }
       }
     }
@@ -40500,6 +40463,7 @@
     "https://diariotextual.com/inicio/index.php/2026/12/15/ricardo-rey-silva-asumio-como-nuevo-presidente-de-la-asociacion-agricola-ganadera-de-la-pampa/": "2026-12-15T16:20-03:00",
     "https://bichosdecampo.com/por-el-avance-del-abigeato-el-ruralismo-entrerriano-reclama-fiscalias-especializadas-las-denuncias-de-los-productores-estan-quedando-de-lado-dice-sebastian-klug-de-federacion-agr/": "2026-12-15T16:35-03:00",
     "https://news.agrofy.com.ar/noticia/217201/son-productores-recibieron-massa-campo": "2026-12-15T18:00-03:00",
-    "https://www.eldiario.com.ar/2026/12/15/de-maria-grande-a-guatemala-la-soja-entrerriana-que-viaja-con-sello-senasa/": "2026-12-15T18:25-03:00"
+    "https://www.eldiario.com.ar/2026/12/15/de-maria-grande-a-guatemala-la-soja-entrerriana-que-viaja-con-sello-senasa/": "2026-12-15T18:25-03:00",
+    "https://www.chacabuquero.com.ar/2026/12/subsidio-para-un-proyecto-productivo-en.html": "2026-12-15T18:40-03:00"
   }
 }
