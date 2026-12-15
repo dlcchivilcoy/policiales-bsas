@@ -31545,46 +31545,9 @@
       "cuando": "2026-12-13T17:45-03:00"
     }
   ],
-  "actualizado": "2026-12-14T21:40:55-03:00",
+  "actualizado": "2026-12-14T21:45:23-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-06T21:45:00-03:00": {
-      "dia": "2026-12-06",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué tipo de lote busca más el que alquila?",
-          "opciones": [],
-          "publico": "inmobiliarias",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18187847413425744"
-            },
-            "facebook": {
-              "id": "1664297475729873"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18187847413425744"
-              },
-              "facebook": {
-                "id": "1664297475729873"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-06T22:10:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -33874,6 +33837,43 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2026-12-14T21:45:00-03:00": {
+      "dia": "2026-12-14",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué tipo de campo pregunta más el que llama?",
+          "opciones": [],
+          "publico": "inmobiliarias",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18125852356746364"
+            },
+            "facebook": {
+              "id": "4547890332135708"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18125852356746364"
+              },
+              "facebook": {
+                "id": "4547890332135708"
+              }
+            }
+          ]
+        }
       }
     }
   },
