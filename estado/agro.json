@@ -24801,62 +24801,6 @@
   },
   "elegidas": [
     {
-      "id": "9dfb5da37b4c",
-      "cuando": "2026-12-08T20:30-03:00",
-      "titulo_original": "Lluvias en el centro del país: cómo impactaron sobre la cosecha de trigo en marcha y la soja de segunda en la mira",
-      "descripcion": "",
-      "fuente": "TN Campo",
-      "url": "https://tn.com.ar/campo/2026/12/08/lluvias-en-el-centro-del-pais-como-impactaron-sobre-la-cosecha-de-trigo-en-marcha-y-la-soja-de-segunda-en-la-mira/",
-      "titular": "Lluvias de hasta 80 milímetros alivian la región núcleo y demoran",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 70,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "lluvias trigo soja",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "El impacto de las lluvias en la cosecha interesa a toda la región pampeana y al productor local.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-08T20:30:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "bea7db3b-fcaa-4216-bdce-949dc802ce4a",
-          "slug": "lluvias-de-hasta-80-milimetros-en-el-centro-del-pais-impacto-en-4fb6f6",
-          "url": "https://www.diariolacampaña.com.ar/n/lluvias-de-hasta-80-milimetros-en-el-centro-del-pais-impacto-en-4fb6f6",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18116154053155354",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_9dfb5da37b4c_portada.jpg"
-    },
-    {
       "id": "f163e7c049cf",
       "cuando": "2026-12-09T07:01-03:00",
       "titulo_original": "Los cortes de carne vacuna casi no aumentaron de precio en octubre",
@@ -32707,7 +32651,7 @@
       "cuando": "2026-12-15T12:05-03:00"
     }
   ],
-  "actualizado": "2026-12-16T20:24:39-03:00",
+  "actualizado": "2026-12-16T20:41:37-03:00",
   "tema_ultimo": "blanco",
   "historias": {
     "2026-12-08T20:55:00-03:00": {
@@ -35264,6 +35208,27 @@
       "publicado": {
         "instagram_prueba": {
           "id": "18121421881824857"
+        }
+      }
+    },
+    "2026-12-16T20:40:00-03:00": {
+      "bloque": "viral",
+      "items": [
+        {
+          "titular": "Lluvias dispares y calor extremo llegan al agro nacional",
+          "url": "https://tn.com.ar/campo/2026/12/16/lluvias-y-tormentas-lo-que-se-espera-para-algunas-areas-agricolas-en-los-proximos-dias/",
+          "fuente": "TN",
+          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-12-16_2040_viral/viral.mp4",
+          "duracion": 22.0,
+          "con": "foto",
+          "titulo_original": "Lluvias y tormentas, lo que se espera para algunas áreas agrícolas en los próximos días",
+          "nivel": 2,
+          "aprendido": []
+        }
+      ],
+      "publicado": {
+        "instagram": {
+          "id": "18114785258631152"
         }
       }
     }
@@ -40751,6 +40716,7 @@
     "https://www.clarin.com/rural/margenes-agricolas-soja-siguen-presion-pese-mejora-precios-ingreso-productores-ubica-14-debajo-ultimos-7-anos_0_nBtTvLkkZe.html": "2026-12-16T16:20-03:00",
     "https://bichosdecampo.com/era-para-tanto-pese-al-temor-de-los-productores-la-comision-europea-no-detecto-efectos-negativos-graves-en-su-mercado-en-los-primeros-5-meses-de-la-aplicacion-del-acuerdo-con/": "2026-12-16T16:35-03:00",
     "https://diariotextual.com/inicio/index.php/2026/12/16/prorroga-por-emergencia-agropecuaria-por-sequia-en-cinco-departamentos-de-la-pampa-hasta-junio-de-2027/": "2026-12-16T18:25-03:00",
-    "https://www.lanacion.com.ar/economia/campo/fiebre-aftosa-menos-del-9-de-la-hacienda-quedo-bajo-el-nuevo-esquema-de-vacunacion-con-veterinarios-nid16122026/": "2026-12-16T20:20-03:00"
+    "https://www.lanacion.com.ar/economia/campo/fiebre-aftosa-menos-del-9-de-la-hacienda-quedo-bajo-el-nuevo-esquema-de-vacunacion-con-veterinarios-nid16122026/": "2026-12-16T20:20-03:00",
+    "https://tn.com.ar/campo/2026/12/16/lluvias-y-tormentas-lo-que-se-espera-para-algunas-areas-agricolas-en-los-proximos-dias/": "2026-12-16T20:40-03:00"
   }
 }
