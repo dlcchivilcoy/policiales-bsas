@@ -124,8 +124,22 @@ cands, _ = PR.candidatas_policiales(a("19:45"), notas)
 chequear("policiales: primero el de la zona (Junín), después el de la provincia (La Matanza)",
          [c["url"][-1] for c in cands][:2] == ["b", "c"])
 chequear("policiales: lo de hace más de 18 horas queda afuera", all(not c["url"].endswith("/d") for c in cands))
-chequear("las fuentes de policiales son TN, Infobae, Clarín y La Nación",
-         {f[1] for f in PR.FUENTES_POLICIALES} == {"TN", "Infobae", "Clarín", "La Nación"})
+chequear("las fuentes de policiales son TN, Infobae, Clarín, La Nación, A24 y Crónica",
+         {f[1] for f in PR.FUENTES_POLICIALES} == {"TN", "Infobae", "Clarín", "La Nación", "A24", "Crónica"})
+chequear("todas las fuentes de policiales se reconocen por su dirección",
+         all(PR.PO.fuente_de({"url": f[3]}) == f[1] for f in PR.FUENTES_POLICIALES))
+# 16/12/2026: A24 (sin video que se pueda bajar) suma cobertura; lo que cuenta solo A24 no entra.
+_robo = "Asaltaron una despensa en Mar del Plata y el comerciante enfrentó a los ladrones"
+_a24 = nota("https://www.a24.com/policiales/x-n1", _robo, "A24")
+_cro = nota("https://www.cronica.com.ar/policiales/x", _robo, "Crónica", horas=2)
+_tn = nota("https://tn.com.ar/policiales/x", _robo, "TN", horas=3)
+chequear("solo A24: no entra", PR.candidatas_policiales(a("19:45"), [_a24])[0] == [])
+_c = PR.candidatas_policiales(a("19:45"), [_a24, _cro])[0]
+chequear("A24 y Crónica: un hecho, con la nota de Crónica (la que trae video)",
+         len(_c) == 1 and _c[0]["url"] == _cro["url"] and _c[0]["cobertura"] == 2)
+_c = PR.candidatas_policiales(a("19:45"), [_a24, _cro, _tn])[0]
+chequear("con TN en el mismo hecho, la nota es la de TN y Crónica queda de respaldo del video",
+         _c[0]["url"] == _tn["url"] and _cro["url"] in _c[0]["otras_urls"])
 
 # --- la corrida, con el reloj, las páginas y la publicación de mentira ------------------------------------
 reloj = [a("19:45")]

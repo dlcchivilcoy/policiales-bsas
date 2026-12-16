@@ -12,7 +12,8 @@ porque los medios locales suben fotos. Ahora cada grupo tiene su corrida, que bu
   Clarín, TN, Ámbito, El Cronista… con los virales que marca Gemini, nacionales/categorias.py). Primero la
   categoría virales y, si no alcanza, Mundo sin violencia. Turnos 18:00, 18:25, 18:50, 19:15 y 19:40.
 - POLICIALES (cron-job.org a las 19:45): las secciones de policiales de los portales nacionales que SÍ suben
-  video (TN, Infobae, Clarín y La Nación, FUENTES_POLICIALES), con prioridad a los hechos de la zona de
+  video (TN, Infobae, Clarín, La Nación y, desde el 16/12/2026, Crónica; A24 suma el hecho, ver SIN_VIDEO:
+  FUENTES_POLICIALES), con prioridad a los hechos de la zona de
   Chivilcoy y después a los de la provincia de Buenos Aires. Turnos 20:00, 20:25, 20:50, 21:15 y 21:40.
 
 Cada pieza: solo si la nota (o la misma noticia en otro portal) trae VIDEO y el video pasa el control de que
@@ -84,11 +85,22 @@ FUENTES_POLICIALES = (
     ("policiales", "Infobae", "rss", PO.INFOBAE("sociedad/policiales"), {}),
     ("policiales", "Clarín", "rss", PO.CLARIN.format("policiales"), {}),
     ("policiales", "La Nación", "rss", PO.LANACION("seguridad"), {}),
+    # 16/12/2026 (el editor: «agregá medios como A24 y Crónica, de sus webs, para los reels de prueba de policiales»).
+    # Crónica no tiene RSS: se lee su sección. Sus videos propios salen de su reproductor (portales.elegir_cronica).
+    ("policiales", "A24", "rss", PO.A24.format("policiales"), {}),
+    ("policiales", "Crónica", "lista", "https://www.cronica.com.ar/policiales/",
+     {"links": r'href="((?:https://www\.cronica\.com\.ar)?/policiales/[a-z0-9-]{12,}/?)"', "max": 20}),
 )
+# A24 aloja sus videos en Dailymotion, que en su robots.txt no permite que un programa pida la dirección del video
+# (/player/metadata/video/): no se bajan. La nota de A24 cuenta como un portal más que habla del hecho (sube el puntaje)
+# y el video se busca en los otros. Lo que cuenta SOLO A24 no entra: no habría video y gastaría uno de los intentos.
+SIN_VIDEO = {"A24"}
+# Los de Crónica vienen sin logo ni placa, pero a veces en baja definición (270p a 720p, como los subió): a igual
+# noticia va antes el de otro medio.
 # A igual noticia, de qué portal se toma la nota. Hasta el 10/12/2026, el que más seguido traía su propio video
 # (TN > Infobae > Clarín > La Nación). Desde el 10/12, el que mejor RINDIÓ (ver MEDIO_RINDE): si la nota elegida no
 # trae video, `_tiene_video` y `pasada.armar` lo buscan igual en las otras del mismo hecho.
-ORDEN_VIDEO = {"Clarín": 4, "La Nación": 3, "TN": 2, "Infobae": 1}
+ORDEN_VIDEO = {"Clarín": 4, "La Nación": 3, "TN": 2, "Infobae": 1, "Crónica": 0, "A24": -1}
 # 10/12/2026 (el editor: «hacé un análisis de los mejores reels de prueba que sumaron más seguidores y priorizá ese
 # tipo de videos y los medios que mejores resultados dieron»). Meta no da los seguidores por reel; se estimaron con
 # los seguidores nuevos de cada día contra las vistas de los reels de prueba de ese día (15/11 al 9/12, 190 reels):
@@ -98,6 +110,7 @@ ORDEN_VIDEO = {"Clarín": 4, "La Nación": 3, "TN": 2, "Infobae": 1}
 #   Clarín 1.791 (5 de 24, 21 %) · La Nación 1.358 (3 de 35, 9 %) · TN 1.319 (3 de 33, 9 %) · Infobae 1.316 (4 de 98, 4 %)
 # Infobae era la mitad de lo publicado y el que menos pegó: ahora va último. El empujón es chico a propósito: un hecho
 # de la zona sigue yendo antes que uno de la provincia aunque venga de Clarín.
+# Crónica y A24 (16/12/2026) arrancan sin empujón: no hay ningún reel medido; los va midiendo el aprendiz.
 MEDIO_RINDE = {"Clarín": 6, "La Nación": 4, "TN": 2, "Infobae": 0}
 
 
@@ -316,6 +329,8 @@ def candidatas_policiales(ahora: datetime, notas=None) -> tuple:
     recientes = [n for n in notas if n.get("titulo") and ts - (n.get("fecha") or 0) <= HORAS_POLICIALES * 3600]
     salida = []
     for grupo in F.agrupar(recientes):
+        if all(PO.fuente_de(x) in SIN_VIDEO for x in grupo):
+            continue
         mejor = max(grupo, key=lambda x: (ORDEN_VIDEO.get(PO.fuente_de(x), 0), bool(x.get("imagen")),
                                           len(x.get("cuerpo") or ""), x.get("fecha") or 0))
         puntos, razones = puntaje_policial(mejor, len(grupo), ts)

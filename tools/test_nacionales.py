@@ -1334,5 +1334,58 @@ chequear("cola de servicio: las generales de servicio primero y las «de todos l
          [c["url"] for c in _cola_s] == ["g1", "https://www.infobae.com/economia/b/",
                                           "https://www.infobae.com/economia/a/"])
 
+# --- 16/12/2026: los videos propios de Crónica (su reproductor, HLS) ---------------------------------------
+import base64 as _b64  # noqa: E402
+from nacionales import portales as _PO  # noqa: E402
+
+
+def _reproductor(titulo, seg, hls="https://vod/x/Playlist.m3u8"):
+    d = {"asset": {"metadata": {"title": titulo, "duration": str(seg)}, "publishPoints": {"hls": hls}}}
+    return '<script>f(JSON.parse(atob("%s")))</script>' % _b64.b64encode(
+        json.dumps(d, ensure_ascii=False).encode()).decode()
+
+
+_PAG = ('<html><head><meta charset="ISO-8859-1"><meta property="og:title" content="¡VIDEO! Un comerciante enfrentó a '
+        'los ladrones" /></head><body>'
+        + "".join('<iframe src="//vmf.edge-apps.net/embed/vod?vid=%d&amp;hash=ab-%d"></iframe>' % (i, i)
+                  for i in (1, 2, 3, 3)) + "</body></html>")
+_REPRO = {"vid=1&": _reproductor("El gol de Messi en la final del Mundial", 40),
+          "vid=2&": _reproductor("Comerciante enfrentó a ladrones", 300, "https://vod/largo/Playlist.m3u8"),
+          "vid=3&": _reproductor("Comerciante enfrentó a los ladrones", 110, "https://vod/bueno/Playlist.m3u8")}
+
+
+class _RespCR:
+    def __init__(self, t, tipo="text/html"):
+        self.content, self.headers = t.encode("latin-1", "replace"), {"content-type": tipo}
+        self.text = self.content.decode("utf-8", "replace")
+
+    def raise_for_status(self):
+        pass
+
+
+class _CliCR:
+    def get(self, url, **k):
+        return _RespCR(next((v for c, v in _REPRO.items() if c in url), _PAG))
+
+
+_f = _PO.leer("https://www.cronica.com.ar/policiales/x/", _CliCR())
+chequear("Crónica: los acentos del título, aunque el servidor no diga la codificación", "enfrentó" in _f["titulo"])
+chequear("Crónica: cada reproductor una sola vez", len(_f["cronica"]) == 3)
+chequear("Crónica: el video de la nota, no el de otra ni el de más de 3 minutos",
+         _f["video"] == "https://vod/bueno/Playlist.m3u8")
+chequear("Crónica: el título del video viaja para el control", "Comerciante enfrentó" in _f["video_nombre"])
+_REPRO = {k: "<html></html>" for k in _REPRO}
+chequear("Crónica: si el reproductor no contesta lo esperado, sin video y sin romper",
+         _PO.leer("https://www.cronica.com.ar/policiales/x/", _CliCR())["video"] == "")
+chequear("Crónica: el texto en UTF-8 adentro de una página ISO se arregla, y lo sano no se toca",
+         _PO._sin_mojibake("últimas".encode().decode("latin-1")) == "últimas" and _PO._sin_mojibake("último año") == "último año")
+_M3U = ("#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=6800000\nalto.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2428000\nmedio.m3u8\n"
+        "#EXT-X-STREAM-INF:BANDWIDTH=278000\nbajo.m3u8\n")
+chequear("HLS: la mejor versión que no pasa el tope",
+         FL._variante_hls(_M3U, "https://vod/a/Playlist.m3u8?t") == "https://vod/a/medio.m3u8")
+chequear("HLS: sin lista de versiones, la misma dirección", FL._variante_hls("#EXTM3U\n#EXTINF:4\n1.ts", "https://v/x.m3u8")
+         == "https://v/x.m3u8")
+chequear("HLS: solo los .m3u8", FL._es_hls("https://v/P.m3u8?a=1") and not FL._es_hls("https://v/x.mp4"))
+
 print(f"\n--- {total - len(fallas)}/{total} correctos ---")
 sys.exit(1 if fallas else 0)

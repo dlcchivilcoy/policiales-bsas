@@ -15,6 +15,7 @@ no tiene listado) quedan en el registro, inactivas, y NO cuentan para el ranking
 
 El ranking que usa nacionales/impacto.py es el orden del PDF entre las fuentes ACTIVAS de cada categoría.
 """
+import base64
 import calendar
 import json
 import re
@@ -32,6 +33,7 @@ AMBITO = "https://www.ambito.com/rss/pages/{}.xml"
 CLARIN = "https://www.clarin.com/rss/{}/"
 TN = "https://tn.com.ar/arc/outboundfeeds/rss/category/{}/?outputType=xml"
 OLE = "https://www.ole.com.ar/rss/{}/"
+A24 = "https://www.a24.com/rss/pages/{}.xml"
 ESPN_ARG = "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/news?lang=es&region=ar&limit=50"
 ESPN_TODO = "https://now.core.api.espn.com/v1/sports/news?lang=es&region=ar&limit=50"
 
@@ -67,7 +69,7 @@ DOMINIOS = {"infobae.com": "Infobae", "ambito.com": "Ámbito", "cronista.com": "
             "ligaprofesional.ar": "Liga Profesional", "bbc.com": "BBC Mundo", "zapier.com": "Zapier",
             "workspace.google.com": "Google Workspace", "microsoft.com": "Microsoft",
             "blog.hubspot.com": "HubSpot", "hubspot.com": "HubSpot", "n8n.io": "n8n", "blog.n8n.io": "n8n",
-            "shopify.com": "Shopify", "tn.com.ar": "TN"}
+            "shopify.com": "Shopify", "tn.com.ar": "TN", "a24.com": "A24", "cronica.com.ar": "Crónica"}
 
 # (categoría, fuente, vía, url, extra). Categoría «espectaculos+cine»: lo que es de cine o series va a
 # cine_series y lo demás a espectáculos. «general»: secciones generales de donde solo se sacan los
@@ -255,9 +257,13 @@ JW_ALTO = 720                 # la versión que se baja: 720p (o la más cercana
 # TN (18/10/2026): su reproductor propio (vodgc, «genoa»), el MP4 viene en el contenido de la nota.
 _GENOA = re.compile(r'"highQuality"\s*:\s*"(https://vod\.vodgc\.net/[^"]+?\.mp4)"')
 _SUFIJOS = re.compile(r"\s*[|\-–—]\s*(TyC Sports|AFA|Infobae|LA NACION|La Nación|Clarín|Olé|ESPN|"
-                      r"Google Workspace Blog|Shopify.*|Ámbito|El Cronista|BBC News Mundo|Zapier|"
+                      r"Google Workspace Blog|Shopify.*|Ámbito|El Cronista|A24|Crónica|BBC News Mundo|Zapier|"
                       r"AI at Work Blog|HubSpot.*|n8n Blog|Sitio Oficial de la Asociación del Fútbol Argentino)\s*$",
                       re.I)
+# Crónica (16/12/2026): su reproductor propio va en un iframe. La página de ese iframe trae, en base64, el título, la
+# duración y la dirección del video (HLS). La nota puede traer además los de otras: se elige en elegir_cronica().
+_CRONICA = re.compile(r'(?:https?:)?//(vmf\.edge-apps\.net/embed/vod\?vid=\d+&(?:amp;)?hash=[\w-]+)')
+_CRONICA_DATOS = re.compile(r'atob\("([A-Za-z0-9+/=]+)"\)')
 _DMA = re.compile(r"\b(\d{1,2})/(\d{1,2})/(20\d\d)\b")
 AR = timezone(timedelta(hours=-3))
 
@@ -276,6 +282,26 @@ def _objetos_ld(html: str):
         for x in d if isinstance(d, list) else d.get("@graph") or [d]:
             if isinstance(x, dict):
                 yield x
+
+
+def _sin_mojibake(t: str) -> str:
+    """Crónica declara ISO-8859-1 pero el texto de sus datos estructurados viene en UTF-8: «Ãºltimas» → «últimas»."""
+    if not re.search(r"[ÃÂ][\x80-\xbf]", t or ""):
+        return t
+    return re.sub(r"[\xc2-\xf4][\x80-\xbf]+", lambda m: m.group(0).encode("latin-1").decode("utf-8", "replace"), t)
+
+
+def _html(r) -> str:
+    """El HTML de la respuesta. Si el servidor no dice la codificación, vale la que declara la página (Crónica: sin
+    esto, los acentos de los títulos salían rotos)."""
+    if "charset" not in (r.headers.get("content-type") or "").lower():
+        m = re.search(rb"""<meta[^>]+charset=["']?([\w-]+)""", r.content[:6000], re.I)
+        if m:
+            try:
+                return r.content.decode(m.group(1).decode("ascii"), "replace")
+            except LookupError:
+                pass
+    return r.text
 
 
 def ficha(html: str) -> dict:
@@ -313,9 +339,11 @@ def ficha(html: str) -> dict:
     for i in _JW_ID.findall(html):
         if i not in jw:
             jw.append(i)
+    cronica = list(dict.fromkeys(u.replace("&amp;", "&") for u in _CRONICA.findall(html)))
+    texto = _sin_mojibake(texto)
     return {"titulo": " ".join(titulo.lstrip("◉•● ").split()), "resumen": H.unescape(_meta(html, "og:description")),
             "imagen": _meta(html, "og:image"), "video": video, "fecha": fecha,
-            "texto": " ".join(H.unescape(texto).split())[:12000], "jw": jw[:6]}
+            "texto": " ".join(H.unescape(texto).split())[:12000], "jw": jw[:6], "cronica": cronica[:6]}
 
 
 def _video_tn(html: str) -> list:
@@ -374,6 +402,56 @@ def elegir_jw(ids: list, titulo: str, cliente=None, texto: str = "") -> dict:
     return max(opciones, key=lambda x: x[0])[1] if opciones else {}
 
 
+def _datos_cronica(html: str) -> dict:
+    """{nombre, seg, hls} de la página del reproductor de Crónica, o {}."""
+    m = _CRONICA_DATOS.search(html or "")
+    if not m:
+        return {}
+    try:
+        crudo = base64.b64decode(m.group(1))
+        try:
+            d = json.loads(crudo.decode("utf-8"))
+        except UnicodeDecodeError:
+            d = json.loads(crudo.decode("latin-1"))
+        a = d.get("asset") or {}
+        meta, hls = a.get("metadata") or {}, (a.get("publishPoints") or {}).get("hls") or ""
+        seg = float(meta.get("duration") or 0)
+    except (ValueError, AttributeError, TypeError):
+        return {}
+    if not hls.startswith("https://"):
+        return {}
+    return {"nombre": " ".join(f"{meta.get('title') or ''} {meta.get('description') or ''}".split())[:300],
+            "seg": seg, "hls": hls}
+
+
+def elegir_cronica(embeds: list, titulo: str, cliente=None, texto: str = "") -> dict:
+    """El video propio de Crónica que es de la nota: {"file", "nombre"} o {}. De 8 segundos a 3 minutos (los más largos
+    no se usan, reels/flujo.max_video_seg), y el que más se parece al título; el que es de otra nota, afuera."""
+    if not embeds:
+        return {}
+    cliente = cliente or _cliente()
+    from reels import control_video as CV
+    from reels.flujo import max_video_seg
+    opciones = []
+    for orden, e in enumerate(embeds[:4]):
+        try:
+            r = cliente.get("https://" + e, headers={"Referer": "https://www.cronica.com.ar/"})
+            r.raise_for_status()
+            d = _datos_cronica(r.text)
+        except Exception:                             # noqa: BLE001
+            continue
+        if not d or not 8 <= d["seg"] <= max_video_seg():
+            continue
+        p = CV.parecido(titulo, texto, d["nombre"])
+        # El título que le ponen al video es corto («motochorros 2»): con una o dos palabras no alcanza para decir que
+        # es de otra nota. Pasa como duda y lo mira la IA (reels/control_video.py).
+        if p["veredicto"] == "no" and p["palabras_video"] >= 3:
+            continue
+        opciones.append(((p["veredicto"] == "si", p["titulo"], p["texto"], -orden),
+                         {"file": d["hls"], "nombre": d["nombre"]}))
+    return max(opciones, key=lambda x: x[0])[1] if opciones else {}
+
+
 def video_jw(ids: list, titulo: str, cliente=None, texto: str = "") -> str:
     """El MP4 de la nota entre los videos de JW de la página (elegir_jw). "" si ninguno es de la nota."""
     return elegir_jw(ids, titulo, cliente, texto).get("file") or ""
@@ -413,8 +491,13 @@ def leer(url: str, cliente=None) -> dict:
         r.raise_for_status()
     except Exception:                                 # noqa: BLE001
         return {"titulo": "", "resumen": "", "imagen": "", "video": "", "fecha": 0, "texto": ""}
-    f = ficha(r.text)
-    if f.get("jw") and not _video_tn(r.text):
+    html = _html(r)
+    f = ficha(html)
+    if f.get("cronica"):
+        cr = elegir_cronica(f["cronica"], f.get("titulo") or "", cliente,
+                            f"{f.get('resumen') or ''} {f.get('texto') or ''}")
+        f["video"], f["video_nombre"] = cr.get("file") or "", cr.get("nombre") or ""
+    elif f.get("jw") and not _video_tn(html):
         # El de JW que corresponde a la nota, en 720p (18/10/2026): antes, el primer MP4 de la página
         # (a veces un «loop» de 6 segundos o la versión de 180p).
         # 14/11/2026: el que se parece a la nota (título y texto), y si ninguno se parece, ninguno.
@@ -432,7 +515,7 @@ def _una_fuente(fuente, cliente) -> tuple:
     if via == "espn":
         return notas_espn(r.text, cat, nombre)
     salida = []
-    for link in links_de_lista(r.text, extra["links"], url, extra.get("max", 8)):
+    for link in links_de_lista(_html(r), extra["links"], url, extra.get("max", 8)):
         f = leer(link, cliente)
         # Sin fecha no se sabe si es de hoy o de hace un año: queda afuera (fecha 0 = vieja).
         if f["titulo"]:

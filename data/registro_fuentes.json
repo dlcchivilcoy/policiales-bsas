@@ -357,6 +357,26 @@
    "ranking_pdf": {
     "internacionales": 1
    }
+  },
+  {
+   "nombre": "Crónica",
+   "dominio": "cronica.com.ar",
+   "rss": "",
+   "categoria": "policiales (reels de prueba)",
+   "estado": "habilitada",
+   "prueba": "16/12/2026: no tiene RSS; robots.txt permite todo; 20 notas de la sección Policiales, con fecha y texto",
+   "metodo": "Listado de /policiales/ y la página de cada nota. El video propio sale de su reproductor (iframe vmf.edge-apps.net, HLS): título y duración de ahí; de 8 s a 3 min. Los que embebe de YouTube no se bajan. Algunos vienen en 270p o 360p de origen",
+   "ranking_pdf": {}
+  },
+  {
+   "nombre": "A24",
+   "dominio": "a24.com",
+   "rss": "https://www.a24.com/rss/pages/policiales.xml",
+   "categoria": "policiales (reels de prueba)",
+   "estado": "habilitada (sin video)",
+   "prueba": "16/12/2026: RSS de policiales, 50 notas",
+   "metodo": "RSS: suma como un portal más que cuenta el hecho. Sus videos están en Dailymotion, cuyo robots.txt no permite la consulta automática (/player/metadata/video/): no se bajan, se busca el video en los otros portales",
+   "ranking_pdf": {}
   }
  ],
  "carencias": [

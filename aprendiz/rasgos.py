@@ -126,7 +126,8 @@ def ambito_y_ciudad(*textos: str) -> tuple[str, str]:
 
 
 # ─── Medio ────────────────────────────────────────────────────────────────────
-NACIONALES = {"tn.com.ar": "TN", "infobae.com": "Infobae", "clarin.com": "Clarín", "lanacion.com.ar": "La Nación"}
+NACIONALES = {"tn.com.ar": "TN", "infobae.com": "Infobae", "clarin.com": "Clarín", "lanacion.com.ar": "La Nación",
+              "cronica.com.ar": "Crónica", "a24.com": "A24"}
 
 
 def medio_de(url: str = "", nombre: str = "") -> str:

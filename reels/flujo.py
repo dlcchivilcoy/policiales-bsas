@@ -17,6 +17,7 @@ import glob
 import json
 import os
 import re
+import subprocess
 import sys
 import tempfile
 from datetime import datetime
@@ -426,6 +427,43 @@ def _dura_demasiado(video: Path) -> bool:
         return False
 
 
+HLS_BANDA = 2_500_000         # la versión que se baja de un video en trozos (Crónica): hasta 720p
+
+
+def _es_hls(url: str) -> bool:
+    return (url or "").split("?")[0].lower().endswith(".m3u8")
+
+
+def _variante_hls(lista: str, url: str) -> str:
+    """De la lista de versiones (.m3u8), la mejor que no pase HLS_BANDA. Si no es una lista de versiones, la misma URL."""
+    from urllib.parse import urljoin
+    versiones = [(int(b), urljoin(url, u.strip())) for b, u in
+                 re.findall(r"#EXT-X-STREAM-INF:[^\n]*?\bBANDWIDTH=(\d+)[^\n]*\n+([^#\s][^\n]*)", lista or "")]
+    if not versiones:
+        return url
+    abajo = [v for v in versiones if v[0] <= HLS_BANDA]
+    return (max(abajo) if abajo else min(versiones))[1]
+
+
+def _bajar_hls(url: str, destino: Path) -> Path | None:
+    """Un video que el medio sirve en trozos (HLS, 16/12/2026: Crónica), unido en un MP4 sin recomprimir."""
+    try:
+        r = httpx.get(url, timeout=30, follow_redirects=True,
+                      headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
+        r.raise_for_status()
+        orden = [R.motor()._ffmpeg(), "-y", "-loglevel", "error", "-i", _variante_hls(r.text, str(r.url)),
+                 "-map", "0:v:0", "-map", "0:a:0?", "-c", "copy", "-movflags", "+faststart",
+                 "-t", str(max_video_seg() + 5), "-fs", str(MAX_VIDEO_MB * 1024 * 1024), str(destino)]
+        hecho = subprocess.run(orden, capture_output=True, timeout=300)
+        if hecho.returncode or not destino.is_file() or destino.stat().st_size <= 10240 or _dura_demasiado(destino):
+            destino.unlink(missing_ok=True)
+            return None
+        return destino
+    except Exception:                                  # noqa: BLE001 — sin el video, la pieza sigue como si no tuviera
+        destino.unlink(missing_ok=True)
+        return None
+
+
 def _bajar_video(url: str, destino: Path) -> Path | None:
     """Baja el video de la nota, si pesa lo razonable.
 
@@ -435,6 +473,8 @@ def _bajar_video(url: str, destino: Path) -> Path | None:
     """
     if not url:
         return None
+    if _es_hls(url):
+        return _bajar_hls(url, Path(destino))
     try:
         tope = MAX_VIDEO_MB * 1024 * 1024
         with httpx.stream("GET", url, timeout=60, follow_redirects=True,
