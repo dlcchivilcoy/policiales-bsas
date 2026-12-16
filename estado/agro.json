@@ -23360,66 +23360,6 @@
   },
   "elegidas": [
     {
-      "id": "ca612366ceef",
-      "cuando": "2026-12-08T14:01-03:00",
-      "titulo_original": "Detienen al jefe de una comisaría chaqueña por un presunto abigeato, en medio del reclamo de seguridad rural",
-      "descripcion": "",
-      "fuente": "TN Campo",
-      "url": "https://tn.com.ar/campo/2026/12/08/detienen-al-jefe-de-una-comisaria-chaquena-por-un-presunto-abigeato-en-medio-del-reclamo-de-seguridad-rural/",
-      "titular": "Detienen al jefe policial por abigeato en Chaco",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 15,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 70,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "abigeato",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Detienen a un comisario por abigeato en Chaco; toca un tema ultra sensible como la seguridad rural.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 3,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": true,
-        "suceso": true,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-08T14:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "92c923a5-f3be-4b44-8735-3de708c8517d",
-          "slug": "detienen-al-jefe-de-una-comisaria-chaquena-y-a-un-sargento-por-7dfeea",
-          "url": "https://www.diariolacampaña.com.ar/n/detienen-al-jefe-de-una-comisaria-chaquena-y-a-un-sargento-por-7dfeea",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18291481549288504",
-          "diapositivas": 5,
-          "colab": "si"
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        },
-        "colab_aceptada": {
-          "estado": "aceptada"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_ca612366ceef_portada.jpg"
-    },
-    {
       "id": "45397583ab3f",
       "cuando": "2026-12-08T16:30-03:00",
       "titulo_original": "Alerta amarilla por tormentas para Bolívar: se esperan lluvias intensas y ráfagas de hasta 90 km/h",
@@ -29878,46 +29818,9 @@
       "cuando": "2026-12-15T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-16T13:21:52-03:00",
+  "actualizado": "2026-12-16T14:02:23-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-08T14:00:00-03:00": {
-      "dia": "2026-12-08",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué vacuna encabeza la recorrida de esta semana?",
-          "opciones": [],
-          "publico": "veterinarios",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18085911959364112"
-            },
-            "facebook": {
-              "id": "2356331395181202"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18085911959364112"
-              },
-              "facebook": {
-                "id": "2356331395181202"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-08T14:40:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -32408,6 +32311,43 @@
       "publicado": {
         "instagram": {
           "id": "18049541603667295"
+        }
+      }
+    },
+    "2026-12-16T14:00:00-03:00": {
+      "dia": "2026-12-16",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué categoría te tocó tactar primero?",
+          "opciones": [],
+          "publico": "veterinarios",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18043557470897712"
+            },
+            "facebook": {
+              "id": "4689674998017573"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18043557470897712"
+              },
+              "facebook": {
+                "id": "4689674998017573"
+              }
+            }
+          ]
         }
       }
     }
