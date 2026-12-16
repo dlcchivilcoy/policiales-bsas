@@ -1,62 +1,60 @@
 # Panel editorial — Diario y Radio
-Actualizado: 14/12/2026 23:51 (hora AR). Se rehace al final de cada pasada.
+Actualizado: 15/12/2026 23:35 (hora AR). Se rehace al final de cada pasada.
 
 Íconos: ✅ salió · ⏳ esperando otra temática · 🚫 cupo · — no le tocaba · ❌ falló · ⛔ rechazado · ❔ sin confirmar
 
-## Hoy (2026-12-14)
+## Hoy (2026-12-15)
 
-### 22:30 — 4 de 6 hechos policiales
-Notas policiales leídas: 54 · fuera del radio: 33 · ubicación pendiente: 0 · repetidas: 0 · armadas: 9
+### 22:30 — 3 de 6 hechos policiales
+Notas policiales leídas: 42 · fuera del radio: 27 · ubicación pendiente: 0 · repetidas: 0 · armadas: 7
 
 | Hecho | Lugar | YouTube | Web | Facebook | Instagram |
 |---|---|---|---|---|---|
-| Recuperan moto robada tras un operativo en un descampado a 4 kilómetro | Chacabuco (50.1 km) | ✅ | ✅ | ✅ | ✅ |
-| Denuncian hostigamiento y violencia de género en la planta de reciclad | Bragado (28.1 km) | ✅ | ✅ | ✅ | ✅ |
-| Recuperan una moto robada en Bragado y atrapan a un joven en Alberti | Bragado (49.3 km) | ✅ | ✅ | ✅ | ✅ |
-| Secuestran motos y detienen a un motociclista con marihuana | 25 de Mayo (61.1 km) | ✅ | ✅ | ✅ | ✅ |
+| Una nena de 2 años y su mamá hospitalizadas tras caer de una moto | Chacabuco (50.1 km) | ✅ | ✅ | ✅ | ✅ |
+| Hallaron sin vida a un vecino de 33 años en una vivienda de Chacabuco | Chacabuco (50.1 km) | ✅ | ✅ | ✅ | ✅ |
+| Robaron una moto de un garaje en la zona céntrica | Chacabuco (50.1 km) | — ese hecho ya está en el canal de YouTube («Robaron una moto | ✅ | ✅ | ✅ |
 
 **No salieron en esta pasada:**
-- Comienza la temporada en el Natatorio municipal de Chacabuco — no apta: No es del temario de policiales (según la IA): Anuncio de la temporada de pileta en el natatorio municipal
-- Conocé los horarios y detalles del Baile del Egresado en Chacabuco — no apta: No es del temario de policiales (según la IA): Anuncio de horarios y organización del Baile del Egresado municipal
-- Falleció Rosario Donato Frontera a los 98 años en Chacabuco — no apta: No es del temario de policiales (según la IA): Es una necrológica o aviso fúnebre
-- Aprobaron presupuesto municipal con nuevos semáforos y un puesto policial — no apta: No es del temario de policiales (según la IA): la nota trata sobre el presupuesto municipal, la colocación de nuevos semáforos y la instalación de un puesto policial, lo cual corresponde a gestión y obras pú
-- Secuestran motos y retienen una licencia en controles de tránsito — no apta: No es del temario de policiales (según la IA): Controles de tránsito y labrado de infracciones municipales.
+- Pesar en Chacabuco por la muerte de una kinesióloga — no apta: No es del temario de policiales (según la IA): Es un aviso fúnebre o necrológica, la cual no forma parte del temario policial o periodístico de hechos de alto impacto.
+- Reprogramaron el Baile del Egresado 2026 en Chacabuco tras la suspensión por llu — no apta: No es del temario de policiales (según la IA): Información sobre la reprogramación del Baile del Egresado 2026 y sus horarios por lluvia
+- Otorgaron un subsidio millonario a una cooperativa apícola local — no apta: No es del temario de policiales (según la IA): La nota trata sobre la entrega de un subsidio económico a una cooperativa apícola por parte de un ministerio provincial, lo cual corresponde a gestión y anuncio
+- Citación a herederos y acreedores en Chacabuco — no apta: No es del temario de policiales (según la IA): Avisos de edictos judiciales y citaciones a herederos y acreedores
 
 **Fuera del radio de 100 km:**
-- 9 de Julio (99.4 km) ×8 · Junín (91.2 km) ×7 · Pergamino (122.9 km) ×5 · San Carlos de Bolívar (178.3 km) ×4 · Pehuajó (198.5 km) ×3 · Trenque Lauquen (273.4 km) ×2 · Cañuelas (115.9 km) ×1 · General Villegas (273.4 km) ×1 · Luján (90.1 km) ×1 · Corrientes (None km) ×1
+- Junín (91.2 km) ×6 · San Carlos de Bolívar (178.3 km) ×4 · Pehuajó (198.5 km) ×3 · Rojas (101.6 km) ×3 · 9 de Julio (99.4 km) ×2 · Lincoln (137.8 km) ×2 · Pergamino (122.9 km) ×2 · Luján (90.1 km) ×2 · Arrecifes (92.6 km) ×1 · San Miguel del Monte (126.0 km) ×1 · Trenque Lauquen (273.4 km) ×1
 
 ## Últimos 7 días: volumen por destino
 
 | Origen | YouTube | Web | Facebook (reel/posteo) | FB enlace | Instagram | IG prueba |
 |---|---:|---:|---:|---:|---:|---:|
-| Policiales | 22 | 23 | 17 | 6 | 23 | 0 |
-| Nacionales | 46 | 344 | 0 | 0 | 0 | 56 |
+| Policiales | 18 | 20 | 20 | 0 | 20 | 0 |
+| Nacionales | 53 | 356 | 0 | 0 | 0 | 53 |
 
 Topes vigentes: policiales 3 hechos por pasada (6 pasadas); nacionales 3 por pasada y 12 por día (1 de las categorías nuevas); X y TikTok en el [panel del distribuidor](https://github.com/dlcchivilcoy/social_publisher/blob/main/state/distribuidor_panel.md).
 Ajuste semanal: con esto y las métricas de abajo se decide a mano; nada sube solo.
 
 ## Métricas a 24-72 h de publicadas (últimos 7 días)
 
-### YouTube — 56 piezas · mediana vistas 143 · mediana likes 0
+### YouTube — 66 piezas · mediana vistas 98.5 · mediana likes 0
 
-- **Por categoría:** policiales: 39, vistas 144, likes 0 · virales: 17, vistas 142, likes 1
-- **Por franja:** madrugada (0-6): 20, vistas 171, likes 0.5 · noche (18-24): 25, vistas 121, likes 0 · tarde (12-18): 11, vistas 38, likes 1
-- **Por día:** domingo: 12, vistas 126, likes 1 · jueves: 6, vistas 163, likes 0.5 · martes: 5, vistas 575, likes 2 · miércoles: 6, vistas 481, likes 0 · sábado: 12, vistas 94, likes 0 · viernes: 15, vistas 38, likes 1
-- **Por distancia:** 50 a 100 km: 15, vistas 172, likes 0 · hasta 50 km: 6, vistas 131.5, likes 0
+- **Por categoría:** policiales: 47, vistas 108, likes 0 · virales: 19, vistas 25, likes 0
+- **Por franja:** madrugada (0-6): 22, vistas 50.5, likes 0 · noche (18-24): 30, vistas 105.5, likes 0 · tarde (12-18): 14, vistas 51, likes 1
+- **Por día:** domingo: 12, vistas 126, likes 1 · jueves: 6, vistas 163, likes 0.5 · lunes: 14, vistas 42, likes 0 · martes: 1, vistas 121, likes 0 ⚠️muestra chica · miércoles: 6, vistas 481, likes 0 · sábado: 12, vistas 94, likes 0 · viernes: 15, vistas 38, likes 1
+- **Por distancia:** 50 a 100 km: 15, vistas 163, likes 0 · hasta 50 km: 7, vistas 108, likes 0
 
 ### Instagram — 23 piezas · mediana vistas s/d · mediana likes 7
 
 - **Por categoría:** policiales: 23, likes 7
-- **Por franja:** madrugada (0-6): 3, likes 9 ⚠️muestra chica · noche (18-24): 20, likes 6.5
-- **Por día:** domingo: 5, likes 5 · jueves: 4, likes 12 ⚠️muestra chica · martes: 4, likes 3.5 ⚠️muestra chica · miércoles: 4, likes 4.5 ⚠️muestra chica · sábado: 4, likes 6.5 ⚠️muestra chica · viernes: 2, likes 13.5 ⚠️muestra chica
-- **Por distancia:** 50 a 100 km: 17, likes 7 · hasta 50 km: 6, likes 5
+- **Por franja:** madrugada (0-6): 3, likes 9 ⚠️muestra chica · noche (18-24): 20, likes 7
+- **Por día:** domingo: 5, likes 5 · jueves: 4, likes 12 ⚠️muestra chica · lunes: 3, likes 10 ⚠️muestra chica · martes: 1, likes 7 ⚠️muestra chica · miércoles: 4, likes 4.5 ⚠️muestra chica · sábado: 4, likes 6.5 ⚠️muestra chica · viernes: 2, likes 13.5 ⚠️muestra chica
+- **Por distancia:** 50 a 100 km: 16, likes 7 · hasta 50 km: 7, likes 7
 
 _No disponible: Instagram: alcance, reproducciones, guardados, compartidos y retención — falta el permiso instagram_manage_insights en el token. Facebook: alcance (falta read_insights) y los posteos con placa de nacionales (falta pages_read_user_content). Web: vistas por nota — sin integración en este sistema._
 _Con menos de 5 piezas por grupo no se saca conclusión (franja, día o categoría)._
 
 ## Shorts en Radio del Centro (memoria de 5-7 días)
 
-procesado: 54 · subido, se verifica en la pasada siguiente: 15
+procesado: 62 · subido, se verifica en la pasada siguiente: 11
 
 ## Controles (sin tocar código)
 
