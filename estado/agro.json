@@ -24341,66 +24341,6 @@
   },
   "elegidas": [
     {
-      "id": "bef3075422b8",
-      "cuando": "2026-12-08T18:35-03:00",
-      "titulo_original": "Radiografía REM 2026: el desafío del maíz, las fallas de control y el costo real de proteger los cultivos",
-      "descripcion": "Aapresid realizó una nueva edición de la encuesta REM, que arrojó múltiples datos relacionados con las principales malezas y plagas que afectan a la producción agrícola extensiva, cómo viene el uso de biológicos y los costos de hacer tratamientos.",
-      "fuente": "Infocampo",
-      "url": "https://www.infocampo.com.ar/radiografia-rem-2026-el-desafio-del-maiz-las-fallas-de-control-y-el-costo-real-de-proteger-los-cultivos/",
-      "titular": "Aapresid reveló los datos clave sobre malezas y plagas en cultivos extensivos",
-      "volanta": "Agricultura",
-      "score": {
-        "conversacion": 8,
-        "historia_concreta": 8,
-        "cercania_pba": 12,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 53,
-        "commercial_score": 40,
-        "subtema": "agro",
-        "tema": "malezas y plagas",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Los costos y problemas de control de malezas interesan al productor, pero el informe es muy general.",
-        "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          59,
-          48
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-08T18:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "a463aada-454b-4930-8a7d-264829ab10d0",
-          "slug": "aapresid-presento-la-radiografia-2026-de-malezas-y-plagas-en-b07d8e",
-          "url": "https://www.diariolacampaña.com.ar/n/aapresid-presento-la-radiografia-2026-de-malezas-y-plagas-en-b07d8e",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18104374700191344",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bef3075422b8_portada.jpg"
-    },
-    {
       "id": "5cca763647a5",
       "cuando": "2026-12-08T19:40-03:00",
       "titulo_original": "El primer secretario de Agricultura de Javier Milei reconoció que el gobierno tuvo cero mérito en la cosecha récord: “Sólo llovió”, admitió Fernando Vilella",
@@ -32115,46 +32055,9 @@
       "cuando": "2026-12-15T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-16T18:26:56-03:00",
+  "actualizado": "2026-12-16T19:00:22-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-08T19:00:00-03:00": {
-      "dia": "2026-12-08",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué tanda de quesos salió primero?",
-          "opciones": [],
-          "publico": "lacteos",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "17930404722448062"
-            },
-            "facebook": {
-              "id": "903399129497933"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "17930404722448062"
-              },
-              "facebook": {
-                "id": "903399129497933"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-08T19:05:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -34670,6 +34573,43 @@
       "publicado": {
         "instagram": {
           "id": "17984222934137732"
+        }
+      }
+    },
+    "2026-12-16T19:00:00-03:00": {
+      "dia": "2026-12-16",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué queso estás armando en la fábrica?",
+          "opciones": [],
+          "publico": "lacteos",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18111994073098527"
+            },
+            "facebook": {
+              "id": "1716148086907834"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18111994073098527"
+              },
+              "facebook": {
+                "id": "1716148086907834"
+              }
+            }
+          ]
         }
       }
     }
