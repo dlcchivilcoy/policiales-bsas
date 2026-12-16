@@ -28079,7 +28079,7 @@
       "cuando": "2026-12-14T19:40-03:00"
     }
   ],
-  "actualizado": "2026-12-16T08:06:48-03:00",
+  "actualizado": "2026-12-16T08:22:11-03:00",
   "tema_ultimo": "grafito",
   "historias": {
     "2026-12-08T09:30:00-03:00": {
@@ -32159,6 +32159,46 @@
         "mercado": "Rosario",
         "unidad": "por tonelada",
         "condicion": "pizarra: entrega inmediata, pago contado, zona Rosario"
+      },
+      "2026-12-14": {
+        "fecha": "2026-12-14",
+        "productos": {
+          "trigo": {
+            "ars": 340200.0,
+            "usd": 210.0,
+            "estimado": false,
+            "direccion": "sube"
+          },
+          "maiz": {
+            "ars": 292000.0,
+            "usd": 180.25,
+            "estimado": false,
+            "direccion": "sube"
+          },
+          "girasol": {
+            "ars": 623700.0,
+            "usd": 385.0,
+            "estimado": true,
+            "direccion": "baja"
+          },
+          "soja": {
+            "ars": 565000.0,
+            "usd": 348.77,
+            "estimado": false,
+            "direccion": "baja"
+          },
+          "sorgo": {
+            "ars": 299700.0,
+            "usd": 185.0,
+            "estimado": true,
+            "direccion": "igual"
+          }
+        },
+        "tc": 1620.0,
+        "fuente": "Cámara Arbitral de Cereales de Rosario",
+        "mercado": "Rosario",
+        "unidad": "por tonelada",
+        "condicion": "pizarra: entrega inmediata, pago contado, zona Rosario"
       }
     },
     "bna": {
@@ -32665,6 +32705,20 @@
           "compra": 1620.0,
           "venta": 1629.0
         }
+      },
+      "2026-12-15": {
+        "fuente": "Banco Nación",
+        "hora": "17:00",
+        "billete": {
+          "fecha": "2026-12-15",
+          "compra": 1600.0,
+          "venta": 1650.0
+        },
+        "divisa": {
+          "fecha": "2026-12-15",
+          "compra": 1616.0,
+          "venta": 1625.0
+        }
       }
     },
     "a3500": {
@@ -32843,6 +32897,10 @@
       "2026-12-14": {
         "fecha": "2026-12-14",
         "valor": 1629.4082
+      },
+      "2026-12-15": {
+        "fecha": "2026-12-15",
+        "valor": 1627.9758
       }
     },
     "chicago_soja": {
@@ -33096,7 +33154,11 @@
       },
       "2026-12-15": {
         "fecha": "2026-12-15",
-        "usd_t": 456.8
+        "usd_t": 455.8
+      },
+      "2026-12-16": {
+        "fecha": "2026-12-16",
+        "usd_t": 455.6
       }
     },
     "chicago_maiz": {
@@ -33350,7 +33412,11 @@
       },
       "2026-12-15": {
         "fecha": "2026-12-15",
-        "usd_t": 174.9
+        "usd_t": 174.7
+      },
+      "2026-12-16": {
+        "fecha": "2026-12-16",
+        "usd_t": 172.9
       }
     },
     "chicago_trigo": {
@@ -33604,7 +33670,11 @@
       },
       "2026-12-15": {
         "fecha": "2026-12-15",
-        "usd_t": 202.4
+        "usd_t": 206.8
+      },
+      "2026-12-16": {
+        "fecha": "2026-12-16",
+        "usd_t": 203.8
       }
     }
   },
@@ -34576,6 +34646,35 @@
         },
         "facebook": {
           "id": "1189782070223773"
+        },
+        "colab": {
+          "estado": "pendiente",
+          "detalle": "la invitación todavía no aparece"
+        }
+      }
+    },
+    "2026-12-16T08:15:00-03:00": {
+      "dia": "2026-12-16",
+      "placas": [
+        "portada",
+        "mapa",
+        "pueblos",
+        "alerta",
+        "clima",
+        "granos",
+        "dolar",
+        "chicago",
+        "cierre"
+      ],
+      "formato": "animado",
+      "gancho": "Alerta amarilla por tormentas en la zona",
+      "publicado": {
+        "instagram": {
+          "id": "18137146105805761",
+          "formato": "historia"
+        },
+        "facebook": {
+          "id": "969472716103421"
         },
         "colab": {
           "estado": "pendiente",
