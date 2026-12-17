@@ -25031,62 +25031,6 @@
   },
   "elegidas": [
     {
-      "id": "29ab2d1a2766",
-      "cuando": "2026-12-09T14:01-03:00",
-      "titulo_original": "Sara Fernández, la mujer que aprendió todos los oficios del campo y hasta llegó a armar su propia comparsa de esquila",
-      "descripcion": "Sara Fernández nació y se crió en Río Chico, Río Negro, en una familia dedicada a la ganadería ovina y caprina. Aprendió a recorrer el campo, manejar los animales y esquilar, pero también se capacitó como acondicionadora de lana y mohair. En 2022 cumplió el sueño de formar una comparsa de esquila ju",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/sara-fernandez-la-mujer-que-aprendio-todos-los-oficios-del-campo-y-hasta-llego-a-armar-su-propia-comparsa-de-esquila/",
-      "titular": "Sara Fernández armó su comparsa de esquila en Río Negro",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 20,
-        "cercania_pba": 5,
-        "interes_productores": 10,
-        "impacto_economico": 3,
-        "cercania_argentina": 5,
-        "potencial_reel": 5,
-        "ai_score": 70,
-        "commercial_score": 70,
-        "subtema": "ganaderia",
-        "tema": "esquila ovina",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Hermosa historia de vida sobre Sara Fernández y su comparsa de esquila en Río Negro; gran potencial humano.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-09T14:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "a6663326-bf62-4222-b3ec-d7bf178c4493",
-          "slug": "la-historia-de-sara-fernandez-y-su-comparsa-de-esquila-familiar-524ccb",
-          "url": "https://www.diariolacampaña.com.ar/n/la-historia-de-sara-fernandez-y-su-comparsa-de-esquila-familiar-524ccb",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18085483703721559",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_29ab2d1a2766_portada.jpg"
-    },
-    {
       "id": "dfa2134bc66c",
       "cuando": "2026-12-09T16:30-03:00",
       "titulo_original": "El Niño: qué es, cómo afecta a la Argentina y por qué puede provocar más lluvias e inundaciones",
@@ -32089,46 +32033,9 @@
       "cuando": "2026-12-16T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-17T13:21:47-03:00",
+  "actualizado": "2026-12-17T14:01:07-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-09T14:00:00-03:00": {
-      "dia": "2026-12-09",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué animal te hizo renegar en la tranquera?",
-          "opciones": [],
-          "publico": "peones",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18369571456219767"
-            },
-            "facebook": {
-              "id": "2587782748393143"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18369571456219767"
-              },
-              "facebook": {
-                "id": "2587782748393143"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-09T14:40:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -34803,6 +34710,43 @@
       "publicado": {
         "instagram": {
           "id": "18101228702125571"
+        }
+      }
+    },
+    "2026-12-17T14:00:00-03:00": {
+      "dia": "2026-12-17",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué lote estás recorriendo primero?",
+          "opciones": [],
+          "publico": "peones",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18125380930952288"
+            },
+            "facebook": {
+              "id": "1498373881621559"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18125380930952288"
+              },
+              "facebook": {
+                "id": "1498373881621559"
+              }
+            }
+          ]
         }
       }
     }
