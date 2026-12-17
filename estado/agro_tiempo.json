@@ -311,18 +311,27 @@
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "dia": "2026-12-16",
+      "tipo": "lluvia_horas",
+      "cuando": "2026-12-16T21:05-03:00",
+      "motivo": "12 mm previstos en 24 h",
+      "publicado": {
+        "facebook": {
+          "omitido": "ya hubo un reel de lluvia en Facebook en las últimas 30 h"
+        },
+        "instagram": {
+          "id": "17979781002194472",
+          "portada": "propia"
+        }
+      },
+      "redes": [
+        "instagram"
+      ]
     }
   ],
   "registro": {
-    "2026-12-12T23": {
-      "Chivilcoy": 0.0,
-      "Moquehuá": 0.0,
-      "Gorostiaga": 0.0,
-      "Ramón Biaus": 0.0,
-      "San Sebastián": 0.0,
-      "Emilio Ayarza": 0.0,
-      "La Rica": 0.0
-    },
     "2026-12-13T00": {
       "Chivilcoy": 0.0,
       "Moquehuá": 0.0,
@@ -1161,7 +1170,7 @@
       "La Rica": 0.0
     },
     "2026-12-17T01": {
-      "Chivilcoy": 0.4,
+      "Chivilcoy": 0.0,
       "Moquehuá": 0.0,
       "Gorostiaga": 0.0,
       "Ramón Biaus": 0.0,
@@ -1170,20 +1179,20 @@
       "La Rica": 0.0
     },
     "2026-12-17T02": {
-      "Chivilcoy": 0.7,
-      "Moquehuá": 0.3,
-      "Gorostiaga": 0.5,
-      "Ramón Biaus": 0.5,
-      "San Sebastián": 0.1,
-      "Emilio Ayarza": 0.4,
-      "La Rica": 0.6
+      "Chivilcoy": 0.0,
+      "Moquehuá": 0.0,
+      "Gorostiaga": 0.0,
+      "Ramón Biaus": 0.0,
+      "San Sebastián": 0.0,
+      "Emilio Ayarza": 0.0,
+      "La Rica": 0.0
     },
     "2026-12-17T03": {
       "Chivilcoy": 0.0,
       "Moquehuá": 0.0,
       "Gorostiaga": 0.0,
       "Ramón Biaus": 0.0,
-      "San Sebastián": 0.2,
+      "San Sebastián": 0.0,
       "Emilio Ayarza": 0.0,
       "La Rica": 0.0
     },
@@ -1195,10 +1204,19 @@
       "San Sebastián": 0.0,
       "Emilio Ayarza": 0.0,
       "La Rica": 0.0
+    },
+    "2026-12-17T05": {
+      "Chivilcoy": 0.0,
+      "Moquehuá": 0.0,
+      "Gorostiaga": 0.0,
+      "Ramón Biaus": 0.0,
+      "San Sebastián": 0.0,
+      "Emilio Ayarza": 0.0,
+      "La Rica": 0.0
     }
   },
   "banco_usados": {
-    "bv_lluvia_01.mp4": "2026-12-12T06:05-03:00",
+    "bv_lluvia_01.mp4": "2026-12-16T21:05-03:00",
     "bv_lluvia_02.mp4": "2026-12-13T06:05-03:00",
     "bv_lluvia_03.mp4": "2026-12-14T07:05-03:00",
     "bv_inundacion_01.mp4": "2026-12-10T07:05-03:00"
