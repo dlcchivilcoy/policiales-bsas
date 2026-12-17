@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T02:34:44.000Z",
+  "actualizado": "2026-12-17T02:02:20.000Z",
   "eventos": [
     {
       "id": "policiales:https://www.chacabuquero.com.ar/2026/12/hubo-un-procedimiento-policial-en.html",
@@ -163,6 +163,30 @@
       "volanta": "Robo en Chacabuco",
       "categoria": "robo",
       "distancia_km": 50.1,
+      "radio_ok": true,
+      "plataformas": [
+        "x",
+        "tiktok"
+      ]
+    },
+    {
+      "id": "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html",
+      "origen": "policiales",
+      "tipo": "video",
+      "generado": "2026-12-17T02:02:20.000Z",
+      "titulo": "Feroz incendio en el quincho de una quinta cerca de las rutas 5 y 46",
+      "descripcion": "Un cortocircuito habría provocado el fuego en una propiedad ubicada sobre la calle Ecuador. Dos dotaciones de bomberos trabajaron en el lugar.",
+      "texto_tiktok": "Un incendio se desató durante la tarde del miércoles en una quinta situada sobre la calle Ecuador, muy cerca del puente que conecta las rutas 5 y 46.\n\nLas llamas afectaron principalmente el sector del quincho de la propiedad perteneciente a la familia Delgado.\n\nDos dotaciones de Bomberos Voluntarios acudieron con rapidez al lugar para contener el foco ígneo y evitar que el fuego se extendiera hacia otras zonas de la finca.\n\nDe acuerdo con las primeras evaluaciones, el siniestro se habría originado a raíz de un cortocircuito.\n\nPor el momento no se informaron mayores precisiones acerca de la dimensión total de los daños materiales registrados en el predio.\n\n📲 Más noticias de Bragado en www.diariolacampaña.com.ar\n\n#Bragado #Incendio #BomberosVoluntarios #BuenosAires",
+      "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_04_bragado_feroz-incendio-en-el-quincho-d.mp4",
+      "duracion_seg": 13.0,
+      "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-un-cortocircuito-provoco-un-incendio-en-el-quincho-de-edb519",
+      "youtube_url": "https://youtube.com/shorts/ZLxxx6SbMuM",
+      "prioridad": 6,
+      "urgente": false,
+      "localidad": "Bragado",
+      "volanta": "Incendio en Bragado",
+      "categoria": "incendio",
+      "distancia_km": 49.3,
       "radio_ok": true,
       "plataformas": [
         "x",
