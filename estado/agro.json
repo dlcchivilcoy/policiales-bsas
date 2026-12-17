@@ -26121,62 +26121,6 @@
   },
   "elegidas": [
     {
-      "id": "afb1e92b13db",
-      "cuando": "2026-12-09T18:35-03:00",
-      "titulo_original": "Se acelera la venta de vacas en los tambos: El clima y la crisis de rentabilidad empujan el descarte y potencian la concentración lechera",
-      "descripcion": "El negocio lechero atraviesa otro momento complicado que potencia síntomas que ya venía evidenciando la producción: tambos cada vez más grandes que se van quedando con las vacas más productivas, a las que se les sacan más litros de leche por día. Si bien la cantidad de tambos continúa disminuyendo a",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/se-acelera-la-venta-de-vacas-en-los-tambos-el-clima-y-la-crisis-de-rentabilidad-empujan-el-descarte-y-potencian-la-concentracion-lechera/",
-      "titular": "Caen los tambos y se acelera el descarte de vacas lecheras",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 13,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 69,
-        "commercial_score": 60,
-        "subtema": "ganaderia",
-        "tema": "tambos",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "La crisis en los tambos y la venta de vacas toca de cerca a los productores tamberos de la cuenca.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": true
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-09T18:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "fc124a05-b068-4a5b-b849-d1d4330c85c5",
-          "slug": "se-acelera-el-descarte-de-vacas-lecheras-y-cae-la-cantidad-de-210299",
-          "url": "https://www.diariolacampaña.com.ar/n/se-acelera-el-descarte-de-vacas-lecheras-y-cae-la-cantidad-de-210299",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "17950249548364273",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_afb1e92b13db_portada.jpg"
-    },
-    {
       "id": "40222f830941",
       "cuando": "2026-12-09T19:40-03:00",
       "titulo_original": "Las lluvias se concentrarán sobre “un área en forma de herradura” durante los próximos días",
@@ -33470,50 +33414,9 @@
       "cuando": "2026-12-16T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-17T18:25:34-03:00",
+  "actualizado": "2026-12-17T19:00:22-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-09T19:00:00-03:00": {
-      "dia": "2026-12-09",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cómo viene la entrada de hacienda?",
-          "opciones": [
-            "Mucho",
-            "Normal",
-            "Poco"
-          ],
-          "publico": "consignatarios",
-          "via": "lista",
-          "publicado": {
-            "instagram": {
-              "id": "18084230534735581"
-            },
-            "facebook": {
-              "id": "1145060641663512"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18084230534735581"
-              },
-              "facebook": {
-                "id": "1145060641663512"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-09T19:05:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -36258,6 +36161,47 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2026-12-17T19:00:00-03:00": {
+      "dia": "2026-12-17",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cómo estuvo el último remate de hacienda?",
+          "opciones": [
+            "Muy bien",
+            "Normal",
+            "Flojo"
+          ],
+          "publico": "consignatarios",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18143263300632607"
+            },
+            "facebook": {
+              "id": "29367513876251527"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18143263300632607"
+              },
+              "facebook": {
+                "id": "29367513876251527"
+              }
+            }
+          ]
+        }
       }
     }
   },
