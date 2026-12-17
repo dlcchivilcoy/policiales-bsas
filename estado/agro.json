@@ -20703,6 +20703,26 @@
       "urgente": false,
       "potencial_carrusel": 7,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "80d3ff60be109513": {
+      "conversacion": 22,
+      "historia_concreta": 15,
+      "cercania_pba": 20,
+      "interes_productores": 15,
+      "impacto_economico": 9,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 90,
+      "commercial_score": 85,
+      "subtema": "agro",
+      "tema": "clima tormentas",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Alerta de tormentas fuertes y calor extremo en la región pampeana que preocupa a productores.",
+      "tema_doc": "clima",
+      "urgente": true,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -22068,7 +22088,9 @@
       "https://argentina.gob.ar/noticias/verificacion-transporte-de-agroalimentos-vegetales-y-ganado-en-pie-en-rutas-de-la-pampa-y": "2026-12-16",
       "https://argentina.gob.ar/noticias/entre-rios-promocion-de-la-sanidad-citricola-y-de-la-prevencion-del-hlb-en-concordia": "2026-12-16",
       "https://lamanana.com.ar/roque-perez-suma-tractores-y-acoplados-para-la-recoleccion-de-residuos-voluminosos": "2026-12-16",
-      "https://lavozdebragado.com.ar/alambrados-virtuales-llego-a-la-argentina-una-tecnologia-que-permite-manejar-el-ganado-desde-el-celular": "2026-12-16"
+      "https://lavozdebragado.com.ar/alambrados-virtuales-llego-a-la-argentina-una-tecnologia-que-permite-manejar-el-ganado-desde-el-celular": "2026-12-16",
+      "https://infocampo.com.ar/cosecha-fiscal-el-estado-se-sigue-llevando-6-de-cada-10-pesos-de-la-renta-del-campo": "2026-12-16",
+      "https://lanacion.com.ar/economia/campo/el-nino-el-verano-comenzara-con-fuertes-tormentas-de-mas-de-100-milimetros-y-temperaturas-de-hasta-nid16122026": "2026-12-16"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -23432,7 +23454,9 @@
       "verificacion a transporte de agroalimentos vegetales y ganado en pie en rutas de la pampa y san luis": "2026-12-16",
       "entre rios promocion de la sanidad citricola y de la prevencion del hlb en concordia": "2026-12-16",
       "roque perez suma tractores y acoplados para la recoleccion de residuos voluminosos": "2026-12-16",
-      "alambrados virtuales llego a la argentina una tecnologia que permite manejar el ganado desde el celular": "2026-12-16"
+      "alambrados virtuales llego a la argentina una tecnologia que permite manejar el ganado desde el celular": "2026-12-16",
+      "cosecha fiscal el estado se sigue llevando 6 de cada 10 pesos de la renta del campo": "2026-12-16",
+      "el nino el verano comenzara con fuertes tormentas de mas de 100 milimetros y temperaturas de hasta 40 c": "2026-12-16"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -24796,7 +24820,9 @@
       "b446f0cc36d09e44": "2026-12-16",
       "2afccdcf7babdd1c": "2026-12-16",
       "828dfed7e077f90b": "2026-12-16",
-      "512e670938a77bde": "2026-12-16"
+      "512e670938a77bde": "2026-12-16",
+      "f21b91ba2b509234": "2026-12-16",
+      "80d3ff60be109513": "2026-12-16"
     }
   },
   "elegidas": [
@@ -28064,6 +28090,62 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_d3dbbe9c91c8_portada.jpg"
+    },
+    {
+      "id": "46090e014059",
+      "cuando": "2026-12-16T21:35-03:00",
+      "titulo_original": "El Niño: el verano comenzará con fuertes tormentas, de más de 100 milímetros, y temperaturas de hasta 40°C",
+      "descripcion": "La Bolsa de Cereales de Buenos Aires anticipó importantes lluvias en distintas zonas de la región pampeana; hacia fin de año se espera el ingreso de un nuevo frente",
+      "fuente": "LA NACION Campo",
+      "url": "https://www.lanacion.com.ar/economia/campo/el-nino-el-verano-comenzara-con-fuertes-tormentas-de-mas-de-100-milimetros-y-temperaturas-de-hasta-nid16122026/",
+      "titular": "Lluvias de hasta 150 milímetros y calor extremo recibirán el verano",
+      "volanta": "Clima",
+      "score": {
+        "conversacion": 22,
+        "historia_concreta": 15,
+        "cercania_pba": 20,
+        "interes_productores": 15,
+        "impacto_economico": 9,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 90,
+        "commercial_score": 85,
+        "subtema": "agro",
+        "tema": "clima tormentas",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Alerta de tormentas fuertes y calor extremo en la región pampeana que preocupa a productores.",
+        "tema_doc": "clima",
+        "urgente": true,
+        "potencial_carrusel": 8,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-16T21:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "cdabcc6f-6c9a-48f8-b98a-f29e07f52d5a",
+          "slug": "el-verano-arranca-con-tormentas-de-hasta-150-milimetros-y-56a01b",
+          "url": "https://www.diariolacampaña.com.ar/n/el-verano-arranca-con-tormentas-de-hasta-150-milimetros-y-56a01b",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "17919295713493211",
+          "diapositivas": 5
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_46090e014059_portada.jpg"
     }
   ],
   "pendientes": [
@@ -32651,46 +32733,9 @@
       "cuando": "2026-12-15T12:05-03:00"
     }
   ],
-  "actualizado": "2026-12-16T21:04:51-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-16T21:48:29-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-08T21:45:00-03:00": {
-      "dia": "2026-12-08",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué arreglo te tocó arrancar primero?",
-          "opciones": [],
-          "publico": "talleres",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18064827563803187"
-            },
-            "facebook": {
-              "id": "3054859728222804"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18064827563803187"
-              },
-              "facebook": {
-                "id": "3054859728222804"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-08T22:10:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -40517,7 +40562,9 @@
     "cac07a0971c8": "2026-12-16T19:40",
     "dc657ae6c4c6": "2026-12-16T19:40",
     "922d75fca452": "2026-12-16T19:40",
-    "18235b1f1231": "2026-12-16T19:40"
+    "18235b1f1231": "2026-12-16T19:40",
+    "46090e014059": "2026-12-16T21:35",
+    "b37bb36abe29": "2026-12-16T17:45"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
