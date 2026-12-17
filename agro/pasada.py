@@ -44,6 +44,7 @@ from agro import guion as GU  # noqa: E402
 from agro import imagen as IMG  # noqa: E402
 from agro import informe as INF  # noqa: E402
 from agro import portada as POR  # noqa: E402
+from agro import repetidos as RP  # noqa: E402
 from agro import reel_clima as RC  # noqa: E402
 from agro import scoring as SC  # noqa: E402
 from agro import seleccion as SE  # noqa: E402
@@ -370,9 +371,12 @@ def pasada(max_piezas: int = 0, con_reel: bool = True, horas: int = 48, log=prin
 
     log(f"3) Agrupando {len(nuevas)} nuevas (palabras + IA)")
     limite = (ahora - timedelta(days=DIAS_REPETIDA)).isoformat()
-    previas = [{"id": p["id"], "titulo": p["titulo_original"], "descripcion": p.get("descripcion", ""),
-                "fuente": p.get("fuente", ""), "url": p.get("url", "")}
-               for p in mem.get("elegidas", []) if p.get("cuando", "") >= limite and p.get("formato") != "clima"]
+    if RP.activo():                                    # 16/12/2026: también contra los virales y los de prueba
+        previas = RP.de_noticias(mem, ahora, DIAS_REPETIDA) + RP.de_virales(mem, ahora, DIAS_REPETIDA)
+    else:
+        previas = [{"id": p["id"], "titulo": p["titulo_original"], "descripcion": p.get("descripcion", ""),
+                    "fuente": p.get("fuente", ""), "url": p.get("url", "")}
+                   for p in mem.get("elegidas", []) if p.get("cuando", "") >= limite and p.get("formato") != "clima"]
     # Las pendientes (buenas que no entraron en una corrida anterior) también cuentan: si una nueva
     # cuenta lo mismo, ya está representada y espera su turno.
     lim_pend = (ahora - timedelta(hours=PENDIENTE_HORAS)).isoformat()

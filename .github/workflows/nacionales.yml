@@ -117,6 +117,7 @@ jobs:
           NAC_PRUEBA_YT: ${{ vars.NAC_PRUEBA_YT }}
           NAC_PRUEBA_YT_DESDE: ${{ vars.NAC_PRUEBA_YT_DESDE }}
           NAC_PRUEBA_FB_NOCHE: ${{ vars.NAC_PRUEBA_FB_NOCHE }}
+          NAC_PRUEBA_FB_FOTO: ${{ vars.NAC_PRUEBA_FB_FOTO }}
           NAC_PRUEBA_NOCHE_EXTRA: ${{ vars.NAC_PRUEBA_NOCHE_EXTRA }}
           VIDEO_SIN_PLACA_MEDIO: ${{ vars.VIDEO_SIN_PLACA_MEDIO }}
           IG_PRUEBA_POR_DIA: ${{ vars.IG_PRUEBA_POR_DIA }}

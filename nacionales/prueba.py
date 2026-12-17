@@ -516,9 +516,21 @@ def prueba_a_facebook(grupo: str = "") -> bool:
     return (os.environ.get("NAC_PRUEBA_FB") or "1").strip() != "0"
 
 
-def publicar_facebook(pieza: dict, caption: str, lugar=None, publicar_fn=None) -> dict:
-    """El mismo reel en la página de Facebook, con el texto de Instagram. Respeta el tope de reels de la página
-    en 24 h (el mismo que usa el publicador). Una falla de Facebook no toca lo de Instagram."""
+def fb_como_foto() -> bool:
+    """16/12/2026 (pedido del editor): en Facebook el policial de prueba sale como FOTO, con la misma portada con
+    título que lleva el reel en Instagram y el texto debajo. En la página las fotos policiales tienen una mediana de
+    1.360 vistas y estos reels, unas 400. NAC_PRUEBA_FB_FOTO=0 vuelve al reel."""
+    return (os.environ.get("NAC_PRUEBA_FB_FOTO") or "1").strip() != "0"
+
+
+def publicar_facebook(pieza: dict, caption: str, lugar=None, publicar_fn=None, foto_fn=None) -> dict:
+    """El hecho en la página de Facebook, con el texto de Instagram: la foto con la portada del reel o, sin portada,
+    el mismo reel. Solo el reel respeta el tope de reels de la página en 24 h (el mismo que usa el publicador).
+    Una falla de Facebook no toca lo de Instagram."""
+    video = Path((pieza.get("video") or {}).get("archivo") or "")
+    pieza_foto = dict(pieza, descripcion_tiktok=caption, formato="reel")
+    if fb_como_foto() and PUB.foto_para_facebook(pieza_foto, video):
+        return PA._resultado(foto_fn or PUB.publicar_foto_facebook, pieza_foto, video, "")
     lugar = (lugar or PUB._lugar_en_facebook)()
     if lugar and lugar[0] >= lugar[1]:
         return {"estado": "cupo", "detalle": f"la página ya tiene {lugar[0]} reels en 24 h (tope {lugar[1]})"}

@@ -357,12 +357,94 @@ def _bajar_todo(log=print) -> list:
     return salida
 
 
-def candidatas(ahora: datetime, notas=None, mem: dict = None, log=print, bonus=None) -> list:
+# ─── El orden de los reels de PRUEBA (16/12/2026) ────────────────────────────────────────────────────────────
+# El editor: «priorizar abigeato, sucesos rurales e historias de gente, y mercados para el final». De los 13 primeros
+# reels de prueba casi todos fueron de mercados y producción (mediana 196 vistas) y el único de abigeato hizo 906. Por
+# eso: 0 = policial del campo, 1 = suceso del campo, historia de gente o viral del campo, 2 = lo demás del campo, 3 = mercados,
+# siembra, empresas, leyes e informes técnicos (solo si no hay otra cosa). AGRO_PRUEBA_SUCESOS=0 vuelve al de antes.
+HORAS_SUCESO = 72      # los policiales del campo son pocos: se buscan en tres días y no en 36 horas
+SUCESO = re.compile(
+    r"\b(abigeato|cuatrer\w*|explota(dos|das|cion laboral)|trabajo esclavo|trata de personas|confinad\w*|"
+    r"rescat\w*|evacuad\w*|aislad\w*|atrapad\w*|desaparecid\w*|perdieron todo|arras\w+|destruy\w+|destroz\w+|"
+    r"incendi\w*|rayo|tornado|ataque de|atacad\w*|denunci\w*|protest\w*|reclam\w*|fumig\w*|inseguridad|"
+    r"patruller\w*|usurp\w*|desaloj\w*|temporal|granizo|danos|derrib\w+|herid\w+|murio|murieron|muert[eo]s?|"
+    r"perdidas millonarias|a juicio|en juicio|no puede ingresar|anegad\w*|metro de agua|furtiv\w*)\b")
+GENTE = re.compile(
+    r"\b(a los \d{2} anos|con \d{2,3} anos|tiene \d{2} anos|\d{2,3} anos,|jinete\w*|abuel\w*|familia (tamber|rural|"
+    r"productora|de productores)\w*|tamber[oa]s?|peon(es)?|pone en marcha su|no heredo|empezo de cero|su historia|"
+    r"historia de vida|vive en el campo|vivir en el campo|se fue al campo|dejo (todo|la ciudad)|maestr[oa] rural|"
+    r"escuela rural|escuela agraria|pagar sueldos|trabajador(es)? rural(es)?|la mujer que|el hombre que|"
+    r"aprendio todos los oficios|dos hermanos|tres hermanos|con su nombre)\b")
+# Lo que publican los medios del campo y no pasa por las palabras firmes de nivel() («Encontraron a cuatro peones
+# confinados», «Murieron 150 cerdos»): con una de estas en el título alcanza; después la IA mira que sea del campo.
+RURAL = re.compile(
+    r"\b(campos?|rural(es)?|tambos?|hacienda|peon(es)?|cerdos?|vacas?|vacunos?|toros?|terneros?|ovejas?|caballos?|"
+    r"hectareas|productor(a|es|as)?|quintas?|cosechadoras?|tractor(es)?|silos?|silobolsas?|esquila|chacras?|estancias?|"
+    r"colmenas?|apicultor(a|es)?)\b")
+FLOJO = re.compile(
+    r"\b(margen(es)?|rentabilidad|campana|superficie|hectareas sembradas|siembra|proyecta\w*|proyeccion\w*|estiman?|"
+    r"comision europea|mercosur|biocombustible\w*|gobernadores|camara de|jornada\w*|congreso|presidente de la|"
+    r"asumio|inaugur\w*|sede|subsidio\w*|fondos|vacunacion|esquema|drones|tecnologia|consejos|claves|"
+    r"recomendacion\w*|manejo|genetica|maleza\w*|milei|lula|diputados|renta|mercados?|chicago|precios?|consumo|"
+    r"faena|industria\w*|agroindustria\w*|superavit|perspectivas|expoagro|charla\w*|promocion|sensibilizacion|"
+    r"verificacion|prevenir|prevencion|presentan?|organigrama|empresa|acuerdo comercial|negocios?|exportacion\w*|"
+    r"exportador\w*|rendimiento|inversion\w*|parque industrial|estado se|ensayos?|semillas?|curso|capacitacion|salarios?)\b")
+
+
+def prueba_sucesos() -> bool:
+    import os
+    return (os.environ.get("AGRO_PRUEBA_SUCESOS") or "1").strip() != "0"
+
+
+def nivel_prueba(nota: dict) -> int | None:
+    """El nivel de un reel de prueba: 0 a 3 (arriba), o None si la nota no es del campo. Un reclamo o una denuncia que habla
+    de mercados o de leyes sigue siendo de mercados."""
+    n = nivel(nota)
+    if n is None:
+        if (nota.get("categoria") or "") != "campo" or not RURAL.search(_norm(nota.get("titulo") or "")):
+            return None
+        from agro import fuentes as FU
+        todo = f"{nota.get('titulo') or ''}. {nota.get('resumen') or ''}"
+        if (re.search(NO_CAMPO, _sin_tildes(todo)) or EXTERIOR_URL.search(nota.get("url") or "")
+                or FU.policial_fuera_del_campo(todo)):
+            return None
+        n = 2
+    texto = _norm(f"{nota.get('titulo') or ''}. {nota.get('resumen') or ''}")
+    titulo = _norm(nota.get("titulo") or "")
+    if n == 0:
+        # «Tierra del Fuego» o un mercado que «se incendió» en el resumen no hacen un policial: lo tiene que decir
+        # algo más que eso.
+        from agro import fuentes as FU
+        if FU.POLICIAL.search(texto.replace("tierra del fuego", "")) and not FLOJO.search(titulo):
+            return 0
+        n = 2
+    if GENTE.search(titulo) and not (ECONOMIA.search(titulo) or re.search(r"\bsalarios?\b", titulo)):
+        return 1
+    if GENTE.search(texto) and not (ECONOMIA.search(titulo) or FLOJO.search(titulo)):
+        return 1
+    if SUCESO.search(titulo) and not (ECONOMIA.search(titulo) or FLOJO.search(titulo)):
+        return 1
+    if n == 1:
+        return 1
+    return 3 if (FLOJO.search(titulo) or ECONOMIA.search(titulo)) else 2
+
+
+def tandas(cands: list) -> list:
+    """Los reels de prueba se buscan por tandas: primero los sucesos y las historias de gente (con video o con foto),
+    después lo demás del campo y, si no hubo nada, los mercados. Así una nota de mercados con video no le gana a un
+    abigeato con foto."""
+    grupos = [[c for c in cands if c.get("nivel", 1) in k] for k in ((0, 1), (2,), (3,))]
+    return [g for g in grupos if g]
+
+
+def candidatas(ahora: datetime, notas=None, mem: dict = None, log=print, bonus=None, sucesos: bool = False) -> list:
     """Una por hecho, del campo, de las últimas HORAS y sin lo ya publicado (acá o en el feed): primero los policiales
     del campo, después los virales del campo, después cualquier nota del campo; dentro de cada nivel, las más
     compartidas. Cada una trae `otras_urls` (el mismo hecho en otros portales: ahí se busca el video si la elegida
-    no lo tiene)."""
+    no lo tiene). Con `sucesos` (los reels de prueba) el orden es el de nivel_prueba y los policiales del campo se
+    buscan en HORAS_SUCESO."""
     from nacionales import filtro as F
+    nivel_de = nivel_prueba if sucesos else nivel
     from nacionales import prueba as NP
     from nacionales import portales as PO
     if notas is None:
@@ -371,12 +453,13 @@ def candidatas(ahora: datetime, notas=None, mem: dict = None, log=print, bonus=N
     vistas = set((mem.get("virales") or {})) | {p.get("url") for p in mem.get("elegidas") or []}
     ts = ahora.timestamp()
     recientes = [n for n in notas if n.get("url") and n.get("titulo")
-                 and (not n.get("fecha") or ts - n["fecha"] <= HORAS * 3600)]
+                 and (not n.get("fecha") or ts - n["fecha"] <= HORAS * 3600
+                      or (sucesos and ts - n["fecha"] <= HORAS_SUCESO * 3600 and nivel_prueba(n) == 0))]
     salida = []
     for grupo in F.agrupar(recientes):
         if any(n["url"] in vistas for n in grupo):
             continue                                   # ese hecho ya salió
-        niveles = [nv for nv in (nivel(n) for n in grupo) if nv is not None]
+        niveles = [nv for nv in (nivel_de(n) for n in grupo) if nv is not None]
         if not niveles:
             continue
         if sin_economia() and all(es_economica(n) for n in grupo):
@@ -566,26 +649,33 @@ def pasada(publicar: bool, horario: datetime, log=print, publicador=None, carpet
         if notas is None:
             notas = PR.notas(ahora, log)
         bonus = PR.bonus(ahora)
-    cands = candidatas(ahora, notas, mem, log, bonus=bonus)
+    cands = candidatas(ahora, notas, mem, log, bonus=bonus, sucesos=prueba and prueba_sucesos())
     conteos["Notas del campo encontradas"] = len(cands)
     conteos["Policiales / virales / otras del campo"] = " / ".join(
-        str(sum(1 for c in cands if c.get("nivel", 1) == k)) for k in (0, 1, 2))
+        str(sum(1 for c in cands if c.get("nivel", 1) in k)) for k in ((0,), (1,), (2, 3)))
     log(f"   {len(cands)} hechos del campo en los portales (policiales {sum(1 for c in cands if c.get('nivel', 1) == 0)})")
     if cands:
         antes = len(cands)
         cands = (juez or juzgar)(cands, mem, log=log) if juez is not False else cands
         conteos["Del campo según la IA"] = f"{len(cands)} de {min(antes, REVISAR)}"
         log(f"   del campo según la IA: {len(cands)} de {min(antes, REVISAR)}")
-    con_foto = []
-    elegida = elegir(cands, carpeta, leer, bajar, log, con_foto=con_foto) if cands else None
+        antes = len(cands)
+        from agro import repetidos as RP               # 16/12/2026: ni lo que ya salió en la cuenta por otro lado
+        cands = RP.sin_repetir(cands, mem, ahora, usar_ia=juez is None, log=log)
+        conteos["Ya habían salido en la cuenta"] = antes - len(cands)
+    elegida, foto = None, None
     entrada = {"bloque": modo, "items": []}
-    foto = None
-    if not elegida and con_foto and foto_activa():
-        con_imagen = elegir_foto(con_foto, carpeta, bajar_foto, mirar, log)
-        if con_imagen:
-            n_f, ficha_f, foto = con_imagen
-            elegida = (n_f, ficha_f, None)
-            log(f"   sin video: reel con la foto original de «{(n_f.get('titulo') or '')[:70]}»")
+    for tanda in (tandas(cands[:REVISAR]) if prueba and prueba_sucesos() else [cands] if cands else []):
+        con_foto = []
+        elegida = elegir(tanda, carpeta, leer, bajar, log, con_foto=con_foto)
+        if not elegida and con_foto and foto_activa():
+            con_imagen = elegir_foto(con_foto, carpeta, bajar_foto, mirar, log)
+            if con_imagen:
+                n_f, ficha_f, foto = con_imagen
+                elegida = (n_f, ficha_f, None)
+                log(f"   sin video: reel con la foto original de «{(n_f.get('titulo') or '')[:70]}»")
+        if elegida:
+            break
     if not elegida:
         conteos["No se publicó"] = ("ninguna del campo trae video ni foto original usable" if foto_activa()
                                     else "ninguna trae video propio corto")
@@ -606,6 +696,7 @@ def pasada(publicar: bool, horario: datetime, log=print, publicador=None, carpet
             item = {"titular": g["titular"], "url": n["url"], "fuente": n.get("fuente"), "reel": reel.get("archivo"),
                     "duracion": reel.get("duracion"), "con": "video" if clip else "foto",
                     "titulo_original": (n.get("titulo") or "")[:200], "nivel": n.get("nivel"),
+                    "resumen": (n.get("resumen") or "")[:300],
                     "aprendido": n.get("aprendido") or []}
             entrada["items"].append(item)
             conteos["Reel"] = (f"{g['titular']} ({n.get('fuente')}, {reel.get('duracion', 0):.0f} s, "

@@ -217,5 +217,78 @@ r2 = VI.publicar_prueba(Path(__file__), "t", "", "z")
 chequear("prueba=True: contenedor de prueba y queda como instagram_prueba; sin eso, el viral común como siempre",
          vistos == [True, False] and r1 == {"instagram_prueba": {"id": "m1"}} and r2 == {"instagram": {"id": "m1"}})
 
+# ---- 16/12/2026: el mismo hecho, una sola vez en la cuenta ----
+from agro import dedup as DD  # noqa: E402
+from agro import repetidos as RP  # noqa: E402
+_mem = {"elegidas": [{"id": "e1", "cuando": "2026-12-14T07:00:00-03:00", "titulo_original":
+                      "Crónicas de campaña: la Bolsa subió la estimación de cosecha de trigo",
+                      "titular": "Trigo: elevan la cosecha nacional a 25,8 millones de toneladas", "descripcion": "",
+                      "url": "https://a/1"}],
+        "historias": {"2026-12-14T15:20:00-03:00": {"bloque": "prueba", "publicado": {"instagram_prueba": {"id": "1"}},
+                      "items": [{"url": "https://b/1", "titular": "Santiago del Estero: sequía y chicharrita achican los rodeos",
+                                 "titulo_original": "Ganadería en Santiago: menos forraje y rodeos más reducidos"}]},
+                      "2026-12-14T16:00:00-03:00": {"bloque": "viral", "publicado": {"omitido": "x"}, "items": []},
+                      "2026-12-01T16:00:00-03:00": {"bloque": "viral", "publicado": {}, "items": [
+                          {"url": "https://v/1", "titular": "Viejo"}]}}}
+_cs = [{"url": "https://c/1", "titulo": "El trigo alcanzaría su segunda mayor cosecha", "resumen": "Serían 25,8 millones de toneladas"},
+       {"url": "https://c/2", "titulo": "Sequía y chicharrita achican los rodeos en Santiago del Estero", "resumen": ""},
+       {"url": "https://c/3", "titulo": "Un violento temporal derribó silos y dejó un trabajador rural herido", "resumen": ""}]
+_q = RP.sin_repetir(_cs, _mem, ahora, usar_ia=False, log=lambda m: None)
+chequear("el hecho que ya salió (en la grilla o en otra prueba) no se repite; lo nuevo queda",
+         [c["url"] for c in _q] == ["https://c/3"])
+chequear("las noticias de la grilla se comparan con lo que salió por virales y pruebas (3 días, sin lo omitido)",
+         [p["url"] for p in RP.de_virales(_mem, ahora)] == ["https://b/1"])
+chequear("el mismo dato junta; un año o un número de dos cifras, no",
+         DD.cifras("25,8 millones en 2026 y 12 casos, 2.702 hectáreas") == {"25,8", "2.702"})
+os.environ["AGRO_REPETIDOS"] = "0"
+chequear("AGRO_REPETIDOS=0 lo apaga", len(RP.sin_repetir(_cs, _mem, ahora, usar_ia=False)) == 3)
+os.environ.pop("AGRO_REPETIDOS")
+
+# ---- 16/12/2026: primero los sucesos y la gente, los mercados al final ----
+_n = lambda t, r="": VI.nivel_prueba({"titulo": t, "resumen": r, "categoria": "campo", "url": "https://z/1"})  # noqa: E731
+chequear("0: policial del campo", _n("Detuvieron a cuatreros por robo de hacienda en un campo") == 0
+         and _n("Por el avance del abigeato, el ruralismo entrerriano reclama fiscalías especializadas") == 0)
+chequear("1: sucesos e historias de gente", all(_n(t) == 1 for t in (
+    "Murieron 150 cerdos tras un incendio y las pérdidas son millonarias",
+    "Encontraron a cuatro peones salteños confinados, sin agua ni comida, en quintas hortícolas",
+    "Un violento temporal dañó cultivos, derribó silos y dejó un trabajador rural herido",
+    "Sara Fernández, la mujer que aprendió todos los oficios del campo",
+    "Un solo patrullero operativo para vigilar 475.000 hectáreas")))
+chequear("3: mercados, siembra y actos", all(_n(t) == 3 for t in (
+    "Maíz y soja en Córdoba: cambia el mapa de siembra 2026/27",
+    "Los márgenes agrícolas de la soja siguen bajo presión",
+    "El trigo argentino proyecta exportaciones por 18 millones de toneladas",
+    "Ricardo Rey Silva asumió como nuevo presidente de la Asociación Agrícola Ganadera de La Pampa")))
+chequear("lo que no es del campo sigue afuera", _n("River ganó el clásico") is None
+         and VI.nivel_prueba({"titulo": "Murió un productor musical", "categoria": "sociedad"}) is None)
+_t = VI.tandas([{"nivel": 3, "u": 1}, {"nivel": 1, "u": 2}, {"nivel": 0, "u": 3}, {"nivel": 2, "u": 4}])
+chequear("se buscan por tandas: sucesos, lo demás, mercados", [[c["u"] for c in g] for g in _t] == [[2, 3], [4], [1]])
+_ns = [{"url": "https://m/1", "titulo": "Maíz y soja en Córdoba: cambia el mapa de siembra", "fecha": ts - 60, "fuente": "X",
+        "categoria": "campo", "imagen": "i"},
+       {"url": "https://m/2", "titulo": "Murieron 150 cerdos tras un incendio en un campo", "fecha": ts - 60, "fuente": "X",
+        "categoria": "campo", "imagen": "i"},
+       {"url": "https://m/3", "titulo": "Abigeato: robaron 30 vacas de un campo", "fecha": ts - 60 * 3600, "fuente": "X",
+        "categoria": "campo", "imagen": "i"}]
+_o = [c["url"] for c in VI.candidatas(ahora, _ns, {}, sucesos=True, log=lambda *a: None)]
+chequear("el orden de los de prueba; el abigeato entra hasta 72 h después", _o == ["https://m/3", "https://m/2", "https://m/1"])
+chequear("la grilla de virales sigue con sus 36 h", "https://m/3" not in
+         [c["url"] for c in VI.candidatas(ahora, _ns, {}, log=lambda *a: None)])
+_sub2 = []
+
+def _bajar_foto(u, d):
+    from PIL import Image
+    Image.effect_noise((1200, 900), 90).convert("RGB").save(d)
+    return d
+
+PA.MEMORIA_REAL.write_text("{}", encoding="utf-8")
+PR.pasada(True, datetime(2026, 12, 15, 12, 30, tzinfo=TZ), log=lambda m: None, carpeta=tmp / "p9", ahora=ahora, notas=_ns[:2],
+          leer=lambda u: {"video": "https://v.mp4" if u == "https://m/1" else "", "texto": "x", "imagen": "i"},
+          bajar=lambda u, d: Path(__file__), bajar_foto=_bajar_foto, mirar=lambda r: False,
+          generar=gen, armar_reel=arm, juez=lambda c, m, log=None: c,
+          publicador=lambda mp4, cap, por, marca: _sub2.append(cap) or {"instagram_prueba": {"id": "9"}})
+_e = list(json.loads(PA.MEMORIA_REAL.read_text(encoding="utf-8")).get("historias", {}).values())
+chequear("un suceso con foto le gana a los mercados con video", _e and _e[-1]["items"]
+         and _e[-1]["items"][0]["url"] == "https://m/2" and _e[-1]["items"][0]["con"] == "foto")
+
 print(f"\n{bien} bien, {mal} mal")
 sys.exit(1 if mal else 0)

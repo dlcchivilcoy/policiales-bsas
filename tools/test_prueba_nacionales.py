@@ -286,6 +286,20 @@ r_cupo = PR.publicar_facebook(_pz, "x", lugar=lambda: (25, 25), publicar_fn=lamb
 chequear("Facebook: con la página en el tope de 24 h no publica", r_cupo["estado"] == "cupo" and len(_vistos) == 1)
 r_err = PR.publicar_facebook(_pz, "x", lugar=lambda: None, publicar_fn=lambda *a: 1 / 0)
 chequear("Facebook: si falla queda anotado y no rompe", r_err["estado"] == "fallo")
+# 16/12/2026: con la portada del reel, en Facebook sale la FOTO con el texto de Instagram (y no usa el tope de reels)
+from PIL import Image as _Im  # noqa: E402
+_Im.new("RGB", (1080, 1920), (9, 9, 9)).save(_mp4.with_name("r_portada.jpg"))
+_ft = []
+r_ft = PR.publicar_facebook(_pz, "Texto IG", lugar=lambda: (25, 25), publicar_fn=lambda *a: _ft.append("reel"),
+                            foto_fn=lambda p, m, u: _ft.append(p["descripcion_tiktok"]) or {"id": "7"})
+chequear("Facebook: con portada sale como foto con el texto, aun con los reels en el tope",
+         r_ft.get("estado") == "ok" and r_ft.get("id") == "7" and _ft == ["Texto IG"])
+os.environ["NAC_PRUEBA_FB_FOTO"] = "0"
+_ft.clear()
+PR.publicar_facebook(_pz, "x", lugar=lambda: (5, 25), publicar_fn=lambda *a: _ft.append("reel") or {"id": "1"},
+                     foto_fn=lambda *a: _ft.append("foto"))
+chequear("NAC_PRUEBA_FB_FOTO=0 vuelve al reel", _ft == ["reel"])
+os.environ.pop("NAC_PRUEBA_FB_FOTO")
 os.environ["NAC_PRUEBA_FB"] = "0"
 chequear("NAC_PRUEBA_FB=0 lo apaga", not PR.prueba_a_facebook())
 os.environ.pop("NAC_PRUEBA_FB")

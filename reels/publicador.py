@@ -36,6 +36,7 @@ Lo que ya costo caro en el bot del diario y aca viene resuelto de entrada:
   silencio. Se espera a que el video diga que salio.
 """
 import argparse
+import io
 import json
 import os
 import re
@@ -838,15 +839,49 @@ def fb_con_foto() -> bool:
     return (os.environ.get("POL_FB_FOTO") or "1").strip() != "0"
 
 
+# 16/12/2026 (el editor: «los reels de policiales que se suben a facebook, o el formato de enlace de video, que
+# salgan como foto con descripción de texto, y la foto con portada de texto como los reels de prueba de ig»): lo que
+# no tiene placas de carrusel va con la PORTADA de su reel (reels/portada.py), recortada a 4:5, como la muestra el
+# feed de Instagram. Los policiales de la zona usan la tapa de su carrusel, como hasta ahora.
+PORTADA_45 = (0, 355, 1080, 1705)      # un poco más abajo que Instagram: un título de cuatro renglones llega a 1.625
+
+
+def foto_para_facebook(pieza: dict, mp4: Path) -> tuple:
+    """(nombre, bytes del .jpg) de la foto con el título del posteo, o () si la pieza no tiene ninguna."""
+    slides = slides_de(pieza, Path(mp4).parent)
+    if slides:
+        return Path(slides[0]).name, Path(slides[0]).read_bytes()
+    portada = portada_del_reel(pieza, mp4)
+    if not portada:
+        return ()
+    try:
+        from PIL import Image
+        with Image.open(portada) as im:
+            im = im.convert("RGB")
+            if im.size == (1080, 1920):
+                im = im.crop(PORTADA_45)
+            salida = io.BytesIO()
+            im.save(salida, "JPEG", quality=93)
+    except OSError as e:
+        print(f"  (Facebook: la portada no se pudo leer: {e})")
+        return ()
+    return Path(portada).name, salida.getvalue()
+
+
+def va_como_foto(pieza: dict, mp4: Path) -> bool:
+    return bool(fb_con_foto() and foto_para_facebook(pieza, mp4))
+
+
 def publicar_foto_facebook(pieza: dict, mp4: Path, url_web: str = "") -> dict:
     """/{page}/photos con la portada, publicada, y el texto del posteo."""
-    slides = slides_de(pieza, Path(mp4).parent)
-    portada = Path(slides[0])
+    foto = foto_para_facebook(pieza, mp4)
+    if not foto:
+        raise FalloRed("Facebook (foto): la pieza no tiene portada")
     try:
         r = _pedir("POST", f"{GRAPH}/{os.environ.get('FACEBOOK_PAGE_ID', '')}/photos",
                    os.environ.get("FACEBOOK_PAGE_ACCESS_TOKEN", ""),
                    data={"message": texto_del_posteo(pieza, "facebook", url_web), "published": "true"},
-                   files={"source": (portada.name, portada.read_bytes(), "image/jpeg")})
+                   files={"source": (foto[0], foto[1], "image/jpeg")})
     except _Cortado as e:
         raise SinConfirmar(f"Facebook (foto): {e}")       # pudo haber salido: no se reintenta
     if r.status_code >= 400:
@@ -2077,7 +2112,7 @@ def _publicar_red(red: str, pieza: dict, mp4: Path, carpeta: Path, url_web: str)
         return res
     if va_como_link(pieza, mp4, url_web):
         return _intentar(publicar_nota_facebook, pieza, mp4, url_web)
-    if fb_con_foto() and slides_de(pieza, Path(mp4).parent):
+    if va_como_foto(pieza, mp4):
         return _intentar(publicar_foto_facebook, pieza, mp4, url_web)
     return _intentar(publicar_facebook, pieza, mp4, url_web)
 
@@ -2210,7 +2245,7 @@ def _simular(red: str, pieza: dict, mp4: Path, url_web: str = "") -> dict:
     info = {"estado": "simulado", "kb": round(mp4.stat().st_size / 1024), "caracteres": len(texto)}
     if red == "facebook" and va_como_link(pieza, mp4, url_web):
         info.update(formato="link", link=link_para_facebook(url_web), texto=texto_link_nota(pieza))
-    elif red == "facebook" and fb_con_foto() and slides_de(pieza, Path(mp4).parent):
+    elif red == "facebook" and va_como_foto(pieza, mp4):
         info.update(formato="foto")
     if red in ("instagram", "ig_prueba"):
         de_prueba = red == "ig_prueba" or pol_ig_prueba()
@@ -2366,7 +2401,9 @@ def publicar_lote(carpeta: Path, redes=REDES, publicar: bool = False) -> dict:
             pendientes.remove("facebook")
             sin_lugar["facebook"] = {"estado": "omitida", "detalle":
                                      fb_motivos.get(clave) or "no elegida para esta pasada"}
-        if publicar and "facebook" in pendientes:
+        # El tope es de REELS: una foto no lo usa. Hasta el 16/12/2026 también frenaba a las fotos y esos
+        # policiales salían como enlace del Short (9/12: los seis de la noche, con 100 a 500 vistas).
+        if publicar and "facebook" in pendientes and not va_como_foto(pieza, mp4):
             lugar = _lugar_en_facebook()
             if lugar and lugar[0] >= lugar[1]:
                 pendientes.remove("facebook")
@@ -2473,9 +2510,14 @@ def publicar_lote(carpeta: Path, redes=REDES, publicar: bool = False) -> dict:
             elif red == "fb_youtube":
                 yt = fila.get("youtube") if "youtube" in fila else hecho.get("youtube")
                 url_yt = (yt or {}).get("url") or ""
-                if not publicar and (yt or {}).get("estado") == "simulado":
+                # 16/12/2026: con portada, en lugar del enlace sale la FOTO con el texto (y no depende del Short).
+                con_foto = va_como_foto(pieza, mp4)
+                if not publicar and con_foto:
+                    res = {"estado": "simulado", "formato": "foto",
+                           "texto": texto_del_posteo(pieza, "facebook", url_web)}
+                elif not publicar and (yt or {}).get("estado") == "simulado":
                     res = {"estado": "simulado", "texto": texto_link_youtube(pieza, url_web)}
-                elif (yt or {}).get("estado") != "ok" or not url_yt:
+                elif not con_foto and ((yt or {}).get("estado") != "ok" or not url_yt):
                     # Sin Short no hay enlace. No se anota: si el Short sale en otra corrida,
                     # el enlace puede salir ahí.
                     fila[red] = {"estado": "omitida", "detalle": "el Short no salió"}
@@ -2487,7 +2529,8 @@ def publicar_lote(carpeta: Path, redes=REDES, publicar: bool = False) -> dict:
                     _mostrar(red, fila[red])
                     continue
                 else:
-                    res = _intentar(publicar_link_youtube, pieza, url_yt, url_web)
+                    res = (_intentar(publicar_foto_facebook, pieza, mp4, url_web) if con_foto else
+                           _intentar(publicar_link_youtube, pieza, url_yt, url_web))
             elif red == "ig_prueba" and publicar:
                 # A la fila (12/11/2026): sin intercalado, el reel de prueba no les llega a los seguidores.
                 res = _publicar_red(red, pieza, mp4, carpeta, url_web)
@@ -2607,12 +2650,14 @@ def _mostrar(red: str, res: dict):
     if est == "simulado" and red == "web":
         print(f"  {nombre:<9} saldria la nota en Región: «{res.get('titulo')}» → {res.get('url')}")
     elif est == "simulado" and red == "fb_youtube":
-        print(f"  {nombre:<9} saldria el enlace del Short: «{(res.get('texto') or '').splitlines()[0]}»")
+        que = "la foto con su portada" if res.get("formato") == "foto" else "el enlace del Short"
+        print(f"  {nombre:<9} saldria {que}: «{(res.get('texto') or ' ').splitlines()[0]}»")
     elif est == "simulado":
         if red in ("instagram", "ig_prueba"):
             extra = f" · reel de PRUEBA {res.get('prueba')}" if res.get("prueba") else " · reel NORMAL"
         elif red == "facebook":
-            extra = f" · link a la nota {res['link']}" if res.get("formato") == "link" else " · reel NORMAL"
+            extra = {"link": f" · link a la nota {res.get('link')}", "foto": " · FOTO con su portada"}.get(
+                res.get("formato"), " · reel NORMAL")
         else:
             extra = f" · Short publico en Radio del Centro: «{res.get('titulo')}»"
         print(f"  {nombre:<9} saldria{extra} · {res['kb']} KB · texto de {res['caracteres']} caracteres")

@@ -242,6 +242,7 @@ jobs:
           # El resto de los Shorts va a la página como ENLACE (título + link a la nota web).
           # Variable del repo FB_YOUTUBE=0 lo apaga.
           FB_YOUTUBE: ${{ vars.FB_YOUTUBE }}
+          POL_FB_FOTO: ${{ vars.POL_FB_FOTO }}
           # La fila de 15 minutos con nacionales (18/10/2026). FILA_15=0 la apaga.
           FILA_15: ${{ vars.FILA_15 }}
           # La nota de la web (reels/web.py): Wix del diario.

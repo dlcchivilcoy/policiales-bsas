@@ -839,6 +839,40 @@ chequear("enlace del Short que falla: queda anotado y no frena el resto",
          and all(f["youtube"]["estado"] == "ok" for f in inf["piezas"]))
 shutil.rmtree(base)
 
+# --- 16/12/2026: con portada, en Facebook sale la FOTO con el título (no el enlace del Short ni el reel) ---
+from PIL import Image as _Im  # noqa: E402
+import io as _io  # noqa: E402
+
+
+def _con_portadas(carpeta):
+    for mp4 in carpeta.glob("*_reel.mp4"):
+        im = _Im.new("RGB", (1080, 1920), (200, 0, 0))
+        im.paste((0, 0, 200), (0, 355, 1080, 1705))
+        im.save(mp4.with_name(mp4.stem + "_portada.jpg"), quality=95)
+
+
+base, carpeta, reloj, meta = preparar_virales([3, 9, 7])
+_con_portadas(carpeta)
+_fotos, _foto_de = [], PUB.publicar_foto_facebook
+PUB.publicar_foto_facebook = lambda p, m, u="": _fotos.append(PUB.foto_para_facebook(p, m)) or {"id": f"F{len(_fotos)}"}
+_lugar_de = PUB._lugar_en_facebook
+PUB._lugar_en_facebook = lambda: (30, 26)                     # la página sin lugar para reels
+inf = silencio(PUB.publicar_lote, carpeta, ("facebook", "youtube"), publicar=True)
+PUB.publicar_foto_facebook, PUB._lugar_en_facebook = _foto_de, _lugar_de
+chequear("con portada: los tres salen como foto, sin enlaces ni reels, aunque no haya lugar para reels",
+         len(_fotos) == 3 and not meta.fb_links and not meta.fb_finish)
+_im = _Im.open(_io.BytesIO(_fotos[0][1])) if _fotos else None
+chequear("...y la foto es la portada de Instagram recortada a 4:5",
+         _im and _im.size == (1080, 1350) and _im.getpixel((540, 5))[2] > 150 and _im.getpixel((540, 1344))[2] > 150)
+shutil.rmtree(base)
+os.environ["POL_FB_FOTO"] = "0"
+base, carpeta, reloj, meta = preparar_virales([3, 9, 7])
+_con_portadas(carpeta)
+inf = silencio(PUB.publicar_lote, carpeta, ("facebook", "youtube"), publicar=True)
+chequear("POL_FB_FOTO=0 vuelve al reel y al enlace del Short", len(meta.fb_links) == 1 and len(meta.fb_finish) == 2)
+os.environ.pop("POL_FB_FOTO")
+shutil.rmtree(base)
+
 os.environ["FB_YOUTUBE"] = "0"
 base, carpeta, reloj, meta = preparar_virales([3, 9, 7])
 inf = silencio(PUB.publicar_lote, carpeta, ("facebook", "youtube"), publicar=True)

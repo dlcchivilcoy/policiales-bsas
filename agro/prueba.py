@@ -137,7 +137,7 @@ def notas(ahora: datetime, log=print) -> list:
     salida = V._bajar_todo(log)
     vistas = {n.get("url") for n in salida}
     try:
-        agro, _ = CA.capturar(FU.activas(), ahora, horas_max=V.HORAS, log=lambda *a: None)
+        agro, _ = CA.capturar(FU.activas(), ahora, horas_max=V.HORAS_SUCESO if V.prueba_sucesos() else V.HORAS, log=lambda *a: None)
     except Exception as e:  # noqa: BLE001
         log(f"   reels de prueba: las fuentes de agro no anduvieron ({type(e).__name__})")
         agro = []

@@ -16,6 +16,7 @@ Los embeddings que pide el documento quedan para más adelante: esto ya agrupa b
 vectores en el repo (ver README_AGRO, decisión técnica).
 """
 import math
+import re
 
 from reels import relevamiento as RV
 
@@ -67,6 +68,16 @@ def olvidar_viejas(memoria: dict, limite: str):
         idx[clave] = {k: v for k, v in (idx.get(clave) or {}).items() if not (v[:2] == "20" and v < limite)}
     if "scores" in memoria:
         memoria["scores"] = {h: s for h, s in memoria["scores"].items() if h in idx.get("hash", {})}
+
+
+# EL MISMO DATO (16/12/2026): «elevan la cosecha a 25,8 millones» salió cinco veces en tres días porque cada medio lo
+# titula distinto y la IA las tomó por noticias distintas. Una cifra con decimales, con miles o de tres números o más
+# que está en las dos notas, y además algo de parecido en las palabras, es la misma noticia. Los años no cuentan.
+_CIFRA = re.compile(r"(?<![\d.,/])(\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+,\d+|\d{3,})(?![\d/]|[.,]\d)")
+
+
+def cifras(texto: str) -> set:
+    return {c for c in _CIFRA.findall(texto or "") if not re.fullmatch(r"(19|20)\d\d", c)}
 
 
 def _texto(n: dict) -> str:
@@ -132,8 +143,9 @@ def agrupar(nuevas: list, previas: list, redactar=None, usar_ia: bool = True) ->
 
     como = {}
     pares = parecidos(todas)
+    datos = [cifras(_texto(n)) for n in todas]
     for i, j, c in pares:
-        if c >= SEGURO:
+        if c >= SEGURO or datos[i] & datos[j]:
             unir(i, j)
             como[todas[j]["id"]] = como[todas[i]["id"]] = "texto"
     ia_ok = None
