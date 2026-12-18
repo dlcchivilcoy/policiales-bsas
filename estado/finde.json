@@ -311,6 +311,30 @@
           "id": "1685497626282123"
         }
       }
+    },
+    {
+      "fecha": "2026-12-19",
+      "dia": "sabado",
+      "clave": "crecimiento",
+      "estado": "generado",
+      "carpeta": "salida_finde/2026-12-19_crecimiento",
+      "duracion": 31.9,
+      "voz": [
+        "sin voz ni subtítulos"
+      ],
+      "cuando": "2026-12-18T20:02-03:00"
+    },
+    {
+      "fecha": "2026-12-20",
+      "dia": "domingo",
+      "clave": "aptitud",
+      "estado": "generado",
+      "carpeta": "salida_finde/2026-12-20_aptitud",
+      "duracion": 30.5,
+      "voz": [
+        "sin voz ni subtítulos"
+      ],
+      "cuando": "2026-12-18T20:03-03:00"
     }
   ],
   "plan": {
@@ -319,6 +343,8 @@
     "2026-12-05": "cloacas",
     "2026-12-06": "soja_peor",
     "2026-12-12": "alquiler",
-    "2026-12-13": "anegamiento"
+    "2026-12-13": "anegamiento",
+    "2026-12-19": "crecimiento",
+    "2026-12-20": "aptitud"
   }
 }
