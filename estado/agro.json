@@ -32726,50 +32726,9 @@
       "cuando": "2026-12-17T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-18T10:51:45-03:00",
+  "actualizado": "2026-12-18T11:00:23-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-10T11:00:00-03:00": {
-      "dia": "2026-12-10",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cómo quedaron los caminos rurales?",
-          "opciones": [
-            "Bien",
-            "Regular",
-            "Mal"
-          ],
-          "publico": "agricultura",
-          "via": "lista",
-          "publicado": {
-            "instagram": {
-              "id": "18002676711025733"
-            },
-            "facebook": {
-              "id": "2204256623493664"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18002676711025733"
-              },
-              "facebook": {
-                "id": "2204256623493664"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-10T13:20:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -35636,6 +35595,47 @@
       "publicado": {
         "instagram": {
           "id": "18667411090054520"
+        }
+      }
+    },
+    "2026-12-18T11:00:00-03:00": {
+      "dia": "2026-12-18",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cómo arrancaron los lotes después del agua?",
+          "opciones": [
+            "Bien",
+            "Regular",
+            "Mal"
+          ],
+          "publico": "agricultura",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18124361089978241"
+            },
+            "facebook": {
+              "id": "1812736117079248"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18124361089978241"
+              },
+              "facebook": {
+                "id": "1812736117079248"
+              }
+            }
+          ]
         }
       }
     }
