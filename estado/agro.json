@@ -27532,62 +27532,6 @@
   },
   "elegidas": [
     {
-      "id": "bfd630c75590",
-      "cuando": "2026-12-10T14:01-03:00",
-      "titulo_original": "AgroExportados: El agrónomo Horacio García Salvo se fue a probar suerte a España y le fue bien, pero explica por qué ahora prepara las valijas y vuelve con su familia para darse otra oportunidad en Argentina",
-      "descripcion": "“La espontaneidad de los vínculos en Argentina, la familia y los amigos, son cosas que parecen simples pero cuando estás lejos te das cuenta del valor que tienen”, dice, en una nota a pura reflexión, Horacio García Salvo, ingeniero agrónomo, hijo de un productor de Comodoro Py (Buenos Aires) y de un",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/jueves-agroexportados-el-agronomo-horacio-garcia-salvo-se-fue-a-probar-suerte-a-espana-y-le-fue-bien-pero-explica-por-que-ahora-prepara-las-valijas-y-vuelve-con-su-familia-para-darse-otra-oportuni/",
-      "titular": "Agrónomo argentino deja España para volver a trabajar en el país",
-      "volanta": "Historias",
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 18,
-        "cercania_pba": 20,
-        "interes_productores": 12,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 85,
-        "commercial_score": 65,
-        "subtema": "agro",
-        "tema": "regreso al país",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Historia emotiva con arraigo local directo: hijo de productor de Comodoro Py que vuelve de España.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-10T14:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "2d97ea0e-862e-4a27-af4c-d22149581d18",
-          "slug": "el-agronomo-argentino-que-deja-espana-para-volver-a-trabajar-y-32b6cc",
-          "url": "https://www.diariolacampaña.com.ar/n/el-agronomo-argentino-que-deja-espana-para-volver-a-trabajar-y-32b6cc",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18000451737052638",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bfd630c75590_portada.jpg"
-    },
-    {
       "id": "323fb696b748",
       "cuando": "2026-12-10T17:45-03:00",
       "titulo_original": "“Hermosa lluvia”: el agua llegó en un momento clave para los maíces y permitirá acelerar la siembra de soja",
@@ -33447,46 +33391,9 @@
       "cuando": "2026-12-17T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-18T13:21:25-03:00",
+  "actualizado": "2026-12-18T14:01:41-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-10T14:00:00-03:00": {
-      "dia": "2026-12-10",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué lote te tocó arrancar primero?",
-          "opciones": [],
-          "publico": "contratistas",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18137661346829903"
-            },
-            "facebook": {
-              "id": "1499509762129295"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18137661346829903"
-              },
-              "facebook": {
-                "id": "1499509762129295"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-10T16:20:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -36382,6 +36289,43 @@
       "publicado": {
         "instagram": {
           "id": "18349702057258213"
+        }
+      }
+    },
+    "2026-12-18T14:00:00-03:00": {
+      "dia": "2026-12-18",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Por dónde anda rabeando la máquina esta semana?",
+          "opciones": [],
+          "publico": "contratistas",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "17961283740337409"
+            },
+            "facebook": {
+              "id": "1513593970717051"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "17961283740337409"
+              },
+              "facebook": {
+                "id": "1513593970717051"
+              }
+            }
+          ]
         }
       }
     }
