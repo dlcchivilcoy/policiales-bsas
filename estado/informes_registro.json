@@ -994,87 +994,183 @@
         "produccion_bonaerense"
       ],
       "motivo": "temas ['bolsillo', 'impuestos', 'produccion_bonaerense']; fuente 6; 0 días; tema repetido ['bolsillo', 'produccion_bonaerense']"
+    },
+    "09c921131747fc": {
+      "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/repunta-el-1",
+      "fuente": "bcr",
+      "institucion": "Bolsa de Comercio de Rosario",
+      "titulo": "Repunta el precio disponible de trigo en plena cosecha",
+      "fecha": "2026-12-18",
+      "consultado": "2026-12-18",
+      "estado": "nuevo",
+      "hash": "0d1c4aba516bfddb6bba",
+      "pdf": "",
+      "puntaje": 25,
+      "temas": [
+        "comercios",
+        "granos",
+        "exportaciones"
+      ],
+      "motivo": "temas ['comercios', 'granos', 'exportaciones']; fuente 7; 0 días; tema repetido ['exportaciones']"
+    },
+    "711bd7b4560b5b": {
+      "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/nueva-ley-de",
+      "fuente": "bcr",
+      "institucion": "Bolsa de Comercio de Rosario",
+      "titulo": "Nueva ley de biocombustibles: suben los cortes y se abre el mercado",
+      "fecha": "2026-12-18",
+      "consultado": "2026-12-18",
+      "estado": "nuevo",
+      "hash": "ac7e6c496f79c7d2d135",
+      "pdf": "",
+      "puntaje": 23,
+      "temas": [
+        "comercios"
+      ],
+      "motivo": "temas ['comercios']; fuente 7; 0 días"
+    },
+    "0e647a6f4feb36": {
+      "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/analisis-2",
+      "fuente": "bcr",
+      "institucion": "Bolsa de Comercio de Rosario",
+      "titulo": "Análisis regional de la calidad del trigo 26/27",
+      "fecha": "2026-12-18",
+      "consultado": "2026-12-18",
+      "estado": "en_cola",
+      "hash": "e11f99382ee0c17c4776",
+      "pdf": "https://www.cac.bcr.com.ar/sites/default/files/2018-04/normas_de_comercializacion_completa.pdf",
+      "puntaje": 27,
+      "temas": [
+        "comercios",
+        "granos"
+      ],
+      "motivo": "temas ['comercios', 'granos']; fuente 7; 0 días"
+    },
+    "3b74f0109d8d30": {
+      "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/el-credito",
+      "fuente": "bcr",
+      "institucion": "Bolsa de Comercio de Rosario",
+      "titulo": "El crédito hipotecario, un dinamizador de la economía argentina con mucho espacio para crecer",
+      "fecha": "2026-12-18",
+      "consultado": "2026-12-18",
+      "estado": "nuevo",
+      "hash": "c9a9bc1848af754a478f",
+      "pdf": "",
+      "puntaje": 23,
+      "temas": [
+        "comercios"
+      ],
+      "motivo": "temas ['comercios']; fuente 7; 0 días"
+    },
+    "10bcee038081a2": {
+      "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/faena-regional",
+      "fuente": "bcr",
+      "institucion": "Bolsa de Comercio de Rosario",
+      "titulo": "Faena regional: 2026 se posiciona como un año de inflexión para la ganadería del Mercosur",
+      "fecha": "2026-12-18",
+      "consultado": "2026-12-18",
+      "estado": "en_cola",
+      "hash": "c5b44adf5c025af4fccf",
+      "pdf": "",
+      "puntaje": 33,
+      "temas": [
+        "carne",
+        "comercios"
+      ],
+      "motivo": "temas ['carne', 'comercios']; fuente 7; 0 días"
+    },
+    "7279513f1a929d": {
+      "url": "https://www.contenidoscrea.org.ar/empresa/informe-macroeconomico-crea-el-devenir-la-inflacion-y-los-precios-los-alimentos-n5328776",
+      "fuente": "crea",
+      "institucion": "CREA",
+      "titulo": "Informe macroeconomico crea el devenir la inflacion y los precios los alimentos",
+      "fecha": "2026-12-18",
+      "consultado": "2026-12-18",
+      "estado": "duplicado",
+      "hash": "7a54176bf336412737de",
+      "pdf": "https://media.contenidoscrea.org.ar/adjuntos/334/documentos/000/013/0000013143.pdf",
+      "igual_a": "b9e840684584b0"
     }
   },
   "fuentes": {
     "fada": {
-      "ultima": "2026-12-17T19:30-03:00",
+      "ultima": "2026-12-18T19:30-03:00",
       "ok": false,
       "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://fundacionfada.org/informes/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St",
       "items": 1
     },
     "came": {
-      "ultima": "2026-12-17T19:30-03:00",
+      "ultima": "2026-12-18T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "iaraf": {
-      "ultima": "2026-12-17T19:30-03:00",
+      "ultima": "2026-12-18T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 4
     },
     "ieral": {
-      "ultima": "2026-12-17T19:30-03:00",
+      "ultima": "2026-12-18T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "coninagro": {
-      "ultima": "2026-12-17T19:30-03:00",
+      "ultima": "2026-12-18T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "bcr": {
-      "ultima": "2026-12-17T19:30-03:00",
+      "ultima": "2026-12-18T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 5
     },
     "ipcva": {
-      "ultima": "2026-12-17T19:30-03:00",
+      "ultima": "2026-12-18T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 2
     },
     "ocla": {
-      "ultima": "2026-12-17T19:30-03:00",
+      "ultima": "2026-12-18T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "crea": {
-      "ultima": "2026-12-17T19:30-03:00",
+      "ultima": "2026-12-18T19:30-03:00",
       "ok": true,
       "error": "",
-      "items": 2
+      "items": 3
     },
     "crea_agroseries": {
-      "ultima": "2026-12-17T19:30-03:00",
+      "ultima": "2026-12-18T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "bcba": {
-      "ultima": "2026-12-17T19:30-03:00",
+      "ultima": "2026-12-18T19:30-03:00",
       "ok": false,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.bolsadecereales.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "ciara": {
-      "ultima": "2026-12-17T19:30-03:00",
+      "ultima": "2026-12-18T19:30-03:00",
       "ok": false,
       "error": "RuntimeError: pendiente: la página se arma con JavaScript: hace falta un navegador"
     },
     "idesa": {
-      "ultima": "2026-12-17T19:30-03:00",
+      "ultima": "2026-12-18T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "cepa": {
-      "ultima": "2026-12-17T19:30-03:00",
+      "ultima": "2026-12-18T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 15
