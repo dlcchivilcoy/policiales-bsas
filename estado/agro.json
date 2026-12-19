@@ -23339,6 +23339,154 @@
       "urgente": false,
       "potencial_carrusel": 3,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "b316d72d7462bbef": {
+      "conversacion": 9,
+      "historia_concreta": 5,
+      "cercania_pba": 8,
+      "interes_productores": 12,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 48,
+      "commercial_score": 40,
+      "subtema": "agro",
+      "tema": "fertilizantes",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Informa sobre la baja de precios de insumos pero sin impacto local directo.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        50,
+        44
+      ]
+    },
+    "87b2ac25f7e0ba63": {
+      "conversacion": 14,
+      "historia_concreta": 15,
+      "cercania_pba": 10,
+      "interes_productores": 6,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 58,
+      "commercial_score": 48,
+      "subtema": "empresas",
+      "tema": "snacks de carne",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Una historia curiosa sobre un emprendimiento de carne vacuna, ideal para conversar.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        58,
+        55
+      ]
+    },
+    "98ec5c7b3a485813": {
+      "conversacion": 20,
+      "historia_concreta": 10,
+      "cercania_pba": 15,
+      "interes_productores": 15,
+      "impacto_economico": 2,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 70,
+      "commercial_score": 60,
+      "subtema": "agro",
+      "tema": "luis landriscina",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Murió una figura querida por todo el campo y las escuelas rurales.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "291cd4fc3b71435e": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 10,
+      "interes_productores": 8,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 36,
+      "commercial_score": 20,
+      "subtema": "empresas",
+      "tema": "senasa",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Comunicado institucional y técnico del Senasa sin novedad puntual.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "ca2912b853aecfc2": {
+      "conversacion": 0,
+      "historia_concreta": 0,
+      "cercania_pba": 0,
+      "interes_productores": 0,
+      "impacto_economico": 0,
+      "cercania_argentina": 0,
+      "potencial_reel": 0,
+      "ai_score": 0,
+      "commercial_score": 0,
+      "subtema": "agro",
+      "tema": "choque",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Noticia policial urbana local sin relación con el campo.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "823ae0377a2bade0": {
+      "conversacion": 0,
+      "historia_concreta": 0,
+      "cercania_pba": 0,
+      "interes_productores": 0,
+      "impacto_economico": 0,
+      "cercania_argentina": 0,
+      "potencial_reel": 0,
+      "ai_score": 0,
+      "commercial_score": 0,
+      "subtema": "agro",
+      "tema": "necrológica",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Aviso fúnebre local sin relación con la producción rural.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "d60fafdbcdb0ac88": {
+      "conversacion": 25,
+      "historia_concreta": 20,
+      "cercania_pba": 20,
+      "interes_productores": 15,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 5,
+      "ai_score": 98,
+      "commercial_score": 85,
+      "subtema": "maquinaria",
+      "tema": "cosechadora",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Se incendió una cosechadora en plena zona de Chacabuco por la ruta a Chivilcoy; gran impacto local.",
+      "tema_doc": "tecnologia",
+      "urgente": true,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -24862,7 +25010,16 @@
       "https://bichosdecampo.com/ya-podes-votar-por-los-premios-bichos-2026-por-la-mayor-desilusion-del-ano-compiten-las-vacunas-antiaftosa-de-sturzenegger-el-borocotazo-de-toty-flores-y-la-gestion-libertaria-de-bumper-crop": "2026-12-19",
       "https://bichosdecampo.com/facundo-caminaba-ocho-horas-para-llegar-desde-su-casa-en-las-sierras-de-san-juan-a-la-escuela-agrotecnica-se-graduo-esta-semana-y-ahora-quiere-estudiar-para-ingeniero-zootecnista-en-cordoba": "2026-12-19",
       "https://tn.com.ar/campo/2026/12/19/se-desperto-el-nino-el-doble-de-agua-habitual-llego-a-tiempo-para-el-maiz-y-el-promedio-del-corazon-agricola-seria-100-qqha": "2026-12-19",
-      "https://chacabucoenred.com/se-acerca-navidad-y-la-cosecha-no-termina": "2026-12-19"
+      "https://chacabucoenred.com/se-acerca-navidad-y-la-cosecha-no-termina": "2026-12-19",
+      "https://bichosdecampo.com/siguen-cayendo-los-precios-de-los-fertilizantes-ante-una-demanda-apatica-pero-en-fosfatados-los-valores-superan-el-costo-de-reposicion": "2026-12-19",
+      "https://news.agrofy.com.ar/noticia/217239/fort-ganadero-familia-creo-marroc-aposto-carne-lanzo-snack-argentino-sabor-chimichurri": "2026-12-19",
+      "https://news.agrofy.com.ar/noticia/217238/murio-luis-landriscina-91-anos-humorista-chaqueno-llevo-campo-pais-apadrino-escuelas-rurales": "2026-12-19",
+      "https://noticiasagropecuarias.com/2026/12/19/fallecio-don-luis-landrisina-hoy-cumpliria-91-anoa": "2026-12-19",
+      "https://argentina.gob.ar/noticias/competencias-del-senasa-en-materia-de-control-sanitario-de-establecimientos-carnicos": "2026-12-19",
+      "https://casaresonline.com.ar/chinchilla-resistente-a-als-argentina-reporta-el-primer-caso-del-mundo-para-esta-maleza": "2026-12-19",
+      "https://chacabuquero.com.ar/2026/12/mas-datos-de-un-choque-ocurrido-en-un.html": "2026-12-19",
+      "https://chacabuquero.com.ar/2026/12/necrologica-i-de-chacabuco_055913243.html": "2026-12-19",
+      "https://chacabuquero.com.ar/2026/12/incendio-de-una-cosechadora-en-un-campo.html": "2026-12-19"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -26384,7 +26541,16 @@
       "ya podes votar por los premios bichos 2026 por la mayor desilusion del ano compiten las vacunas antiaftosa de sturzenegger el borocotazo de toty flores y la gestion libertaria de bumper crop": "2026-12-19",
       "facundo caminaba ocho horas para llegar desde su casa en las sierras de san juan a la escuela agrotecnica se graduo esta semana y ahora quiere estudiar para ingeniero zootecnista en cordoba": "2026-12-19",
       "se desperto el nino el doble de agua habitual llego a tiempo para el maiz y el promedio del corazon agricola seria 100 qq ha": "2026-12-19",
-      "se acerca navidad y la cosecha no termina": "2026-12-19"
+      "se acerca navidad y la cosecha no termina": "2026-12-19",
+      "siguen cayendo los precios de los fertilizantes ante una demanda apatica pero en fosfatados los valores superan el costo de reposicion": "2026-12-19",
+      "el fort ganadero su familia creo el marroc el aposto por la carne y lanzo un snack argentino con sabor a chimichurri": "2026-12-19",
+      "murio luis landriscina a los 91 anos el humorista chaqueno que llevo el campo al pais y apadrino escuelas rurales": "2026-12-19",
+      "fallecio don luis landriscina hoy cumpliria 91 anoa": "2026-12-19",
+      "competencias del senasa en materia de control sanitario de establecimientos carnicos": "2026-12-19",
+      "chinchilla resistente a als argentina reporta el primer caso del mundo para esta maleza": "2026-12-19",
+      "mas datos de un choque ocurrido en un barrio de chacabuco": "2026-12-19",
+      "necrologica i de chacabuco": "2026-12-19",
+      "incendio de una cosechadora en un campo de chacabuco": "2026-12-19"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -27906,66 +28072,19 @@
       "b822dfa2cfb0cdd2": "2026-12-19",
       "8aab6b604baa4a10": "2026-12-19",
       "cbdfcee2856dd70a": "2026-12-19",
-      "dad2408a58ed72e3": "2026-12-19"
+      "dad2408a58ed72e3": "2026-12-19",
+      "b316d72d7462bbef": "2026-12-19",
+      "87b2ac25f7e0ba63": "2026-12-19",
+      "98ec5c7b3a485813": "2026-12-19",
+      "25d489225df5ffe3": "2026-12-19",
+      "291cd4fc3b71435e": "2026-12-19",
+      "4e68dbce74e475c9": "2026-12-19",
+      "ca2912b853aecfc2": "2026-12-19",
+      "823ae0377a2bade0": "2026-12-19",
+      "d60fafdbcdb0ac88": "2026-12-19"
     }
   },
   "elegidas": [
-    {
-      "id": "082d530fe40a",
-      "cuando": "2026-12-11T17:45-03:00",
-      "titulo_original": "El Niño pone en alerta al campo bonaerense: qué puede pasar con las lluvias en Bolívar y la región",
-      "descripcion": "El fenómeno El Niño marcará el escenario climático del verano. El INTA advierte sobre posibles excesos de agua y tormentas, mientras el pronóstico anticipa lluvias normales o superiores a lo habitual en sectores de Buenos Aires.",
-      "fuente": "Presente Noticias",
-      "url": "https://www.presentenoticias.com/noticias/2026/12/11/23760-el-nino-pone-en-alerta-al-campo-bonaerense-que-puede-pasar-con-las-lluvias-en-bolivar-y-la-region",
-      "titular": "El Niño genera alerta en Bolívar por posibles excesos hídricos estivales",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 81,
-        "commercial_score": 75,
-        "subtema": "agro",
-        "tema": "el niño",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Alerta climática de verano que preocupa directamente a los productores de Bolívar y la zona.",
-        "tema_doc": "clima",
-        "urgente": true,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-11T17:45:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "4f884c50-da63-436b-b8a3-2a9f3846644d",
-          "slug": "el-nino-enciende-la-alerta-en-bolivar-y-la-region-por-excesos-eb51e6",
-          "url": "https://www.diariolacampaña.com.ar/n/el-nino-enciende-la-alerta-en-bolivar-y-la-region-por-excesos-eb51e6",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "17922929607545546",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_082d530fe40a_portada.jpg"
-    },
     {
       "id": "295f4997de43",
       "cuando": "2026-12-11T19:40-03:00",
@@ -30650,9 +30769,137 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_fb54817fe1c1_portada.jpg"
+    },
+    {
+      "id": "2ee6908dc7cf",
+      "cuando": "2026-12-19T17:45-03:00",
+      "titulo_original": "Amapola INTA: la nueva avena que combina forraje y granos",
+      "descripcion": "El cultivar del INTA Bordenave combina producción de biomasa, rendimiento granífero y buen comportamiento sanitario para distintos sistemas productivos",
+      "fuente": "Agroempresario",
+      "url": "https://agroempresario.com/publicacion/124813/amapola-inta-la-nueva-avena-que-combina-forraje-y-granos/",
+      "titular": "Amapola INTA: la nueva avena de alto rendimiento",
+      "volanta": "Agricultura",
+      "score": {
+        "conversacion": 10,
+        "historia_concreta": 15,
+        "cercania_pba": 15,
+        "interes_productores": 14,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 68,
+        "commercial_score": 65,
+        "subtema": "agro",
+        "tema": "avena inta",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Interesa al productor mixto y ganadero de la zona que busca nuevos cultivares.",
+        "tema_doc": "tecnologia",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-19T17:45:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "b60bf05b-20dd-42f2-bf5f-48da7250d17c",
+          "slug": "amapola-inta-la-nueva-avena-que-combina-biomasa-grano-y-sanidad-f27d2c",
+          "url": "https://www.diariolacampaña.com.ar/n/amapola-inta-la-nueva-avena-que-combina-biomasa-grano-y-sanidad-f27d2c",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18020604200986477",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_2ee6908dc7cf_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "ea525d3c9c5d",
+      "rep": {
+        "id": "ea525d3c9c5d",
+        "fuente": "Agrofy News",
+        "tipo_fuente": "medio",
+        "source_url": "https://news.agrofy.com.ar/rss.xml",
+        "url": "https://news.agrofy.com.ar/noticia/217239/fort-ganadero-familia-creo-marroc-aposto-carne-lanzo-snack-argentino-sabor-chimichurri",
+        "canonical_url": "https://news.agrofy.com.ar/noticia/217239/fort-ganadero-familia-creo-marroc-aposto-carne-lanzo-snack-argentino-sabor-chimichurri",
+        "titulo": "El Fort ganadero: su familia creó el Marroc, él apostó por la carne y lanzó un snack argentino con sabor a chimichurri",
+        "titulo_norm": "el fort ganadero su familia creo el marroc el aposto por la carne y lanzo un snack argentino con sabor a chimichurri",
+        "descripcion": "Thomas Fort, integrante de una de las familias más emblemáticas de la industria de las golosinas, lanzó Toro Gaucho, un snack de carne vacuna deshidratada",
+        "imagen_url": "https://news.agrofystatic.com/portadas/historia_de_toro_gaucho-whykq.jpg",
+        "autor": "Romina Jofré",
+        "publicado": "2026-12-19T16:12-03:00",
+        "capturado": "2026-12-19T17:45-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "87b2ac25f7e0ba63",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "ea525d3c9c5d",
+          "fuente": "Agrofy News",
+          "tipo_fuente": "medio",
+          "source_url": "https://news.agrofy.com.ar/rss.xml",
+          "url": "https://news.agrofy.com.ar/noticia/217239/fort-ganadero-familia-creo-marroc-aposto-carne-lanzo-snack-argentino-sabor-chimichurri",
+          "canonical_url": "https://news.agrofy.com.ar/noticia/217239/fort-ganadero-familia-creo-marroc-aposto-carne-lanzo-snack-argentino-sabor-chimichurri",
+          "titulo": "El Fort ganadero: su familia creó el Marroc, él apostó por la carne y lanzó un snack argentino con sabor a chimichurri",
+          "titulo_norm": "el fort ganadero su familia creo el marroc el aposto por la carne y lanzo un snack argentino con sabor a chimichurri",
+          "descripcion": "Thomas Fort, integrante de una de las familias más emblemáticas de la industria de las golosinas, lanzó Toro Gaucho, un snack de carne vacuna deshidratada",
+          "imagen_url": "https://news.agrofystatic.com/portadas/historia_de_toro_gaucho-whykq.jpg",
+          "autor": "Romina Jofré",
+          "publicado": "2026-12-19T16:12-03:00",
+          "capturado": "2026-12-19T17:45-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "87b2ac25f7e0ba63",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 14,
+        "historia_concreta": 15,
+        "cercania_pba": 10,
+        "interes_productores": 6,
+        "impacto_economico": 4,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 58,
+        "commercial_score": 48,
+        "subtema": "empresas",
+        "tema": "snacks de carne",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Una historia curiosa sobre un emprendimiento de carne vacuna, ideal para conversar.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 4,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          58,
+          55
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-19T17:45-03:00"
+    },
     {
       "id": "2f0552adf251",
       "rep": {
@@ -31766,74 +32013,6 @@
       "cuando": "2026-12-18T12:05-03:00"
     },
     {
-      "id": "2ee6908dc7cf",
-      "rep": {
-        "id": "2ee6908dc7cf",
-        "fuente": "Agroempresario",
-        "tipo_fuente": "medio",
-        "source_url": "https://agroempresario.com/news-sitemap.xml/",
-        "url": "https://agroempresario.com/publicacion/124813/amapola-inta-la-nueva-avena-que-combina-forraje-y-granos/",
-        "canonical_url": "https://agroempresario.com/publicacion/124813/amapola-inta-la-nueva-avena-que-combina-forraje-y-granos",
-        "titulo": "Amapola INTA: la nueva avena que combina forraje y granos",
-        "titulo_norm": "amapola inta la nueva avena que combina forraje y granos",
-        "descripcion": "El cultivar del INTA Bordenave combina producción de biomasa, rendimiento granífero y buen comportamiento sanitario para distintos sistemas productivos",
-        "imagen_url": "https://cdn.agroempresario.com/images/posts/f1adc7d4fa6d44016580c96a87e7245b281f408b0cc2431d_840.jpg",
-        "autor": "",
-        "publicado": "2026-12-18T08:00-03:00",
-        "capturado": "2026-12-18T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "3ead6e2006dda3f8",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "2ee6908dc7cf",
-          "fuente": "Agroempresario",
-          "tipo_fuente": "medio",
-          "source_url": "https://agroempresario.com/news-sitemap.xml/",
-          "url": "https://agroempresario.com/publicacion/124813/amapola-inta-la-nueva-avena-que-combina-forraje-y-granos/",
-          "canonical_url": "https://agroempresario.com/publicacion/124813/amapola-inta-la-nueva-avena-que-combina-forraje-y-granos",
-          "titulo": "Amapola INTA: la nueva avena que combina forraje y granos",
-          "titulo_norm": "amapola inta la nueva avena que combina forraje y granos",
-          "descripcion": "El cultivar del INTA Bordenave combina producción de biomasa, rendimiento granífero y buen comportamiento sanitario para distintos sistemas productivos",
-          "imagen_url": "https://cdn.agroempresario.com/images/posts/f1adc7d4fa6d44016580c96a87e7245b281f408b0cc2431d_840.jpg",
-          "autor": "",
-          "publicado": "2026-12-18T08:00-03:00",
-          "capturado": "2026-12-18T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "3ead6e2006dda3f8",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 68,
-        "commercial_score": 65,
-        "subtema": "agro",
-        "tema": "avena inta",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Interesa al productor mixto y ganadero de la zona que busca nuevos cultivares.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-18T12:05-03:00"
-    },
-    {
       "id": "25fbfb4154c5",
       "rep": {
         "id": "25fbfb4154c5",
@@ -32402,8 +32581,8 @@
       "cuando": "2026-12-18T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-19T16:43:32-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-19T17:51:46-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-12-11T18:25:00-03:00": {
       "bloque": "viral",
@@ -41312,7 +41491,9 @@
     "96d4642ddb9c": "2026-12-19T12:05",
     "176705bbc583": "2026-12-19T12:05",
     "5958be9f0317": "2026-12-19T14:01",
-    "2f0552adf251": "2026-12-19T14:01"
+    "2f0552adf251": "2026-12-19T14:01",
+    "9469920848ae": "2026-12-19T17:45",
+    "43bdd58edd5e": "2026-12-19T17:45"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
