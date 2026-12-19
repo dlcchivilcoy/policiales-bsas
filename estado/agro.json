@@ -24039,6 +24039,138 @@
       "urgente": false,
       "potencial_carrusel": 6,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "e6288742e3270d4c": {
+      "conversacion": 3,
+      "historia_concreta": 2,
+      "cercania_pba": 0,
+      "interes_productores": 2,
+      "impacto_economico": 0,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 13,
+      "commercial_score": 10,
+      "subtema": "empresas",
+      "tema": "enrique shaw",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una entrevista institucional sobre doctrina social sin impacto directo en la zona.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "fe4994eef7cb8027": {
+      "conversacion": 12,
+      "historia_concreta": 12,
+      "cercania_pba": 8,
+      "interes_productores": 8,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 53,
+      "commercial_score": 45,
+      "subtema": "agro",
+      "tema": "alerta tormentas",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Alerta meteorológica fuerte aunque lejos de nuestra zona, afecta a varias provincias.",
+      "tema_doc": "clima",
+      "urgente": true,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        53,
+        52
+      ]
+    },
+    "b62376670624e407": {
+      "conversacion": 7,
+      "historia_concreta": 4,
+      "cercania_pba": 2,
+      "interes_productores": 9,
+      "impacto_economico": 6,
+      "cercania_argentina": 4,
+      "potencial_reel": 1,
+      "ai_score": 33,
+      "commercial_score": 32,
+      "subtema": "mercados",
+      "tema": "maíz chicago",
+      "ambito": "internacional",
+      "sensible": true,
+      "explicacion": "Informe sobre fondos especulativos apostando a la baja en maíz, de interés para productores.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        45,
+        22
+      ]
+    },
+    "355fb928abb4f3cd": {
+      "conversacion": 8,
+      "historia_concreta": 12,
+      "cercania_pba": 0,
+      "interes_productores": 4,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 35,
+      "commercial_score": 25,
+      "subtema": "empresas",
+      "tema": "coviar",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Fallo judicial sobre la Coviar y el vino, sin impacto en la producción agropecuaria de la zona.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "0f34cbfa425611d7": {
+      "conversacion": 8,
+      "historia_concreta": 12,
+      "cercania_pba": 0,
+      "interes_productores": 4,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 35,
+      "commercial_score": 25,
+      "subtema": "empresas",
+      "tema": "coviar",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Misma noticia que la anterior sobre el revés judicial al Gobierno respecto al financiamiento vitivinícola.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "40e836a1a4e9a697": {
+      "conversacion": 8,
+      "historia_concreta": 6,
+      "cercania_pba": 4,
+      "interes_productores": 8,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 40,
+      "commercial_score": 42,
+      "subtema": "ganaderia",
+      "tema": "carne ee.uu.",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Información sobre la cuota de exportación de carne vacuna a Estados Unidos y demoras políticas.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        44,
+        33
+      ]
     }
   },
   "indice": {
@@ -25593,7 +25725,14 @@
       "https://tn.com.ar/campo/2026/12/18/lluvias-en-el-campo-en-el-sur-de-santa-fe-y-en-cordoba-se-superaron-los-100-milimetros": "2026-12-18",
       "https://tn.com.ar/campo/2026/12/18/la-soja-tuvo-un-cierre-positivo-en-chicago-y-en-rosario-en-la-ultima-rueda-de-la-semana": "2026-12-18",
       "https://agroempresario.com/publicacion/124847/pistacho-en-sarmiento-suman-100-hectareas-con-fideicomiso-agricola": "2026-12-18",
-      "https://junindigital.com/ciudad/2026-12-18-17-54-0-fiorini-proyecta-una-licitacion-por-12-240-millones-que-comprometera-al-proximo-intendente-durante-cuatro-anos": "2026-12-18"
+      "https://junindigital.com/ciudad/2026-12-18-17-54-0-fiorini-proyecta-una-licitacion-por-12-240-millones-que-comprometera-al-proximo-intendente-durante-cuatro-anos": "2026-12-18",
+      "https://infocampo.com.ar/inversion-de-us-1-millon-afa-inauguro-un-parque-solar-y-sera-el-mayor-prosumidor-de-energia-de-santa-fe": "2026-12-18",
+      "https://agrositio.com.ar/canal-agrositio/entrevistas/249879-el-legado-del-empresario-de-dios-la-historia-de-enrique-shaw-y-su-vision-humana-de-la-empresa-contada-por-su-hija.html": "2026-12-18",
+      "https://bichosdecampo.com/muy-complicado-alerta-roja-por-tormentas-intensas-y-peligro-de-crecidas-fuertes-en-el-rio-parana": "2026-12-18",
+      "https://bichosdecampo.com/no-digas-que-no-te-avisamos-los-fondos-agricolas-siguen-apostando-fuerte-por-un-derrumbre-de-los-precios-del-maiz": "2026-12-18",
+      "https://bichosdecampo.com/que-caros-que-nos-salen-los-pelados-como-era-previsible-la-justicia-federal-declaro-la-nulidad-de-una-decision-impulsada-por-sturzenegger-y-ejecutada-pro-sergio-iraeta-para-disolver-corporacio": "2026-12-18",
+      "https://lanacion.com.ar/economia/campo/reves-para-el-gobierno-la-justicia-anulo-una-resolucion-que-eliminaba-el-financiamiento-de-una-nid18122026": "2026-12-18",
+      "https://lanacion.com.ar/economia/campo/carne-a-eeuu-el-gobierno-no-preve-novedades-por-la-millonaria-cuota-ampliada-que-esta-por-vencer-nid18122026": "2026-12-18"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -27146,7 +27285,14 @@
       "lluvias en el campo en el sur de santa fe y en cordoba se superaron los 100 milimetros": "2026-12-18",
       "la soja tuvo un cierre positivo en chicago y en rosario en la ultima rueda de la semana": "2026-12-18",
       "pistacho en sarmiento suman 100 hectareas con fideicomiso agricola": "2026-12-18",
-      "fiorini proyecta una licitacion por 12 240 millones que comprometera al proximo intendente durante cuatro anos": "2026-12-18"
+      "fiorini proyecta una licitacion por 12 240 millones que comprometera al proximo intendente durante cuatro anos": "2026-12-18",
+      "inversion de u s 1 millon afa inauguro un parque solar y sera el mayor prosumidor de energia de santa fe": "2026-12-18",
+      "el legado del empresario de dios la historia de enrique shaw y su vision humana de la empresa contada por su hija": "2026-12-18",
+      "muy complicado alerta roja por tormentas intensas y peligro de crecidas fuertes en el rio parana": "2026-12-18",
+      "no digas que no te avisamos los fondos agricolas siguen apostando fuerte por un derrumbre de los precios del maiz": "2026-12-18",
+      "que caros que nos salen los pelados como era previsible la justicia federal declaro nula una decision impulsada por sturzenegger y ejecutada por sergio iraeta para disolver la corporacion vitivinicola argentina coviar y su plan estrategico": "2026-12-18",
+      "reves para el gobierno la justicia anulo una resolucion que eliminaba el financiamiento de una entidad del vino": "2026-12-18",
+      "carne a ee uu el gobierno no preve novedades por la millonaria cuota ampliada que esta por vencer hasta que el congreso apruebe el acuerdo comercial": "2026-12-18"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -28699,66 +28845,17 @@
       "b63197955c82527f": "2026-12-18",
       "3ccce142fa8c3e66": "2026-12-18",
       "8754e2865762745f": "2026-12-18",
-      "ed71a3204bf403c1": "2026-12-18"
+      "ed71a3204bf403c1": "2026-12-18",
+      "2f96c379a8d53be0": "2026-12-18",
+      "e6288742e3270d4c": "2026-12-18",
+      "fe4994eef7cb8027": "2026-12-18",
+      "b62376670624e407": "2026-12-18",
+      "355fb928abb4f3cd": "2026-12-18",
+      "0f34cbfa425611d7": "2026-12-18",
+      "40e836a1a4e9a697": "2026-12-18"
     }
   },
   "elegidas": [
-    {
-      "id": "41e9939a1987",
-      "cuando": "2026-12-10T21:36-03:00",
-      "titulo_original": "Crece la demanda de semillas forrajeras y proyectan más de 21.000 Tons para 2027: gana terreno la inversión en Pasturas",
-      "descripcion": "El consumo de semillas forrajeras aumentó casi un 25% durante 2026, impulsado por la mejora del negocio ganadero y una mayor apuesta a producir carne. Según un informe de Gentos, la demanda podría mantenerse por encima de las 21.000 toneladas el próximo año. Además, la relación entre el precio del n",
-      "fuente": "Agrositio",
-      "url": "https://www.agrositio.com.ar/noticia/249740-crece-la-demanda-de-semillas-forrajeras-y-proyectan-mas-de-21000-toneladas-para-2027-por-que-vuelve-a-ganar-terreno-la-inversion-en-pasturas.html",
-      "titular": "Consumo de semillas forrajeras sube un 25% y proyectan 21.000 toneladas",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 70,
-        "commercial_score": 70,
-        "subtema": "ganaderia",
-        "tema": "semillas forrajeras",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Muestra el repunte fuerte de la inversión en pasturas que toca directo al ganadero de la zona.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-10T21:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "dd011d4b-5685-4a1d-9c42-7e194b2abcb3",
-          "slug": "el-consumo-de-semillas-forrajeras-trepo-casi-un-25-en-2026-y-944165",
-          "url": "https://www.diariolacampaña.com.ar/n/el-consumo-de-semillas-forrajeras-trepo-casi-un-25-en-2026-y-944165",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18418037926095080",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_41e9939a1987_portada.jpg"
-    },
     {
       "id": "048413ab07fd",
       "cuando": "2026-12-11T07:00-03:00",
@@ -31551,6 +31648,66 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_3310dbebdc1a_portada.jpg"
+    },
+    {
+      "id": "e3bc82183e8f",
+      "cuando": "2026-12-18T21:35-03:00",
+      "titulo_original": "Muy complicado: Alerta roja por tormentas intensas y peligro de crecidas fuertes en el río Paraná",
+      "descripcion": "El Servicio Meteorológico Nacional (SMN) mantiene hasta este sábado una “alerta roja” (fenómenos excepcionales con potencial de provocar emergencias o desastres) para el norte de Corrientes, el este de Formosa y Misiones por lluvias y tormentas intensas. Además, se extiende una “alerta naranja” sobr",
+      "fuente": "Bichos de Campo",
+      "url": "https://bichosdecampo.com/muy-complicado-alerta-roja-por-tormentas-intensas-y-peligro-de-crecidas-fuertes-en-el-rio-parana/",
+      "titular": "Alerta roja por tormentas intensas y crecida del Paraná",
+      "volanta": "Clima",
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 12,
+        "cercania_pba": 8,
+        "interes_productores": 8,
+        "impacto_economico": 4,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 53,
+        "commercial_score": 45,
+        "subtema": "agro",
+        "tema": "alerta tormentas",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Alerta meteorológica fuerte aunque lejos de nuestra zona, afecta a varias provincias.",
+        "tema_doc": "clima",
+        "urgente": true,
+        "potencial_carrusel": 4,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          53,
+          52
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-18T21:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "a16cd7bc-6b43-49dd-b655-f9187ee8c452",
+          "slug": "alerta-roja-por-tormentas-severas-y-crecida-del-rio-parana-en-b20c73",
+          "url": "https://www.diariolacampaña.com.ar/n/alerta-roja-por-tormentas-severas-y-crecida-del-rio-parana-en-b20c73",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18144167497627322",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_e3bc82183e8f_portada.jpg"
     }
   ],
   "pendientes": [
@@ -35187,8 +35344,8 @@
       "cuando": "2026-12-17T10:11-03:00"
     }
   ],
-  "actualizado": "2026-12-18T21:05:45-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-18T21:42:04-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-12-10T21:45:00-03:00": {
       "dia": "2026-12-10",
@@ -43803,7 +43960,9 @@
     "ec180ad0f0f2": "2026-12-18T19:40",
     "0b021da2a0a3": "2026-12-18T19:40",
     "21ab98b852ce": "2026-12-18T19:40",
-    "792e35def51b": "2026-12-18T19:40"
+    "792e35def51b": "2026-12-18T19:40",
+    "e3bc82183e8f": "2026-12-18T21:35",
+    "d18d88ffc7b7": "2026-12-18T21:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
