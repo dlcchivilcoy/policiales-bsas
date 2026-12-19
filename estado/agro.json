@@ -32980,7 +32980,7 @@
       "cuando": "2026-12-17T19:40-03:00"
     }
   ],
-  "actualizado": "2026-12-19T08:01:35-03:00",
+  "actualizado": "2026-12-19T08:19:54-03:00",
   "tema_ultimo": "grafito",
   "historias": {
     "2026-12-11T10:50:00-03:00": {
@@ -37701,6 +37701,46 @@
         "mercado": "Rosario",
         "unidad": "por tonelada",
         "condicion": "pizarra: entrega inmediata, pago contado, zona Rosario"
+      },
+      "2026-12-17": {
+        "fecha": "2026-12-17",
+        "productos": {
+          "trigo": {
+            "ars": 322000.0,
+            "usd": 200.0,
+            "estimado": false,
+            "direccion": "baja"
+          },
+          "maiz": {
+            "ars": 289800.0,
+            "usd": 180.0,
+            "estimado": false,
+            "direccion": "baja"
+          },
+          "girasol": {
+            "ars": 619850.0,
+            "usd": 385.0,
+            "estimado": true,
+            "direccion": "sube"
+          },
+          "soja": {
+            "ars": 560000.0,
+            "usd": 347.83,
+            "estimado": false,
+            "direccion": "sube"
+          },
+          "sorgo": {
+            "ars": 297850.0,
+            "usd": 185.0,
+            "estimado": true,
+            "direccion": "sube"
+          }
+        },
+        "tc": 1610.0,
+        "fuente": "Cámara Arbitral de Cereales de Rosario",
+        "mercado": "Rosario",
+        "unidad": "por tonelada",
+        "condicion": "pizarra: entrega inmediata, pago contado, zona Rosario"
       }
     },
     "bna": {
@@ -38249,6 +38289,20 @@
           "compra": 1610.0,
           "venta": 1619.0
         }
+      },
+      "2026-12-18": {
+        "fuente": "Banco Nación",
+        "hora": "17:00",
+        "billete": {
+          "fecha": "2026-12-18",
+          "compra": 1600.0,
+          "venta": 1650.0
+        },
+        "divisa": {
+          "fecha": "2026-12-18",
+          "compra": 1615.0,
+          "venta": 1624.0
+        }
       }
     },
     "a3500": {
@@ -38439,6 +38493,10 @@
       "2026-12-17": {
         "fecha": "2026-12-17",
         "valor": 1617.6793
+      },
+      "2026-12-18": {
+        "fecha": "2026-12-18",
+        "valor": 1622.943
       }
     },
     "chicago_soja": {
@@ -38704,7 +38762,7 @@
       },
       "2026-12-18": {
         "fecha": "2026-12-18",
-        "usd_t": 466.0
+        "usd_t": 467.1
       }
     },
     "chicago_maiz": {
@@ -38970,7 +39028,7 @@
       },
       "2026-12-18": {
         "fecha": "2026-12-18",
-        "usd_t": 174.1
+        "usd_t": 173.7
       }
     },
     "chicago_trigo": {
@@ -39236,7 +39294,7 @@
       },
       "2026-12-18": {
         "fecha": "2026-12-18",
-        "usd_t": 202.1
+        "usd_t": 202.3
       }
     }
   },
@@ -40293,6 +40351,34 @@
         },
         "facebook": {
           "id": "2113822689329662"
+        },
+        "colab": {
+          "estado": "pendiente",
+          "detalle": "la invitación todavía no aparece"
+        }
+      }
+    },
+    "2026-12-19T08:15:00-03:00": {
+      "dia": "2026-12-19",
+      "placas": [
+        "portada",
+        "mapa",
+        "pueblos",
+        "clima",
+        "granos",
+        "dolar",
+        "chicago",
+        "cierre"
+      ],
+      "formato": "animado",
+      "gancho": "El trigo bajó 2,4% en Rosario",
+      "publicado": {
+        "instagram": {
+          "id": "18145160356725966",
+          "formato": "historia"
+        },
+        "facebook": {
+          "id": "29993800183639379"
         },
         "colab": {
           "estado": "pendiente",
