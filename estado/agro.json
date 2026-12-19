@@ -27839,62 +27839,6 @@
   },
   "elegidas": [
     {
-      "id": "01dae7ce8515",
-      "cuando": "2026-12-11T14:01-03:00",
-      "titulo_original": "¿Y ahora quién les proveerá los pavitos? Denuncian que el ajuste en el INTA pone en riesgo el acceso a una genética que ese instituto desarrolla desde hace más de 50 años en Pergamino",
-      "descripcion": "A comienzos de la década de 1970, la Estación Experimental Agropecuaria (EEA) Pergamino, en Buenos Aires, impulsó la introducción y adaptación de la producción comercial del Pavo Blanco de Pechuga Ancha (PBPA) en Argentina. Hasta entonces, la actividad local se basaba casi exclusivamente en la cría ",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/y-ahora-quien-les-proveera-los-pavitos-denuncian-que-el-ajuste-en-el-inta-pone-en-riesgo-el-acceso-a-una-genetica-que-ese-instituto-desarrolla-desde-hace-mas-de-50-anos-en-pergamino/",
-      "titular": "El ajuste en la EEA Pergamino pone en riesgo al pavito INTA",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 16,
-        "cercania_pba": 18,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 78,
-        "commercial_score": 65,
-        "subtema": "ganaderia",
-        "tema": "genética aviar",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Pasa en Pergamino, muy cerca de la región, y toca un tema sensible sobre recortes en el INTA y genética histórica.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-11T14:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "0c5e31cc-7738-44fb-931d-db070af2657f",
-          "slug": "el-ajuste-en-la-eea-pergamino-pone-en-riesgo-el-acceso-a-la-eff421",
-          "url": "https://www.diariolacampaña.com.ar/n/el-ajuste-en-la-eea-pergamino-pone-en-riesgo-el-acceso-a-la-eff421",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18119502251034329",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_01dae7ce8515_portada.jpg"
-    },
-    {
       "id": "082d530fe40a",
       "cuando": "2026-12-11T17:45-03:00",
       "titulo_original": "El Niño pone en alerta al campo bonaerense: qué puede pasar con las lluvias en Bolívar y la región",
@@ -32598,46 +32542,9 @@
       "cuando": "2026-12-18T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-19T13:20:26-03:00",
+  "actualizado": "2026-12-19T14:01:14-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-11T14:00:00-03:00": {
-      "dia": "2026-12-11",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué le estás revisando al tractor antes de salir?",
-          "opciones": [],
-          "publico": "maquinistas",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18576881884078869"
-            },
-            "facebook": {
-              "id": "1726674675464021"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18576881884078869"
-              },
-              "facebook": {
-                "id": "1726674675464021"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-11T16:20:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -35732,6 +35639,47 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2026-12-19T14:00:00-03:00": {
+      "dia": "2026-12-19",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cuántas horas le metiste al tractor hoy?",
+          "opciones": [
+            "Mucho",
+            "Normal",
+            "Poco"
+          ],
+          "publico": "maquinistas",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18191920924453538"
+            },
+            "facebook": {
+              "id": "2286567458936796"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18191920924453538"
+              },
+              "facebook": {
+                "id": "2286567458936796"
+              }
+            }
+          ]
+        }
       }
     }
   },
