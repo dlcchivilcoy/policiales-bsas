@@ -33085,50 +33085,9 @@
       "cuando": "2026-12-18T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-19T10:51:08-03:00",
+  "actualizado": "2026-12-19T11:00:30-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-11T11:00:00-03:00": {
-      "dia": "2026-12-11",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cómo están aguantando las aguadas con el calor?",
-          "opciones": [
-            "Bien",
-            "Regular",
-            "Complicado"
-          ],
-          "publico": "ganaderia",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18119160281335869"
-            },
-            "facebook": {
-              "id": "1122568200759520"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18119160281335869"
-              },
-              "facebook": {
-                "id": "1122568200759520"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-11T13:20:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -36199,6 +36158,43 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2026-12-19T11:00:00-03:00": {
+      "dia": "2026-12-19",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cómo arrancó la parición en tu campo?",
+          "opciones": [],
+          "publico": "ganaderia",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18107524187555343"
+            },
+            "facebook": {
+              "id": "2668761493635099"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18107524187555343"
+              },
+              "facebook": {
+                "id": "2668761493635099"
+              }
+            }
+          ]
+        }
       }
     }
   },
