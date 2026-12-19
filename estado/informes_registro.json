@@ -1090,87 +1090,106 @@
       "hash": "7a54176bf336412737de",
       "pdf": "https://media.contenidoscrea.org.ar/adjuntos/334/documentos/000/013/0000013143.pdf",
       "igual_a": "b9e840684584b0"
+    },
+    "8a54660e3319e7": {
+      "url": "https://www.contenidoscrea.org.ar/agricultura/flash-mercados-informe-al-181226-cultivo-soja-y-girasol-y-nueva-ley-biocombustibles-n5328778",
+      "fuente": "crea",
+      "institucion": "CREA",
+      "titulo": "Flash mercados informe al 181226 cultivo soja y girasol y nueva ley biocombustibles",
+      "fecha": "2026-12-19",
+      "consultado": "2026-12-19",
+      "estado": "en_cola",
+      "hash": "ca2de33b47d1681a1252",
+      "pdf": "",
+      "puntaje": 41,
+      "temas": [
+        "carne",
+        "leche",
+        "produccion_bonaerense",
+        "granos"
+      ],
+      "motivo": "temas ['carne', 'leche', 'produccion_bonaerense', 'granos']; fuente 7; 0 días; tema repetido ['carne', 'produccion_bonaerense']"
     }
   },
   "fuentes": {
     "fada": {
-      "ultima": "2026-12-18T19:30-03:00",
+      "ultima": "2026-12-19T19:30-03:00",
       "ok": false,
       "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://fundacionfada.org/informes/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St",
       "items": 1
     },
     "came": {
-      "ultima": "2026-12-18T19:30-03:00",
+      "ultima": "2026-12-19T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "iaraf": {
-      "ultima": "2026-12-18T19:30-03:00",
+      "ultima": "2026-12-19T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 4
     },
     "ieral": {
-      "ultima": "2026-12-18T19:30-03:00",
+      "ultima": "2026-12-19T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "coninagro": {
-      "ultima": "2026-12-18T19:30-03:00",
+      "ultima": "2026-12-19T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "bcr": {
-      "ultima": "2026-12-18T19:30-03:00",
+      "ultima": "2026-12-19T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 5
     },
     "ipcva": {
-      "ultima": "2026-12-18T19:30-03:00",
+      "ultima": "2026-12-19T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 2
     },
     "ocla": {
-      "ultima": "2026-12-18T19:30-03:00",
+      "ultima": "2026-12-19T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "crea": {
-      "ultima": "2026-12-18T19:30-03:00",
+      "ultima": "2026-12-19T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "crea_agroseries": {
-      "ultima": "2026-12-18T19:30-03:00",
+      "ultima": "2026-12-19T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "bcba": {
-      "ultima": "2026-12-18T19:30-03:00",
+      "ultima": "2026-12-19T19:30-03:00",
       "ok": false,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.bolsadecereales.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "ciara": {
-      "ultima": "2026-12-18T19:30-03:00",
+      "ultima": "2026-12-19T19:30-03:00",
       "ok": false,
       "error": "RuntimeError: pendiente: la página se arma con JavaScript: hace falta un navegador"
     },
     "idesa": {
-      "ultima": "2026-12-18T19:30-03:00",
+      "ultima": "2026-12-19T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "cepa": {
-      "ultima": "2026-12-18T19:30-03:00",
+      "ultima": "2026-12-19T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 15
