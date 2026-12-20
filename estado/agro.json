@@ -23723,6 +23723,70 @@
       "urgente": false,
       "potencial_carrusel": 2,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "ffde9192aa89193d": {
+      "conversacion": 5,
+      "historia_concreta": 5,
+      "cercania_pba": 0,
+      "interes_productores": 5,
+      "impacto_economico": 6,
+      "cercania_argentina": 3,
+      "potencial_reel": 0,
+      "ai_score": 24,
+      "commercial_score": 15,
+      "subtema": "mercados",
+      "tema": "eudr trump",
+      "ambito": "internacional",
+      "sensible": true,
+      "explicacion": "Es una disputa comercial de Estados Unidos con Europa que no le cambia el día a día al productor de Chivilcoy.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "883813ff76cfedc3": {
+      "conversacion": 2,
+      "historia_concreta": 2,
+      "cercania_pba": 0,
+      "interes_productores": 3,
+      "impacto_economico": 5,
+      "cercania_argentina": 1,
+      "potencial_reel": 0,
+      "ai_score": 13,
+      "commercial_score": 10,
+      "subtema": "empresas",
+      "tema": "graincorp australia",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Informa sobre una empresa gigante de Australia sin ninguna conexión con la región ni impacto local.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 1,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "dcbb2fdc03c732af": {
+      "conversacion": 8,
+      "historia_concreta": 6,
+      "cercania_pba": 5,
+      "interes_productores": 8,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 41,
+      "commercial_score": 40,
+      "subtema": "empresas",
+      "tema": "biodiesel santa fe",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "El aumento del corte obligatorio de biodiesel afecta a toda la cadena maicera y sojera nacional, aunque pasa en Santa Fe.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        46,
+        37
+      ]
     }
   },
   "indice": {
@@ -25266,7 +25330,11 @@
       "https://lacapital.com.ar/agro/santa-espera-un-fuerte-aumento-la-produccion-biodiesel-n10298563.html": "2026-12-19",
       "https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows": "2026-12-19",
       "https://argentina.gob.ar/noticias/fiebre-aftosa-mas-de-9800-establecimientos-eligieron-un-veterinario-privado-como-vacunador": "2026-12-19",
-      "https://chacabuquero.com.ar/2026/12/las-quemaduras-sufridas-por-el.html": "2026-12-19"
+      "https://chacabuquero.com.ar/2026/12/las-quemaduras-sufridas-por-el.html": "2026-12-19",
+      "https://bichosdecampo.com/se-desperto-el-gobierno-de-trump-y-ahora-afirma-que-el-eudr-constituye-una-barrera-comercial-injustificada-que-penaliza-a-los-productores-estadounidenses": "2026-12-19",
+      "https://bichosdecampo.com/quien-es-graincorp-el-gigante-australiano-de-los-granos-que-opera-siete-terminales-portuarias-y-factura-casi-5-000-millones-de-dolares-al-ano": "2026-12-19",
+      "https://bichosdecampo.com/el-super-nino-esta-a-un-paso-de-alcanzar-su-apogeo-y-si-bien-comenzara-a-perder-fuerza-anticipan-que-el-evento-seguiria-hasta-mediados-de-2027": "2026-12-19",
+      "https://lacapital.com.ar/agro/santa-fe-espera-un-fuerte-aumento-la-produccion-biodiesel-n10298563.html": "2026-12-19"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -26808,7 +26876,11 @@
       "santa espera un fuerte aumento de la produccion de biodiesel": "2026-12-19",
       "deere paid 251m for crop intelligence startup orchard robotics filing shows": "2026-12-19",
       "fiebre aftosa mas de 9 800 establecimientos eligieron a un veterinario privado como vacunador para la campana 2027": "2026-12-19",
-      "las quemaduras sufridas por el trabajador de chacabuco fueron mas extensas": "2026-12-19"
+      "las quemaduras sufridas por el trabajador de chacabuco fueron mas extensas": "2026-12-19",
+      "se desperto el gobierno de trump y ahora afirma que el eudr constituye una barrera comercial injustificada que penaliza a los productores estadounidenses": "2026-12-19",
+      "quien es graincorp el gigante australiano de los granos que opera siete terminales portuarias y factura casi 5 000 millones de dolares al ano": "2026-12-19",
+      "el super nino esta a un paso de alcanzar su apogeo y si bien comenzara a perder fuerza anticipan que el evento seguiria hasta mediados de 2027": "2026-12-19",
+      "santa fe espera un fuerte aumento de la produccion de biodiesel": "2026-12-19"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -28350,66 +28422,14 @@
       "5b641291343f9b63": "2026-12-19",
       "8aebea92adb16ee3": "2026-12-19",
       "7b93ffb8e47571c6": "2026-12-19",
-      "3a2243bb76a9ea0b": "2026-12-19"
+      "3a2243bb76a9ea0b": "2026-12-19",
+      "ffde9192aa89193d": "2026-12-19",
+      "883813ff76cfedc3": "2026-12-19",
+      "aec35fe8b2352cad": "2026-12-19",
+      "dcbb2fdc03c732af": "2026-12-19"
     }
   },
   "elegidas": [
-    {
-      "id": "02d8ee81a403",
-      "cuando": "2026-12-11T21:35-03:00",
-      "titulo_original": "Vacunación antiaftosa: Hasta el 15 de diciembre se podrá designar al veterinario privado acreditado",
-      "descripcion": "El Servicio Nacional de Sanidad y Calidad Agroalimentaria (SENASA) recuerda a los productores ganaderos que el martes 15 de diciembre es el último día para designar al veterinario privado acreditado (VPA) que tendrá a su cargo la vacunación contra la fiebre aftosa y la brucelosis bovina en sus estab",
-      "fuente": "Senasa",
-      "url": "https://www.argentina.gob.ar/noticias/vacunacion-antiaftosa-hasta-el-15-de-diciembre-se-podra-designar-al-veterinario-privado",
-      "titular": "Hacienda: hay tiempo hasta el 15 de diciembre para elegir vacunador",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 15,
-        "cercania_pba": 20,
-        "interes_productores": 15,
-        "impacto_economico": 10,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 78,
-        "commercial_score": 50,
-        "subtema": "ganaderia",
-        "tema": "vacunación aftosa senasa",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Es un trámite obligatorio y con fecha límite que afecta directamente a todos los ganaderos de Chivilcoy y la zona.",
-        "tema_doc": "reglas",
-        "urgente": true,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-11T21:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "9aa07c5f-4aff-4476-80f9-f89db6f9270b",
-          "slug": "ganaderia-vence-el-plazo-para-designar-al-veterinario-de-81fdcf",
-          "url": "https://www.diariolacampaña.com.ar/n/ganaderia-vence-el-plazo-para-designar-al-veterinario-de-81fdcf",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18098663771186829",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_02d8ee81a403_portada.jpg"
-    },
     {
       "id": "02a70f41140d",
       "cuando": "2026-12-12T07:00-03:00",
@@ -31238,146 +31258,6 @@
       "cuando": "2026-12-19T19:40-03:00"
     },
     {
-      "id": "2e13da22cb51",
-      "rep": {
-        "id": "2e13da22cb51",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/los-duenos-del-frigorifico-qualita-invierten-mas-de-22-millones-de-dolares-para-ampliar-la-produccion-de-capones-y-duplicar-capacidad-de-faena/",
-        "canonical_url": "https://bichosdecampo.com/los-duenos-del-frigorifico-qualita-invierten-mas-de-22-millones-de-dolares-para-ampliar-la-produccion-de-capones-y-duplicar-capacidad-de-faena",
-        "titulo": "Los dueños del frigorífico Qualitá invierten más de 22 millones de dólares para ampliar la producción de capones y duplicar capacidad de faena",
-        "titulo_norm": "los duenos del frigorifico qualita invierten mas de 22 millones de dolares para ampliar la produccion de capones y duplicar capacidad de faena",
-        "descripcion": "El frigorífico porcino Qualitá, ubicado en Colonia Caroya, Córdoba, está llevando adelante un ambicioso plan de expansión que, sumando las inversiones industriales y las destinadas a la producción primaria de ese mismo grupo económico, representa unos 22,5 millones de dólares. El proyecto contempla desembolsos por 7,5 millones de dólares en mejoras de la planta industrial […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/Ignacio-Malvasio-e1797686509806.jpg",
-        "autor": "Nicolas Razzetti",
-        "publicado": "2026-12-19T18:03-03:00",
-        "capturado": "2026-12-19T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "073b2442b7ce8865",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "2e13da22cb51",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/los-duenos-del-frigorifico-qualita-invierten-mas-de-22-millones-de-dolares-para-ampliar-la-produccion-de-capones-y-duplicar-capacidad-de-faena/",
-          "canonical_url": "https://bichosdecampo.com/los-duenos-del-frigorifico-qualita-invierten-mas-de-22-millones-de-dolares-para-ampliar-la-produccion-de-capones-y-duplicar-capacidad-de-faena",
-          "titulo": "Los dueños del frigorífico Qualitá invierten más de 22 millones de dólares para ampliar la producción de capones y duplicar capacidad de faena",
-          "titulo_norm": "los duenos del frigorifico qualita invierten mas de 22 millones de dolares para ampliar la produccion de capones y duplicar capacidad de faena",
-          "descripcion": "El frigorífico porcino Qualitá, ubicado en Colonia Caroya, Córdoba, está llevando adelante un ambicioso plan de expansión que, sumando las inversiones industriales y las destinadas a la producción primaria de ese mismo grupo económico, representa unos 22,5 millones de dólares. El proyecto contempla desembolsos por 7,5 millones de dólares en mejoras de la planta industrial […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/Ignacio-Malvasio-e1797686509806.jpg",
-          "autor": "Nicolas Razzetti",
-          "publicado": "2026-12-19T18:03-03:00",
-          "capturado": "2026-12-19T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "073b2442b7ce8865",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 18,
-        "cercania_pba": 5,
-        "interes_productores": 10,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 60,
-        "commercial_score": 58,
-        "subtema": "empresas",
-        "tema": "frigorífico qualitá",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Inversión millonaria en planta de faena porcina, pero ocurre en Córdoba, restando cercanía directa.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          60,
-          60
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": true
-      },
-      "cuando": "2026-12-19T19:40-03:00"
-    },
-    {
-      "id": "63fa267d7ee7",
-      "rep": {
-        "id": "63fa267d7ee7",
-        "fuente": "Chacabuquero",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.chacabuquero.com.ar/feeds/posts/default",
-        "url": "https://www.chacabuquero.com.ar/2026/12/las-quemaduras-sufridas-por-el.html",
-        "canonical_url": "https://chacabuquero.com.ar/2026/12/las-quemaduras-sufridas-por-el.html",
-        "titulo": "Las quemaduras sufridas por el trabajador de Chacabuco fueron más extensas",
-        "titulo_norm": "las quemaduras sufridas por el trabajador de chacabuco fueron mas extensas",
-        "descripcion": "Chacabuquero habló con la esposa.El Corte Perfecto, ofertasChacabuquero habló con la esposa del vecino que sufrió quemaduras en un accidente laboral ocurrido en un peladero de cerdos de Chacabuco. Volver a Chacabuquero. Disfraces y Cosplay en Chacabuco Esto sirvió para aclarar algunos datos que se habían difundido hasta ahora. Por ejemplo, el accidentado se llama Leonardo Fernández. Él y su esposa, Cintia Ortíz, son oriundos de Formosa. Arribaron a Chacabuco hace unos años. Han vivido en la zona rural y desde hace 6 meses Leonardo se desempeña en el peladero. Son padres de una niña de 1 año. El traslado a la Clínica La Pequeña Familia de Junín se logró gracias al pedido de Cintia y la entrada en acción de una Aseguradora de Riesgos de Trabajo. En el centro de salud privado de la vecina ciudad se logró establecer que las quemaduras habían afectado el 35 por ciento del cuerpo de Leonardo. ",
-        "imagen_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCBTkoCZWbgCYydqh6rrcxF_g5FxQzdGA-q1nfNLDwSvdkilc_GuAQNkoXBNE4g20_lAp9gHdN6tAIyIIyPcqzREHcnZeJ4CQCYt4CU7EG86U0yFI7O1zx6gyZgqORruEF-0tjmKF2CYwS6nA317CFqjf7wjHzbgTr4KlDL-wjfJPgs54bkZsUqzD1hH0/s1600/1001787343.webp",
-        "autor": "Cristian Otegui (noreply@blogger.com)",
-        "publicado": "2026-12-19T18:26-03:00",
-        "capturado": "2026-12-19T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "3a2243bb76a9ea0b",
-        "localidad_medio": "Chacabuco"
-      },
-      "grupo": [
-        {
-          "id": "63fa267d7ee7",
-          "fuente": "Chacabuquero",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.chacabuquero.com.ar/feeds/posts/default",
-          "url": "https://www.chacabuquero.com.ar/2026/12/las-quemaduras-sufridas-por-el.html",
-          "canonical_url": "https://chacabuquero.com.ar/2026/12/las-quemaduras-sufridas-por-el.html",
-          "titulo": "Las quemaduras sufridas por el trabajador de Chacabuco fueron más extensas",
-          "titulo_norm": "las quemaduras sufridas por el trabajador de chacabuco fueron mas extensas",
-          "descripcion": "Chacabuquero habló con la esposa.El Corte Perfecto, ofertasChacabuquero habló con la esposa del vecino que sufrió quemaduras en un accidente laboral ocurrido en un peladero de cerdos de Chacabuco. Volver a Chacabuquero. Disfraces y Cosplay en Chacabuco Esto sirvió para aclarar algunos datos que se habían difundido hasta ahora. Por ejemplo, el accidentado se llama Leonardo Fernández. Él y su esposa, Cintia Ortíz, son oriundos de Formosa. Arribaron a Chacabuco hace unos años. Han vivido en la zona rural y desde hace 6 meses Leonardo se desempeña en el peladero. Son padres de una niña de 1 año. El traslado a la Clínica La Pequeña Familia de Junín se logró gracias al pedido de Cintia y la entrada en acción de una Aseguradora de Riesgos de Trabajo. En el centro de salud privado de la vecina ciudad se logró establecer que las quemaduras habían afectado el 35 por ciento del cuerpo de Leonardo. ",
-          "imagen_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCBTkoCZWbgCYydqh6rrcxF_g5FxQzdGA-q1nfNLDwSvdkilc_GuAQNkoXBNE4g20_lAp9gHdN6tAIyIIyPcqzREHcnZeJ4CQCYt4CU7EG86U0yFI7O1zx6gyZgqORruEF-0tjmKF2CYwS6nA317CFqjf7wjHzbgTr4KlDL-wjfJPgs54bkZsUqzD1hH0/s1600/1001787343.webp",
-          "autor": "Cristian Otegui (noreply@blogger.com)",
-          "publicado": "2026-12-19T18:26-03:00",
-          "capturado": "2026-12-19T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "3a2243bb76a9ea0b",
-          "localidad_medio": "Chacabuco"
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 18,
-        "cercania_pba": 20,
-        "interes_productores": 10,
-        "impacto_economico": 3,
-        "cercania_argentina": 5,
-        "potencial_reel": 0,
-        "ai_score": 74,
-        "commercial_score": 35,
-        "subtema": "agro",
-        "tema": "accidente laboral",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Tragedia laboral cercana que genera fuerte impacto y conversación en la zona.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 2,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": true,
-        "policial_rural": true,
-        "suceso": true,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-19T19:40-03:00"
-    },
-    {
       "id": "ea525d3c9c5d",
       "rep": {
         "id": "ea525d3c9c5d",
@@ -31448,74 +31328,6 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-19T17:45-03:00"
-    },
-    {
-      "id": "2f0552adf251",
-      "rep": {
-        "id": "2f0552adf251",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/facundo-caminaba-ocho-horas-para-llegar-desde-su-casa-en-las-sierras-de-san-juan-a-la-escuela-agrotecnica-se-graduo-esta-semana-y-ahora-quiere-estudiar-para-ingeniero-zootecnista-en-cordoba/",
-        "canonical_url": "https://bichosdecampo.com/facundo-caminaba-ocho-horas-para-llegar-desde-su-casa-en-las-sierras-de-san-juan-a-la-escuela-agrotecnica-se-graduo-esta-semana-y-ahora-quiere-estudiar-para-ingeniero-zootecnista-en-cordoba",
-        "titulo": "Facundo caminaba ocho horas para llegar desde su casa en las sierras de San Juan a la escuela agrotécnica: Se graduó esta semana y ahora quiere estudiar para ingeniero zootecnista en Córdoba",
-        "titulo_norm": "facundo caminaba ocho horas para llegar desde su casa en las sierras de san juan a la escuela agrotecnica se graduo esta semana y ahora quiere estudiar para ingeniero zootecnista en cordoba",
-        "descripcion": "Un amigo nos manda este mensaje: “Mirá, me estoy poniendo viejo y sentimental, pero me emociona esta historia”. Por algo somos amigos así que, con similar sentimiento, queremos compartir con los lectores de Bichos de Campo esta nota. Él estaba erguido, se lo notaba sereno por fuera, pero por dentro todo era ebullición. Su uniforme […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/facundo-rivero-2.jpeg",
-        "autor": "Andrés Longoni",
-        "publicado": "2026-12-19T12:24-03:00",
-        "capturado": "2026-12-19T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "8aab6b604baa4a10",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "2f0552adf251",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/facundo-caminaba-ocho-horas-para-llegar-desde-su-casa-en-las-sierras-de-san-juan-a-la-escuela-agrotecnica-se-graduo-esta-semana-y-ahora-quiere-estudiar-para-ingeniero-zootecnista-en-cordoba/",
-          "canonical_url": "https://bichosdecampo.com/facundo-caminaba-ocho-horas-para-llegar-desde-su-casa-en-las-sierras-de-san-juan-a-la-escuela-agrotecnica-se-graduo-esta-semana-y-ahora-quiere-estudiar-para-ingeniero-zootecnista-en-cordoba",
-          "titulo": "Facundo caminaba ocho horas para llegar desde su casa en las sierras de San Juan a la escuela agrotécnica: Se graduó esta semana y ahora quiere estudiar para ingeniero zootecnista en Córdoba",
-          "titulo_norm": "facundo caminaba ocho horas para llegar desde su casa en las sierras de san juan a la escuela agrotecnica se graduo esta semana y ahora quiere estudiar para ingeniero zootecnista en cordoba",
-          "descripcion": "Un amigo nos manda este mensaje: “Mirá, me estoy poniendo viejo y sentimental, pero me emociona esta historia”. Por algo somos amigos así que, con similar sentimiento, queremos compartir con los lectores de Bichos de Campo esta nota. Él estaba erguido, se lo notaba sereno por fuera, pero por dentro todo era ebullición. Su uniforme […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/facundo-rivero-2.jpeg",
-          "autor": "Andrés Longoni",
-          "publicado": "2026-12-19T12:24-03:00",
-          "capturado": "2026-12-19T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "8aab6b604baa4a10",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 20,
-        "cercania_pba": 5,
-        "interes_productores": 12,
-        "impacto_economico": 2,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 70,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "escuela agraria",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Una historia humana y emotiva de esfuerzo estudiantil rural que genera mucha empatía y charla.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-19T14:01-03:00"
     },
     {
       "id": "5958be9f0317",
@@ -31938,74 +31750,6 @@
       "cuando": "2026-12-18T19:40-03:00"
     },
     {
-      "id": "21ab98b852ce",
-      "rep": {
-        "id": "21ab98b852ce",
-        "fuente": "Junín Digital",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.junindigital.com/feed/",
-        "url": "https://www.junindigital.com/ciudad/2026-12-18-17-54-0-fiorini-proyecta-una-licitacion-por-12-240-millones-que-comprometera-al-proximo-intendente-durante-cuatro-anos",
-        "canonical_url": "https://junindigital.com/ciudad/2026-12-18-17-54-0-fiorini-proyecta-una-licitacion-por-12-240-millones-que-comprometera-al-proximo-intendente-durante-cuatro-anos",
-        "titulo": "Fiorini proyecta una licitación por $12.240 millones que comprometerá al próximo intendente durante cuatro años",
-        "titulo_norm": "fiorini proyecta una licitacion por 12 240 millones que comprometera al proximo intendente durante cuatro anos",
-        "descripcion": "El Municipio convocó a una licitación para contratar maquinaria, equipos y mano de obra destinados al mantenimiento de los caminos rurales por un plazo de 60 meses. La contratación atravesará el próximo período de gobierno y condicionará las decisiones de la futura administración.",
-        "imagen_url": "https://pxbcdn.junindigital.com/junin/102026/1791584674014.jpg?cw=320&ch=180",
-        "autor": "",
-        "publicado": "2026-12-18T17:54-03:00",
-        "capturado": "2026-12-18T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "ed71a3204bf403c1",
-        "localidad_medio": "Junin"
-      },
-      "grupo": [
-        {
-          "id": "21ab98b852ce",
-          "fuente": "Junín Digital",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.junindigital.com/feed/",
-          "url": "https://www.junindigital.com/ciudad/2026-12-18-17-54-0-fiorini-proyecta-una-licitacion-por-12-240-millones-que-comprometera-al-proximo-intendente-durante-cuatro-anos",
-          "canonical_url": "https://junindigital.com/ciudad/2026-12-18-17-54-0-fiorini-proyecta-una-licitacion-por-12-240-millones-que-comprometera-al-proximo-intendente-durante-cuatro-anos",
-          "titulo": "Fiorini proyecta una licitación por $12.240 millones que comprometerá al próximo intendente durante cuatro años",
-          "titulo_norm": "fiorini proyecta una licitacion por 12 240 millones que comprometera al proximo intendente durante cuatro anos",
-          "descripcion": "El Municipio convocó a una licitación para contratar maquinaria, equipos y mano de obra destinados al mantenimiento de los caminos rurales por un plazo de 60 meses. La contratación atravesará el próximo período de gobierno y condicionará las decisiones de la futura administración.",
-          "imagen_url": "https://pxbcdn.junindigital.com/junin/102026/1791584674014.jpg?cw=320&ch=180",
-          "autor": "",
-          "publicado": "2026-12-18T17:54-03:00",
-          "capturado": "2026-12-18T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "ed71a3204bf403c1",
-          "localidad_medio": "Junin"
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 71,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "caminos rurales",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Licitación millonaria de caminos rurales en partido vecino (Junín), tema de interés zonal.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-18T19:40-03:00"
-    },
-    {
       "id": "565933b4812a",
       "rep": {
         "id": "565933b4812a",
@@ -32206,78 +31950,6 @@
         "urgente": false,
         "potencial_carrusel": 6,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-18T17:45-03:00"
-    },
-    {
-      "id": "9480df341f82",
-      "rep": {
-        "id": "9480df341f82",
-        "fuente": "Agrofy News",
-        "tipo_fuente": "medio",
-        "source_url": "https://news.agrofy.com.ar/rss.xml",
-        "url": "https://news.agrofy.com.ar/opinion/217235/gasoil-58-mano-obra-29-cosecha-record-no-garantiza-mas-rentabilidad",
-        "canonical_url": "https://news.agrofy.com.ar/opinion/217235/gasoil-58-mano-obra-29-cosecha-record-no-garantiza-mas-rentabilidad",
-        "titulo": "Gasoil +58% y mano de obra +29%: por qué una cosecha récord no garantiza más rentabilidad",
-        "titulo_norm": "gasoil 58 y mano de obra 29 por que una cosecha record no garantiza mas rentabilidad",
-        "descripcion": "La Bolsa de Cereales de Buenos Aires proyecta una producción de 157,9 millones de toneladas, pero los costos operativos no paran de subir; por qué la eficiencia en el uso de la maquinaria pasa a ser una decisión estratégica para productores y contratistas.",
-        "imagen_url": "https://news.agrofystatic.com/portadas/Massey-Ferguson-COSECHADORA-MF-9795-01-scaled-nrb82.jpg",
-        "autor": "Victoria Intanno",
-        "publicado": "2026-12-18T14:48-03:00",
-        "capturado": "2026-12-18T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "2f27efb20c992547",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "9480df341f82",
-          "fuente": "Agrofy News",
-          "tipo_fuente": "medio",
-          "source_url": "https://news.agrofy.com.ar/rss.xml",
-          "url": "https://news.agrofy.com.ar/opinion/217235/gasoil-58-mano-obra-29-cosecha-record-no-garantiza-mas-rentabilidad",
-          "canonical_url": "https://news.agrofy.com.ar/opinion/217235/gasoil-58-mano-obra-29-cosecha-record-no-garantiza-mas-rentabilidad",
-          "titulo": "Gasoil +58% y mano de obra +29%: por qué una cosecha récord no garantiza más rentabilidad",
-          "titulo_norm": "gasoil 58 y mano de obra 29 por que una cosecha record no garantiza mas rentabilidad",
-          "descripcion": "La Bolsa de Cereales de Buenos Aires proyecta una producción de 157,9 millones de toneladas, pero los costos operativos no paran de subir; por qué la eficiencia en el uso de la maquinaria pasa a ser una decisión estratégica para productores y contratistas.",
-          "imagen_url": "https://news.agrofystatic.com/portadas/Massey-Ferguson-COSECHADORA-MF-9795-01-scaled-nrb82.jpg",
-          "autor": "Victoria Intanno",
-          "publicado": "2026-12-18T14:48-03:00",
-          "capturado": "2026-12-18T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "2f27efb20c992547",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 16,
-        "historia_concreta": 10,
-        "cercania_pba": 12,
-        "interes_productores": 14,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 67,
-        "commercial_score": 52,
-        "subtema": "agro",
-        "tema": "costos",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Refleja el dilema diario del productor con los aumentos de gasoil y mano de obra.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          60,
-          76
-        ],
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
@@ -32778,46 +32450,9 @@
       "cuando": "2026-12-18T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-19T21:11:22-03:00",
+  "actualizado": "2026-12-19T21:50:39-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-11T21:45:00-03:00": {
-      "dia": "2026-12-11",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cuánto te tocó esperar para descargar?",
-          "opciones": [],
-          "publico": "transporte",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18109764971626785"
-            },
-            "facebook": {
-              "id": "1190178830427018"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18109764971626785"
-              },
-              "facebook": {
-                "id": "1190178830427018"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-11T22:10:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -41699,7 +41334,8 @@
     "ea525d3c9c5d": "2026-12-19T17:45",
     "bc0f37a73e39": "2026-12-19T19:40",
     "9cba1bb582fe": "2026-12-19T19:40",
-    "ed177dcce9df": "2026-12-19T19:40"
+    "ed177dcce9df": "2026-12-19T19:40",
+    "635074f40f58": "2026-12-19T21:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
