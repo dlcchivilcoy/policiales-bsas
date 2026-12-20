@@ -23111,6 +23111,106 @@
       "urgente": true,
       "potencial_carrusel": 0,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "a47d789c6810f672": {
+      "conversacion": 5,
+      "historia_concreta": 12,
+      "cercania_pba": 5,
+      "interes_productores": 6,
+      "impacto_economico": 3,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 38,
+      "commercial_score": 30,
+      "subtema": "agro",
+      "tema": "suelos",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una investigación interesante de San Juan sobre suelos, pero queda lejos y no es urgente.",
+      "tema_doc": "sanidad",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "84cdd74337372135": {
+      "conversacion": 18,
+      "historia_concreta": 15,
+      "cercania_pba": 10,
+      "interes_productores": 12,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 69,
+      "commercial_score": 60,
+      "subtema": "empresas",
+      "tema": "frigoríficos",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "El reclamo de un frigorífico por costos y caída de consumo impacta en toda la cadena ganadera.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "29996e1fe15e844a": {
+      "conversacion": 8,
+      "historia_concreta": 5,
+      "cercania_pba": 0,
+      "interes_productores": 10,
+      "impacto_economico": 6,
+      "cercania_argentina": 2,
+      "potencial_reel": 0,
+      "ai_score": 31,
+      "commercial_score": 25,
+      "subtema": "mercados",
+      "tema": "india",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Sequía en India y su efecto en precios internacionales, un tema técnico y lejano para el productor.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "01d9d955094aa4d5": {
+      "conversacion": 0,
+      "historia_concreta": 0,
+      "cercania_pba": 0,
+      "interes_productores": 0,
+      "impacto_economico": 0,
+      "cercania_argentina": 0,
+      "potencial_reel": 0,
+      "ai_score": 0,
+      "commercial_score": 0,
+      "subtema": "agro",
+      "tema": "cultura",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una noticia cultural de Bolívar sin relación con el campo ni la producción.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "314efb2e13c30499": {
+      "conversacion": 0,
+      "historia_concreta": 0,
+      "cercania_pba": 0,
+      "interes_productores": 0,
+      "impacto_economico": 0,
+      "cercania_argentina": 0,
+      "potencial_reel": 0,
+      "ai_score": 0,
+      "commercial_score": 0,
+      "subtema": "agro",
+      "tema": "deportes",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una nota de deportes de un diario local, totalmente ajena al sector agropecuario.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -24626,7 +24726,12 @@
       "https://junindigital.com/policiales/2026-12-20-11-9-0-un-juninense-murio-en-un-accidente-fatal-en-la-ruta-188-a-la-altura-del-peaje-de-roca": "2026-12-20",
       "https://bichosdecampo.com/ya-podes-votar-por-los-premios-bichos-2026-por-la-mayor-injusticia-del-ano-compiten-la-investigadora-virginia-aparicio-el-ex-senador-alfredo-de-angeli-y-el-ex-agro-influencer-leo-ponzio": "2026-12-20",
       "https://lanacion.com.ar/economia/campo/millones-de-dolares-en-riesgo-una-iniciativa-en-europa-sobre-biocombustibles-dejaria-a-la-argentina-nid20122026": "2026-12-20",
-      "https://elregionaldigital.com.ar/otro-siniestro-vial-en-ruta-5-fallece-un-joven-en-suipacha": "2026-12-20"
+      "https://elregionaldigital.com.ar/otro-siniestro-vial-en-ruta-5-fallece-un-joven-en-suipacha": "2026-12-20",
+      "https://bichosdecampo.com/una-geologa-sanjuanina-descubrio-un-camino-legal-para-aprovechar-los-subproductos-de-las-escombreras-de-cal-y-poder-utilizarlos-para-remediar-los-suelos-agricolas-con-bajo-ph": "2026-12-20",
+      "https://bichosdecampo.com/estamos-perdiendo-100-pesos-por-kilo-de-carne-producido-alerto-alberto-barcos-gerente-del-frigorifico-finlar-que-reclamo-medidas-urgentes": "2026-12-20",
+      "https://bichosdecampo.com/un-factor-alcista-que-nadie-esta-ponderando-advierten-que-la-sequia-en-india-podria-liquidar-gran-parte-de-la-cosecha-de-cereales": "2026-12-20",
+      "https://quepasaenbolivar.com.ar/la-fabrica-del-ritmo-despide-el-ano-este-domingo-con-una-gran-fiesta-de-tambores": "2026-12-20",
+      "https://diariojunin.com/noticias/103559_junn-brill-en-crdoba-cosecha-histrica-de-medallas-en-la-final-nacional-de-gimnasia-aerbica.html": "2026-12-20"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -26139,7 +26244,12 @@
       "un juninense murio en un accidente fatal en la ruta 188 a la altura del peaje de roca": "2026-12-20",
       "ya podes votar por los premios bichos 2026 por la mayor injusticia del ano compiten la investigadora virginia aparicio el ex senador alfredo de angeli y el ex agro influencer leo ponzio": "2026-12-20",
       "millones de dolares en riesgo una iniciativa en europa sobre biocombustibles dejaria a la argentina afuera de ese mercado": "2026-12-20",
-      "otro siniestro vial en ruta 5 fallece un joven en suipacha": "2026-12-20"
+      "otro siniestro vial en ruta 5 fallece un joven en suipacha": "2026-12-20",
+      "una geologa sanjuanina descubrio un camino legal para aprovechar los subproductos de las escombreras de cal y poder utilizarlos para remediar los suelos agricolas con bajo ph": "2026-12-20",
+      "estamos perdiendo 100 pesos por kilo de carne producido alerto alberto barcos gerente del frigorifico finlar que reclamo medidas urgentes": "2026-12-20",
+      "un factor alcista que nadie esta ponderando advierten que la sequia en india podria liquidar gran parte de la cosecha de cereales": "2026-12-20",
+      "la fabrica del ritmo despide el ano este domingo con una gran fiesta de tambores": "2026-12-20",
+      "junin brillo en cordoba cosecha historica de medallas en la final nacional de gimnasia aerobica": "2026-12-20"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -27652,66 +27762,15 @@
       "4b0c6e69bf87bb6b": "2026-12-20",
       "b3366c893b279942": "2026-12-20",
       "14e170ff8a92ee35": "2026-12-20",
-      "14504d647c3bad7a": "2026-12-20"
+      "14504d647c3bad7a": "2026-12-20",
+      "a47d789c6810f672": "2026-12-20",
+      "84cdd74337372135": "2026-12-20",
+      "29996e1fe15e844a": "2026-12-20",
+      "01d9d955094aa4d5": "2026-12-20",
+      "314efb2e13c30499": "2026-12-20"
     }
   },
   "elegidas": [
-    {
-      "id": "9ca8006ea464",
-      "cuando": "2026-12-12T17:45-03:00",
-      "titulo_original": "La leche tampoco derrama: La cadena láctea crece en producción, exportaciones y consumo mientras se deterioran los precios pagados al productor, que están 21% por debajo de los promedios históricos",
-      "descripcion": "Un completo análisis realizado por los expertos de la Fundación Mediterránea expone con claridad que en 2026 la cadena láctea crece en producción, industrialización y exportaciones. Pero esa coyuntura favorable visiblemente “no derrama” sobre el principal soporte de la actividad: el productor primar",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/la-leche-tampoco-derrama-la-cadena-lactea-crece-en-produccion-exportaciones-y-consumo-mientras-se-deterioran-los-precios-pagados-al-productor-que-estan-21-por-debajo-de-los-promedios-historicos/",
-      "titular": "Leche: tambos pierden rentabilidad pese a mayor producción",
-      "volanta": "Lechería",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 12,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 66,
-        "commercial_score": 60,
-        "subtema": "ganaderia",
-        "tema": "precio lechería",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Informe fuerte sobre cómo la suba de exportaciones no llega al tambero.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-12T17:45:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "da62e6f5-dfb0-434d-ac5c-8e10e9234bf7",
-          "slug": "leche-la-cadena-lactea-crece-pero-los-precios-al-productor-caen-dc0a3c",
-          "url": "https://www.diariolacampaña.com.ar/n/leche-la-cadena-lactea-crece-pero-los-precios-al-productor-caen-dc0a3c",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18000124070843207",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_9ca8006ea464_portada.jpg"
-    },
     {
       "id": "47c80d5d6d9d",
       "cuando": "2026-12-12T19:40-03:00",
@@ -30400,9 +30459,137 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_a47e06324831_portada.jpg"
+    },
+    {
+      "id": "182e59f87deb",
+      "cuando": "2026-12-20T17:45-03:00",
+      "titulo_original": "“Hay que pensar en producir hacienda que tenga un valor diferencial, que no sea un commodity”",
+      "descripcion": "El productor Roque Cassini, vicepresidente 2° de la Asociación Angus, realiza un balance positivo del 2026, pero advierte la necesidad de un giro en el negocio ganadero: pasar del foco en la cantidad a la calidad, lo que lleva a la importancia de \"medir para cobrar\"",
+      "fuente": "Infocampo",
+      "url": "https://www.infocampo.com.ar/hay-que-pensar-en-producir-hacienda-que-tenga-un-valor-diferencial-que-no-sea-un-commodity/",
+      "titular": "Hacienda Angus: piden calidad y ganancia justa en Guaminí",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 10,
+        "historia_concreta": 6,
+        "cercania_pba": 12,
+        "interes_productores": 11,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 52,
+        "commercial_score": 55,
+        "subtema": "ganaderia",
+        "tema": "angus",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Es una entrevista reflexiva sobre ganadería sin un hecho concreto que afecte directamente al bolsillo hoy.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          47,
+          59
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-20T17:45:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "e7a9318c-ac76-44f7-8f9a-8e24af07b3f8",
+          "slug": "ganaderia-angus-reclaman-calidad-y-mayor-reparto-de-valor-en-la-4cb069",
+          "url": "https://www.diariolacampaña.com.ar/n/ganaderia-angus-reclaman-calidad-y-mayor-reparto-de-valor-en-la-4cb069",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18356898256249985",
+          "diapositivas": 5
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_182e59f87deb_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "d8f536727c17",
+      "rep": {
+        "id": "d8f536727c17",
+        "fuente": "Bichos de Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://bichosdecampo.com/feed/",
+        "url": "https://bichosdecampo.com/estamos-perdiendo-100-pesos-por-kilo-de-carne-producido-alerto-alberto-barcos-gerente-del-frigorifico-finlar-que-reclamo-medidas-urgentes/",
+        "canonical_url": "https://bichosdecampo.com/estamos-perdiendo-100-pesos-por-kilo-de-carne-producido-alerto-alberto-barcos-gerente-del-frigorifico-finlar-que-reclamo-medidas-urgentes",
+        "titulo": "“Estamos perdiendo 100 pesos por kilo de carne producido”, alertó Alberto Barcos, gerente del frigorífico Finlar, que reclamó medidas urgentes",
+        "titulo_norm": "estamos perdiendo 100 pesos por kilo de carne producido alerto alberto barcos gerente del frigorifico finlar que reclamo medidas urgentes",
+        "descripcion": "La industria frigorífica orientada al abastecimiento del mercado interno atraviesa una situación complicada. La caída del poder adquisitivo de los salarios, el retroceso del consumo de carne vacuna y una estructura de costos que sigue creciendo -mientras los precios de venta permanecen estancados- conforman un escenario que amenaza la continuidad de muchas empresas. Según las […]",
+        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-16.30.52-e1797687034193.jpeg",
+        "autor": "Nicolas Razzetti",
+        "publicado": "2026-12-20T16:07-03:00",
+        "capturado": "2026-12-20T17:45-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "84cdd74337372135",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "d8f536727c17",
+          "fuente": "Bichos de Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://bichosdecampo.com/feed/",
+          "url": "https://bichosdecampo.com/estamos-perdiendo-100-pesos-por-kilo-de-carne-producido-alerto-alberto-barcos-gerente-del-frigorifico-finlar-que-reclamo-medidas-urgentes/",
+          "canonical_url": "https://bichosdecampo.com/estamos-perdiendo-100-pesos-por-kilo-de-carne-producido-alerto-alberto-barcos-gerente-del-frigorifico-finlar-que-reclamo-medidas-urgentes",
+          "titulo": "“Estamos perdiendo 100 pesos por kilo de carne producido”, alertó Alberto Barcos, gerente del frigorífico Finlar, que reclamó medidas urgentes",
+          "titulo_norm": "estamos perdiendo 100 pesos por kilo de carne producido alerto alberto barcos gerente del frigorifico finlar que reclamo medidas urgentes",
+          "descripcion": "La industria frigorífica orientada al abastecimiento del mercado interno atraviesa una situación complicada. La caída del poder adquisitivo de los salarios, el retroceso del consumo de carne vacuna y una estructura de costos que sigue creciendo -mientras los precios de venta permanecen estancados- conforman un escenario que amenaza la continuidad de muchas empresas. Según las […]",
+          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-16.30.52-e1797687034193.jpeg",
+          "autor": "Nicolas Razzetti",
+          "publicado": "2026-12-20T16:07-03:00",
+          "capturado": "2026-12-20T17:45-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "84cdd74337372135",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 15,
+        "cercania_pba": 10,
+        "interes_productores": 12,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 1,
+        "ai_score": 69,
+        "commercial_score": 60,
+        "subtema": "empresas",
+        "tema": "frigoríficos",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "El reclamo de un frigorífico por costos y caída de consumo impacta en toda la cadena ganadera.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-20T17:45-03:00"
+    },
     {
       "id": "4c4a6be48ef7",
       "rep": {
@@ -30542,82 +30729,10 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-19T17:45-03:00"
-    },
-    {
-      "id": "182e59f87deb",
-      "rep": {
-        "id": "182e59f87deb",
-        "fuente": "Infocampo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.infocampo.com.ar/feed/",
-        "url": "https://www.infocampo.com.ar/hay-que-pensar-en-producir-hacienda-que-tenga-un-valor-diferencial-que-no-sea-un-commodity/",
-        "canonical_url": "https://infocampo.com.ar/hay-que-pensar-en-producir-hacienda-que-tenga-un-valor-diferencial-que-no-sea-un-commodity",
-        "titulo": "“Hay que pensar en producir hacienda que tenga un valor diferencial, que no sea un commodity”",
-        "titulo_norm": "hay que pensar en producir hacienda que tenga un valor diferencial que no sea un commodity",
-        "descripcion": "El productor Roque Cassini, vicepresidente 2° de la Asociación Angus, realiza un balance positivo del 2026, pero advierte la necesidad de un giro en el negocio ganadero: pasar del foco en la cantidad a la calidad, lo que lleva a la importancia de \"medir para cobrar\"",
-        "imagen_url": "",
-        "autor": "Manuela Herzel",
-        "publicado": "2026-12-19T06:39-03:00",
-        "capturado": "2026-12-19T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "fd8b6eb2f57776be",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "182e59f87deb",
-          "fuente": "Infocampo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.infocampo.com.ar/feed/",
-          "url": "https://www.infocampo.com.ar/hay-que-pensar-en-producir-hacienda-que-tenga-un-valor-diferencial-que-no-sea-un-commodity/",
-          "canonical_url": "https://infocampo.com.ar/hay-que-pensar-en-producir-hacienda-que-tenga-un-valor-diferencial-que-no-sea-un-commodity",
-          "titulo": "“Hay que pensar en producir hacienda que tenga un valor diferencial, que no sea un commodity”",
-          "titulo_norm": "hay que pensar en producir hacienda que tenga un valor diferencial que no sea un commodity",
-          "descripcion": "El productor Roque Cassini, vicepresidente 2° de la Asociación Angus, realiza un balance positivo del 2026, pero advierte la necesidad de un giro en el negocio ganadero: pasar del foco en la cantidad a la calidad, lo que lleva a la importancia de \"medir para cobrar\"",
-          "imagen_url": "",
-          "autor": "Manuela Herzel",
-          "publicado": "2026-12-19T06:39-03:00",
-          "capturado": "2026-12-19T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "fd8b6eb2f57776be",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 6,
-        "cercania_pba": 12,
-        "interes_productores": 11,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 52,
-        "commercial_score": 55,
-        "subtema": "ganaderia",
-        "tema": "angus",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Es una entrevista reflexiva sobre ganadería sin un hecho concreto que afecte directamente al bolsillo hoy.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          47,
-          59
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-19T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-20T16:38:51-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-20T17:51:28-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-12-12T18:25:00-03:00": {
       "bloque": "viral",
@@ -39731,7 +39846,8 @@
     "a6ab0b371c3c": "2026-12-20T10:10",
     "4c4a6be48ef7": "2026-12-20T12:05",
     "1c4ae6e1204f": "2026-12-20T14:01",
-    "2de0d4b938d3": "2026-12-20T14:01"
+    "2de0d4b938d3": "2026-12-20T14:01",
+    "d8f536727c17": "2026-12-20T17:45"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
