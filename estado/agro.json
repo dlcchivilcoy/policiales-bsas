@@ -22927,6 +22927,126 @@
       "urgente": false,
       "potencial_carrusel": 0,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "c6483e031bb89985": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 5,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 27,
+      "commercial_score": 20,
+      "subtema": "empresas",
+      "tema": "economía",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Análisis económico general sin anclaje local ni impacto directo para el productor de la zona.",
+      "tema_doc": "dolar",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "7fc99efc11441301": {
+      "conversacion": 5,
+      "historia_concreta": 4,
+      "cercania_pba": 5,
+      "interes_productores": 10,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 36,
+      "commercial_score": 30,
+      "subtema": "ganaderia",
+      "tema": "faena",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Informe regional sobre caída de faena y hacienda pesada, útil pero muy macro para el productor zonal.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "5f1ed9da806a5664": {
+      "conversacion": 18,
+      "historia_concreta": 20,
+      "cercania_pba": 5,
+      "interes_productores": 10,
+      "impacto_economico": 3,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 65,
+      "commercial_score": 50,
+      "subtema": "empresas",
+      "tema": "yerba mate",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Hermosa historia humana de resistencia familiar en el campo, ideal para conmover y compartir.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 7,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "48b0b9e9d0b96b5b": {
+      "conversacion": 2,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 4,
+      "impacto_economico": 2,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 20,
+      "commercial_score": 10,
+      "subtema": "empresas",
+      "tema": "inta",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Reclamo institucional de cámaras que no le cambia nada al día a día del productor rural.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 1,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "771b1630cdd07a19": {
+      "conversacion": 3,
+      "historia_concreta": 3,
+      "cercania_pba": 10,
+      "interes_productores": 6,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 32,
+      "commercial_score": 40,
+      "subtema": "maquinaria",
+      "tema": "expoagro",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Anuncio de venta total de espacios en Expoagro, sin novedad concreta ni gancho zonal.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "4b0c6e69bf87bb6b": {
+      "conversacion": 20,
+      "historia_concreta": 20,
+      "cercania_pba": 15,
+      "interes_productores": 8,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 73,
+      "commercial_score": 15,
+      "subtema": "empresas",
+      "tema": "accidente vial",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Trágico choque fatal en Ruta 188 con un camión con trigo; genera impacto y dolor en la región cercana.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 1,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -24427,7 +24547,19 @@
       "https://bichosdecampo.com/del-litoral-para-el-mundo-dos-hermanos-crearon-una-app-exclusiva-para-el-pecan-que-anticipa-riesgos-conecta-productores-y-ya-despierta-interes-en-los-principales-paises-productores": "2026-12-20",
       "https://lanacion.com.ar/economia/campo/tras-un-exitoso-plan-una-provincia-cubrira-casi-un-millon-de-hectareas-de-cultivos-con-un-nid20122026": "2026-12-20",
       "https://tn.com.ar/campo/2026/12/20/el-oficio-irremplazable-de-la-carne-falta-mano-de-obra-calificada-y-piden-escuelas-de-despostadores-para-acompanar-la-exportacion": "2026-12-20",
-      "https://chacabuquero.com.ar/2026/12/vecina-dio-cuenta-de-un-robo-en.html": "2026-12-20"
+      "https://chacabuquero.com.ar/2026/12/vecina-dio-cuenta-de-un-robo-en.html": "2026-12-20",
+      "https://infocampo.com.ar/euro-blue-euro-hoy-euro-oficial-20-diciembre-2026": "2026-12-20",
+      "https://infocampo.com.ar/dolar-blue-dolar-hoy-dolar-mep-en-mendoza-20-diciembre-2026": "2026-12-20",
+      "https://infocampo.com.ar/precio-del-maiz-hoy-20-diciembre-2026": "2026-12-20",
+      "https://infocampo.com.ar/precio-del-trigo-hoy-20-diciembre-2026": "2026-12-20",
+      "https://infocampo.com.ar/precio-del-girasol-hoy-20-diciembre-2026": "2026-12-20",
+      "https://infocampo.com.ar/precio-de-la-soja-hoy-20-diciembre-2026": "2026-12-20",
+      "https://agrositio.com.ar/canal-agrositio/entrevistas/249882-camilo-tiscornia-analiza-el-respaldo-de-eeuu-y-la-incertidumbre-electoral-en-argentina.html": "2026-12-20",
+      "https://agrositio.com.ar/noticia/249876-faena-regional-2026-se-posiciona-como-un-ano-de-inflexion-para-la-ganaderia-del-mercosur.html": "2026-12-20",
+      "https://bichosdecampo.com/su-marido-enfermo-su-hijo-propuso-vender-la-chacra-pero-ella-se-nego-y-confio-en-su-fe-a-los-82-maria-magdalena-cuenta-como-nacio-la-yerba-mate-amanecer-campero-que-permitio-a-una-familia-de": "2026-12-20",
+      "https://tn.com.ar/campo/2026/12/20/consejo-del-inta-preocupa-a-una-entidad-de-la-mesa-de-enlace-la-falta-de-oficializacion-de-su-representante": "2026-12-20",
+      "https://maquinac.com/2026/12/expoagro-2027-mas-de-700-expositores-y-todos-los-espacios-vendidos": "2026-12-20",
+      "https://junindigital.com/policiales/2026-12-20-11-9-0-un-juninense-murio-en-un-accidente-fatal-en-la-ruta-188-a-la-altura-del-peaje-de-roca": "2026-12-20"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -25925,7 +26057,19 @@
       "del litoral para el mundo dos hermanos crearon una app exclusiva para el pecan que anticipa riesgos conecta productores y ya despierta interes en los principales paises productores": "2026-12-20",
       "tras un exitoso plan una provincia cubrira casi un millon de hectareas de cultivos con un superseguro": "2026-12-20",
       "el oficio irremplazable de la carne falta mano de obra calificada y piden escuelas de despostadores para acompanar la exportacion": "2026-12-20",
-      "vecina dio cuenta de un robo en chacabuco": "2026-12-20"
+      "vecina dio cuenta de un robo en chacabuco": "2026-12-20",
+      "euro blue hoy precio y cotizacion de este 20 diciembre 2026": "2026-12-20",
+      "dolar blue a cuanto cotizan hoy en mendoza 20 diciembre 2026": "2026-12-20",
+      "precio del maiz en rosario hoy 20 diciembre 2026": "2026-12-20",
+      "precio del trigo en rosario hoy 20 diciembre 2026": "2026-12-20",
+      "precio del girasol en rosario hoy 20 diciembre 2026": "2026-12-20",
+      "precio de la soja en rosario hoy 20 diciembre 2026": "2026-12-20",
+      "camilo tiscornia analiza el respaldo de ee uu y la incertidumbre electoral y economica en argentina": "2026-12-20",
+      "brasil argentina y paraguay reducen la faena la ganaderia apuesta a animales mas pesados": "2026-12-20",
+      "su marido enfermo su hijo propuso vender la chacra pero ella se nego y confio en su fe a los 82 maria magdalena cuenta como nacio la yerba mate amanecer campero que permitio a una familia de colonos conservar su lugar en el mundo": "2026-12-20",
+      "consejo del inta preocupa a una entidad de la mesa de enlace la falta de oficializacion de su representante": "2026-12-20",
+      "expoagro 2027 mas de 700 expositores y todos los espacios vendidos": "2026-12-20",
+      "un juninense murio en un accidente fatal en la ruta 188 a la altura del peaje de roca": "2026-12-20"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -27423,66 +27567,22 @@
       "a5477fb949e8479e": "2026-12-20",
       "ad3539280c6f0c94": "2026-12-20",
       "5e69e8a9e4c4107e": "2026-12-20",
-      "e40e753071eedde6": "2026-12-20"
+      "e40e753071eedde6": "2026-12-20",
+      "ed7258943cfa0987": "2026-12-20",
+      "ead3e81e4046ebce": "2026-12-20",
+      "eaa9357f381b29bc": "2026-12-20",
+      "3de427a96d98d50f": "2026-12-20",
+      "8890d0bc53417515": "2026-12-20",
+      "4bc4d0ae3653e237": "2026-12-20",
+      "c6483e031bb89985": "2026-12-20",
+      "7fc99efc11441301": "2026-12-20",
+      "5f1ed9da806a5664": "2026-12-20",
+      "48b0b9e9d0b96b5b": "2026-12-20",
+      "771b1630cdd07a19": "2026-12-20",
+      "4b0c6e69bf87bb6b": "2026-12-20"
     }
   },
   "elegidas": [
-    {
-      "id": "544ed6130ddd",
-      "cuando": "2026-12-12T12:05-03:00",
-      "titulo_original": "Las lluvias retrasan la cosecha",
-      "descripcion": "Es muy poca la superficie recolectada en Chacabuco. Source",
-      "fuente": "Chacabuco en Red",
-      "url": "https://chacabucoenred.com/las-lluvias-retrasan-la-cosecha/",
-      "titular": "Lluvias y humedad frenan la cosecha de trigo en Chacabuco",
-      "volanta": "Agricultura",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 15,
-        "cercania_pba": 20,
-        "interes_productores": 15,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 0,
-        "ai_score": 80,
-        "commercial_score": 70,
-        "subtema": "agro",
-        "tema": "lluvias cosecha",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Afecta directamente la cosecha local en Chacabuco y la zona con nombre y apellido.",
-        "tema_doc": "clima",
-        "urgente": true,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": true,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-12T12:05:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "f965fcd0-7c5a-4f8d-9b7f-c4cd23c57455",
-          "slug": "lluvias-y-alta-humedad-frenan-el-avance-de-la-cosecha-de-trigo-324025",
-          "url": "https://www.diariolacampaña.com.ar/n/lluvias-y-alta-humedad-frenan-el-avance-de-la-cosecha-de-trigo-324025",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18423343174083045",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_544ed6130ddd_portada.jpg"
-    },
     {
       "id": "9ca8006ea464",
       "cuando": "2026-12-12T17:45-03:00",
@@ -30111,123 +30211,16 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_471d8e113e90_portada.jpg"
-    }
-  ],
-  "pendientes": [
-    {
-      "id": "6a577b7ecf55",
-      "rep": {
-        "id": "6a577b7ecf55",
-        "fuente": "Agrositio",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-        "url": "https://www.agrositio.com.ar/canal-agrositio/ganaderia-tv/249881-juan-llauro-y-la-ganaderia-2627-precios-planchados-mas-exportacion-y-cambios-en-el-consumo-argentino.html",
-        "canonical_url": "https://agrositio.com.ar/canal-agrositio/ganaderia-tv/249881-juan-llauro-y-la-ganaderia-2627-precios-planchados-mas-exportacion-y-cambios-en-el-consumo-argentino.html",
-        "titulo": "Juan Llauró y la ganadería 26/27: precios planchados, más exportación y cambios en el consumo",
-        "titulo_norm": "juan llauro y la ganaderia 26 27 precios planchados mas exportacion y cambios en el consumo",
-        "descripcion": "La ganadería que cierra el 2026 y la que asoma para 2027. Una charla con el Lic. Juan Llauró, productor y asesor ganadero, analizando el balance 2026: precios estancados, aumento de exportaciones y cambios en el consumo de carnes. Advierte que el negocio sigue siendo atractivo a largo plazo y que la inversión en cría y genética crece pese a la incertidumbre política...",
-        "imagen_url": "https://agrotv.agrositio.com/placas/d0bWyEi9pDo.jpg",
-        "autor": "info@agrositio.com (Ricardo Bindi)",
-        "publicado": "2026-12-19T18:50-03:00",
-        "capturado": "2026-12-19T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "8ce48df6fea80897",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "6a577b7ecf55",
-          "fuente": "Agrositio",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-          "url": "https://www.agrositio.com.ar/canal-agrositio/ganaderia-tv/249881-juan-llauro-y-la-ganaderia-2627-precios-planchados-mas-exportacion-y-cambios-en-el-consumo-argentino.html",
-          "canonical_url": "https://agrositio.com.ar/canal-agrositio/ganaderia-tv/249881-juan-llauro-y-la-ganaderia-2627-precios-planchados-mas-exportacion-y-cambios-en-el-consumo-argentino.html",
-          "titulo": "Juan Llauró y la ganadería 26/27: precios planchados, más exportación y cambios en el consumo",
-          "titulo_norm": "juan llauro y la ganaderia 26 27 precios planchados mas exportacion y cambios en el consumo",
-          "descripcion": "La ganadería que cierra el 2026 y la que asoma para 2027. Una charla con el Lic. Juan Llauró, productor y asesor ganadero, analizando el balance 2026: precios estancados, aumento de exportaciones y cambios en el consumo de carnes. Advierte que el negocio sigue siendo atractivo a largo plazo y que la inversión en cría y genética crece pese a la incertidumbre política...",
-          "imagen_url": "https://agrotv.agrositio.com/placas/d0bWyEi9pDo.jpg",
-          "autor": "info@agrositio.com (Ricardo Bindi)",
-          "publicado": "2026-12-19T18:50-03:00",
-          "capturado": "2026-12-19T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "8ce48df6fea80897",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 10,
-        "cercania_pba": 12,
-        "interes_productores": 12,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 62,
-        "commercial_score": 45,
-        "subtema": "ganaderia",
-        "tema": "precios ganaderos",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Análisis general sobre ganadería que interesa a los criadores pero sin una historia local concreta.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          60,
-          64
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-19T19:40-03:00"
     },
     {
       "id": "bc0f37a73e39",
-      "rep": {
-        "id": "bc0f37a73e39",
-        "fuente": "Agrositio",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-        "url": "https://www.agrositio.com.ar/noticia/249875-analisis-regional-de-la-calidad-del-trigo-2627.html",
-        "canonical_url": "https://agrositio.com.ar/noticia/249875-analisis-regional-de-la-calidad-del-trigo-2627.html",
-        "titulo": "Trigo 2026/27: la calidad puede valer hasta US$ 35 más / Ton y cambiar el negocio",
-        "titulo_norm": "trigo 2026 27 la calidad puede valer hasta us 35 mas ton y cambiar el negocio",
-        "descripcion": "Análisis regional de la calidad del trigo 26/27. Según el informe de la Bolsa de Comercio de Rosario, se recupera parcialmente el nivel de proteína de trigo en la región central. El PH cae a mínimos de 14 años. Con los fuertes ajustes de la cosecha brasilera, el mercado de trigo 2026/27 promete estar marcado por una fuerte competencia por calidad....",
-        "imagen_url": "https:/imagenesweb/contenidos/h_249875_33527326.jpg",
-        "autor": "info@agrositio.com (Agrositio)",
-        "publicado": "2026-12-18T16:58-03:00",
-        "capturado": "2026-12-19T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "4e91dacaf34be7d3",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "bc0f37a73e39",
-          "fuente": "Agrositio",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-          "url": "https://www.agrositio.com.ar/noticia/249875-analisis-regional-de-la-calidad-del-trigo-2627.html",
-          "canonical_url": "https://agrositio.com.ar/noticia/249875-analisis-regional-de-la-calidad-del-trigo-2627.html",
-          "titulo": "Trigo 2026/27: la calidad puede valer hasta US$ 35 más / Ton y cambiar el negocio",
-          "titulo_norm": "trigo 2026 27 la calidad puede valer hasta us 35 mas ton y cambiar el negocio",
-          "descripcion": "Análisis regional de la calidad del trigo 26/27. Según el informe de la Bolsa de Comercio de Rosario, se recupera parcialmente el nivel de proteína de trigo en la región central. El PH cae a mínimos de 14 años. Con los fuertes ajustes de la cosecha brasilera, el mercado de trigo 2026/27 promete estar marcado por una fuerte competencia por calidad....",
-          "imagen_url": "https:/imagenesweb/contenidos/h_249875_33527326.jpg",
-          "autor": "info@agrositio.com (Agrositio)",
-          "publicado": "2026-12-18T16:58-03:00",
-          "capturado": "2026-12-19T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "4e91dacaf34be7d3",
-          "localidad_medio": ""
-        }
-      ],
+      "cuando": "2026-12-20T12:05-03:00",
+      "titulo_original": "Trigo 2026/27: la calidad puede valer hasta US$ 35 más / Ton y cambiar el negocio",
+      "descripcion": "Análisis regional de la calidad del trigo 26/27. Según el informe de la Bolsa de Comercio de Rosario, se recupera parcialmente el nivel de proteína de trigo en la región central. El PH cae a mínimos de 14 años. Con los fuertes ajustes de la cosecha brasilera, el mercado de trigo 2026/27 promete esta",
+      "fuente": "Agrositio",
+      "url": "https://www.agrositio.com.ar/noticia/249875-analisis-regional-de-la-calidad-del-trigo-2627.html",
+      "titular": "Trigo 2026/27: calidad diferencial paga hasta US$ 35 más",
+      "volanta": "Mercados",
       "score": {
         "conversacion": 12,
         "historia_concreta": 10,
@@ -30252,7 +30245,98 @@
         "suceso": false,
         "empresa_agro": false
       },
-      "cuando": "2026-12-19T19:40-03:00"
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-20T12:05:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "f4b3b92f-98d8-424c-9acf-0abfd13995d3",
+          "slug": "trigo-2026-27-la-calidad-se-paga-hasta-us-35-mas-por-tonelada-y-957795",
+          "url": "https://www.diariolacampaña.com.ar/n/trigo-2026-27-la-calidad-se-paga-hasta-us-35-mas-por-tonelada-y-957795",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18090319118338599",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bc0f37a73e39_portada.jpg"
+    }
+  ],
+  "pendientes": [
+    {
+      "id": "4c4a6be48ef7",
+      "rep": {
+        "id": "4c4a6be48ef7",
+        "fuente": "Bichos de Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://bichosdecampo.com/feed/",
+        "url": "https://bichosdecampo.com/su-marido-enfermo-su-hijo-propuso-vender-la-chacra-pero-ella-se-nego-y-confio-en-su-fe-a-los-82-maria-magdalena-cuenta-como-nacio-la-yerba-mate-amanecer-campero-que-permitio-a-una-familia-de/",
+        "canonical_url": "https://bichosdecampo.com/su-marido-enfermo-su-hijo-propuso-vender-la-chacra-pero-ella-se-nego-y-confio-en-su-fe-a-los-82-maria-magdalena-cuenta-como-nacio-la-yerba-mate-amanecer-campero-que-permitio-a-una-familia-de",
+        "titulo": "Su marido enfermó, su hijo propuso vender la chacra, pero ella se negó y confió en su fé: A los 82, María Magdalena cuenta cómo nació la yerba mate “Amanecer Campero”, que permitió a una familia de colonos conservar su lugar en el mundo",
+        "titulo_norm": "su marido enfermo su hijo propuso vender la chacra pero ella se nego y confio en su fe a los 82 maria magdalena cuenta como nacio la yerba mate amanecer campero que permitio a una familia de colonos conservar su lugar en el mundo",
+        "descripcion": "Cuando la economía familiar no daba para más, el hijo de María Magdalena Glinka le propuso vender la chacra y mudarse al pueblo. Su marido estaba enfermo, los ingresos por la venta de hoja verde de yerba mate no alcanzaban para nada y la familia tenía que afrontar los gastos de la casa y de […]",
+        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/Maria-Magdalena-Glinka.00_27_02_00.Imagen-fija001-1-e1797769527207.jpg",
+        "autor": "Bichos de campo",
+        "publicado": "2026-12-20T10:13-03:00",
+        "capturado": "2026-12-20T12:05-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "5f1ed9da806a5664",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "4c4a6be48ef7",
+          "fuente": "Bichos de Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://bichosdecampo.com/feed/",
+          "url": "https://bichosdecampo.com/su-marido-enfermo-su-hijo-propuso-vender-la-chacra-pero-ella-se-nego-y-confio-en-su-fe-a-los-82-maria-magdalena-cuenta-como-nacio-la-yerba-mate-amanecer-campero-que-permitio-a-una-familia-de/",
+          "canonical_url": "https://bichosdecampo.com/su-marido-enfermo-su-hijo-propuso-vender-la-chacra-pero-ella-se-nego-y-confio-en-su-fe-a-los-82-maria-magdalena-cuenta-como-nacio-la-yerba-mate-amanecer-campero-que-permitio-a-una-familia-de",
+          "titulo": "Su marido enfermó, su hijo propuso vender la chacra, pero ella se negó y confió en su fé: A los 82, María Magdalena cuenta cómo nació la yerba mate “Amanecer Campero”, que permitió a una familia de colonos conservar su lugar en el mundo",
+          "titulo_norm": "su marido enfermo su hijo propuso vender la chacra pero ella se nego y confio en su fe a los 82 maria magdalena cuenta como nacio la yerba mate amanecer campero que permitio a una familia de colonos conservar su lugar en el mundo",
+          "descripcion": "Cuando la economía familiar no daba para más, el hijo de María Magdalena Glinka le propuso vender la chacra y mudarse al pueblo. Su marido estaba enfermo, los ingresos por la venta de hoja verde de yerba mate no alcanzaban para nada y la familia tenía que afrontar los gastos de la casa y de […]",
+          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/Maria-Magdalena-Glinka.00_27_02_00.Imagen-fija001-1-e1797769527207.jpg",
+          "autor": "Bichos de campo",
+          "publicado": "2026-12-20T10:13-03:00",
+          "capturado": "2026-12-20T12:05-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "5f1ed9da806a5664",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 20,
+        "cercania_pba": 5,
+        "interes_productores": 10,
+        "impacto_economico": 3,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 65,
+        "commercial_score": 50,
+        "subtema": "empresas",
+        "tema": "yerba mate",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Hermosa historia humana de resistencia familiar en el campo, ideal para conmover y compartir.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "cuando": "2026-12-20T12:05-03:00"
     },
     {
       "id": "ea525d3c9c5d",
@@ -30543,8 +30627,8 @@
       "cuando": "2026-12-19T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-20T11:09:20-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-20T12:10:41-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-12-12T13:20:00-03:00": {
       "bloque": "viral",
@@ -39632,7 +39716,8 @@
     "7f40af4e022b": "2026-12-20T07:00",
     "471d8e113e90": "2026-12-20T10:10",
     "96a94545c062": "2026-12-20T10:10",
-    "a6ab0b371c3c": "2026-12-20T10:10"
+    "a6ab0b371c3c": "2026-12-20T10:10",
+    "4c4a6be48ef7": "2026-12-20T12:05"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
