@@ -23047,6 +23047,70 @@
       "urgente": false,
       "potencial_carrusel": 1,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "b3366c893b279942": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 2,
+      "impacto_economico": 0,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 19,
+      "commercial_score": 10,
+      "subtema": "empresas",
+      "tema": "premios bichos",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un premio interno de un medio y votación general sin impacto real para el productor de la zona.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "14e170ff8a92ee35": {
+      "conversacion": 10,
+      "historia_concreta": 5,
+      "cercania_pba": 8,
+      "interes_productores": 8,
+      "impacto_economico": 10,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 47,
+      "commercial_score": 40,
+      "subtema": "mercados",
+      "tema": "biocombustibles europa",
+      "ambito": "internacional",
+      "sensible": true,
+      "explicacion": "Afecta el mercado exportador nacional de soja y maíz, pero es muy macro para el día a día local.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        48,
+        44
+      ]
+    },
+    "14504d647c3bad7a": {
+      "conversacion": 25,
+      "historia_concreta": 20,
+      "cercania_pba": 20,
+      "interes_productores": 10,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 85,
+      "commercial_score": 10,
+      "subtema": "ganaderia",
+      "tema": "accidente ruta 5 suipacha",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Tragedia en la vecina localidad de Suipacha sobre la Ruta 5 que conmueve a toda la región.",
+      "tema_doc": "reglas",
+      "urgente": true,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -24559,7 +24623,10 @@
       "https://bichosdecampo.com/su-marido-enfermo-su-hijo-propuso-vender-la-chacra-pero-ella-se-nego-y-confio-en-su-fe-a-los-82-maria-magdalena-cuenta-como-nacio-la-yerba-mate-amanecer-campero-que-permitio-a-una-familia-de": "2026-12-20",
       "https://tn.com.ar/campo/2026/12/20/consejo-del-inta-preocupa-a-una-entidad-de-la-mesa-de-enlace-la-falta-de-oficializacion-de-su-representante": "2026-12-20",
       "https://maquinac.com/2026/12/expoagro-2027-mas-de-700-expositores-y-todos-los-espacios-vendidos": "2026-12-20",
-      "https://junindigital.com/policiales/2026-12-20-11-9-0-un-juninense-murio-en-un-accidente-fatal-en-la-ruta-188-a-la-altura-del-peaje-de-roca": "2026-12-20"
+      "https://junindigital.com/policiales/2026-12-20-11-9-0-un-juninense-murio-en-un-accidente-fatal-en-la-ruta-188-a-la-altura-del-peaje-de-roca": "2026-12-20",
+      "https://bichosdecampo.com/ya-podes-votar-por-los-premios-bichos-2026-por-la-mayor-injusticia-del-ano-compiten-la-investigadora-virginia-aparicio-el-ex-senador-alfredo-de-angeli-y-el-ex-agro-influencer-leo-ponzio": "2026-12-20",
+      "https://lanacion.com.ar/economia/campo/millones-de-dolares-en-riesgo-una-iniciativa-en-europa-sobre-biocombustibles-dejaria-a-la-argentina-nid20122026": "2026-12-20",
+      "https://elregionaldigital.com.ar/otro-siniestro-vial-en-ruta-5-fallece-un-joven-en-suipacha": "2026-12-20"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -26069,7 +26136,10 @@
       "su marido enfermo su hijo propuso vender la chacra pero ella se nego y confio en su fe a los 82 maria magdalena cuenta como nacio la yerba mate amanecer campero que permitio a una familia de colonos conservar su lugar en el mundo": "2026-12-20",
       "consejo del inta preocupa a una entidad de la mesa de enlace la falta de oficializacion de su representante": "2026-12-20",
       "expoagro 2027 mas de 700 expositores y todos los espacios vendidos": "2026-12-20",
-      "un juninense murio en un accidente fatal en la ruta 188 a la altura del peaje de roca": "2026-12-20"
+      "un juninense murio en un accidente fatal en la ruta 188 a la altura del peaje de roca": "2026-12-20",
+      "ya podes votar por los premios bichos 2026 por la mayor injusticia del ano compiten la investigadora virginia aparicio el ex senador alfredo de angeli y el ex agro influencer leo ponzio": "2026-12-20",
+      "millones de dolares en riesgo una iniciativa en europa sobre biocombustibles dejaria a la argentina afuera de ese mercado": "2026-12-20",
+      "otro siniestro vial en ruta 5 fallece un joven en suipacha": "2026-12-20"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -27579,7 +27649,10 @@
       "5f1ed9da806a5664": "2026-12-20",
       "48b0b9e9d0b96b5b": "2026-12-20",
       "771b1630cdd07a19": "2026-12-20",
-      "4b0c6e69bf87bb6b": "2026-12-20"
+      "4b0c6e69bf87bb6b": "2026-12-20",
+      "b3366c893b279942": "2026-12-20",
+      "14e170ff8a92ee35": "2026-12-20",
+      "14504d647c3bad7a": "2026-12-20"
     }
   },
   "elegidas": [
@@ -30267,6 +30340,66 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bc0f37a73e39_portada.jpg"
+    },
+    {
+      "id": "a47e06324831",
+      "cuando": "2026-12-20T14:01-03:00",
+      "titulo_original": "El reverso del ¡boom! ganadero argentino: La industria de semillas forrajeras cierra un año pésimo",
+      "descripcion": "Mientras que muchos artículos y comunicados oficiales hablaron en el transcurso del 2026 del buen momento de la ganadería, un sector clave de la cadena de valor pecuaria la estaba pasando mal. En términos generales, la industria de las semillas forrajeras generó ingresos que no lograron compensar lo",
+      "fuente": "Bichos de Campo",
+      "url": "https://bichosdecampo.com/el-reverso-del-boom-ganadero-argentino-la-industria-de-semillas-forrajeras-cierra-un-ano-pesimo/",
+      "titular": "Semillas forrajeras cierran un año pésimo pese al boom ganadero",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 10,
+        "historia_concreta": 10,
+        "cercania_pba": 10,
+        "interes_productores": 12,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 55,
+        "commercial_score": 52,
+        "subtema": "agro",
+        "tema": "semillas forrajeras",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Analiza el mal año de las semillas forrajeras, un dato útil para productores ganaderos de la región.",
+        "tema_doc": "costos",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          57,
+          54
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-20T14:00:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "cff271f2-2938-4af9-ba8f-43dd1385e6d2",
+          "slug": "el-reverso-de-la-ganaderia-la-industria-de-semillas-forrajeras-8c3f16",
+          "url": "https://www.diariolacampaña.com.ar/n/el-reverso-de-la-ganaderia-la-industria-de-semillas-forrajeras-8c3f16",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18081933875765339",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_a47e06324831_portada.jpg"
     }
   ],
   "pendientes": [
@@ -30411,78 +30544,6 @@
       "cuando": "2026-12-19T17:45-03:00"
     },
     {
-      "id": "9eaa6ce93d7f",
-      "rep": {
-        "id": "9eaa6ce93d7f",
-        "fuente": "Infocampo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.infocampo.com.ar/feed/",
-        "url": "https://www.infocampo.com.ar/malezas-siembra-y-nutricion-como-una-plataforma-digital-transformo-la-estrategia-de-un-productor-cordobes/",
-        "canonical_url": "https://infocampo.com.ar/malezas-siembra-y-nutricion-como-una-plataforma-digital-transformo-la-estrategia-de-un-productor-cordobes",
-        "titulo": "Malezas, siembra y nutrición: cómo una plataforma digital transformó la estrategia de un productor cordobés",
-        "titulo_norm": "malezas siembra y nutricion como una plataforma digital transformo la estrategia de un productor cordobes",
-        "descripcion": "Desde Villa María, Alejandro De Elia relata cómo, junto a sus hermanos, pasó de un manejo uniforme a una estrategia diferenciada por ambientes, utilizando mapas para conocer cada lote, ajustar densidades de siembra y nutrición, y dirigir el control de malezas únicamente a los sectores que lo necesitan",
-        "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/12/siembra.jpeg",
-        "autor": "Lucas Mich",
-        "publicado": "2026-12-19T08:53-03:00",
-        "capturado": "2026-12-19T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "259e3ff9c21afbd8",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "9eaa6ce93d7f",
-          "fuente": "Infocampo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.infocampo.com.ar/feed/",
-          "url": "https://www.infocampo.com.ar/malezas-siembra-y-nutricion-como-una-plataforma-digital-transformo-la-estrategia-de-un-productor-cordobes/",
-          "canonical_url": "https://infocampo.com.ar/malezas-siembra-y-nutricion-como-una-plataforma-digital-transformo-la-estrategia-de-un-productor-cordobes",
-          "titulo": "Malezas, siembra y nutrición: cómo una plataforma digital transformó la estrategia de un productor cordobés",
-          "titulo_norm": "malezas siembra y nutricion como una plataforma digital transformo la estrategia de un productor cordobes",
-          "descripcion": "Desde Villa María, Alejandro De Elia relata cómo, junto a sus hermanos, pasó de un manejo uniforme a una estrategia diferenciada por ambientes, utilizando mapas para conocer cada lote, ajustar densidades de siembra y nutrición, y dirigir el control de malezas únicamente a los sectores que lo necesitan",
-          "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/12/siembra.jpeg",
-          "autor": "Lucas Mich",
-          "publicado": "2026-12-19T08:53-03:00",
-          "capturado": "2026-12-19T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "259e3ff9c21afbd8",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 9,
-        "historia_concreta": 14,
-        "cercania_pba": 5,
-        "interes_productores": 10,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 50,
-        "commercial_score": 52,
-        "subtema": "agtech",
-        "tema": "agricultura de precision",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Caso práctico de un productor usando plataformas digitales, aunque es de Córdoba, el método interesa.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          54,
-          46
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-19T10:10-03:00"
-    },
-    {
       "id": "182e59f87deb",
       "rep": {
         "id": "182e59f87deb",
@@ -30553,82 +30614,10 @@
         "empresa_agro": false
       },
       "cuando": "2026-12-19T07:00-03:00"
-    },
-    {
-      "id": "a47e06324831",
-      "rep": {
-        "id": "a47e06324831",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/el-reverso-del-boom-ganadero-argentino-la-industria-de-semillas-forrajeras-cierra-un-ano-pesimo/",
-        "canonical_url": "https://bichosdecampo.com/el-reverso-del-boom-ganadero-argentino-la-industria-de-semillas-forrajeras-cierra-un-ano-pesimo",
-        "titulo": "El reverso del ¡boom! ganadero argentino: La industria de semillas forrajeras cierra un año pésimo",
-        "titulo_norm": "el reverso del boom ganadero argentino la industria de semillas forrajeras cierra un ano pesimo",
-        "descripcion": "Mientras que muchos artículos y comunicados oficiales hablaron en el transcurso del 2026 del buen momento de la ganadería, un sector clave de la cadena de valor pecuaria la estaba pasando mal. En términos generales, la industria de las semillas forrajeras generó ingresos que no lograron compensar los costos o estuvieron muy cerca del punto […]",
-        "imagen_url": "",
-        "autor": "Bichos de campo",
-        "publicado": "2026-12-19T02:24-03:00",
-        "capturado": "2026-12-19T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "7dd218db7fd3d4a0",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "a47e06324831",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/el-reverso-del-boom-ganadero-argentino-la-industria-de-semillas-forrajeras-cierra-un-ano-pesimo/",
-          "canonical_url": "https://bichosdecampo.com/el-reverso-del-boom-ganadero-argentino-la-industria-de-semillas-forrajeras-cierra-un-ano-pesimo",
-          "titulo": "El reverso del ¡boom! ganadero argentino: La industria de semillas forrajeras cierra un año pésimo",
-          "titulo_norm": "el reverso del boom ganadero argentino la industria de semillas forrajeras cierra un ano pesimo",
-          "descripcion": "Mientras que muchos artículos y comunicados oficiales hablaron en el transcurso del 2026 del buen momento de la ganadería, un sector clave de la cadena de valor pecuaria la estaba pasando mal. En términos generales, la industria de las semillas forrajeras generó ingresos que no lograron compensar los costos o estuvieron muy cerca del punto […]",
-          "imagen_url": "",
-          "autor": "Bichos de campo",
-          "publicado": "2026-12-19T02:24-03:00",
-          "capturado": "2026-12-19T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "7dd218db7fd3d4a0",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 10,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 55,
-        "commercial_score": 52,
-        "subtema": "agro",
-        "tema": "semillas forrajeras",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Analiza el mal año de las semillas forrajeras, un dato útil para productores ganaderos de la región.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          57,
-          54
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-19T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-20T14:01:11-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-20T14:15:27-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-12-12T16:20:00-03:00": {
       "bloque": "viral",
@@ -39720,7 +39709,9 @@
     "471d8e113e90": "2026-12-20T10:10",
     "96a94545c062": "2026-12-20T10:10",
     "a6ab0b371c3c": "2026-12-20T10:10",
-    "4c4a6be48ef7": "2026-12-20T12:05"
+    "4c4a6be48ef7": "2026-12-20T12:05",
+    "1c4ae6e1204f": "2026-12-20T14:01",
+    "2de0d4b938d3": "2026-12-20T14:01"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
