@@ -32450,7 +32450,7 @@
       "cuando": "2026-12-18T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-19T21:50:39-03:00",
+  "actualizado": "2026-12-19T21:51:03-03:00",
   "tema_ultimo": "blanco",
   "historias": {
     "2026-12-11T22:10:00-03:00": {
@@ -35595,6 +35595,47 @@
       "items": [],
       "publicado": {
         "omitido": "el guion no la dio por apta (nombra al medio de origen (INTA))"
+      }
+    },
+    "2026-12-19T21:45:00-03:00": {
+      "dia": "2026-12-19",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cómo están los caminos por tu ruta?",
+          "opciones": [
+            "Buenos",
+            "Más o menos",
+            "Feos"
+          ],
+          "publico": "transporte",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18091584590312805"
+            },
+            "facebook": {
+              "id": "2672235749905465"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18091584590312805"
+              },
+              "facebook": {
+                "id": "2672235749905465"
+              }
+            }
+          ]
+        }
       }
     }
   },
