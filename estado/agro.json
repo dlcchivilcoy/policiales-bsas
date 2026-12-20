@@ -23211,6 +23211,90 @@
       "urgente": false,
       "potencial_carrusel": 0,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "ad459393363c6771": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 6,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 31,
+      "commercial_score": 30,
+      "subtema": "mercados",
+      "tema": "soja",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es una entrevista analítica sobre mercados y normas europeas que no afecta directamente al día a día del productor local.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "08ebc35d48156980": {
+      "conversacion": 8,
+      "historia_concreta": 3,
+      "cercania_pba": 8,
+      "interes_productores": 10,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 42,
+      "commercial_score": 38,
+      "subtema": "ganaderia",
+      "tema": "hacienda",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Habla de la ganadería como refugio y los precios, un tema que le interesa al criador pero sin anclaje local directo.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        51,
+        30
+      ]
+    },
+    "162c69aef73ebe15": {
+      "conversacion": 4,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 5,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 26,
+      "commercial_score": 25,
+      "subtema": "agtech",
+      "tema": "brasil",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Es una reflexión general sobre el modelo brasileño, demasiado abstracta para el productor de la zona.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "661a85d566bd0424": {
+      "conversacion": 4,
+      "historia_concreta": 3,
+      "cercania_pba": 2,
+      "interes_productores": 5,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 27,
+      "commercial_score": 30,
+      "subtema": "mercados",
+      "tema": "harina de soja",
+      "ambito": "internacional",
+      "sensible": true,
+      "explicacion": "Análisis técnico sobre comercio exterior de harina de soja y regulaciones europeas, muy alejado de la realidad de Chivilcoy.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -24731,7 +24815,11 @@
       "https://bichosdecampo.com/estamos-perdiendo-100-pesos-por-kilo-de-carne-producido-alerto-alberto-barcos-gerente-del-frigorifico-finlar-que-reclamo-medidas-urgentes": "2026-12-20",
       "https://bichosdecampo.com/un-factor-alcista-que-nadie-esta-ponderando-advierten-que-la-sequia-en-india-podria-liquidar-gran-parte-de-la-cosecha-de-cereales": "2026-12-20",
       "https://quepasaenbolivar.com.ar/la-fabrica-del-ritmo-despide-el-ano-este-domingo-con-una-gran-fiesta-de-tambores": "2026-12-20",
-      "https://diariojunin.com/noticias/103559_junn-brill-en-crdoba-cosecha-histrica-de-medallas-en-la-final-nacional-de-gimnasia-aerbica.html": "2026-12-20"
+      "https://diariojunin.com/noticias/103559_junn-brill-en-crdoba-cosecha-histrica-de-medallas-en-la-final-nacional-de-gimnasia-aerbica.html": "2026-12-20",
+      "https://agrositio.com.ar/canal-agrositio/30-online/249883-la-soja-argentina-gana-terreno-en-europa-con-visec-y-que-puede-pasar-con-otros-granos-con-sol-arcidiacono.html": "2026-12-20",
+      "https://agrositio.com.ar/canal-agrositio/30-online/249884-santiago-vidal-de-madelan-la-ganaderia-sigue-siendo-refugio-de-valor-y-que-esperan-los-productores-en-adelante.html": "2026-12-20",
+      "https://agrositio.com.ar/canal-agrositio/agtech-tv/249885-por-que-brasil-logro-crecer-tanto-en-el-agro-y-que-puede-aprender-argentina-de-su-ecosistema-productivo.html": "2026-12-20",
+      "https://bichosdecampo.com/eudr-un-solo-cuadro-para-entender-como-los-europeos-estan-trastocando-el-comercio-global-de-harina-de-soja": "2026-12-20"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -26249,7 +26337,11 @@
       "estamos perdiendo 100 pesos por kilo de carne producido alerto alberto barcos gerente del frigorifico finlar que reclamo medidas urgentes": "2026-12-20",
       "un factor alcista que nadie esta ponderando advierten que la sequia en india podria liquidar gran parte de la cosecha de cereales": "2026-12-20",
       "la fabrica del ritmo despide el ano este domingo con una gran fiesta de tambores": "2026-12-20",
-      "junin brillo en cordoba cosecha historica de medallas en la final nacional de gimnasia aerobica": "2026-12-20"
+      "junin brillo en cordoba cosecha historica de medallas en la final nacional de gimnasia aerobica": "2026-12-20",
+      "la soja argentina gana terreno en europa con visec y que puede pasar con otros granos con sol arcidiacono": "2026-12-20",
+      "santiago vidal de madelan la ganaderia sigue siendo refugio de valor y que esperan los productores en adelante": "2026-12-20",
+      "por que brasil logro crecer tanto en el agro y que puede aprender argentina de su ecosistema productivo": "2026-12-20",
+      "eudr un solo cuadro para entender como los europeos estan trastocando el comercio global de harina de soja": "2026-12-20"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -27767,80 +27859,14 @@
       "84cdd74337372135": "2026-12-20",
       "29996e1fe15e844a": "2026-12-20",
       "01d9d955094aa4d5": "2026-12-20",
-      "314efb2e13c30499": "2026-12-20"
+      "314efb2e13c30499": "2026-12-20",
+      "ad459393363c6771": "2026-12-20",
+      "08ebc35d48156980": "2026-12-20",
+      "162c69aef73ebe15": "2026-12-20",
+      "661a85d566bd0424": "2026-12-20"
     }
   },
   "elegidas": [
-    {
-      "id": "47c80d5d6d9d",
-      "cuando": "2026-12-12T19:40-03:00",
-      "titulo_original": "Tras un mes y medio paralizada, Pauny reanudó sus actividades de manera temporal para fabricar dos tractores y pagar sueldos atrasados",
-      "descripcion": "El martes comenzaron con los trabajos de pintura y ensamblaje de las unidades, labores que culminaron este viernes a la madrugada.Los ingresos por las futuras ventas servirán para cancelar parte de la deuda salarial que la empresa mantiene con sus 460 empleados.",
-      "fuente": "Clarín Rural",
-      "url": "https://www.clarin.com/rural/mes-medio-paralizada-pauny-reanudo-actividades-manera-temporal-fabricar-tractores-pagar-sueldos-atrasados_0_sMbpggS59j.html",
-      "titular": "Pauny fabricó dos tractores para pagar sueldos tras un largo parate",
-      "volanta": "Maquinaria",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 18,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 73,
-        "commercial_score": 60,
-        "subtema": "empresas",
-        "tema": "pauny",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Una fábrica emblemática de tractores que abre solo para pagar sueldos toca de cerca a todo el mundo del campo.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "con_video": true
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "reel",
-      "turno": "2026-12-12T19:40:00-03:00",
-      "publicado": {
-        "youtube": {
-          "id": "6SJ-AQY2k7o",
-          "url": "https://youtube.com/shorts/6SJ-AQY2k7o",
-          "privacidad": "public",
-          "subida": "uploaded",
-          "miniatura": "portada del reel"
-        },
-        "web": {
-          "id": "0c225380-4f6a-4549-822f-23624f4307b2",
-          "slug": "pauny-reactivo-su-planta-en-cordoba-para-armar-dos-tractores-y-6bc649",
-          "url": "https://www.diariolacampaña.com.ar/n/pauny-reactivo-su-planta-en-cordoba-para-armar-dos-tractores-y-6bc649",
-          "foto": true,
-          "video": true
-        },
-        "facebook": {
-          "omitido": "en Facebook de agro solo van los reels de datos y los sucesos (AGRO_FB_SOLO_DATOS=0 sube todo)"
-        },
-        "instagram": {
-          "id": "17972347997973859",
-          "portada": "propia"
-        },
-        "historia_instagram": {
-          "omitido": "el reel dura 60 s (la historia admite de 3 a 60 s)"
-        },
-        "historia_facebook": {
-          "omitido": "el reel dura 60 s (la historia admite de 3 a 60 s)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_47c80d5d6d9d_portada.jpg"
-    },
     {
       "id": "19cb1b6eb2bc",
       "cuando": "2026-12-12T21:35-03:00",
@@ -30521,217 +30547,8 @@
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_182e59f87deb_portada.jpg"
     }
   ],
-  "pendientes": [
-    {
-      "id": "d8f536727c17",
-      "rep": {
-        "id": "d8f536727c17",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/estamos-perdiendo-100-pesos-por-kilo-de-carne-producido-alerto-alberto-barcos-gerente-del-frigorifico-finlar-que-reclamo-medidas-urgentes/",
-        "canonical_url": "https://bichosdecampo.com/estamos-perdiendo-100-pesos-por-kilo-de-carne-producido-alerto-alberto-barcos-gerente-del-frigorifico-finlar-que-reclamo-medidas-urgentes",
-        "titulo": "“Estamos perdiendo 100 pesos por kilo de carne producido”, alertó Alberto Barcos, gerente del frigorífico Finlar, que reclamó medidas urgentes",
-        "titulo_norm": "estamos perdiendo 100 pesos por kilo de carne producido alerto alberto barcos gerente del frigorifico finlar que reclamo medidas urgentes",
-        "descripcion": "La industria frigorífica orientada al abastecimiento del mercado interno atraviesa una situación complicada. La caída del poder adquisitivo de los salarios, el retroceso del consumo de carne vacuna y una estructura de costos que sigue creciendo -mientras los precios de venta permanecen estancados- conforman un escenario que amenaza la continuidad de muchas empresas. Según las […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-16.30.52-e1797687034193.jpeg",
-        "autor": "Nicolas Razzetti",
-        "publicado": "2026-12-20T16:07-03:00",
-        "capturado": "2026-12-20T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "84cdd74337372135",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "d8f536727c17",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/estamos-perdiendo-100-pesos-por-kilo-de-carne-producido-alerto-alberto-barcos-gerente-del-frigorifico-finlar-que-reclamo-medidas-urgentes/",
-          "canonical_url": "https://bichosdecampo.com/estamos-perdiendo-100-pesos-por-kilo-de-carne-producido-alerto-alberto-barcos-gerente-del-frigorifico-finlar-que-reclamo-medidas-urgentes",
-          "titulo": "“Estamos perdiendo 100 pesos por kilo de carne producido”, alertó Alberto Barcos, gerente del frigorífico Finlar, que reclamó medidas urgentes",
-          "titulo_norm": "estamos perdiendo 100 pesos por kilo de carne producido alerto alberto barcos gerente del frigorifico finlar que reclamo medidas urgentes",
-          "descripcion": "La industria frigorífica orientada al abastecimiento del mercado interno atraviesa una situación complicada. La caída del poder adquisitivo de los salarios, el retroceso del consumo de carne vacuna y una estructura de costos que sigue creciendo -mientras los precios de venta permanecen estancados- conforman un escenario que amenaza la continuidad de muchas empresas. Según las […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-16.30.52-e1797687034193.jpeg",
-          "autor": "Nicolas Razzetti",
-          "publicado": "2026-12-20T16:07-03:00",
-          "capturado": "2026-12-20T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "84cdd74337372135",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 15,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 69,
-        "commercial_score": 60,
-        "subtema": "empresas",
-        "tema": "frigoríficos",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "El reclamo de un frigorífico por costos y caída de consumo impacta en toda la cadena ganadera.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-20T17:45-03:00"
-    },
-    {
-      "id": "4c4a6be48ef7",
-      "rep": {
-        "id": "4c4a6be48ef7",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/su-marido-enfermo-su-hijo-propuso-vender-la-chacra-pero-ella-se-nego-y-confio-en-su-fe-a-los-82-maria-magdalena-cuenta-como-nacio-la-yerba-mate-amanecer-campero-que-permitio-a-una-familia-de/",
-        "canonical_url": "https://bichosdecampo.com/su-marido-enfermo-su-hijo-propuso-vender-la-chacra-pero-ella-se-nego-y-confio-en-su-fe-a-los-82-maria-magdalena-cuenta-como-nacio-la-yerba-mate-amanecer-campero-que-permitio-a-una-familia-de",
-        "titulo": "Su marido enfermó, su hijo propuso vender la chacra, pero ella se negó y confió en su fé: A los 82, María Magdalena cuenta cómo nació la yerba mate “Amanecer Campero”, que permitió a una familia de colonos conservar su lugar en el mundo",
-        "titulo_norm": "su marido enfermo su hijo propuso vender la chacra pero ella se nego y confio en su fe a los 82 maria magdalena cuenta como nacio la yerba mate amanecer campero que permitio a una familia de colonos conservar su lugar en el mundo",
-        "descripcion": "Cuando la economía familiar no daba para más, el hijo de María Magdalena Glinka le propuso vender la chacra y mudarse al pueblo. Su marido estaba enfermo, los ingresos por la venta de hoja verde de yerba mate no alcanzaban para nada y la familia tenía que afrontar los gastos de la casa y de […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/Maria-Magdalena-Glinka.00_27_02_00.Imagen-fija001-1-e1797769527207.jpg",
-        "autor": "Bichos de campo",
-        "publicado": "2026-12-20T10:13-03:00",
-        "capturado": "2026-12-20T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "5f1ed9da806a5664",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "4c4a6be48ef7",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/su-marido-enfermo-su-hijo-propuso-vender-la-chacra-pero-ella-se-nego-y-confio-en-su-fe-a-los-82-maria-magdalena-cuenta-como-nacio-la-yerba-mate-amanecer-campero-que-permitio-a-una-familia-de/",
-          "canonical_url": "https://bichosdecampo.com/su-marido-enfermo-su-hijo-propuso-vender-la-chacra-pero-ella-se-nego-y-confio-en-su-fe-a-los-82-maria-magdalena-cuenta-como-nacio-la-yerba-mate-amanecer-campero-que-permitio-a-una-familia-de",
-          "titulo": "Su marido enfermó, su hijo propuso vender la chacra, pero ella se negó y confió en su fé: A los 82, María Magdalena cuenta cómo nació la yerba mate “Amanecer Campero”, que permitió a una familia de colonos conservar su lugar en el mundo",
-          "titulo_norm": "su marido enfermo su hijo propuso vender la chacra pero ella se nego y confio en su fe a los 82 maria magdalena cuenta como nacio la yerba mate amanecer campero que permitio a una familia de colonos conservar su lugar en el mundo",
-          "descripcion": "Cuando la economía familiar no daba para más, el hijo de María Magdalena Glinka le propuso vender la chacra y mudarse al pueblo. Su marido estaba enfermo, los ingresos por la venta de hoja verde de yerba mate no alcanzaban para nada y la familia tenía que afrontar los gastos de la casa y de […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/Maria-Magdalena-Glinka.00_27_02_00.Imagen-fija001-1-e1797769527207.jpg",
-          "autor": "Bichos de campo",
-          "publicado": "2026-12-20T10:13-03:00",
-          "capturado": "2026-12-20T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "5f1ed9da806a5664",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 20,
-        "cercania_pba": 5,
-        "interes_productores": 10,
-        "impacto_economico": 3,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 65,
-        "commercial_score": 50,
-        "subtema": "empresas",
-        "tema": "yerba mate",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Hermosa historia humana de resistencia familiar en el campo, ideal para conmover y compartir.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-20T12:05-03:00"
-    },
-    {
-      "id": "ea525d3c9c5d",
-      "rep": {
-        "id": "ea525d3c9c5d",
-        "fuente": "Agrofy News",
-        "tipo_fuente": "medio",
-        "source_url": "https://news.agrofy.com.ar/rss.xml",
-        "url": "https://news.agrofy.com.ar/noticia/217239/fort-ganadero-familia-creo-marroc-aposto-carne-lanzo-snack-argentino-sabor-chimichurri",
-        "canonical_url": "https://news.agrofy.com.ar/noticia/217239/fort-ganadero-familia-creo-marroc-aposto-carne-lanzo-snack-argentino-sabor-chimichurri",
-        "titulo": "El Fort ganadero: su familia creó el Marroc, él apostó por la carne y lanzó un snack argentino con sabor a chimichurri",
-        "titulo_norm": "el fort ganadero su familia creo el marroc el aposto por la carne y lanzo un snack argentino con sabor a chimichurri",
-        "descripcion": "Thomas Fort, integrante de una de las familias más emblemáticas de la industria de las golosinas, lanzó Toro Gaucho, un snack de carne vacuna deshidratada",
-        "imagen_url": "https://news.agrofystatic.com/portadas/historia_de_toro_gaucho-whykq.jpg",
-        "autor": "Romina Jofré",
-        "publicado": "2026-12-19T16:12-03:00",
-        "capturado": "2026-12-19T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "87b2ac25f7e0ba63",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "ea525d3c9c5d",
-          "fuente": "Agrofy News",
-          "tipo_fuente": "medio",
-          "source_url": "https://news.agrofy.com.ar/rss.xml",
-          "url": "https://news.agrofy.com.ar/noticia/217239/fort-ganadero-familia-creo-marroc-aposto-carne-lanzo-snack-argentino-sabor-chimichurri",
-          "canonical_url": "https://news.agrofy.com.ar/noticia/217239/fort-ganadero-familia-creo-marroc-aposto-carne-lanzo-snack-argentino-sabor-chimichurri",
-          "titulo": "El Fort ganadero: su familia creó el Marroc, él apostó por la carne y lanzó un snack argentino con sabor a chimichurri",
-          "titulo_norm": "el fort ganadero su familia creo el marroc el aposto por la carne y lanzo un snack argentino con sabor a chimichurri",
-          "descripcion": "Thomas Fort, integrante de una de las familias más emblemáticas de la industria de las golosinas, lanzó Toro Gaucho, un snack de carne vacuna deshidratada",
-          "imagen_url": "https://news.agrofystatic.com/portadas/historia_de_toro_gaucho-whykq.jpg",
-          "autor": "Romina Jofré",
-          "publicado": "2026-12-19T16:12-03:00",
-          "capturado": "2026-12-19T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "87b2ac25f7e0ba63",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 15,
-        "cercania_pba": 10,
-        "interes_productores": 6,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 58,
-        "commercial_score": 48,
-        "subtema": "empresas",
-        "tema": "snacks de carne",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Una historia curiosa sobre un emprendimiento de carne vacuna, ideal para conversar.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          58,
-          55
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "cuando": "2026-12-19T17:45-03:00"
-    }
-  ],
-  "actualizado": "2026-12-20T19:00:19-03:00",
+  "pendientes": [],
+  "actualizado": "2026-12-20T19:44:44-03:00",
   "tema_ultimo": "grafito",
   "historias": {
     "2026-12-12T20:40:00-03:00": {
@@ -39836,7 +39653,8 @@
     "4c4a6be48ef7": "2026-12-20T12:05",
     "1c4ae6e1204f": "2026-12-20T14:01",
     "2de0d4b938d3": "2026-12-20T14:01",
-    "d8f536727c17": "2026-12-20T17:45"
+    "d8f536727c17": "2026-12-20T17:45",
+    "6daf86a9b197": "2026-12-20T19:40"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
