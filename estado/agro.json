@@ -30731,46 +30731,9 @@
       "cuando": "2026-12-19T17:45-03:00"
     }
   ],
-  "actualizado": "2026-12-20T18:25:33-03:00",
+  "actualizado": "2026-12-20T19:00:19-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-12T19:00:00-03:00": {
-      "dia": "2026-12-12",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué producto está saliendo más en la planta?",
-          "opciones": [],
-          "publico": "lacteos",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "17914947582656562"
-            },
-            "facebook": {
-              "id": "1941730030518823"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "17914947582656562"
-              },
-              "facebook": {
-                "id": "1941730030518823"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-12T20:40:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -34057,6 +34020,43 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2026-12-20T19:00:00-03:00": {
+      "dia": "2026-12-20",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué tanda de dulce de leche sale ahora?",
+          "opciones": [],
+          "publico": "lacteos",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18085160534725047"
+            },
+            "facebook": {
+              "id": "1686048679923321"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18085160534725047"
+              },
+              "facebook": {
+                "id": "1686048679923321"
+              }
+            }
+          ]
+        }
       }
     }
   },
