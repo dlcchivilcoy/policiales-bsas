@@ -1109,87 +1109,104 @@
         "granos"
       ],
       "motivo": "temas ['carne', 'leche', 'produccion_bonaerense', 'granos']; fuente 7; 0 días; tema repetido ['carne', 'produccion_bonaerense']"
+    },
+    "76527fd0d8c757": {
+      "url": "https://idesa.org/el-aumento-del-cuentapropismo-no-compensa-la-falta-de-empleo",
+      "fuente": "idesa",
+      "institucion": "IDESA",
+      "titulo": "El aumento del cuentapropismo no compensa la falta de empleo",
+      "fecha": "2026-12-20",
+      "consultado": "2026-12-20",
+      "estado": "en_cola",
+      "hash": "658752229d5126c587c0",
+      "pdf": "https://idesa.org/wp-content/uploads/2026/12/Informe-Nacional-20-12-26.docx.pdf",
+      "puntaje": 26,
+      "temas": [
+        "empleo",
+        "comercios"
+      ],
+      "motivo": "temas ['empleo', 'comercios']; fuente 6; 0 días; tema repetido ['comercios']"
     }
   },
   "fuentes": {
     "fada": {
-      "ultima": "2026-12-19T19:30-03:00",
+      "ultima": "2026-12-20T19:30-03:00",
       "ok": false,
       "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://fundacionfada.org/informes/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St",
       "items": 1
     },
     "came": {
-      "ultima": "2026-12-19T19:30-03:00",
+      "ultima": "2026-12-20T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "iaraf": {
-      "ultima": "2026-12-19T19:30-03:00",
+      "ultima": "2026-12-20T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 4
     },
     "ieral": {
-      "ultima": "2026-12-19T19:30-03:00",
+      "ultima": "2026-12-20T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "coninagro": {
-      "ultima": "2026-12-19T19:30-03:00",
+      "ultima": "2026-12-20T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "bcr": {
-      "ultima": "2026-12-19T19:30-03:00",
+      "ultima": "2026-12-20T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 5
     },
     "ipcva": {
-      "ultima": "2026-12-19T19:30-03:00",
+      "ultima": "2026-12-20T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 2
     },
     "ocla": {
-      "ultima": "2026-12-19T19:30-03:00",
+      "ultima": "2026-12-20T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "crea": {
-      "ultima": "2026-12-19T19:30-03:00",
+      "ultima": "2026-12-20T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "crea_agroseries": {
-      "ultima": "2026-12-19T19:30-03:00",
+      "ultima": "2026-12-20T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "bcba": {
-      "ultima": "2026-12-19T19:30-03:00",
+      "ultima": "2026-12-20T19:30-03:00",
       "ok": false,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.bolsadecereales.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "ciara": {
-      "ultima": "2026-12-19T19:30-03:00",
+      "ultima": "2026-12-20T19:30-03:00",
       "ok": false,
       "error": "RuntimeError: pendiente: la página se arma con JavaScript: hace falta un navegador"
     },
     "idesa": {
-      "ultima": "2026-12-19T19:30-03:00",
+      "ultima": "2026-12-20T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "cepa": {
-      "ultima": "2026-12-19T19:30-03:00",
+      "ultima": "2026-12-20T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 15
