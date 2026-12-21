@@ -26609,66 +26609,6 @@
   },
   "elegidas": [
     {
-      "id": "ca1469bbbf8b",
-      "cuando": "2026-12-13T14:01-03:00",
-      "titulo_original": "El cuervo porteño que abrazó a los peces patagónicos como bandera",
-      "descripcion": "Lucas Maglio salió de Boedo hace 30 años en busca de conocimientos sobre acuicultura. Hoy lidera un proyecto que produce y exporta unas 10.000 toneladas de truchas desde Piedra del Aguila. Este año recibió el Testimonio Clarín Rural en la categoría Innovación en la Agroindustria.",
-      "fuente": "Clarín Rural",
-      "url": "https://www.clarin.com/rural/cuervo-porteno-abrazo-peces-patagonicos-bandera_0_MYGwuLuVg4.html",
-      "titular": "Truchas patagónicas: producción nacional alcanza 10.000 toneladas anuales",
-      "volanta": "Agroindustria",
-      "score": {
-        "conversacion": 11,
-        "historia_concreta": 16,
-        "cercania_pba": 5,
-        "interes_productores": 6,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 52,
-        "commercial_score": 45,
-        "subtema": "ganaderia",
-        "tema": "acuicultura truchas",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Buena historia de vida y emprendimiento, pero pasa en la Patagonia y no toca la producción local.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          49,
-          52
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-13T14:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "30e02a42-79ce-49ad-8b5f-9410a268b90c",
-          "slug": "truchas-en-la-patagonia-como-un-proyecto-argentino-produce-10-fab8b1",
-          "url": "https://www.diariolacampaña.com.ar/n/truchas-en-la-patagonia-como-un-proyecto-argentino-produce-10-fab8b1",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18045816536644246",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_ca1469bbbf8b_portada.jpg"
-    },
-    {
       "id": "6a187ed5af7e",
       "cuando": "2026-12-13T17:45-03:00",
       "titulo_original": "Los Paganti: una charla inspiradora, una semilla y 30 años practicando la siembra directa",
@@ -30606,46 +30546,9 @@
       "cuando": "2026-12-21T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-21T13:22:25-03:00",
+  "actualizado": "2026-12-21T14:01:22-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-13T14:00:00-03:00": {
-      "dia": "2026-12-13",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué animal te hizo dar más vueltas hoy?",
-          "opciones": [],
-          "publico": "peones",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18207431203388072"
-            },
-            "facebook": {
-              "id": "2347002276133278"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18207431203388072"
-              },
-              "facebook": {
-                "id": "2347002276133278"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-13T16:20:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -34151,6 +34054,43 @@
       "publicado": {
         "instagram": {
           "id": "17943276936123546"
+        }
+      }
+    },
+    "2026-12-21T14:00:00-03:00": {
+      "dia": "2026-12-21",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué animal te tocó separar primero?",
+          "opciones": [],
+          "publico": "peones",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18151796680602561"
+            },
+            "facebook": {
+              "id": "1915192226304806"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18151796680602561"
+              },
+              "facebook": {
+                "id": "1915192226304806"
+              }
+            }
+          ]
         }
       }
     }
