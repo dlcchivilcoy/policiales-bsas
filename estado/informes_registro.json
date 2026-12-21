@@ -1126,87 +1126,171 @@
         "comercios"
       ],
       "motivo": "temas ['empleo', 'comercios']; fuente 6; 0 días; tema repetido ['comercios']"
+    },
+    "27478a881c7c03": {
+      "url": "https://www.iaraf.org/index.php/13-areas-de-estudio/area-fiscal/778-informe-economico-21-12-26",
+      "fuente": "iaraf",
+      "institucion": "IARAF",
+      "titulo": "Informe economico 21 12 26",
+      "fecha": "2026-12-21",
+      "consultado": "2026-12-21",
+      "estado": "nuevo",
+      "hash": "ac75b86c4774d9f3603f",
+      "pdf": "https://drive.google.com/uc?export=download&id=1HajJYo2QxhR6cPY0dqP-7IdN4IfvqCOc",
+      "puntaje": 24,
+      "temas": [
+        "empleo"
+      ],
+      "motivo": "temas ['empleo']; fuente 8; 0 días"
+    },
+    "eec2572323b876": {
+      "url": "https://www.coninagro.org.ar/semaforo-de-economias-regionales-con-el-repunte-de-una-nueva-produccion-ya-son-seis-las-actividades-en-verde",
+      "fuente": "coninagro",
+      "institucion": "CONINAGRO",
+      "titulo": "Semáforo de Economías Regionales: con el repunte de una nueva producción, ya son seis las actividades en verde",
+      "fecha": "2026-12-21",
+      "consultado": "2026-12-21",
+      "estado": "en_cola",
+      "hash": "4307546211c88e2daddb",
+      "pdf": "",
+      "puntaje": 42,
+      "temas": [
+        "bolsillo",
+        "leche",
+        "costos_agro",
+        "exportaciones"
+      ],
+      "motivo": "temas ['bolsillo', 'leche', 'costos_agro', 'exportaciones']; fuente 8; 0 días; tema repetido ['bolsillo']"
+    },
+    "d069b02675fcc1": {
+      "url": "https://centrocepa.com.ar/documentos/informes/916-consideraciones-sobre-el-acuerdo-de-comercio-e-inversion-reciprocos-entre-argentina-y-ee-uu-del-marco-de-noviembre-de-2025-al-texto-enviado-al-congreso",
+      "fuente": "cepa",
+      "institucion": "Centro CEPA",
+      "titulo": "Consideraciones sobre el acuerdo de comercio e inversion reciprocos entre argentina y ee uu del marco de noviembre de 2025 al texto enviado al congreso",
+      "fecha": "2026-12-21",
+      "consultado": "2026-12-21",
+      "estado": "nuevo",
+      "hash": "aee69e0be39f525ddfd9",
+      "pdf": "https://mcusercontent.com/e9c6f62a4dc825f6a9dab4e88/files/e2b090b2-6728-36ae-2b12-0b1c9e789d7b/2026.12.21_Consideraciones_Acuerdo_Argentina_EEUU_CEPA_Diciembre_2026.pdf",
+      "puntaje": 16,
+      "temas": [
+        "comercios"
+      ],
+      "motivo": "temas ['comercios']; fuente 6; 0 días; tema repetido ['comercios']"
+    },
+    "e2b16e27e511f3": {
+      "url": "https://centrocepa.com.ar/documentos/informes/915-analisis-de-la-dinamica-laboral-y-de-empleadores-datos-a-septiembre-2026",
+      "fuente": "cepa",
+      "institucion": "Centro CEPA",
+      "titulo": "Analisis de la dinamica laboral y de empleadores datos a septiembre 2026",
+      "fecha": "2026-12-21",
+      "consultado": "2026-12-21",
+      "estado": "en_cola",
+      "hash": "879585ebcda1badfceb3",
+      "pdf": "https://mcusercontent.com/e9c6f62a4dc825f6a9dab4e88/files/45be34b4-52a1-d683-1b8f-07dba3816c4a/CABA.03.pdf",
+      "puntaje": 26,
+      "temas": [
+        "empleo",
+        "produccion_bonaerense"
+      ],
+      "motivo": "temas ['empleo', 'produccion_bonaerense']; fuente 6; 0 días; tema repetido ['produccion_bonaerense']"
+    },
+    "a8db44229a296b": {
+      "url": "https://centrocepa.com.ar/documentos/informes/914-analisis-de-la-situacion-del-mercado-de-trabajo-datos-al-tercer-trimestre-2026",
+      "fuente": "cepa",
+      "institucion": "Centro CEPA",
+      "titulo": "Analisis de la situacion del mercado de trabajo datos al tercer trimestre 2026",
+      "fecha": "2026-12-20",
+      "consultado": "2026-12-21",
+      "estado": "nuevo",
+      "hash": "602b580e60a12db332ba",
+      "pdf": "https://mcusercontent.com/e9c6f62a4dc825f6a9dab4e88/files/63e04725-b3af-aaa3-d2ee-e3d0e4873556/2026.12.20_Mercado_de_Trabajo_Tercer_Trimestre_2026_CEPA.pdf",
+      "puntaje": 22,
+      "temas": [
+        "empleo"
+      ],
+      "motivo": "temas ['empleo']; fuente 6; 1 días"
     }
   },
   "fuentes": {
     "fada": {
-      "ultima": "2026-12-20T23:14-03:00",
+      "ultima": "2026-12-21T19:30-03:00",
       "ok": false,
       "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://fundacionfada.org/informes/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St",
       "items": 1
     },
     "came": {
-      "ultima": "2026-12-20T23:14-03:00",
+      "ultima": "2026-12-21T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "iaraf": {
-      "ultima": "2026-12-20T23:14-03:00",
+      "ultima": "2026-12-21T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 4
     },
     "ieral": {
-      "ultima": "2026-12-20T23:14-03:00",
+      "ultima": "2026-12-21T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "coninagro": {
-      "ultima": "2026-12-20T23:14-03:00",
+      "ultima": "2026-12-21T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "bcr": {
-      "ultima": "2026-12-20T23:14-03:00",
+      "ultima": "2026-12-21T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 5
     },
     "ipcva": {
-      "ultima": "2026-12-20T23:14-03:00",
+      "ultima": "2026-12-21T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 2
     },
     "ocla": {
-      "ultima": "2026-12-20T23:14-03:00",
+      "ultima": "2026-12-21T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "crea": {
-      "ultima": "2026-12-20T23:14-03:00",
+      "ultima": "2026-12-21T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "crea_agroseries": {
-      "ultima": "2026-12-20T23:14-03:00",
+      "ultima": "2026-12-21T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "bcba": {
-      "ultima": "2026-12-20T23:14-03:00",
+      "ultima": "2026-12-21T19:30-03:00",
       "ok": false,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.bolsadecereales.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "ciara": {
-      "ultima": "2026-12-20T23:14-03:00",
+      "ultima": "2026-12-21T19:30-03:00",
       "ok": false,
       "error": "RuntimeError: pendiente: la página se arma con JavaScript: hace falta un navegador"
     },
     "idesa": {
-      "ultima": "2026-12-20T23:14-03:00",
+      "ultima": "2026-12-21T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "cepa": {
-      "ultima": "2026-12-20T23:14-03:00",
+      "ultima": "2026-12-21T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 15
