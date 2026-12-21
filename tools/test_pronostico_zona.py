@@ -122,5 +122,45 @@ chequear("AGRO_PRONOSTICO=0: vuelve todo como antes",
          and all(t != "pronostico" for t, _ in RT.que_toca({"reels": []}, AHORA, series)))
 os.environ.pop("AGRO_PRONOSTICO")
 
+# ── 21/12/2026: el de lluvia o tormenta, también en @diarioyradio ──
+te_sol = PZ.tema(prons, AHORA)
+te_torm = PZ.tema({n: PZ.dias_de(serie(9, tormenta=True), AHORA) for n, *_ in PZ.LUGARES}, AHORA)
+chequear("con lluvia en Chivilcoy va al diario", RT.va_al_diario(te))
+chequear("con tormenta también", RT.va_al_diario(te_torm))
+chequear("sin lluvia (o solo en Mercedes) no", not RT.va_al_diario(te_sol) and not RT.va_al_diario(PZ.tema(solo_merc, AHORA)))
+tx = RT.texto_diario(te)
+chequear("el texto del diario: el de agro + @diarioyradioagro + el sitio + los hashtags del diario",
+         tx.startswith(te["texto"][0]) and "@diarioyradioagro" in tx and "www.diariolacampaña.com.ar" in tx
+         and tx.rstrip().endswith("#Chivilcoy #Clima #Lluvia #Pronóstico #DiarioLaCampaña"))
+chequear("sin link a una nota (/n/)", "/n/" not in tx)
+chequear("tormenta: #Tormenta", "#Tormenta #Pronóstico" in RT.texto_diario(te_torm))
+llamadas = []
+
+
+def pub_falso(pz, mp4, log=print):
+    llamadas.append((pz, mp4))
+    return {"instagram": {"id": "IG1"}, "facebook": {"id": "FB1"}}
+
+
+pieza = {"id": "tiempo-pronostico-1", "portada": "vista.jpg",
+         "reel": {"archivo": "r.mp4", "duracion": 22.0, "alto": 1350}}
+mem = {"reels": []}
+r = RT.al_diario(pieza, te, mem, AHORA, log=lambda *_: None, publicador=pub_falso)
+chequear("sale en el diario y queda anotado", r["estado"] == "ok" and mem["diario"]["2026-12-10"]["publicado"]
+         == {"instagram": {"id": "IG1"}, "facebook": {"id": "FB1"}})
+pz = llamadas[0][0]
+chequear("la pieza del diario: Chivilcoy (ubicación), el texto, el video y la portada",
+         pz["localidad"] == "Chivilcoy" and pz["descripcion_tiktok"] == tx and pz["video"]["portada"] == "vista.jpg"
+         and pz["video"]["duracion"] == 22.0 and pz["formato"] == "reel")
+chequear("una vez por día", RT.al_diario(pieza, te, mem, AHORA.replace(hour=18), log=lambda *_: None,
+                                         publicador=pub_falso)["estado"] == "ya_salio" and len(llamadas) == 1)
+r = RT.al_diario(pieza, te, mem, AHORA + timedelta(days=1), log=lambda *_: None,
+                 publicador=lambda *a, **k: (_ for _ in ()).throw(RuntimeError("caído")))
+chequear("si el diario falla no rompe la corrida y queda para reintentar",
+         r["estado"] == "fallo" and mem["diario"]["2026-12-11"]["publicado"] is None)
+os.environ["AGRO_PRONOSTICO_DIARIO"] = "0"
+chequear("AGRO_PRONOSTICO_DIARIO=0 lo apaga", not RT.va_al_diario(te))
+os.environ.pop("AGRO_PRONOSTICO_DIARIO")
+
 print(f"\n--- {total - len(fallas)}/{total} correctos ---")
 sys.exit(1 if fallas else 0)

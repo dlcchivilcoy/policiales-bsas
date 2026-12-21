@@ -17,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 os.environ.setdefault("VIDEO_CONTROL", "0")   # los videos de las pruebas son falsos
 for v in ("AGRO_GRILLA_DIA", "AGRO_CORRIDAS", "AGRO_AGENDA", "AGRO_VIRALES", "AGRO_PRUEBA_TANDAS", "AGRO_PARTICIPA",
           "AGRO_REEL_DATOS", "AGRO_PRUEBA_CUANTOS", "AGRO_PRUEBA_HORAS", "APRENDIZ", "APRENDIZ_AGRO",
-          "AGRO_VIRALES_PRUEBA", "AGRO_PRUEBA_FOTO"):
+          "AGRO_VIRALES_PRUEBA", "AGRO_PRUEBA_FOTO", "AGRO_PRUEBA_SIN_TECNICAS"):
     os.environ.pop(v, None)
 
 from agro import agenda as AG  # noqa: E402
@@ -48,11 +48,14 @@ PA.MEMORIA_REAL = tmp / "agro.json"
 AA.ARCHIVO_MODELO = tmp / "modelo_agro.json"
 AA._cache.clear()
 
-# ---- La agenda: 11 turnos de prueba, fuera del feed ----
+# ---- La agenda: 9 turnos de prueba (21/12/2026: Instagram no deja más de ~10 en 24 h), fuera del feed ----
 ag = AG.agenda()
 pruebas = [(h, m) for h, m, t in ag if t == "prueba"]
-chequear("sin modelo: 11 reels de prueba por día, con los horarios de siempre",
-         len(pruebas) == 11 and pruebas == PR._horas(PR.HORAS_DEFECTO))
+chequear("sin modelo: 9 reels de prueba por día, los primeros de los horarios de siempre",
+         len(pruebas) == 9 and pruebas == PR._horas(PR.HORAS_DEFECTO)[:9])
+os.environ["AGRO_PRUEBA_CUANTOS"] = "11"
+chequear("AGRO_PRUEBA_CUANTOS=11 vuelve a los 11", len([1 for _, _, t in AG.agenda() if t == "prueba"]) == 11)
+os.environ.pop("AGRO_PRUEBA_CUANTOS")
 chequear("los de prueba no cuentan para el margen del feed", not AG.cuenta_para_el_margen("prueba")
          and "prueba" in AG.FUERA_DEL_FEED)
 feed = [h * 60 + m for h, m, t in ag if AG.cuenta_para_el_margen(t)]
@@ -85,7 +88,7 @@ dia = datetime(2026, 12, 15).date()
 PR.horas_del_dia(dia, guardar=True)
 mem = json.loads(PR.MEMORIA.read_text(encoding="utf-8"))
 chequear("la primera corrida deja los horarios del día en la memoria", mem["prueba_horas"]["2026-12-15"]
-         == [list(x) for x in PR._horas(PR.HORAS_DEFECTO)])
+         == [list(x) for x in PR._horas(PR.HORAS_DEFECTO)[:PR.cuantos()]])
 mem["prueba_horas"]["2026-12-15"] = [[9, 0], [21, 10]]
 PR.MEMORIA.write_text(json.dumps(mem), encoding="utf-8")
 chequear("después, aunque cambie el modelo, valen los que quedaron fijos", PR.horas_del_dia(dia) == [(9, 0), (21, 10)])
@@ -289,6 +292,25 @@ PR.pasada(True, datetime(2026, 12, 15, 12, 30, tzinfo=TZ), log=lambda m: None, c
 _e = list(json.loads(PA.MEMORIA_REAL.read_text(encoding="utf-8")).get("historias", {}).values())
 chequear("un suceso con foto le gana a los mercados con video", _e and _e[-1]["items"]
          and _e[-1]["items"][0]["url"] == "https://m/2" and _e[-1]["items"][0]["con"] == "foto")
+
+# ---- 21/12/2026: los temas técnicos sin gancho no van como reel de prueba ----
+for t in ("Los drones agrícolas ganan terreno en la producción",
+          "La hacienda vacuna registra menor faena y sube la retención de hembras",
+          "ALZ-Agro inauguró su nueva sede en el Palacio Censi de Rosario",
+          "Soja: Córdoba proyecta 3,9 millones de hectáreas para la campaña 2026/27",
+          "La ganadería sostiene el optimismo CREA frente a la cautela económica"):
+    chequear(f"técnica, afuera: «{t[:45]}»", VI.tecnica({"titulo": t}))
+for t in ("Ruralistas de Entre Ríos reclaman fiscalías especializadas por el abigeato",
+          "Fiebre aftosa: baja adhesión al nuevo esquema de vacunación privada",
+          "Expoagro 2027 agotó sus stands y ya tiene lista de espera",
+          "Trigo: tensiones bilaterales ponen en riesgo exportaciones por US$ 4 mil millones",
+          "Guanacos en Santa Cruz: productor denunció a investigadoras del Conicet",
+          "Miel en Chacabuco: otorgan fondos para cooperativa apícola"):
+    chequear(f"con gancho o de la zona, queda: «{t[:45]}»", not VI.tecnica({"titulo": t}))
+os.environ["AGRO_PRUEBA_SIN_TECNICAS"] = "0"
+chequear("AGRO_PRUEBA_SIN_TECNICAS=0 las deja entrar", not PR.sin_tecnicas())
+os.environ.pop("AGRO_PRUEBA_SIN_TECNICAS")
+chequear("de fábrica, afuera", PR.sin_tecnicas())
 
 print(f"\n{bien} bien, {mal} mal")
 sys.exit(1 if mal else 0)

@@ -391,6 +391,31 @@ FLOJO = re.compile(
     r"exportador\w*|rendimiento|inversion\w*|parque industrial|estado se|ensayos?|semillas?|curso|capacitacion|salarios?)\b")
 
 
+# 21/12/2026 (informe semanal, pedido del usuario: «dejar afuera los temas técnicos»): en los reels de prueba, lo
+# técnico o institucional sin un hecho que enganche quedó en ~110 vistas de mediana (drones, faena y retención, nueva
+# sede, márgenes, proyecciones de campaña, leyes de biocombustibles, claves de manejo) y lo que tiene conflicto,
+# alarma o récord en ~290 (abigeato 913, aftosa con baja adhesión 650, Expoagro agotado 531, exportaciones en
+# riesgo 435). Técnica = el título es de FLOJO, ECONOMIA o TECNICO y no tiene GANCHO. Lo que nombra un pueblo de la
+# zona no se saca nunca (foco en la zona).
+TECNICO = re.compile(
+    r"\b(optimismo|cautela|retencion de|pastos?|aprovech\w*|rindes?|avanza|retrocede|detalla\w*|ganan? terreno|"
+    r"logra|nueva sede|panorama|informe|relevamiento|estimacion\w*|tendencias?|eficiencia|innovacion\w*)\b")
+GANCHO = re.compile(
+    r"\b(riesgo|alerta\w*|amenaz\w*|reclam\w*|denunc\w*|crisis|record\w*|baja adhesion|agot\w*|preocupa\w*|"
+    r"perdid\w*|caida|sequia|inundac\w*|anegad\w*|evacu\w*|mortandad|murieron|muert\w*|brotes?|plagas?|robos?|"
+    r"abigeato|incendio\w*|granizo|temporal|historic[oa]s?|insolit[oa]|polemica|conflicto|paro|protesta\w*|"
+    r"tractorazo|quiebra|cierre|cerro|despid\w*|desaparec\w*|ataque|estafa\w*)\b")
+
+
+def tecnica(nota: dict) -> bool:
+    """¿Es una nota técnica o institucional sin gancho? (no va como reel de prueba)."""
+    titulo = _norm(nota.get("titulo") or "")
+    if not (FLOJO.search(titulo) or ECONOMIA.search(titulo) or TECNICO.search(titulo)) or GANCHO.search(titulo):
+        return False
+    from agro import fuentes as FU
+    return not FU.nombra_la_zona(nota.get("titulo") or "")
+
+
 def prueba_sucesos() -> bool:
     import os
     return (os.environ.get("AGRO_PRUEBA_SUCESOS") or "1").strip() != "0"
@@ -650,6 +675,12 @@ def pasada(publicar: bool, horario: datetime, log=print, publicador=None, carpet
             notas = PR.notas(ahora, log)
         bonus = PR.bonus(ahora)
     cands = candidatas(ahora, notas, mem, log, bonus=bonus, sucesos=prueba and prueba_sucesos())
+    if prueba and PR.sin_tecnicas():
+        fuera = [c for c in cands if tecnica(c)]
+        if fuera:
+            cands = [c for c in cands if not tecnica(c)]
+            conteos["Técnicas sin gancho (afuera)"] = len(fuera)
+            log(f"   técnicas sin gancho, afuera: {len(fuera)} (p. ej. «{(fuera[0].get('titulo') or '')[:60]}»)")
     conteos["Notas del campo encontradas"] = len(cands)
     conteos["Policiales / virales / otras del campo"] = " / ".join(
         str(sum(1 for c in cands if c.get("nivel", 1) in k)) for k in ((0,), (1,), (2, 3)))

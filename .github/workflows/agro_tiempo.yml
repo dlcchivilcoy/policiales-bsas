@@ -56,7 +56,8 @@ jobs:
           AGRO_FACEBOOK_PAGE_ID: ${{ secrets.AGRO_FACEBOOK_PAGE_ID }}
           AGRO_FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.AGRO_FACEBOOK_PAGE_ACCESS_TOKEN }}
           AGRO_INSTAGRAM_USER_ID: ${{ secrets.AGRO_INSTAGRAM_USER_ID }}
-          # Las del diario solo para la salvaguarda (que agro nunca publique con ellas).
+          # Las del diario: la salvaguarda (que agro nunca publique con ellas), la alerta roja y, desde el 21/12/2026,
+          # el pronóstico de lluvia o tormenta, que también sale en @diarioyradio (AGRO_PRONOSTICO_DIARIO=0 lo apaga).
           FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
@@ -70,6 +71,7 @@ jobs:
           CALOR_MAX: ${{ vars.CALOR_MAX }}
           HELADA_MIN: ${{ vars.HELADA_MIN }}
           AGRO_REEL_HISTORIA: ${{ vars.AGRO_REEL_HISTORIA }}
+          AGRO_PRONOSTICO_DIARIO: ${{ vars.AGRO_PRONOSTICO_DIARIO }}
           PUBLICAR_VAR: ${{ vars.AGRO_PUBLICAR }}
           PUBLICAR_INPUT: ${{ github.event.inputs.publicar }}
           FORZAR_INPUT: ${{ github.event.inputs.forzar }}

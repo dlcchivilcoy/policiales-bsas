@@ -35,6 +35,12 @@ AGRO_TIEMPO=0 lo apaga; AGRO_TIEMPO_TIPOS="pronostico,lluvia_horas,llovio,calor,
 
 10/12/2026: «pronostico» (agro/pronostico_zona.py): TODOS LOS DÍAS (11:05; sáb y dom 18:05), el pronóstico de Chivilcoy, Mercedes
 y la zona. No cuenta en el TOPE_DIA de los reels por novedad y le alcanza con SEPARACION_PRONOSTICO_H de aire.
+
+21/12/2026 (pedido del usuario, tras el informe semanal): cuando el pronóstico trae LLUVIA o TORMENTA en Chivilcoy
+(el «¿Cuándo llueve en Chivilcoy y la zona? Ciudad por ciudad», lo que más rinde en Facebook de agro: 865 y 1.306
+vistas contra ~230), el mismo reel sale también en @diarioyradio (Instagram, Facebook y las dos historias), como
+posteo propio del diario, no como colaboración. Una vez por día, respetando el cupo de Instagram y el tope de reels
+de la página. AGRO_PRONOSTICO_DIARIO=0 lo apaga.
 """
 from __future__ import annotations
 
@@ -90,6 +96,87 @@ def tipos() -> set:
 
 
 SEPARACION_PRONOSTICO_H = 1.5
+
+
+def al_diario_activo() -> bool:
+    return _var("AGRO_PRONOSTICO_DIARIO", "1") != "0"
+
+
+def va_al_diario(tema: dict) -> bool:
+    """¿El pronóstico de hoy va también a @diarioyradio? Solo el de lluvia o tormenta en Chivilcoy."""
+    return (al_diario_activo() and tema.get("tema") == "pronostico"
+            and any(h in ("#Lluvia", "#Tormenta") for h in tema.get("hashtags") or []))
+
+
+def texto_diario(tema: dict) -> str:
+    """El texto de agro con el cierre del diario: el sitio (nunca el link de una nota) y los hashtags del diario."""
+    tag = next((h for h in tema.get("hashtags") or [] if h in ("#Lluvia", "#Tormenta")), "#Lluvia")
+    partes = list(tema["texto"]) + ["🌾 Más del tiempo y el campo de la zona en @diarioyradioagro.",
+                                    "🌐 www.diariolacampaña.com.ar",
+                                    f"#Chivilcoy #Clima {tag} #Pronóstico #DiarioLaCampaña"]
+    return "\n\n".join(partes)
+
+
+def al_diario(p: dict, tema: dict, mem: dict, ahora: datetime, log=print, publicador=None) -> dict:
+    """El reel del pronóstico en @diarioyradio, una vez por día (mem["diario"][día])."""
+    dia = ahora.astimezone(TZ_AR).date().isoformat()
+    hechos = mem.setdefault("diario", {})
+    if (hechos.get(dia) or {}).get("publicado"):
+        return {"estado": "ya_salio"}
+    texto = texto_diario(tema)
+    reel = p.get("reel") or {}
+    pz = {"id": f"diario_{p.get('id') or dia}", "descripcion_tiktok": texto, "formato": "reel",
+          "localidad": "Chivilcoy", "guion": {"titular": tema["gancho"], "bajada": tema["texto"][0][:200]},
+          "placa": p.get("portada"),
+          "video": {"archivo": reel.get("archivo"), "portada": p.get("portada") or "",
+                    "duracion": reel.get("duracion") or 0, "alto": reel.get("alto") or 1350}}
+    hechos[dia] = {"cuando": ahora.isoformat(timespec="minutes"), "gancho": tema["gancho"], "publicado": None}
+    for viejo in sorted(hechos)[:-30]:                    # alcanza con el último mes
+        hechos.pop(viejo, None)
+    log(f"   → también en @diarioyradio: «{tema['gancho']}»")
+    try:
+        res = (publicador or _publicar_en_el_diario)(pz, Path(reel["archivo"]), log)
+    except Exception as e:                                # noqa: BLE001 — agro ya salió: el diario no lo frena
+        res = {"error": f"{type(e).__name__}: {str(e)[:200]}"}
+        log(f"   @diarioyradio FALLÓ: {res['error']}")
+    ok = {r: v for r, v in res.items() if isinstance(v, dict) and v.get("id")}
+    hechos[dia]["publicado"] = ok or None
+    return {"estado": "ok" if ok else "fallo", "resultado": res, "texto": texto}
+
+
+def _publicar_en_el_diario(pz: dict, mp4: Path, log=print) -> dict:
+    """Instagram y Facebook de @diarioyradio como reel normal, y sus historias. Con las credenciales del diario
+    (verificadas), el cupo de 100 posteos de Instagram y el tope de reels de la página de Facebook."""
+    from agro import publicar as PUB
+    from reels import publicador as PB
+    PUB.credenciales_diario()                              # salvaguarda: tienen que ser las de @diarioyradio
+    res = {}
+    lugar = PB._lugar_en_instagram()
+    if lugar is not None and lugar[0] <= 0:
+        res["instagram"] = {"omitido": f"Instagram sin cupo ({lugar[1]} de {lugar[2]} en 24 h)"}
+    else:
+        try:
+            res["instagram"] = PB.publicar_instagram(pz, mp4, f"{pz['id']}.mp4") or {}
+        except Exception as e:                             # noqa: BLE001 — una red no frena a la otra
+            res["instagram"] = {"error": f"{type(e).__name__}: {str(e)[:200]}"}
+    fb = PB._lugar_en_facebook()
+    if fb is not None and fb[0] >= fb[1]:
+        res["facebook"] = {"omitido": f"la página ya tiene {fb[0]} reels en 24 h (techo {fb[1]})"}
+    else:
+        try:
+            r = PB.publicar_facebook(pz, mp4, "") or {}
+            if r.get("id"):
+                r["miniatura"] = PUB._miniatura_facebook(r.get("id"), pz.get("placa"))
+            res["facebook"] = r
+        except Exception as e:                             # noqa: BLE001
+            res["facebook"] = {"error": f"{type(e).__name__}: {str(e)[:200]}"}
+    for red in ("instagram", "facebook"):
+        v = res[red]
+        log(f"   @diarioyradio {red}: {v.get('id') or v.get('omitido') or v.get('error')}")
+    if PUB.historias_de_reels():                           # como todo reel del diario, también historia (≤60 s)
+        PUB._reel_a_historias(pz, mp4, res, ("instagram", "facebook"),
+                              lambda red: bool((res.get(red) or {}).get("id")), log=log)
+    return res
 
 
 def pronostico_hoy(dia: str, ruta: Path = None) -> bool:
@@ -562,7 +649,8 @@ def que_toca(mem: dict, ahora: datetime, series: dict) -> list:
 
 
 def corrida(publicar: bool, forzar: str = "", ahora: datetime = None, ruta_mem: Path = None, get=None,
-            log=print, publicador=None, armar=None, videos_fn=None, alertas_fn=None, alerta_kw: dict = None) -> dict:
+            log=print, publicador=None, armar=None, videos_fn=None, alertas_fn=None, alerta_kw: dict = None,
+            publicador_diario=None) -> dict:
     ahora = ahora or datetime.now(TZ_AR)
     inf = {"cuando": ahora.isoformat(timespec="minutes"), "publicar": publicar, "estado": ""}
     if not activo():
@@ -640,6 +728,9 @@ def corrida(publicar: bool, forzar: str = "", ahora: datetime = None, ruta_mem: 
     p["guion"]["volanta"] = "Clima"
     inf.update(tipo=tipo, reel=reel, texto=texto)
     log(f"   reel: {reel['duracion']:.0f} s, {reel['peso_kb']} KB → {reel['archivo']}")
+    diario = tipo == "pronostico" and va_al_diario(tema)
+    if diario:
+        inf["texto_diario"] = texto_diario(tema)
     if not publicar:
         inf["estado"] = "simulado"
         guardar(mem, ruta_mem, ahora)
@@ -660,6 +751,9 @@ def corrida(publicar: bool, forzar: str = "", ahora: datetime = None, ruta_mem: 
     guardar(mem, ruta_mem, ahora)
     inf["estado"] = "ok" if ok else "fallo"
     inf["resultado"] = res
+    if diario:
+        inf["diario"] = al_diario(p, tema, mem, ahora, log, publicador_diario)
+        guardar(mem, ruta_mem, ahora)
     return inf
 
 
@@ -674,6 +768,14 @@ def informe(inf: dict) -> str:
             l.append(f"- {red}: {v.get('id') or v.get('error')}")
     if inf.get("texto"):
         l += ["", "```", inf["texto"], "```"]
+    d = inf.get("diario") or {}
+    if d or inf.get("texto_diario"):
+        l.append(f"- También en @diarioyradio: {d.get('estado') or 'simulado'}")
+        for red, v in (d.get("resultado") or {}).items():
+            if isinstance(v, dict):
+                l.append(f"  - {red}: {v.get('id') or v.get('omitido') or v.get('error') or v.get('fallo')}")
+        if not d and inf.get("texto_diario"):
+            l += ["", "```", inf["texto_diario"], "```"]
     return "\n".join(l)
 
 

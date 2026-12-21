@@ -21,7 +21,13 @@ ven solo los que no siguen la cuenta: no cargan el feed ni cuentan para el marge
   IA). Los filtros de siempre: solo del campo (palabras + juez de IA), nada de la competencia de Chivilcoy, lo
   económico afuera, sin repetir lo que ya salió en la cuenta (feed o prueba).
 
-AGRO_PRUEBA_CUANTOS (11; "0" los apaga) · AGRO_PRUEBA_HORAS («07:20,09:00,…» fija los horarios a mano).
+AGRO_PRUEBA_CUANTOS (9; "0" los apaga) · AGRO_PRUEBA_HORAS («07:20,09:00,…» fija los horarios a mano).
+
+21/12/2026 (informe semanal, pedido del usuario): de 11 a 9 por día. Instagram no deja publicar más de ~10 reels de
+prueba por API en 24 h corridas: con 11 turnos, el 18/12 rechazó 3 («Alcanzaste el número máximo de reels de prueba…
+[9/2207078]») y salieron 6. Y los temas técnicos o institucionales sin gancho quedan afuera (agro/virales.tecnica):
+~110 vistas de mediana contra ~290 de los que tienen conflicto, alarma o récord. AGRO_PRUEBA_SIN_TECNICAS=0 los vuelve
+a dejar entrar.
 """
 from __future__ import annotations
 
@@ -30,7 +36,7 @@ import os
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-CUANTOS_DEFECTO = 11
+CUANTOS_DEFECTO = 9
 # Sin modelo: uno por hueco de la grilla del día, lejos de los posteos del feed (± MARGEN_FEED_MIN).
 HORAS_DEFECTO = "07:20,09:00,09:30,11:10,12:25,14:40,15:20,17:10,18:55,20:25,22:40"
 DESDE, HASTA = (7, 10), (23, 30)        # la ventana de los reels de prueba
@@ -45,6 +51,10 @@ def cuantos() -> int:
         return max(0, min(11, int((os.environ.get("AGRO_PRUEBA_CUANTOS") or str(CUANTOS_DEFECTO)).strip())))
     except ValueError:
         return CUANTOS_DEFECTO
+
+
+def sin_tecnicas() -> bool:
+    return (os.environ.get("AGRO_PRUEBA_SIN_TECNICAS") or "1").strip() != "0"
 
 
 def _horas(crudo: str) -> list[tuple[int, int]]:
