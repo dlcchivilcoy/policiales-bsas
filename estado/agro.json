@@ -31635,46 +31635,9 @@
       "cuando": "2026-12-21T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-21T18:27:46-03:00",
+  "actualizado": "2026-12-21T19:00:29-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-13T19:00:00-03:00": {
-      "dia": "2026-12-13",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué categoría se mueve más en la feria?",
-          "opciones": [],
-          "publico": "consignatarios",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18363545431216166"
-            },
-            "facebook": {
-              "id": "1178794847855268"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18363545431216166"
-              },
-              "facebook": {
-                "id": "1178794847855268"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-13T20:40:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -35243,6 +35206,47 @@
       "publicado": {
         "instagram": {
           "id": "18093151907288969"
+        }
+      }
+    },
+    "2026-12-21T19:00:00-03:00": {
+      "dia": "2026-12-21",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cómo viene la entrada de hacienda?",
+          "opciones": [
+            "Mucho",
+            "Normal",
+            "Poco"
+          ],
+          "publico": "consignatarios",
+          "via": "lista",
+          "publicado": {
+            "instagram": {
+              "id": "17997206316118981"
+            },
+            "facebook": {
+              "id": "2758632681302885"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "17997206316118981"
+              },
+              "facebook": {
+                "id": "2758632681302885"
+              }
+            }
+          ]
         }
       }
     }
