@@ -57,6 +57,7 @@ from reels import cupo as CUPO
 from reels import distribuidor as DIST
 from reels import geografia as GEO
 from reels import frescura as FR
+from reels import fuente as FUENTE
 from reels import instagram as IG
 from reels import intercalado as INT
 from reels import ledger as LD
@@ -578,9 +579,9 @@ def slides_de(pieza: dict, carpeta: Path) -> list:
 
 
 def texto_carrusel(pieza: dict, red: str, url_web: str = "") -> str:
-    """El texto del posteo con la invitación a deslizar, antes de la línea del link o de los hashtags."""
-    partes = texto_del_posteo(pieza, red, url_web).split("\n\n")
-    j = next((k for k, x in enumerate(partes) if x.startswith(("📲", "#"))), len(partes))
+    """El texto del posteo con la invitación a deslizar, antes de la fuente, del link o de los hashtags."""
+    partes = texto_del_posteo(pieza, red, url_web, como_foto=True).split("\n\n")
+    j = next((k for k, x in enumerate(partes) if x.startswith(("📰", "📲", "#"))), len(partes))
     partes.insert(j, "👉 Deslizá y leé toda la información.")
     texto = "\n\n".join(partes)
     return texto[:MAX_CAPTION_IG - 1].rstrip() + "…" if red == "instagram" and len(texto) > MAX_CAPTION_IG else texto
@@ -880,7 +881,8 @@ def publicar_foto_facebook(pieza: dict, mp4: Path, url_web: str = "") -> dict:
     try:
         r = _pedir("POST", f"{GRAPH}/{os.environ.get('FACEBOOK_PAGE_ID', '')}/photos",
                    os.environ.get("FACEBOOK_PAGE_ACCESS_TOKEN", ""),
-                   data={"message": texto_del_posteo(pieza, "facebook", url_web), "published": "true"},
+                   data={"message": texto_del_posteo(pieza, "facebook", url_web, como_foto=True),
+                         "published": "true"},
                    files={"source": (foto[0], foto[1], "image/jpeg")})
     except _Cortado as e:
         raise SinConfirmar(f"Facebook (foto): {e}")       # pudo haber salido: no se reintenta
@@ -1435,7 +1437,7 @@ def _subir_youtube(pieza: dict, mp4: Path, meta: dict = None) -> dict:
 # La tanda
 # =============================================================================
 
-def texto_del_posteo(pieza: dict, red: str, url_web: str = "") -> str:
+def texto_del_posteo(pieza: dict, red: str, url_web: str = "", como_foto: bool = False) -> str:
     texto = (pieza.get("descripcion_tiktok") or "").strip()
     if red in ("facebook", "youtube") and url_web:
         # Pedido del editor (27/09): el posteo de Facebook lleva a la NOTA de la web (y el Short
@@ -1451,6 +1453,9 @@ def texto_del_posteo(pieza: dict, red: str, url_web: str = "") -> str:
             j = len(partes) - 1 if partes and partes[-1].startswith("#") else len(partes)
             partes.insert(j, linea)
         texto = "\n\n".join(partes)
+    # La fuente de la nota y de la foto o el video (21/12/2026, reels/fuente.py): Instagram y Facebook.
+    if red in ("instagram", "facebook") and texto and pieza.get("medio"):
+        texto = FUENTE.poner(texto, FUENTE.linea(pieza["medio"], FUENTE.imagen_de(pieza, como_foto)))
     if red == "instagram" and len(texto) > MAX_CAPTION_IG:
         texto = texto[:MAX_CAPTION_IG - 1].rstrip() + "…"
     return texto
@@ -1650,7 +1655,7 @@ def _recientes_instagram(horas: int = HORAS_INSTAGRAM_RECIENTE) -> list:
             continue
         # Solo el texto: sin la línea de la fuente, el link ni los hashtags.
         texto = " ".join(l for l in (m.get("caption") or "").splitlines()
-                         if l.strip() and not l.lstrip().startswith(("📰", "📲", "#")))
+                         if l.strip() and not l.lstrip().startswith(("📰", "🎥", "📷", "📲", "#")))
         huellas.append(_huella_texto(texto))
     return huellas
 
@@ -1696,7 +1701,7 @@ def _reels_facebook(horas: int):
 def _huella_posteo(texto: str) -> frozenset:
     """Solo el texto del posteo: sin la fuente, el link ni los hashtags."""
     return _huella_texto(" ".join(l for l in (texto or "").splitlines()
-                                  if l.strip() and not l.lstrip().startswith(("📰", "📲", "#"))))
+                                  if l.strip() and not l.lstrip().startswith(("📰", "🎥", "📷", "📲", "#"))))
 
 
 # YOUTUBE: antes de subir, lo que YA está en el canal (pedido del editor, 28/09). El 27/09

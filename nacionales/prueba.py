@@ -49,6 +49,7 @@ from nacionales import categorias as CAT
 from nacionales import filtro as F
 from nacionales import pasada as PA
 from nacionales import portales as PO
+from reels import fuente as FUENTE
 from reels import publicador as PUB
 
 TZ_AR = PA.TZ_AR
@@ -523,6 +524,13 @@ def fb_como_foto() -> bool:
     return (os.environ.get("NAC_PRUEBA_FB_FOTO") or "1").strip() != "0"
 
 
+def caption_prueba(pieza: dict) -> str:
+    """El texto de Instagram de siempre con la fuente de la nota y del video (21/12/2026, reels/fuente.py): el
+    reel de prueba va siempre con el video de la nota."""
+    medio = PO.fuente_de(pieza.get("nota") or {})
+    return FUENTE.poner(PA.caption_instagram(pieza["guion"]), FUENTE.linea(medio, "video"))[:PUB.MAX_CAPTION_IG]
+
+
 def publicar_facebook(pieza: dict, caption: str, lugar=None, publicar_fn=None, foto_fn=None) -> dict:
     """El hecho en la página de Facebook, con el texto de Instagram: la foto con la portada del reel o, sin portada,
     el mismo reel. Solo el reel respeta el tope de reels de la página en 24 h (el mismo que usa el publicador).
@@ -676,7 +684,7 @@ def corrida(grupo: str, publicar: bool, notas=None, leer_pagina=None, redactar=N
         if publicar and ahora_fn() > franja(grupo, ahora.date(), total)[1]:
             informe["avisos"].append("se terminó la franja")
             break
-        caption = PA.caption_instagram(pieza["guion"])
+        caption = caption_prueba(pieza)
         if not publicar:
             res = {"estado": "simulado", "texto": caption}
             if prueba_a_youtube():
@@ -727,7 +735,7 @@ def corrida(grupo: str, publicar: bool, notas=None, leer_pagina=None, redactar=N
                 if not prueba_a_youtube():
                     informe["avisos"].append(f"extra de la noche: se pasó de las {fin:%H:%M}")
                     break
-            caption = PA.caption_instagram(pieza["guion"])
+            caption = caption_prueba(pieza)
             if publicar and solo_short:
                 orden = orden_short()
                 res = {"youtube": (publicar_short(pieza, ahora_fn(), orden) if orden is not None else
