@@ -17,6 +17,7 @@ import glob
 import json
 import os
 import re
+import time
 import subprocess
 import sys
 import tempfile
@@ -239,6 +240,64 @@ def _resumen_pasada(sin_material: int = 0, ya_hechas: int = 0, nuevas: int = 0,
         encoding="utf-8")
 
 
+# MÁS DE UN MEDIO POR LOCALIDAD (pedido del editor, 21/12/2026: «tené en cuenta más medios de Chacabuco que no
+# sean el Chacabuquero»). En diciembre, 35 de los 39 hechos de Chacabuco salieron del Chacabuquero, que publica
+# mucho y rápido y siempre con foto. El medio que se llevó más de la mitad de los hechos de su localidad en la
+# memoria (últimos 7 días, al menos 4) resta CASTIGO_MEDIO_DOMINANTE puntos, y SOLO cuando en la tanda hay
+# notas de otro medio de la misma ciudad: así va la del otro medio si es parecida; si no hay otro, el dominante
+# sale igual y las ciudades con un solo medio no pierden nada. POL_MEDIO_DOMINANTE=0 lo apaga.
+CASTIGO_MEDIO_DOMINANTE = 25
+MINIMO_HECHOS_DOMINANTE = 4
+DIAS_DOMINANTE = 7
+
+
+def _dominio(nota: dict) -> str:
+    dom = (nota.get("dominio") or "").lower()
+    if not dom:
+        dom = re.sub(r"^https?://", "", (nota.get("url") or "").lower()).split("/")[0]
+    return dom.removeprefix("www.")
+
+
+def medios_dominantes(hechos: dict | None = None, ahora: float | None = None) -> set:
+    """{(localidad, dominio)} del medio que se llevó más de la mitad de los hechos de su localidad."""
+    if (os.environ.get("POL_MEDIO_DOMINANTE") or "1").strip() == "0":
+        return set()
+    hechos = LD._cargar() if hechos is None else hechos
+    desde = (time.time() if ahora is None else ahora) - DIAS_DOMINANTE * 86400
+    por_loc, por_medio = {}, {}
+    for url, h in (hechos or {}).items():
+        if ((h or {}).get("cuando") or 0) < desde:
+            continue
+        loc = ((h or {}).get("localidad") or "").lower()
+        dom = _dominio({"url": url})
+        if not loc or not dom:
+            continue
+        por_loc[loc] = por_loc.get(loc, 0) + 1
+        por_medio[(loc, dom)] = por_medio.get((loc, dom), 0) + 1
+    return {k for k, v in por_medio.items()
+            if v >= MINIMO_HECHOS_DOMINANTE and v * 2 > por_loc.get(k[0], 0)}
+
+
+def _loc(nota: dict) -> str:
+    return (nota.get("localidad") or nota.get("localidad_medio") or "").lower()
+
+
+def _castigo_medio(nota: dict, dominantes: set, con_otro_medio: set) -> float:
+    """Solo si en la tanda hay una nota de OTRO medio de la misma localidad (`con_otro_medio`)."""
+    loc = _loc(nota)
+    return CASTIGO_MEDIO_DOMINANTE if loc in con_otro_medio and (loc, _dominio(nota)) in dominantes else 0
+
+
+def _localidades_con_otro_medio(notas: list, dominantes: set) -> set:
+    """Localidades con un medio dominante que en esta tanda traen también notas de otro medio."""
+    salida = set()
+    for n in notas:
+        loc = _loc(n)
+        if any(d[0] == loc for d in dominantes) and (loc, _dominio(n)) not in dominantes:
+            salida.add(loc)
+    return salida
+
+
 def elegir(notas: list, cuantos: int, localidad: str = "") -> list:
     """Las mejores `cuantos` notas para hacer reel, sin repetir localidad si se puede.
 
@@ -251,7 +310,9 @@ def elegir(notas: list, cuantos: int, localidad: str = "") -> list:
                  if (n.get("localidad_medio") or "").lower() in pedidas
                  or (n.get("localidad") or "").lower() in pedidas]
 
-    ordenadas = sorted(notas, key=_puntaje, reverse=True)
+    dominantes = medios_dominantes()
+    otros = _localidades_con_otro_medio(notas, dominantes)
+    ordenadas = sorted(notas, key=lambda n: _puntaje(n) - _castigo_medio(n, dominantes, otros), reverse=True)
     elegidas, vistas = [], set()
     for n in ordenadas:                      # primera vuelta: una por localidad
         # La del HECHO, no la del medio. Esto además resuelve solo un problema que el

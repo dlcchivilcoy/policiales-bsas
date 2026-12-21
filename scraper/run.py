@@ -202,7 +202,10 @@ def completar_detalle(nota):
     Para esas notas alcanza con el titular y el copete del listado: el diccionario
     ya puntuo con el titulo y Claude clasifica bien con titulo + copete.
     """
-    if nota.get("copete") and nota.get("publicado"):
+    # Con copete y fecha del RSS no hace falta bajar la nota... salvo que el feed no traiga la FOTO
+    # (21/12/2026: Chacabuco en Red y Chacabuco Noticias publican el RSS sin imagen; la foto está en la
+    # nota, og:image, pero no se bajaba y todas sus notas caían en «sin foto ni video»).
+    if nota.get("copete") and nota.get("publicado") and (nota.get("imagen") or nota.get("video")):
         nota["cuerpo"] = nota["copete"]
         return nota
     d = fetch.detalle(nota["url"], permitir_navegador=False)
