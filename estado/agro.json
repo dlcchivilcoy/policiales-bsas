@@ -23295,6 +23295,70 @@
       "urgente": false,
       "potencial_carrusel": 6,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "21e5124d0280f589": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 10,
+      "interes_productores": 2,
+      "impacto_economico": 0,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 26,
+      "commercial_score": 10,
+      "subtema": "agro",
+      "tema": "jazmines",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una nota de jardinería hogareña, sin impacto productivo ni comercial para el productor de la zona.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "e7468cbe67790396": {
+      "conversacion": 8,
+      "historia_concreta": 10,
+      "cercania_pba": 12,
+      "interes_productores": 12,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 56,
+      "commercial_score": 45,
+      "subtema": "agtech",
+      "tema": "drones pulverizadores",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Toca una tecnología que ya se usa en la zona y plantea el problema real de la falta de capacitación para operarlos.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        59,
+        53
+      ]
+    },
+    "383e7b688b79cef5": {
+      "conversacion": 22,
+      "historia_concreta": 18,
+      "cercania_pba": 15,
+      "interes_productores": 12,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 82,
+      "commercial_score": 30,
+      "subtema": "agro",
+      "tema": "inta despidos",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Genera fuerte impacto y debate por el desmantelamiento de áreas clave del INTA que afectan la extensión rural en la región.",
+      "tema_doc": "reglas",
+      "urgente": true,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -24819,7 +24883,10 @@
       "https://agrositio.com.ar/canal-agrositio/30-online/249883-la-soja-argentina-gana-terreno-en-europa-con-visec-y-que-puede-pasar-con-otros-granos-con-sol-arcidiacono.html": "2026-12-20",
       "https://agrositio.com.ar/canal-agrositio/30-online/249884-santiago-vidal-de-madelan-la-ganaderia-sigue-siendo-refugio-de-valor-y-que-esperan-los-productores-en-adelante.html": "2026-12-20",
       "https://agrositio.com.ar/canal-agrositio/agtech-tv/249885-por-que-brasil-logro-crecer-tanto-en-el-agro-y-que-puede-aprender-argentina-de-su-ecosistema-productivo.html": "2026-12-20",
-      "https://bichosdecampo.com/eudr-un-solo-cuadro-para-entender-como-los-europeos-estan-trastocando-el-comercio-global-de-harina-de-soja": "2026-12-20"
+      "https://bichosdecampo.com/eudr-un-solo-cuadro-para-entender-como-los-europeos-estan-trastocando-el-comercio-global-de-harina-de-soja": "2026-12-20",
+      "https://bichosdecampo.com/de-raiz-como-en-argentina-la-navidad-trae-perfume-a-jazmin-te-contamos-sobre-cuatro-variedades-y-los-secretos-para-cuidarlas": "2026-12-20",
+      "https://bichosdecampo.com/ya-no-alcanza-con-contratar-un-dron-sino-que-ahora-tambien-hay-que-conseguir-alguien-que-sepa-usarlo-el-especialista-eugenio-lobo-percibe-una-mayor-demanda-de-formacion-en-pulverizaciones": "2026-12-20",
+      "https://infogremiales.com.ar/tras-expulsar-a-900-investigadores-y-especialistas-el-gobierno-elimino-24-areas-claves-del-inta-y-avanza-con-el-desmantelamiento-del-organismo": "2026-12-20"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -26341,7 +26408,10 @@
       "la soja argentina gana terreno en europa con visec y que puede pasar con otros granos con sol arcidiacono": "2026-12-20",
       "santiago vidal de madelan la ganaderia sigue siendo refugio de valor y que esperan los productores en adelante": "2026-12-20",
       "por que brasil logro crecer tanto en el agro y que puede aprender argentina de su ecosistema productivo": "2026-12-20",
-      "eudr un solo cuadro para entender como los europeos estan trastocando el comercio global de harina de soja": "2026-12-20"
+      "eudr un solo cuadro para entender como los europeos estan trastocando el comercio global de harina de soja": "2026-12-20",
+      "de raiz como en argentina la navidad trae perfume a jazmin te contamos sobre cuatro variedades y los secretos para cuidarlas": "2026-12-20",
+      "ya no alcanza con contratar un dron sino que ahora tambien hay que conseguir alguien que sepa usarlo el especialista eugenio lobo percibe una mayor demanda de formacion en pulverizaciones": "2026-12-20",
+      "tras expulsar a 900 investigadores y especialistas el gobierno elimino 24 areas claves del inta y avanza con el desmantelamiento del organismo": "2026-12-20"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -27863,66 +27933,13 @@
       "ad459393363c6771": "2026-12-20",
       "08ebc35d48156980": "2026-12-20",
       "162c69aef73ebe15": "2026-12-20",
-      "661a85d566bd0424": "2026-12-20"
+      "661a85d566bd0424": "2026-12-20",
+      "21e5124d0280f589": "2026-12-20",
+      "e7468cbe67790396": "2026-12-20",
+      "383e7b688b79cef5": "2026-12-20"
     }
   },
   "elegidas": [
-    {
-      "id": "19cb1b6eb2bc",
-      "cuando": "2026-12-12T21:35-03:00",
-      "titulo_original": "Precio del novillo: acumula cuatro meses consecutivos de caída",
-      "descripcion": "El Índice Novillo del Mercado AgroGanadero retrocedió 0,5% en noviembre y acumuló una baja nominal del 5% desde agosto",
-      "fuente": "Agroempresario",
-      "url": "https://agroempresario.com/publicacion/124634/precio-del-novillo-acumula-cuatro-meses-consecutivos-de-caida/",
-      "titular": "El precio del novillo acumula cuatro meses consecutivos de caída",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 74,
-        "commercial_score": 70,
-        "subtema": "ganaderia",
-        "tema": "precio novillo mag",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "La caída sostenida del precio del novillo preocupa directamente a los ganaderos de la zona.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-12T21:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "55aadecf-bc8c-4f38-be4d-89fdc30f1594",
-          "slug": "el-precio-del-novillo-acumula-cuatro-meses-consecutivos-de-c47495",
-          "url": "https://www.diariolacampaña.com.ar/n/el-precio-del-novillo-acumula-cuatro-meses-consecutivos-de-c47495",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18143760265618912",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_19cb1b6eb2bc_portada.jpg"
-    },
     {
       "id": "7a9a5b3db7ca",
       "cuando": "2026-12-13T10:10-03:00",
@@ -30548,7 +30565,7 @@
     }
   ],
   "pendientes": [],
-  "actualizado": "2026-12-20T21:05:00-03:00",
+  "actualizado": "2026-12-20T21:40:09-03:00",
   "tema_ultimo": "grafito",
   "historias": {
     "2026-12-12T21:45:00-03:00": {
@@ -39678,7 +39695,9 @@
     "1c4ae6e1204f": "2026-12-20T14:01",
     "2de0d4b938d3": "2026-12-20T14:01",
     "d8f536727c17": "2026-12-20T17:45",
-    "6daf86a9b197": "2026-12-20T19:40"
+    "6daf86a9b197": "2026-12-20T19:40",
+    "74cc109906d7": "2026-12-20T21:35",
+    "ced75fe33348": "2026-12-20T21:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
