@@ -29834,50 +29834,9 @@
       "cuando": "2026-12-21T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-21T10:50:45-03:00",
+  "actualizado": "2026-12-21T11:00:29-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-13T11:00:00-03:00": {
-      "dia": "2026-12-13",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cómo están las pasturas por tu zona?",
-          "opciones": [
-            "Bien",
-            "Regular",
-            "Mal"
-          ],
-          "publico": "ganaderia",
-          "via": "lista",
-          "publicado": {
-            "instagram": {
-              "id": "18151740346568002"
-            },
-            "facebook": {
-              "id": "1186463827096592"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18151740346568002"
-              },
-              "facebook": {
-                "id": "1186463827096592"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-13T13:20:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -33317,6 +33276,47 @@
       "items": [],
       "publicado": {
         "omitido": "el guion no la dio por apta (La noticia trata sobre cultura y música (Fito Páez), ajeno al sector agropecuario y AgTech de nuestra cobertura regional.)"
+      }
+    },
+    "2026-12-21T11:00:00-03:00": {
+      "dia": "2026-12-21",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cómo está el agua para la hacienda?",
+          "opciones": [
+            "Bien",
+            "Regular",
+            "Mal"
+          ],
+          "publico": "ganaderia",
+          "via": "lista",
+          "publicado": {
+            "instagram": {
+              "id": "18104099063096144"
+            },
+            "facebook": {
+              "id": "1005085515660353"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18104099063096144"
+              },
+              "facebook": {
+                "id": "1005085515660353"
+              }
+            }
+          ]
+        }
       }
     }
   },
