@@ -1,64 +1,59 @@
 # Panel editorial — Diario y Radio
-Actualizado: 19/12/2026 23:47 (hora AR). Se rehace al final de cada pasada.
+Actualizado: 20/12/2026 23:33 (hora AR). Se rehace al final de cada pasada.
 
 Íconos: ✅ salió · ⏳ esperando otra temática · 🚫 cupo · — no le tocaba · ❌ falló · ⛔ rechazado · ❔ sin confirmar
 
-## Hoy (2026-12-19)
+## Hoy (2026-12-20)
 
-### 22:30 — 4 de 6 hechos policiales
-Notas policiales leídas: 50 · fuera del radio: 35 · ubicación pendiente: 1 · repetidas: 0 · armadas: 8
+### 22:30 — 1 de 6 hechos policiales
+Notas policiales leídas: 58 · fuera del radio: 38 · ubicación pendiente: 0 · repetidas: 0 · armadas: 6
 
 | Hecho | Lugar | YouTube | Web | Facebook | Instagram |
 |---|---|---|---|---|---|
-| Detuvieron a presuntas mecheras y recuperaron artículos robados en una | 25 de Mayo (61.1 km) | ✅ | ✅ | ✅ | ✅ |
-| Una cosechadora y cultivos se prendieron fuego en un campo de Chacabuc | Chacabuco (50.1 km) | ✅ | ✅ | ✅ | ✅ |
-| Se reportaron 3 robos en Chacabuco, uno de ellos con violencia en la v | Chacabuco (50.1 km) | ✅ | ✅ | ✅ | ✅ |
-| Accidente, demorado y agresiones familiares en una madrugada caliente  | Chacabuco (50.1 km) | ✅ | ✅ | ✅ | ✅ |
+| Una motociclista sufrió una descompensación y cayó en un acceso | Chacabuco (50.1 km) | ✅ | ✅ | ✅ | ✅ |
 
 **No salieron en esta pasada:**
-- Emiten alertas meteorológicas para los próximos tres días en la región — no apta: No es del temario de policiales (según la IA): Pronóstico y alertas meteorológicas sin daños ni temporal confirmado en curso
-- Actualizaron el estado de salud del trabajador quemado en Chacabuco — no apta: No es del temario de policiales (según la IA): La nota trata sobre la evolución médica de un trabajador quemado, sin encuadrar en un delito, siniestro u operativo policial reciente.
-- Falleció Nora Adriana Crucci a los 63 años — no apta: No es del temario de policiales (según la IA): Es un aviso fúnebre o necrológica.
-- Proponen que Chacabuco pase del Departamento Judicial de Junín al de Mercedes — no apta: No es del temario de policiales (según la IA): El hecho central es un proyecto legislativo sobre jurisdicción judicial y no un delito o hecho policial.
+- Falleció Elda Zulema Córsico en Chacabuco — no apta: No es del temario de policiales (según la IA): Es una necrológica y aviso fúnebre
+- Vecina denunció un nuevo robo en Chacabuco — no apta: No es del temario de policiales (según la IA): La nota no detalla un hecho delictivo concreto con datos específicos, sino que menciona de forma vaga que otra vecina reveló un robo, careciendo de información 
+- Una empresa invertirá 170 millones de pesos en Chacabuco — no apta: No es del temario de policiales (según la IA): Anuncio de inversión empresaria
+- Incierto hallazgo en una vivienda de la ciudad — no apta: No es del temario de policiales (según la IA): El texto original no provee información sobre un hecho policial ni un caso concreto.
+- Aviso fúnebre de Chacabuco — no apta: No es del temario de policiales (según la IA): Es un aviso fúnebre o necrológica.
 
 **Fuera del radio de 100 km:**
-- Pehuajó (198.5 km) ×7 · 9 de Julio (99.4 km) ×6 · Trenque Lauquen (273.4 km) ×6 · San Carlos de Bolívar (178.3 km) ×4 · Junín (91.2 km) ×4 · Carlos Casares (146.5 km) ×2 · Cañuelas (115.9 km) ×1 · General Arenales (135.1 km) ×1 · Las Flores (149.6 km) ×1 · Lobos (89.8 km) ×1 · Luján (90.1 km) ×1 · San Andrés de Giles (72.7 km) ×1
-
-**Ubicación sin resolver (no salen solas):**
-- Vedia/Alem Desarticularon una banda de estafadores en Leandro N. Alem La investi — pendiente, ubicación sin resolver: «Leandro N. Alem» no está en el catálogo de Georef de la provincia
+- Junín (91.2 km) ×12 · 9 de Julio (99.4 km) ×8 · Trenque Lauquen (273.4 km) ×5 · Pehuajó (198.5 km) ×4 · San Carlos de Bolívar (178.3 km) ×2 · Lincoln (137.8 km) ×2 · Las Flores (149.6 km) ×1 · Lobos (89.8 km) ×1 · Pergamino (122.9 km) ×1 · Rojas (101.6 km) ×1 · Saladillo (85.3 km) ×1
 
 ## Últimos 7 días: volumen por destino
 
 | Origen | YouTube | Web | Facebook (reel/posteo) | FB enlace | Instagram | IG prueba |
 |---|---:|---:|---:|---:|---:|---:|
-| Policiales | 21 | 22 | 22 | 0 | 22 | 0 |
-| Nacionales | 68 | 375 | 0 | 0 | 0 | 44 |
+| Policiales | 16 | 17 | 17 | 0 | 17 | 0 |
+| Nacionales | 73 | 373 | 0 | 0 | 0 | 49 |
 
 Topes vigentes: policiales 3 hechos por pasada (6 pasadas); nacionales 3 por pasada y 12 por día (1 de las categorías nuevas); X y TikTok en el [panel del distribuidor](https://github.com/dlcchivilcoy/social_publisher/blob/main/state/distribuidor_panel.md).
 Ajuste semanal: con esto y las métricas de abajo se decide a mano; nada sube solo.
 
 ## Métricas a 24-72 h de publicadas (últimos 7 días)
 
-### YouTube — 82 piezas · mediana vistas 51 · mediana likes 0
+### YouTube — 81 piezas · mediana vistas 53 · mediana likes 0
 
-- **Por categoría:** policiales: 60, vistas 64.5, likes 0 · virales: 22, vistas 21.5, likes 0
-- **Por franja:** madrugada (0-6): 25, vistas 22, likes 0 · noche (18-24): 39, vistas 79, likes 0 · tarde (12-18): 18, vistas 63, likes 0.5
-- **Por día:** domingo: 12, vistas 126, likes 1 · jueves: 17, vistas 16, likes 0 · lunes: 15, vistas 53, likes 0 · martes: 11, vistas 49, likes 0 · miércoles: 17, vistas 38, likes 1 · viernes: 10, vistas 295, likes 1
-- **Por distancia:** 50 a 100 km: 14, vistas 129.5, likes 0 · hasta 50 km: 7, vistas 88, likes 0
+- **Por categoría:** policiales: 60, vistas 64.5, likes 0 · virales: 21, vistas 25, likes 0
+- **Por franja:** madrugada (0-6): 23, vistas 25, likes 0 · noche (18-24): 40, vistas 84.5, likes 0 · tarde (12-18): 18, vistas 39, likes 0
+- **Por día:** domingo: 1, vistas 103, likes 0 ⚠️muestra chica · jueves: 17, vistas 16, likes 0 · lunes: 15, vistas 53, likes 0 · martes: 11, vistas 49, likes 0 · miércoles: 17, vistas 38, likes 1 · sábado: 10, vistas 418, likes 2 · viernes: 10, vistas 295, likes 1
+- **Por distancia:** 50 a 100 km: 16, vistas 141.5, likes 0 · hasta 50 km: 5, vistas 53, likes 0
 
-### Instagram — 23 piezas · mediana vistas s/d · mediana likes 5
+### Instagram — 22 piezas · mediana vistas s/d · mediana likes 5
 
-- **Por categoría:** policiales: 23, likes 5
-- **Por franja:** madrugada (0-6): 3, likes 8 ⚠️muestra chica · noche (18-24): 20, likes 5
-- **Por día:** domingo: 5, likes 5 · jueves: 5, likes 4 · lunes: 4, likes 8 ⚠️muestra chica · martes: 3, likes 8 ⚠️muestra chica · miércoles: 4, likes 1.5 ⚠️muestra chica · viernes: 2, likes 4 ⚠️muestra chica
-- **Por distancia:** 50 a 100 km: 16, likes 5 · hasta 50 km: 7, likes 5
+- **Por categoría:** policiales: 22, likes 5
+- **Por franja:** madrugada (0-6): 2, likes 11 ⚠️muestra chica · noche (18-24): 20, likes 5
+- **Por día:** domingo: 1, likes 5 ⚠️muestra chica · jueves: 5, likes 4 · lunes: 4, likes 8 ⚠️muestra chica · martes: 3, likes 8 ⚠️muestra chica · miércoles: 4, likes 1.5 ⚠️muestra chica · sábado: 3, likes 3 ⚠️muestra chica · viernes: 2, likes 4 ⚠️muestra chica
+- **Por distancia:** 50 a 100 km: 17, likes 4 · hasta 50 km: 5, likes 10
 
 _No disponible: Instagram: alcance, reproducciones, guardados, compartidos y retención — falta el permiso instagram_manage_insights en el token. Facebook: alcance (falta read_insights) y los posteos con placa de nacionales (falta pages_read_user_content). Web: vistas por nota — sin integración en este sistema._
 _Con menos de 5 piezas por grupo no se saca conclusión (franja, día o categoría)._
 
 ## Shorts en Radio del Centro (memoria de 5-7 días)
 
-procesado: 89 · subido, se verifica en la pasada siguiente: 11
+procesado: 83 · subido, se verifica en la pasada siguiente: 14
 
 ## Controles (sin tocar código)
 
