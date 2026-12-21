@@ -102,6 +102,8 @@ def bono_video() -> int:
 # (07:00 a 11:30 mañana, 13:00 a 17:30 tarde, 18:00 a 22:30 noche); cada franja empuja su estilo. Ordena, no salva:
 # el mínimo de puntaje es el mismo. La pasada pone FRANJA según el horario del turno. AGRO_FRANJAS=0 lo apaga.
 FRANJA = ""
+# 21/12/2026: lo aprendido del formato ({"reel": p, "carrusel": p}, aprendiz/agro.bono_formato). Lo pone la pasada.
+APRENDIDO_FORMATO: dict = {}
 BONO_FRANJA = 12
 BONO_EMPRESA_AGRO = 12      # 24/11/2026: fábricas, empresas y pymes del agro con conflicto, cierre o premio
 EXTRA_EMPRESAS = 2          # y hasta 2 más por día que el tope del subtema «empresas»
@@ -151,6 +153,8 @@ def prioridad(s: dict, formato: str = "reel") -> tuple:
         valor += BONO_SUCESO
     if s.get("empresa_agro"):                       # 24/11/2026: empresas del agro con un hecho (conflicto, cierre, premio)
         valor += BONO_EMPRESA_AGRO
+    # 21/12/2026: lo aprendido de las vistas (tema, medio y lugar de la nota; y el formato). Ordena, no salva.
+    valor += s.get("aprendido", 0) + APRENDIDO_FORMATO.get(formato, 0)
     if formato == "carrusel":
         valor += 2 * (s.get("potencial_carrusel", 5) - 5)
         if s.get("con_video") and not s.get("urgente") and (os.environ.get("AGRO_GRILLA") or "1").strip() != "0":

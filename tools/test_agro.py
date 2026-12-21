@@ -16,6 +16,7 @@ os.environ["AGRO_GRILLA_DIA"] = "0"   # 25/11/2026: acá se prueba la agenda de 
 os.environ["AGRO_CLIMA_REEL"] = "0"
 os.environ["AGRO_BANCO_VIDEO"] = "0"
 os.environ["AGRO_VIRALES"] = "0"
+os.environ["AGRO_FEED_APRENDIDO"] = "0"   # 21/12/2026: el orden por lo aprendido tiene sus pruebas (test_agro_feed_aprendido)
 os.environ["AGRO_INNOVACION_TOLERANCIA"] = "0"
 # Las tandas de historias de datos están apagadas desde el 01/11/2026; la mecánica se sigue probando con ellas
 # prendidas (el valor de fábrica se prueba al final).

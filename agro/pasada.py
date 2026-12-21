@@ -144,6 +144,30 @@ def un_sitio_por_corrida() -> bool:
     return (os.environ.get("AGRO_UN_SITIO_POR_CORRIDA") or "1").strip() != "0"
 
 
+def aprendido(candidatos: list, ahora, log=print) -> None:
+    """21/12/2026: suma a cada candidata lo aprendido de las vistas (score["aprendido"]) y deja en la selección lo
+    aprendido del formato. Sin modelo, apagado (AGRO_FEED_APRENDIDO=0) o con un error, todo en 0: nunca frena."""
+    SE.APRENDIDO_FORMATO = {}
+    try:
+        from aprendiz import agro as AA
+        dia = ahora.strftime("%Y-%m-%d")
+        SE.APRENDIDO_FORMATO = AA.bono_formato(dia)
+        for c in candidatos:
+            r = c.get("rep") or {}
+            puntos, razones = AA.bonus_feed({"titulo": r.get("titulo"), "resumen": r.get("descripcion"),
+                                             "fuente": r.get("fuente"), "url": r.get("url")}, dia)
+            c["score"] = dict(c["score"], aprendido=puntos)
+            if razones and abs(puntos) >= 5:
+                log(f"   {razones[0]} · {(r.get('titulo') or '')[:60]}")
+        if SE.APRENDIDO_FORMATO:
+            log("   aprendido del formato: " + ", ".join(f"{k} {v:+.0f}" for k, v in SE.APRENDIDO_FORMATO.items()))
+    except Exception as e:  # noqa: BLE001
+        SE.APRENDIDO_FORMATO = {}
+        for c in candidatos:
+            c["score"] = dict(c["score"], aprendido=0)
+        log(f"   lo aprendido no se pudo sumar ({type(e).__name__}): sigue sin eso")
+
+
 def sitios_de_la_corrida(mem: dict, horario: datetime) -> set:
     """Las fuentes que ya salieron (o están saliendo) en la corrida de `horario`, antes de él."""
     inicio = AG.inicio_corrida(horario)
@@ -430,6 +454,7 @@ def pasada(max_piezas: int = 0, con_reel: bool = True, horas: int = 48, log=prin
     conteos["Puntuadas"] = len(candidatos)
     candidatos += [dict(p, pendiente=True) for p in pendientes
                    if not FU.policial_fuera_del_campo(f"{p['rep'].get('titulo', '')}. {p['rep'].get('descripcion') or ''}")]
+    aprendido(candidatos, ahora, log)                   # 21/12/2026: lo que aprendió el aprendiz de agro
     SE.FRANJA = SE.franja_de(horario)                   # 24/11/2026: mañana informativa, tarde análisis, noche sucesos
     log(f"   franja: {SE.FRANJA}")
     conteos["Pendientes de corridas anteriores"] = len(pendientes)

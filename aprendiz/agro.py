@@ -214,9 +214,10 @@ def sorteo(*partes) -> DE.Sorteo | None:
     return _cache[clave]
 
 
-def bonus(nota: dict, dia: str) -> tuple[float, list[str]]:
-    """(puntos, razones) que suma o resta lo aprendido a una candidata de reel de prueba. (0, []) sin modelo."""
-    s = sorteo(dia, "candidatas")
+def bonus(nota: dict, dia: str, para: str = "candidatas") -> tuple[float, list[str]]:
+    """(puntos, razones) que suma o resta lo aprendido a una candidata de reel de prueba. (0, []) sin modelo.
+    `para`: «candidatas» (los reels de prueba) o «feed» (las noticias del feed: otro sorteo del día)."""
+    s = sorteo(dia, para)
     if s is None:
         return 0.0, []
     texto = f"{nota.get('titulo') or ''} {nota.get('resumen') or ''}"
@@ -230,6 +231,39 @@ def bonus(nota: dict, dia: str) -> tuple[float, list[str]]:
     puntos = PUNTOS_POR_LOG * total
     return puntos, [f"aprendido {puntos:+.0f} (" + ", ".join(
         f"{p.split('=', 1)[1]} ×{math.exp(s.efecto(p)):.2f}" for p in mejores) + ")"]
+
+
+# ─── El feed (21/12/2026) ────────────────────────────────────────────────────
+# Pedido del editor («Sí, hacelo», sobre el informe del aprendiz del 21/12): hasta acá lo aprendido ordenaba solo los
+# reels de prueba; el feed (las noticias de la grilla) seguía cargado de granos, mercados y Agrositio, lo que menos
+# rinde, y el carrusel rinde más que el reel. Ahora la grilla suma lo aprendido del tema, el medio y el lugar de cada
+# nota (con tope, para que ordene sin tapar el criterio editorial: el mínimo de puntaje se mira igual) y lo aprendido
+# del formato al elegir reel o carrusel en el turno. AGRO_FEED_APRENDIDO=0 lo apaga (y APRENDIZ_AGRO=0, todo).
+TOPE_FEED = 15
+
+
+def feed_activo() -> bool:
+    return activo() and (os.environ.get("AGRO_FEED_APRENDIDO") or "1").strip() != "0"
+
+
+def bonus_feed(nota: dict, dia: str) -> tuple[float, list[str]]:
+    """(puntos con tope ±TOPE_FEED, razones) para una noticia del feed. (0, []) sin modelo o apagado."""
+    if not feed_activo():
+        return 0.0, []
+    puntos, razones = bonus(nota, dia, "feed")
+    return max(-TOPE_FEED, min(TOPE_FEED, round(puntos, 1))), razones
+
+
+def bono_formato(dia: str) -> dict:
+    """{"reel": puntos, "carrusel": puntos} de lo aprendido del formato (vacío sin modelo o apagado)."""
+    if not feed_activo():
+        return {}
+    s = sorteo(dia, "feed")
+    if s is None:
+        return {}
+    efecto = {f: s.efecto(f"formato={f}") for f in ("reel", "carrusel")}
+    medio = sum(efecto.values()) / len(efecto)           # centrado: lo que pesa es la diferencia entre los dos
+    return {f: round(PUNTOS_POR_LOG * (v - medio), 1) for f, v in efecto.items()}
 
 
 def horas_prueba(dia, lugares: list[tuple[int, int]], n: int, paso_min: int) -> list[tuple[int, int]] | None:

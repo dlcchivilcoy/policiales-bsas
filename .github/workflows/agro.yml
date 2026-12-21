@@ -135,6 +135,7 @@ jobs:
           AGRO_UN_SITIO_POR_CORRIDA: ${{ vars.AGRO_UN_SITIO_POR_CORRIDA }}
           AGRO_REVISION_SENSIBLE: ${{ vars.AGRO_REVISION_SENSIBLE }}
           AGRO_SCORE_MIN: ${{ vars.AGRO_SCORE_MIN }}
+          AGRO_FEED_APRENDIDO: ${{ vars.AGRO_FEED_APRENDIDO }}
           # 16/11/2026: grilla reel/carrusel, reel del clima y videos ilustrativos ("0" apaga cada uno).
           AGRO_GRILLA: ${{ vars.AGRO_GRILLA }}
           AGRO_CLIMA_REEL: ${{ vars.AGRO_CLIMA_REEL }}
