@@ -519,18 +519,27 @@
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "dia": "2026-12-22",
+      "tipo": "pronostico",
+      "cuando": "2026-12-22T12:05-03:00",
+      "motivo": "el pronóstico de todos los días (11 h)",
+      "publicado": {
+        "facebook": {
+          "omitido": "ya hubo un reel de lluvia en Facebook en las últimas 30 h"
+        },
+        "instagram": {
+          "id": "18153433678568144",
+          "portada": "propia"
+        }
+      },
+      "redes": [
+        "instagram"
+      ]
     }
   ],
   "registro": {
-    "2026-12-18T14": {
-      "Chivilcoy": 0.0,
-      "Moquehuá": 0.0,
-      "Gorostiaga": 0.0,
-      "Ramón Biaus": 0.0,
-      "San Sebastián": 0.0,
-      "Emilio Ayarza": 0.0,
-      "La Rica": 0.0
-    },
     "2026-12-18T15": {
       "Chivilcoy": 0.0,
       "Moquehuá": 0.0,
@@ -1376,6 +1385,15 @@
       "San Sebastián": 0.0,
       "Emilio Ayarza": 0.0,
       "La Rica": 0.0
+    },
+    "2026-12-22T20": {
+      "Chivilcoy": 4.7,
+      "Moquehuá": 1.8,
+      "Gorostiaga": 6.1,
+      "Ramón Biaus": 1.2,
+      "San Sebastián": 3.0,
+      "Emilio Ayarza": 4.0,
+      "La Rica": 2.5
     }
   },
   "banco_usados": {
@@ -1383,5 +1401,30 @@
     "bv_lluvia_02.mp4": "2026-12-22T07:05-03:00",
     "bv_lluvia_03.mp4": "2026-12-22T10:05-03:00",
     "bv_inundacion_01.mp4": "2026-12-10T07:05-03:00"
+  },
+  "diario": {
+    "2026-12-22": {
+      "cuando": "2026-12-22T12:05-03:00",
+      "gancho": "¿Cuándo llueve en Chivilcoy y la zona?",
+      "publicado": {
+        "instagram": {
+          "id": "18032605385928510",
+          "prueba": null,
+          "ubicacion": "104069356295384",
+          "portada": "propia",
+          "colab": null
+        },
+        "facebook": {
+          "id": "1525385960658060",
+          "miniatura": "propia"
+        },
+        "historia_instagram": {
+          "id": "18085953548380892"
+        },
+        "historia_facebook": {
+          "id": "2498721927566076"
+        }
+      }
+    }
   }
 }
