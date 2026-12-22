@@ -22991,6 +22991,154 @@
       "urgente": false,
       "potencial_carrusel": 0,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "307fa6ce0a7bcaf2": {
+      "conversacion": 7,
+      "historia_concreta": 8,
+      "cercania_pba": 8,
+      "interes_productores": 8,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 46,
+      "commercial_score": 28,
+      "subtema": "mercados",
+      "tema": "djve",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Informa sobre un registro masivo de exportaciones, dato oficial de interés macro pero lejano al día a día del productor zonal.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        55,
+        35
+      ]
+    },
+    "b3250cdda8b002bf": {
+      "conversacion": 22,
+      "historia_concreta": 18,
+      "cercania_pba": 18,
+      "interes_productores": 15,
+      "impacto_economico": 9,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 91,
+      "commercial_score": 85,
+      "subtema": "agro",
+      "tema": "tormenta",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Afecta directo a la región núcleo con lluvias y granizo en plena campaña de siembra.",
+      "tema_doc": "clima",
+      "urgente": true,
+      "potencial_carrusel": 7,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "bed99434df54cdcf": {
+      "conversacion": 5,
+      "historia_concreta": 10,
+      "cercania_pba": 0,
+      "interes_productores": 2,
+      "impacto_economico": 4,
+      "cercania_argentina": 1,
+      "potencial_reel": 3,
+      "ai_score": 25,
+      "commercial_score": 10,
+      "subtema": "mercados",
+      "tema": "brasil",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Es un problema de navegación fluvial en Brasil; no le cambia nada al productor de Chivilcoy.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "921d5a193a26178d": {
+      "conversacion": 8,
+      "historia_concreta": 8,
+      "cercania_pba": 5,
+      "interes_productores": 4,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 36,
+      "commercial_score": 20,
+      "subtema": "empresas",
+      "tema": "puertos",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Protesta gremial portuaria nacional, toca de costado al transporte de granos pero es muy sindical.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        52,
+        22
+      ]
+    },
+    "3f499fed7a869747": {
+      "conversacion": 0,
+      "historia_concreta": 0,
+      "cercania_pba": 0,
+      "interes_productores": 0,
+      "impacto_economico": 0,
+      "cercania_argentina": 0,
+      "potencial_reel": 0,
+      "ai_score": 0,
+      "commercial_score": 0,
+      "subtema": "agro",
+      "tema": "anmat",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Nota de diario local sobre organismo nacional de medicamentos, sin relación con el campo.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "ade59acd535752bf": {
+      "conversacion": 18,
+      "historia_concreta": 18,
+      "cercania_pba": 15,
+      "interes_productores": 12,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 76,
+      "commercial_score": 60,
+      "subtema": "agro",
+      "tema": "caminos rurales",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Discusión política local sobre tasa vial y caminos en la vecina Junín, interesa a productores.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "2b864d43286571a4": {
+      "conversacion": 25,
+      "historia_concreta": 18,
+      "cercania_pba": 20,
+      "interes_productores": 15,
+      "impacto_economico": 9,
+      "cercania_argentina": 5,
+      "potencial_reel": 5,
+      "ai_score": 97,
+      "commercial_score": 90,
+      "subtema": "agro",
+      "tema": "alerta meteorológica",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Alerta naranja por temporales en distritos bonaerenses vecinos; afecta directo a la zona.",
+      "tema_doc": "clima",
+      "urgente": true,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -24519,7 +24667,16 @@
       "https://news.agrofy.com.ar/noticia/217255/crecen-parana-paraguay-hay-puertos-nivel-evacuacion-cuatro-pasos-fronterizos-cerrados": "2026-12-21",
       "https://presentenoticias.com/noticias/2026/12/21/23995-los-pasacalles-que-sorprendieron-en-bolivar-anticipan-dos-grandes-fiestas-para-navidad-y-ano-nuevo": "2026-12-21",
       "https://diarionoticiaspehuajo.com/2026-12-03/un-campo-de-cria-o-tierras-agricolas-en-la-zona-nucleo-a-donde-invertir-en-el-agro-argentino-44115": "2026-12-21",
-      "https://quepasaenbolivar.com.ar/la-fabrica-del-ritmo-despidio-el-ano-ante-mas-de-cien-personas-en-una-noche-a-puro-tambor": "2026-12-21"
+      "https://quepasaenbolivar.com.ar/la-fabrica-del-ritmo-despidio-el-ano-ante-mas-de-cien-personas-en-una-noche-a-puro-tambor": "2026-12-21",
+      "https://bichosdecampo.com/djve-la-semana-comenzo-con-registraciones-de-embarques-agroindustriales-por-un-volumen-de-320-millones-de-toneladas": "2026-12-21",
+      "https://bichosdecampo.com/al-final-las-fundaciones-funcionaban-las-rurales-del-sudeste-bonaerense-aseguran-que-el-96-de-los-productores-eligio-seguir-vacunando-como-antes": "2026-12-21",
+      "https://lanacion.com.ar/economia/campo/glifosato-la-justicia-europea-rechazo-una-demanda-contra-el-glifosato-y-se-mantiene-su-aprobacion-nid21122026": "2026-12-21",
+      "https://lanacion.com.ar/economia/campo/freno-en-la-campana-una-inusual-tormenta-con-fuertes-lluvias-y-granizo-golpea-a-la-principal-zona-nid21122026": "2026-12-21",
+      "https://clarin.com/economia/crucero-quedo-varado-amazonas-advierten-riesgos-nino-exportaciones-brasilenas_0_r3KY53tdbL.html": "2026-12-21",
+      "https://infogremiales.com.ar/multitudinario-banderazo-de-los-maritimos-en-rechazo-a-la-desregulacion-del-cabotaje-no-estamos-dispuestos-a-ponernos-en-fila-e-ir-al-matadero-como-quiere-el-gobierno": "2026-12-21",
+      "https://lamanana.com.ar/la-anmat-cambia-de-nombre-y-transfiere-algunas-funciones-al-senasa": "2026-12-21",
+      "https://junindigital.com/politica/2026-12-21-21-10-0-espacio-abierto-cuestiona-la-licitacion-de-caminos-rurales-impulsada-por-fiorini-por-12-240-millones-y-pide-explicaciones": "2026-12-21",
+      "https://chacabuconoticias.com.ar/2026/12/21/alerta-naranja-temporales-de-lluvia-viento-y-granizo-en-distritos-bonaerenses": "2026-12-21"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -26046,7 +26203,16 @@
       "crecen el parana y el paraguay hay puertos sobre el nivel de evacuacion y cuatro pasos fronterizos cerrados": "2026-12-21",
       "los pasacalles que sorprendieron en bolivar anticipan dos grandes fiestas para navidad y ano nuevo": "2026-12-21",
       "un campo de cria o tierras agricolas en la zona nucleo a donde invertir en el agro argentino": "2026-12-21",
-      "la fabrica del ritmo despidio el ano ante mas de cien personas en una noche a puro tambor": "2026-12-21"
+      "la fabrica del ritmo despidio el ano ante mas de cien personas en una noche a puro tambor": "2026-12-21",
+      "djve la semana comenzo con registraciones de embarques agroindustriales por un volumen de 3 20 millones de toneladas": "2026-12-21",
+      "al final las fundaciones funcionaban las rurales del sudeste bonaerense aseguran que el 96 de los productores eligio seguir vacunando como antes": "2026-12-21",
+      "glifosato la justicia europea rechazo una demanda y se mantiene su aprobacion hasta 2033": "2026-12-21",
+      "el nino una inusual tormenta con fuertes lluvias y granizo golpeo a la principal zona agricola del pais": "2026-12-21",
+      "un crucero quedo varado en el amazonas y advierten sobre los riesgos de el nino para las exportaciones brasilenas": "2026-12-21",
+      "multitudinario banderazo de los maritimos en rechazo a la desregulacion del cabotaje no estamos dispuestos a ponernos en fila e ir al matadero como quiere el gobierno": "2026-12-21",
+      "la anmat cambia de nombre y transfiere algunas funciones al senasa": "2026-12-21",
+      "espacio abierto cuestiona la licitacion de caminos rurales impulsada por fiorini por 12 240 millones y pide explicaciones": "2026-12-21",
+      "alerta naranja temporales de lluvia viento y granizo en distritos bonaerenses": "2026-12-21"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -27573,70 +27739,19 @@
       "cca7961118ad6810": "2026-12-21",
       "b1fe79667197da9c": "2026-12-21",
       "e02572677b0b6529": "2026-12-21",
-      "273616a97d1fb698": "2026-12-21"
+      "273616a97d1fb698": "2026-12-21",
+      "307fa6ce0a7bcaf2": "2026-12-21",
+      "f15facd0fdb2b851": "2026-12-21",
+      "f5821004fa95d319": "2026-12-21",
+      "b3250cdda8b002bf": "2026-12-21",
+      "bed99434df54cdcf": "2026-12-21",
+      "921d5a193a26178d": "2026-12-21",
+      "3f499fed7a869747": "2026-12-21",
+      "ade59acd535752bf": "2026-12-21",
+      "2b864d43286571a4": "2026-12-21"
     }
   },
   "elegidas": [
-    {
-      "id": "fc919ef071be",
-      "cuando": "2026-12-13T21:35-03:00",
-      "titulo_original": "CARBAP cuestionó a VISEC y alertó por nuevas barreras para la producción y las exportaciones argentinas",
-      "descripcion": "La Confederación de Asociaciones Rurales de Buenos Aires y La Pampa (CARBAP) expresó su preocupación por las condiciones promovidas por VISEC, la plataforma vinculada con los sistemas de trazabilidad y cumplimiento de exigencias ambientales para las cadenas agroindustriales. La entidad advirtió que ",
-      "fuente": "El Regional Digital",
-      "url": "https://elregionaldigital.com.ar/carbap-cuestiono-a-visec-y-alerto-por-nuevas-barreras-para-la-produccion-y-las-exportaciones-argentinas/",
-      "titular": "CARBAP advierte que VISEC genera nuevas trabas para la exportación",
-      "volanta": "Mercados",
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 5,
-        "cercania_pba": 15,
-        "interes_productores": 9,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 0,
-        "ai_score": 50,
-        "commercial_score": 40,
-        "subtema": "agro",
-        "tema": "visec",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Es un reclamo gremial abstracto sobre trazabilidad que no afecta de forma directa e inmediata al día a día del productor.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          48,
-          51
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-13T21:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "e22543c4-b2e6-4a7a-b6b4-4faa7cb25078",
-          "slug": "carbap-cuestiono-a-visec-y-alerto-por-nuevas-barreras-para-la-0d7cf7",
-          "url": "https://www.diariolacampaña.com.ar/n/carbap-cuestiono-a-visec-y-alerto-por-nuevas-barreras-para-la-0d7cf7",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18234496039326753",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_fc919ef071be_portada.jpg"
-    },
     {
       "id": "371ff3802736",
       "cuando": "2026-12-14T07:00-03:00",
@@ -30247,9 +30362,218 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_873b1557ed15_portada.jpg"
+    },
+    {
+      "id": "c437cbbf07c6",
+      "cuando": "2026-12-21T21:35-03:00",
+      "titulo_original": "El Niño: una inusual tormenta con fuertes lluvias y granizo golpeó a la principal zona agrícola del país",
+      "descripcion": "En la región núcleo, en las últimas horas se registraron importantes acumulados en un momento donde venía con demora la siembra de soja y de maíz y falta terminar la recolección del trigo",
+      "fuente": "LA NACION Campo",
+      "url": "https://www.lanacion.com.ar/economia/campo/freno-en-la-campana-una-inusual-tormenta-con-fuertes-lluvias-y-granizo-golpea-a-la-principal-zona-nid21122026/",
+      "titular": "Zona núcleo: tormentas y granizo frenan la cosecha de trigo y siembra",
+      "volanta": "Clima",
+      "score": {
+        "conversacion": 22,
+        "historia_concreta": 18,
+        "cercania_pba": 18,
+        "interes_productores": 15,
+        "impacto_economico": 9,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 91,
+        "commercial_score": 85,
+        "subtema": "agro",
+        "tema": "tormenta",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Afecta directo a la región núcleo con lluvias y granizo en plena campaña de siembra.",
+        "tema_doc": "clima",
+        "urgente": true,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": -2.7,
+        "con_video": true
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "reel",
+      "turno": "2026-12-21T21:35:00-03:00",
+      "publicado": {
+        "youtube": {
+          "id": "AOAEnFTou7o",
+          "url": "https://youtube.com/shorts/AOAEnFTou7o",
+          "privacidad": "public",
+          "subida": "uploaded",
+          "miniatura": "portada del reel"
+        },
+        "web": {
+          "id": "9b09e498-d30b-4c22-a52f-dc810bcbedef",
+          "slug": "zona-nucleo-tormentas-granizo-y-mas-de-100-milimetros-frenan-la-d4fd78",
+          "url": "https://www.diariolacampaña.com.ar/n/zona-nucleo-tormentas-granizo-y-mas-de-100-milimetros-frenan-la-d4fd78",
+          "foto": true,
+          "video": true
+        },
+        "facebook": {
+          "omitido": "en Facebook de agro solo van los reels de datos y los sucesos (AGRO_FB_SOLO_DATOS=0 sube todo)"
+        },
+        "instagram": {
+          "id": "18105679727431252",
+          "portada": "propia"
+        },
+        "historia_instagram": {
+          "id": "18028714445951739"
+        },
+        "historia_facebook": {
+          "id": "1479182113772035"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_c437cbbf07c6_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "9222fc09e666",
+      "rep": {
+        "id": "9222fc09e666",
+        "fuente": "Junín Digital",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.junindigital.com/feed/",
+        "url": "https://www.junindigital.com/politica/2026-12-21-21-10-0-espacio-abierto-cuestiona-la-licitacion-de-caminos-rurales-impulsada-por-fiorini-por-12-240-millones-y-pide-explicaciones",
+        "canonical_url": "https://junindigital.com/politica/2026-12-21-21-10-0-espacio-abierto-cuestiona-la-licitacion-de-caminos-rurales-impulsada-por-fiorini-por-12-240-millones-y-pide-explicaciones",
+        "titulo": "Espacio Abierto cuestiona la licitación de caminos rurales impulsada por Fiorini por $12.240 millones y pide explicaciones",
+        "titulo_norm": "espacio abierto cuestiona la licitacion de caminos rurales impulsada por fiorini por 12 240 millones y pide explicaciones",
+        "descripcion": "El concejal Martín Palma presentó un Proyecto de Comunicación para conocer por qué el Ejecutivo de Fiorini convocó a una nueva licitación por cinco años cuando todavía resta un año de contrato con EVA S.A. El planteo pone el foco en el manejo de los fondos de la tasa vial, los controles sobre el servicio y las posibles consecuencias económicas de la decisión.",
+        "imagen_url": "https://pxbcdn.junindigital.com/junin/122026/1797898383965.jpg?cw=320&ch=180",
+        "autor": "",
+        "publicado": "2026-12-21T21:10-03:00",
+        "capturado": "2026-12-21T21:35-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "ade59acd535752bf",
+        "localidad_medio": "Junin"
+      },
+      "grupo": [
+        {
+          "id": "9222fc09e666",
+          "fuente": "Junín Digital",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.junindigital.com/feed/",
+          "url": "https://www.junindigital.com/politica/2026-12-21-21-10-0-espacio-abierto-cuestiona-la-licitacion-de-caminos-rurales-impulsada-por-fiorini-por-12-240-millones-y-pide-explicaciones",
+          "canonical_url": "https://junindigital.com/politica/2026-12-21-21-10-0-espacio-abierto-cuestiona-la-licitacion-de-caminos-rurales-impulsada-por-fiorini-por-12-240-millones-y-pide-explicaciones",
+          "titulo": "Espacio Abierto cuestiona la licitación de caminos rurales impulsada por Fiorini por $12.240 millones y pide explicaciones",
+          "titulo_norm": "espacio abierto cuestiona la licitacion de caminos rurales impulsada por fiorini por 12 240 millones y pide explicaciones",
+          "descripcion": "El concejal Martín Palma presentó un Proyecto de Comunicación para conocer por qué el Ejecutivo de Fiorini convocó a una nueva licitación por cinco años cuando todavía resta un año de contrato con EVA S.A. El planteo pone el foco en el manejo de los fondos de la tasa vial, los controles sobre el servicio y las posibles consecuencias económicas de la decisión.",
+          "imagen_url": "https://pxbcdn.junindigital.com/junin/122026/1797898383965.jpg?cw=320&ch=180",
+          "autor": "",
+          "publicado": "2026-12-21T21:10-03:00",
+          "capturado": "2026-12-21T21:35-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "ade59acd535752bf",
+          "localidad_medio": "Junin"
+        }
+      ],
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 18,
+        "cercania_pba": 15,
+        "interes_productores": 12,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 76,
+        "commercial_score": 60,
+        "subtema": "agro",
+        "tema": "caminos rurales",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Discusión política local sobre tasa vial y caminos en la vecina Junín, interesa a productores.",
+        "tema_doc": "reglas",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": -3.0
+      },
+      "cuando": "2026-12-21T21:35-03:00"
+    },
+    {
+      "id": "2e887d364ede",
+      "rep": {
+        "id": "2e887d364ede",
+        "fuente": "Chacabuco Noticias",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.chacabuconoticias.com.ar/feed/",
+        "url": "https://www.chacabuconoticias.com.ar/2026/12/21/alerta-naranja-temporales-de-lluvia-viento-y-granizo-en-distritos-bonaerenses/",
+        "canonical_url": "https://chacabuconoticias.com.ar/2026/12/21/alerta-naranja-temporales-de-lluvia-viento-y-granizo-en-distritos-bonaerenses",
+        "titulo": "Alerta naranja: temporales de lluvia, viento y granizo en distritos bonaerenses",
+        "titulo_norm": "alerta naranja temporales de lluvia viento y granizo en distritos bonaerenses",
+        "descripcion": "En el marco de una alerta naranja por tormentas que alcanza a casi toda la provincia de Buenos Aires, en varias localidades del",
+        "imagen_url": "",
+        "autor": "Mates y Noticias",
+        "publicado": "2026-12-21T21:23-03:00",
+        "capturado": "2026-12-21T21:35-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "2b864d43286571a4",
+        "localidad_medio": "Chacabuco"
+      },
+      "grupo": [
+        {
+          "id": "2e887d364ede",
+          "fuente": "Chacabuco Noticias",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.chacabuconoticias.com.ar/feed/",
+          "url": "https://www.chacabuconoticias.com.ar/2026/12/21/alerta-naranja-temporales-de-lluvia-viento-y-granizo-en-distritos-bonaerenses/",
+          "canonical_url": "https://chacabuconoticias.com.ar/2026/12/21/alerta-naranja-temporales-de-lluvia-viento-y-granizo-en-distritos-bonaerenses",
+          "titulo": "Alerta naranja: temporales de lluvia, viento y granizo en distritos bonaerenses",
+          "titulo_norm": "alerta naranja temporales de lluvia viento y granizo en distritos bonaerenses",
+          "descripcion": "En el marco de una alerta naranja por tormentas que alcanza a casi toda la provincia de Buenos Aires, en varias localidades del",
+          "imagen_url": "",
+          "autor": "Mates y Noticias",
+          "publicado": "2026-12-21T21:23-03:00",
+          "capturado": "2026-12-21T21:35-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "2b864d43286571a4",
+          "localidad_medio": "Chacabuco"
+        }
+      ],
+      "score": {
+        "conversacion": 25,
+        "historia_concreta": 18,
+        "cercania_pba": 20,
+        "interes_productores": 15,
+        "impacto_economico": 9,
+        "cercania_argentina": 5,
+        "potencial_reel": 5,
+        "ai_score": 97,
+        "commercial_score": 90,
+        "subtema": "agro",
+        "tema": "alerta meteorológica",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Alerta naranja por temporales en distritos bonaerenses vecinos; afecta directo a la zona.",
+        "tema_doc": "clima",
+        "urgente": true,
+        "potencial_carrusel": 8,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 0.1
+      },
+      "cuando": "2026-12-21T21:35-03:00"
+    },
     {
       "id": "12b54ae64047",
       "rep": {
@@ -30318,7 +30642,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -14.3
       },
       "cuando": "2026-12-21T19:40-03:00"
     },
@@ -30390,7 +30715,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -14.3
       },
       "cuando": "2026-12-21T19:40-03:00"
     },
@@ -30462,7 +30788,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -0.5
       },
       "cuando": "2026-12-21T19:40-03:00"
     },
@@ -30530,7 +30857,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": 4.2
       },
       "cuando": "2026-12-21T19:40-03:00"
     },
@@ -30602,7 +30930,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -3.2
       },
       "cuando": "2026-12-21T17:46-03:00"
     },
@@ -30670,7 +30999,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": true
+        "empresa_agro": true,
+        "aprendido": -4.6
       },
       "cuando": "2026-12-21T17:46-03:00"
     },
@@ -30738,7 +31068,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -14.3
       },
       "cuando": "2026-12-21T17:46-03:00"
     },
@@ -30807,7 +31138,8 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "con_video": true
+        "con_video": true,
+        "aprendido": -11.7
       },
       "cuando": "2026-12-21T17:46-03:00"
     },
@@ -30875,7 +31207,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -8.9
       },
       "cuando": "2026-12-21T17:46-03:00"
     },
@@ -30943,7 +31276,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -1.2
       },
       "cuando": "2026-12-21T17:46-03:00"
     },
@@ -31011,7 +31345,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -13.3
       },
       "cuando": "2026-12-21T17:46-03:00"
     },
@@ -31079,7 +31414,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -6.2
       },
       "cuando": "2026-12-21T14:01-03:00"
     },
@@ -31147,7 +31483,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": 0.0
       },
       "cuando": "2026-12-21T14:01-03:00"
     },
@@ -31219,7 +31556,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -15
       },
       "cuando": "2026-12-21T14:01-03:00"
     },
@@ -31287,7 +31625,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -12.3
       },
       "cuando": "2026-12-21T12:05-03:00"
     },
@@ -31355,7 +31694,8 @@
         "de_zona": true,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": 7.3
       },
       "cuando": "2026-12-21T12:05-03:00"
     },
@@ -31423,7 +31763,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -1.9
       },
       "cuando": "2026-12-21T10:10-03:00"
     },
@@ -31491,7 +31832,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -9.0
       },
       "cuando": "2026-12-21T10:10-03:00"
     },
@@ -31559,7 +31901,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -14.3
       },
       "cuando": "2026-12-21T10:10-03:00"
     },
@@ -31627,7 +31970,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -9.6
       },
       "cuando": "2026-12-21T10:10-03:00"
     },
@@ -31699,7 +32043,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -2.8
       },
       "cuando": "2026-12-21T10:10-03:00"
     },
@@ -31771,7 +32116,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -15
       },
       "cuando": "2026-12-21T10:10-03:00"
     },
@@ -31839,7 +32185,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -0.4
       },
       "cuando": "2026-12-21T10:10-03:00"
     },
@@ -31911,7 +32258,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -15
       },
       "cuando": "2026-12-21T07:00-03:00"
     },
@@ -31983,7 +32331,8 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -7.9
       },
       "cuando": "2026-12-21T07:00-03:00"
     },
@@ -32055,51 +32404,15 @@
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": false
+        "empresa_agro": false,
+        "aprendido": -8.5
       },
       "cuando": "2026-12-21T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-21T21:05:43-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-21T21:45:14-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-13T21:45:00-03:00": {
-      "dia": "2026-12-13",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué producto se está llevando más el productor?",
-          "opciones": [],
-          "publico": "acopios",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18205117759380769"
-            },
-            "facebook": {
-              "id": "1646874723329097"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18205117759380769"
-              },
-              "facebook": {
-                "id": "1646874723329097"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-13T22:10:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -41583,7 +41896,10 @@
     "9a838232c44f": "2026-12-21T17:46",
     "7460e6da99e7": "2026-12-21T19:40",
     "12b54ae64047": "2026-12-21T19:40",
-    "9fd88ba2b7a3": "2026-12-21T19:40"
+    "9fd88ba2b7a3": "2026-12-21T19:40",
+    "2e887d364ede": "2026-12-21T21:35",
+    "9222fc09e666": "2026-12-21T21:35",
+    "0a8a0e2b3b5b": "2026-12-21T21:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
