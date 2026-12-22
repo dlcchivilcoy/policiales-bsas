@@ -26051,62 +26051,6 @@
   },
   "elegidas": [
     {
-      "id": "e718cae54598",
-      "cuando": "2026-12-14T14:01-03:00",
-      "titulo_original": "Leptospirosis, proliferación de mosquitos y mortandad de peces: La OMSA advirtió sobre “la amenaza” que supone El Niño para la salud animal y llamó a reforzar la vigilancia sanitaria",
-      "descripcion": "Ante los pronósticos que anticipan un fenómeno de El Niño de gran intensidad hasta marzo de 2027, la Organización Mundial de Sanidad Animal (OMSA) instó a sus países miembros a tomar una serie de recaudos para prevenir y detectar de forma temprana posibles brotes de enfermedades que afecten tanto al",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/leptospirosis-proliferacion-de-mosquitos-y-mortandad-de-peces-la-omsa-advirtio-sobre-la-amenaza-que-supone-el-nino-para-la-salud-animal-y-llamo-a-reforzar-la-vigilancia-sanitaria/",
-      "titular": "Alerta por El Niño y su impacto en la salud animal",
-      "volanta": "Sanidad Animal",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 74,
-        "commercial_score": 60,
-        "subtema": "ganaderia",
-        "tema": "leptospirosis",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Alerta sanitaria internacional relevante por El Niño que afecta directamente la hacienda local.",
-        "tema_doc": "sanidad",
-        "urgente": true,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-14T14:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "92121b30-3c70-4085-abf3-46943862e883",
-          "slug": "el-nino-la-omsa-advierte-sobre-amenazas-sanitarias-en-ganado-y-33665c",
-          "url": "https://www.diariolacampaña.com.ar/n/el-nino-la-omsa-advierte-sobre-amenazas-sanitarias-en-ganado-y-33665c",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "17985406769914154",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_e718cae54598_portada.jpg"
-    },
-    {
       "id": "469e331fcbca",
       "cuando": "2026-12-14T17:45-03:00",
       "titulo_original": "Capricho del destino: luchó por un camino y hoy no puede ingresar en su campo",
@@ -31675,46 +31619,9 @@
       "cuando": "2026-12-21T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-22T13:22:22-03:00",
+  "actualizado": "2026-12-22T14:02:33-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-14T14:00:00-03:00": {
-      "dia": "2026-12-14",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Por dónde anda laburando la máquina esta semana?",
-          "opciones": [],
-          "publico": "contratistas",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18111229574358593"
-            },
-            "facebook": {
-              "id": "1841884730190020"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18111229574358593"
-              },
-              "facebook": {
-                "id": "1841884730190020"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-14T14:40:00-03:00": {
       "bloque": "prueba",
       "items": [
@@ -35372,6 +35279,43 @@
       "publicado": {
         "instagram": {
           "id": "18440349091146503"
+        }
+      }
+    },
+    "2026-12-22T14:00:00-03:00": {
+      "dia": "2026-12-22",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué lote arrancás a laburar ahora?",
+          "opciones": [],
+          "publico": "contratistas",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18099627098162993"
+            },
+            "facebook": {
+              "id": "1096548146800617"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18099627098162993"
+              },
+              "facebook": {
+                "id": "1096548146800617"
+              }
+            }
+          ]
         }
       }
     }
