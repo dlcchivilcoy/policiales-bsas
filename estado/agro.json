@@ -33401,67 +33401,9 @@
       "cuando": "2026-12-21T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-22T18:45:11-03:00",
+  "actualizado": "2026-12-22T19:00:24-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-14T18:55:00-03:00": {
-      "bloque": "prueba",
-      "items": [
-        {
-          "titular": "Trigo argentino proyecta cosecha histórica de 25,8 millones de toneladas",
-          "url": "https://www.ellitoral.com/campolitoral/trigo-bolsadecomercioderosario-cosecha-exportaciones-granrosario-upriver-santiagodelestero-chaco-elnino-fertilizantes-bcr-guiaestrategicaparaelagro_0_NzeCNIq2QN.html",
-          "fuente": "El Litoral",
-          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-12-14_1855_prueba/viral.mp4",
-          "duracion": 22.0,
-          "con": "foto",
-          "titulo_original": "El trigo argentino alcanzaría la segunda mayor cosecha de su historia y proyecta exportaciones por 18 millones de toneladas",
-          "nivel": 2,
-          "aprendido": []
-        }
-      ],
-      "publicado": {
-        "instagram_prueba": {
-          "id": "18135218935853847"
-        }
-      }
-    },
-    "2026-12-14T19:00:00-03:00": {
-      "dia": "2026-12-14",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué es lo más difícil del trabajo en el tambo?",
-          "opciones": [],
-          "publico": "tambos",
-          "via": "lista",
-          "publicado": {
-            "instagram": {
-              "id": "18193489987415301"
-            },
-            "facebook": {
-              "id": "29446261575031674"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18193489987415301"
-              },
-              "facebook": {
-                "id": "29446261575031674"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-14T20:25:00-03:00": {
       "bloque": "prueba",
       "items": [],
@@ -37130,6 +37072,43 @@
       "publicado": {
         "instagram_prueba": {
           "id": "18121062437134382"
+        }
+      }
+    },
+    "2026-12-22T19:00:00-03:00": {
+      "dia": "2026-12-22",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿A qué hora arrancó el primer turno de ordeñe?",
+          "opciones": [],
+          "publico": "tambos",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18441268714149325"
+            },
+            "facebook": {
+              "id": "988592364134819"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18441268714149325"
+              },
+              "facebook": {
+                "id": "988592364134819"
+              }
+            }
+          ]
         }
       }
     }
