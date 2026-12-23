@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T02:05:17.000Z",
+  "actualizado": "2026-12-23T02:20:23.000Z",
   "eventos": [
     {
       "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html",
@@ -66,6 +66,30 @@
       "localidad": "Chacabuco",
       "volanta": "Robo en Chacabuco",
       "categoria": "otro_policial",
+      "distancia_km": 50.1,
+      "radio_ok": true,
+      "plataformas": [
+        "x",
+        "tiktok"
+      ]
+    },
+    {
+      "id": "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-en-la-feria-de-chacabuco-y.html",
+      "origen": "policiales",
+      "tipo": "video",
+      "generado": "2026-12-23T02:20:23.000Z",
+      "titulo": "Le robaron 20 gorras y 30 pulseras a Paola en la plaza San Martín",
+      "descripcion": "Paola denunció que delincuentes destrozaron la lona de su puesto y le robaron mercadería durante la feria desarrollada el fin de semana en la plaza San Martín.",
+      "texto_tiktok": "Una vecina identificada como Paola sufrió un robo junto a su padre en un puesto de venta durante la Feria Producir en la plaza San Martín.\n\nLos autores violentaron la lona de la estructura y se llevaron veinte gorras y treinta pulseras de hilo durante el fin de semana.\n\nLa damnificada reclamó mayor seguridad en el predio y buscaba comunicarse con el área de Producción municipal para exigir respuestas.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Robo #Inseguridad #Feria #BuenosAires",
+      "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-23_0140_02_chacabuco_le-robaron-20-gorras-y-30-puls.mp4",
+      "duracion_seg": 13.0,
+      "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-robaron-20-gorras-y-30-pulseras-en-un-puesto-de-la-8c728b",
+      "youtube_url": "https://youtube.com/shorts/GmxrQ1fJXcg",
+      "prioridad": 5,
+      "urgente": false,
+      "localidad": "Chacabuco",
+      "volanta": "Robo en feria de Chacabuco",
+      "categoria": "robo",
       "distancia_km": 50.1,
       "radio_ok": true,
       "plataformas": [
