@@ -1210,87 +1210,163 @@
         "empleo"
       ],
       "motivo": "temas ['empleo']; fuente 6; 1 días"
+    },
+    "b47206cc9e7fd0": {
+      "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/el-petroleo-2",
+      "fuente": "bcr",
+      "institucion": "Bolsa de Comercio de Rosario",
+      "titulo": "El petróleo entra en mercado bajista, pero EE. UU. se queda sin colchón",
+      "fecha": "2026-12-23",
+      "consultado": "2026-12-23",
+      "estado": "nuevo",
+      "hash": "8b3cd12cd0b00a447096",
+      "pdf": "",
+      "puntaje": 37,
+      "temas": [
+        "bolsillo",
+        "comercios",
+        "costos_agro"
+      ],
+      "motivo": "temas ['bolsillo', 'comercios', 'costos_agro']; fuente 7; 0 días; tema repetido ['comercios']"
+    },
+    "e5f3aea3aae86b": {
+      "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/donde-se",
+      "fuente": "bcr",
+      "institucion": "Bolsa de Comercio de Rosario",
+      "titulo": "¿Dónde se produce el maíz y la soja en Estados Unidos?",
+      "fecha": "2026-12-23",
+      "consultado": "2026-12-23",
+      "estado": "nuevo",
+      "hash": "1939bf973d530fb452a1",
+      "pdf": "",
+      "puntaje": 21,
+      "temas": [
+        "comercios",
+        "granos"
+      ],
+      "motivo": "temas ['comercios', 'granos']; fuente 7; 0 días; tema repetido ['comercios', 'granos']"
+    },
+    "8f808d82a52b83": {
+      "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/china-e-0",
+      "fuente": "bcr",
+      "institucion": "Bolsa de Comercio de Rosario",
+      "titulo": "China e India: dos trayectorias de crecimiento y sus implicancias para la agroindustria argentina",
+      "fecha": "2026-12-23",
+      "consultado": "2026-12-23",
+      "estado": "en_cola",
+      "hash": "0d5c7f81fb746674170b",
+      "pdf": "https://inai.org.ar/wp-content/uploads/2022/04/Escalonamiento-Arancelario.-VFinal.pdf",
+      "puntaje": 47,
+      "temas": [
+        "alimentos",
+        "bolsillo",
+        "impuestos",
+        "empleo",
+        "comercios",
+        "costos_agro",
+        "exportaciones"
+      ],
+      "motivo": "temas ['alimentos', 'bolsillo', 'impuestos', 'empleo', 'comercios', 'costos_agro', 'exportaciones']; fuente 7; 0 días; tema repetido ['empleo', 'comercios']"
+    },
+    "cee7a551a61311": {
+      "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/margenes-2026",
+      "fuente": "bcr",
+      "institucion": "Bolsa de Comercio de Rosario",
+      "titulo": "Márgenes 2026: El año de la recría y el engorde",
+      "fecha": "2026-12-23",
+      "consultado": "2026-12-23",
+      "estado": "en_cola",
+      "hash": "32bc46255d1fda66e9ba",
+      "pdf": "",
+      "puntaje": 47,
+      "temas": [
+        "bolsillo",
+        "carne",
+        "comercios",
+        "costos_agro"
+      ],
+      "motivo": "temas ['bolsillo', 'carne', 'comercios', 'costos_agro']; fuente 7; 0 días; tema repetido ['carne', 'comercios']"
     }
   },
   "fuentes": {
     "fada": {
-      "ultima": "2026-12-23T00:22-03:00",
+      "ultima": "2026-12-23T19:30-03:00",
       "ok": false,
-      "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://fundacionfada.org/informes/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St",
+      "error": "TooManyRedirects: Exceeded maximum allowed redirects.",
       "items": 1
     },
     "came": {
-      "ultima": "2026-12-23T00:22-03:00",
+      "ultima": "2026-12-23T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "iaraf": {
-      "ultima": "2026-12-23T00:22-03:00",
+      "ultima": "2026-12-23T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 4
     },
     "ieral": {
-      "ultima": "2026-12-23T00:22-03:00",
+      "ultima": "2026-12-23T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "coninagro": {
-      "ultima": "2026-12-23T00:22-03:00",
+      "ultima": "2026-12-23T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "bcr": {
-      "ultima": "2026-12-23T00:22-03:00",
+      "ultima": "2026-12-23T19:30-03:00",
       "ok": true,
       "error": "",
-      "items": 5
+      "items": 4
     },
     "ipcva": {
-      "ultima": "2026-12-23T00:22-03:00",
+      "ultima": "2026-12-23T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 2
     },
     "ocla": {
-      "ultima": "2026-12-23T00:22-03:00",
+      "ultima": "2026-12-23T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "crea": {
-      "ultima": "2026-12-23T00:22-03:00",
+      "ultima": "2026-12-23T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "crea_agroseries": {
-      "ultima": "2026-12-23T00:22-03:00",
+      "ultima": "2026-12-23T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "bcba": {
-      "ultima": "2026-12-23T00:22-03:00",
+      "ultima": "2026-12-23T19:30-03:00",
       "ok": false,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.bolsadecereales.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "ciara": {
-      "ultima": "2026-12-23T00:22-03:00",
+      "ultima": "2026-12-23T19:30-03:00",
       "ok": false,
       "error": "RuntimeError: pendiente: la página se arma con JavaScript: hace falta un navegador"
     },
     "idesa": {
-      "ultima": "2026-12-23T00:22-03:00",
+      "ultima": "2026-12-23T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "cepa": {
-      "ultima": "2026-12-23T00:22-03:00",
+      "ultima": "2026-12-23T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 15
