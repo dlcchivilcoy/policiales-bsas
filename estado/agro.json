@@ -26722,62 +26722,6 @@
   },
   "elegidas": [
     {
-      "id": "e3da21f438f4",
-      "cuando": "2026-12-15T14:01-03:00",
-      "titulo_original": "La inundación casi los saca del tambo, pero terminó cambiándoles el negocio: Cuando cerrar parecía la única salida, la familia Destéfani armó su propia quesería y ahora hasta ordeña con robots",
-      "descripcion": "En Lehmann, a pocos kilómetros de la ciudad santafesina de Rafaela, la familia Destéfani encontró en una de las peores crisis de su historia el impulso para cambiar el rumbo de su empresa. La inundación de 2015 y 2016 puso al tambo contra las cuerdas. Las vacas tenían barro hasta el pecho, la produc",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/la-inundacion-casi-los-saca-del-tambo-pero-termino-cambiandoles-el-negocio-cuando-cerrar-parecia-la-unica-salida-la-familia-destefani-armo-su-propia-queseria-y-ahora-hasta-ordena-con-robots/",
-      "titular": "Tambo familiar en Lehmann suma quesería propia y ordeñe robotizado",
-      "volanta": "AgTech",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 20,
-        "cercania_pba": 10,
-        "interes_productores": 14,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 5,
-        "ai_score": 77,
-        "commercial_score": 75,
-        "subtema": "ganaderia",
-        "tema": "tambo y robots",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Historia de reconversión tambero con familia y tambo robotizado que engancha al lector zonal.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": true,
-        "suceso": true,
-        "empresa_agro": true
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-15T14:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "a8dc7846-f464-40e3-a693-c5c42bb07bd7",
-          "slug": "tambo-santafesino-se-reconvirtio-tras-la-inundacion-hace-quesos-5c4ea6",
-          "url": "https://www.diariolacampaña.com.ar/n/tambo-santafesino-se-reconvirtio-tras-la-inundacion-hace-quesos-5c4ea6",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "17981562581934262",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_e3da21f438f4_portada.jpg"
-    },
-    {
       "id": "07c3eca95dad",
       "cuando": "2026-12-15T17:45-03:00",
       "titulo_original": "Advierten que en un municipio bonaerense hay un solo patrullero operativo para vigilar 475.000 hectáreas",
@@ -33579,46 +33523,9 @@
       "cuando": "2026-12-22T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-23T13:21:51-03:00",
+  "actualizado": "2026-12-23T14:01:23-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-15T14:00:00-03:00": {
-      "dia": "2026-12-15",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué te tocó repasarle a la máquina antes de salir?",
-          "opciones": [],
-          "publico": "maquinistas",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "17918593104483789"
-            },
-            "facebook": {
-              "id": "1497921328976868"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "17918593104483789"
-              },
-              "facebook": {
-                "id": "1497921328976868"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-15T16:00:00-03:00": {
       "bloque": "prueba",
       "items": [
@@ -37346,6 +37253,43 @@
       "publicado": {
         "instagram": {
           "id": "18001222059048152"
+        }
+      }
+    },
+    "2026-12-23T14:00:00-03:00": {
+      "dia": "2026-12-23",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cuántas horas le metiste al tractor esta semana?",
+          "opciones": [],
+          "publico": "maquinistas",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18289757680293836"
+            },
+            "facebook": {
+              "id": "1689709656171798"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18289757680293836"
+              },
+              "facebook": {
+                "id": "1689709656171798"
+              }
+            }
+          ]
         }
       }
     }
