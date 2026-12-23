@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T02:02:32.000Z",
+  "actualizado": "2026-12-23T02:05:17.000Z",
   "eventos": [
     {
       "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html",
@@ -42,6 +42,30 @@
       "localidad": "Chacabuco",
       "volanta": "Siniestro vial en Chacabuco",
       "categoria": "accidente_vial",
+      "distancia_km": 50.1,
+      "radio_ok": true,
+      "plataformas": [
+        "x",
+        "tiktok"
+      ]
+    },
+    {
+      "id": "policiales:https://www.chacabuquero.com.ar/2026/12/ladrones-actuaron-en-un-barrio-de.html",
+      "origen": "policiales",
+      "tipo": "video",
+      "generado": "2026-12-23T02:05:17.000Z",
+      "titulo": "Delincuentes robaron baldes y tablones de una obra en construcción en Chacabuco",
+      "descripcion": "Desconocidos dañaron el perímetro de una obra en construcción en la zona de Sarmiento y 642, y se llevaron varios elementos. Un vecino descubrió el faltante y alertó a las autoridades policiales.",
+      "texto_tiktok": "Un vecino de Chacabuco descubrió un robo en una obra en construcción ubicada en las inmediaciones de las calles Sarmiento y 642.\n\nLos autores rompieron el alambrado perimetral del predio para ingresar y lograron sustraer baldes y tablones, aunque no habrían alcanzado a llevarse otras herramientas.\n\nTras detectar el faltante, el frentista dio aviso inmediato a la Policía para que intervenga en el hecho.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Inseguridad #Robo #Policiales #BuenosAires",
+      "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-23_0140_01_chacabuco_delincuentes-robaron-baldes-y-.mp4",
+      "duracion_seg": 13.0,
+      "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-ladrones-danaron-el-perimetro-de-una-obra-y-se-49c25b",
+      "youtube_url": "https://youtube.com/shorts/921yD_QlJhI",
+      "prioridad": 4,
+      "urgente": false,
+      "localidad": "Chacabuco",
+      "volanta": "Robo en Chacabuco",
+      "categoria": "otro_policial",
       "distancia_km": 50.1,
       "radio_ok": true,
       "plataformas": [
