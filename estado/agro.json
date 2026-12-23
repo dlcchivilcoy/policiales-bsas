@@ -31409,7 +31409,7 @@
       "cuando": "2026-12-21T19:40-03:00"
     }
   ],
-  "actualizado": "2026-12-23T08:01:05-03:00",
+  "actualizado": "2026-12-23T08:19:39-03:00",
   "tema_ultimo": "grafito",
   "historias": {
     "2026-12-15T09:00:00-03:00": {
@@ -36893,6 +36893,46 @@
         "mercado": "Rosario",
         "unidad": "por tonelada",
         "condicion": "pizarra: entrega inmediata, pago contado, zona Rosario"
+      },
+      "2026-12-21": {
+        "fecha": "2026-12-21",
+        "productos": {
+          "trigo": {
+            "ars": 328650.0,
+            "usd": 203.0,
+            "estimado": false,
+            "direccion": "sube"
+          },
+          "maiz": {
+            "ars": 293000.0,
+            "usd": 180.98,
+            "estimado": false,
+            "direccion": "sube"
+          },
+          "girasol": {
+            "ars": 607125.0,
+            "usd": 375.0,
+            "estimado": true,
+            "direccion": "baja"
+          },
+          "soja": {
+            "ars": 580000.0,
+            "usd": 358.25,
+            "estimado": false,
+            "direccion": "sube"
+          },
+          "sorgo": {
+            "ars": 299515.0,
+            "usd": 185.0,
+            "estimado": true,
+            "direccion": "sube"
+          }
+        },
+        "tc": 1619.0,
+        "fuente": "Cámara Arbitral de Cereales de Rosario",
+        "mercado": "Rosario",
+        "unidad": "por tonelada",
+        "condicion": "pizarra: entrega inmediata, pago contado, zona Rosario"
       }
     },
     "bna": {
@@ -37469,6 +37509,20 @@
           "compra": 1619.0,
           "venta": 1628.0
         }
+      },
+      "2026-12-22": {
+        "fuente": "Banco Nación",
+        "hora": "17:00",
+        "billete": {
+          "fecha": "2026-12-22",
+          "compra": 1605.0,
+          "venta": 1655.0
+        },
+        "divisa": {
+          "fecha": "2026-12-22",
+          "compra": 1619.0,
+          "venta": 1628.0
+        }
       }
     },
     "a3500": {
@@ -37667,6 +37721,10 @@
       "2026-12-21": {
         "fecha": "2026-12-21",
         "valor": 1627.8935
+      },
+      "2026-12-22": {
+        "fecha": "2026-12-22",
+        "valor": 1627.707
       }
     },
     "chicago_soja": {
@@ -37940,7 +37998,11 @@
       },
       "2026-12-22": {
         "fecha": "2026-12-22",
-        "usd_t": 475.5
+        "usd_t": 465.7
+      },
+      "2026-12-23": {
+        "fecha": "2026-12-23",
+        "usd_t": 466.8
       }
     },
     "chicago_maiz": {
@@ -38214,7 +38276,11 @@
       },
       "2026-12-22": {
         "fecha": "2026-12-22",
-        "usd_t": 175.8
+        "usd_t": 174.3
+      },
+      "2026-12-23": {
+        "fecha": "2026-12-23",
+        "usd_t": 174.6
       }
     },
     "chicago_trigo": {
@@ -38488,7 +38554,11 @@
       },
       "2026-12-22": {
         "fecha": "2026-12-22",
-        "usd_t": 204.8
+        "usd_t": 201.2
+      },
+      "2026-12-23": {
+        "fecha": "2026-12-23",
+        "usd_t": 200.8
       }
     }
   },
@@ -39659,6 +39729,34 @@
         },
         "facebook": {
           "id": "1017166471005461"
+        },
+        "colab": {
+          "estado": "pendiente",
+          "detalle": "la invitación todavía no aparece"
+        }
+      }
+    },
+    "2026-12-23T08:15:00-03:00": {
+      "dia": "2026-12-23",
+      "placas": [
+        "portada",
+        "mapa",
+        "pueblos",
+        "clima",
+        "granos",
+        "dolar",
+        "chicago",
+        "cierre"
+      ],
+      "formato": "animado",
+      "gancho": "Llegan 12 mm de lluvia a Chivilcoy",
+      "publicado": {
+        "instagram": {
+          "id": "18225212053349989",
+          "formato": "historia"
+        },
+        "facebook": {
+          "id": "1174870322126924"
         },
         "colab": {
           "estado": "pendiente",
