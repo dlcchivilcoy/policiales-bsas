@@ -557,18 +557,29 @@
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "dia": "2026-12-23",
+      "tipo": "pronostico",
+      "cuando": "2026-12-23T12:05-03:00",
+      "motivo": "el pronóstico de todos los días (11 h)",
+      "publicado": {
+        "facebook": {
+          "id": "2414480539313990",
+          "miniatura": "propia"
+        },
+        "instagram": {
+          "id": "17971639794232807",
+          "portada": "propia"
+        }
+      },
+      "redes": [
+        "instagram",
+        "facebook"
+      ]
     }
   ],
   "registro": {
-    "2026-12-19T14": {
-      "Chivilcoy": 0.0,
-      "Moquehuá": 0.0,
-      "Gorostiaga": 0.0,
-      "Ramón Biaus": 0.0,
-      "San Sebastián": 0.0,
-      "Emilio Ayarza": 0.0,
-      "La Rica": 0.0
-    },
     "2026-12-19T15": {
       "Chivilcoy": 0.0,
       "Moquehuá": 0.0,
@@ -1432,6 +1443,15 @@
       "San Sebastián": 1.5,
       "Emilio Ayarza": 2.5,
       "La Rica": 1.9
+    },
+    "2026-12-23T20": {
+      "Chivilcoy": 0.6,
+      "Moquehuá": 1.5,
+      "Gorostiaga": 0.3,
+      "Ramón Biaus": 1.1,
+      "San Sebastián": 0.2,
+      "Emilio Ayarza": 0.4,
+      "La Rica": 0.8
     }
   },
   "banco_usados": {
@@ -1461,6 +1481,29 @@
         },
         "historia_facebook": {
           "id": "2498721927566076"
+        }
+      }
+    },
+    "2026-12-23": {
+      "cuando": "2026-12-23T12:05-03:00",
+      "gancho": "¿Cuándo llueve en Chivilcoy y la zona?",
+      "publicado": {
+        "instagram": {
+          "id": "18199660621398857",
+          "prueba": null,
+          "ubicacion": "104069356295384",
+          "portada": "propia",
+          "colab": null
+        },
+        "facebook": {
+          "id": "1200568702836349",
+          "miniatura": "propia"
+        },
+        "historia_instagram": {
+          "id": "18106869134662902"
+        },
+        "historia_facebook": {
+          "id": "1709268837660165"
         }
       }
     }
