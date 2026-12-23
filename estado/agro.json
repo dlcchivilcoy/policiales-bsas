@@ -35891,69 +35891,9 @@
       "cuando": "2026-12-22T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-23T18:27:22-03:00",
+  "actualizado": "2026-12-23T19:00:25-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-15T18:40:00-03:00": {
-      "bloque": "prueba",
-      "items": [
-        {
-          "titular": "Miel en Chacabuco: otorgan fondos para cooperativa apícola",
-          "url": "https://www.chacabuquero.com.ar/2026/12/subsidio-para-un-proyecto-productivo-en.html",
-          "fuente": "Chacabuquero",
-          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-12-15_1840_prueba/viral.mp4",
-          "duracion": 22.0,
-          "con": "foto",
-          "titulo_original": "Subsidio para un proyecto productivo en Chacabuco",
-          "nivel": 2,
-          "aprendido": [
-            "aprendido +8 (zona ×1.51, empresa ×1.18)"
-          ]
-        }
-      ],
-      "publicado": {
-        "instagram_prueba": {
-          "id": "18340844920302537"
-        }
-      }
-    },
-    "2026-12-15T19:00:00-03:00": {
-      "dia": "2026-12-15",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué maleza te está dando más trabajo?",
-          "opciones": [],
-          "publico": "agronomos",
-          "via": "lista",
-          "publicado": {
-            "instagram": {
-              "id": "18130706974894992"
-            },
-            "facebook": {
-              "id": "2076334996389399"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18130706974894992"
-              },
-              "facebook": {
-                "id": "2076334996389399"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-15T20:20:00-03:00": {
       "bloque": "prueba",
       "items": [],
@@ -39591,6 +39531,43 @@
       "publicado": {
         "instagram": {
           "id": "18615024133070238"
+        }
+      }
+    },
+    "2026-12-23T19:00:00-03:00": {
+      "dia": "2026-12-23",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué te cruzaste en la recorrida?",
+          "opciones": [],
+          "publico": "agronomos",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "17921789982490080"
+            },
+            "facebook": {
+              "id": "2364386714362630"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "17921789982490080"
+              },
+              "facebook": {
+                "id": "2364386714362630"
+              }
+            }
+          ]
         }
       }
     }
