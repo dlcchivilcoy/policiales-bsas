@@ -32956,50 +32956,9 @@
       "cuando": "2026-12-22T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-23T10:51:42-03:00",
+  "actualizado": "2026-12-23T11:00:30-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-15T11:00:00-03:00": {
-      "dia": "2026-12-15",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cómo viene la hacienda en tu campo?",
-          "opciones": [
-            "Bien",
-            "Regular",
-            "Mal"
-          ],
-          "publico": "ganaderia",
-          "via": "lista",
-          "publicado": {
-            "instagram": {
-              "id": "18364845589223619"
-            },
-            "facebook": {
-              "id": "2066735297299449"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18364845589223619"
-              },
-              "facebook": {
-                "id": "2066735297299449"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-15T13:20:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -36674,6 +36633,47 @@
       "publicado": {
         "instagram": {
           "id": "18104499176428887"
+        }
+      }
+    },
+    "2026-12-23T11:00:00-03:00": {
+      "dia": "2026-12-23",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cómo están las pasturas por tu zona?",
+          "opciones": [
+            "Bien",
+            "Regular",
+            "Mal"
+          ],
+          "publico": "ganaderia",
+          "via": "lista",
+          "publicado": {
+            "instagram": {
+              "id": "18137884684752046"
+            },
+            "facebook": {
+              "id": "1203743275327926"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18137884684752046"
+              },
+              "facebook": {
+                "id": "1203743275327926"
+              }
+            }
+          ]
         }
       }
     }
