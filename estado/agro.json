@@ -36341,50 +36341,9 @@
       "cuando": "2026-12-22T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-23T21:44:06-03:00",
+  "actualizado": "2026-12-23T21:45:32-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-15T21:45:00-03:00": {
-      "dia": "2026-12-15",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cómo están los caminos por donde andás?",
-          "opciones": [
-            "Bien",
-            "Regular",
-            "Mal"
-          ],
-          "publico": "transporte",
-          "via": "lista",
-          "publicado": {
-            "instagram": {
-              "id": "17934983970425050"
-            },
-            "facebook": {
-              "id": "1666782458276798"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "17934983970425050"
-              },
-              "facebook": {
-                "id": "1666782458276798"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-15T21:50:00-03:00": {
       "bloque": "prueba",
       "items": [],
@@ -39989,6 +39948,43 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2026-12-23T21:45:00-03:00": {
+      "dia": "2026-12-23",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cuánto tocó esperar en la descarga?",
+          "opciones": [],
+          "publico": "transporte",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18018493265995156"
+            },
+            "facebook": {
+              "id": "1867931077630096"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18018493265995156"
+              },
+              "facebook": {
+                "id": "1867931077630096"
+              }
+            }
+          ]
+        }
       }
     }
   },
