@@ -33915,46 +33915,9 @@
       "cuando": "2026-12-23T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-24T10:50:54-03:00",
+  "actualizado": "2026-12-24T11:00:20-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-16T11:00:00-03:00": {
-      "dia": "2026-12-16",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cuánto llovió en tu campo?",
-          "opciones": [],
-          "publico": "agricultura",
-          "via": "lista",
-          "publicado": {
-            "instagram": {
-              "id": "17918095206663927"
-            },
-            "facebook": {
-              "id": "4360556997411480"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "17918095206663927"
-              },
-              "facebook": {
-                "id": "4360556997411480"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-16T13:20:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -37516,6 +37479,43 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2026-12-24T11:00:00-03:00": {
+      "dia": "2026-12-24",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cómo aguantan los lotes esperando el agua?",
+          "opciones": [],
+          "publico": "agricultura",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18225669007352277"
+            },
+            "facebook": {
+              "id": "1172240719065536"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18225669007352277"
+              },
+              "facebook": {
+                "id": "1172240719065536"
+              }
+            }
+          ]
+        }
       }
     }
   },
