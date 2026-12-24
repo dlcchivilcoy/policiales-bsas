@@ -23299,6 +23299,162 @@
       "urgente": true,
       "potencial_carrusel": 6,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "45b82ee3d019dfb0": {
+      "conversacion": 20,
+      "historia_concreta": 16,
+      "cercania_pba": 2,
+      "interes_productores": 8,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 58,
+      "commercial_score": 58,
+      "subtema": "empresas",
+      "tema": "narcotráfico rural",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un caso policial insólito en una zona rural pero pasa en Santa Fe, lejos de Chivilcoy.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        59,
+        59
+      ]
+    },
+    "c45f5ae374797247": {
+      "conversacion": 9,
+      "historia_concreta": 4,
+      "cercania_pba": 6,
+      "interes_productores": 10,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 43,
+      "commercial_score": 45,
+      "subtema": "mercados",
+      "tema": "crédito agrícola",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Maneja datos estadísticos pesados sobre endeudamiento en dólares que interesan al productor pero sin una historia humana.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        51,
+        36
+      ]
+    },
+    "09f8d039b32256e4": {
+      "conversacion": 10,
+      "historia_concreta": 9,
+      "cercania_pba": 5,
+      "interes_productores": 10,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 47,
+      "commercial_score": 45,
+      "subtema": "ganaderia",
+      "tema": "incendios rurales",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "El mapa de riesgo de incendios es útil pero pasa en La Pampa, muy lejos de nuestra zona.",
+      "tema_doc": "clima",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        44,
+        50
+      ]
+    },
+    "7c24fb6161ec1f9c": {
+      "conversacion": 2,
+      "historia_concreta": 2,
+      "cercania_pba": 0,
+      "interes_productores": 2,
+      "impacto_economico": 2,
+      "cercania_argentina": 2,
+      "potencial_reel": 0,
+      "ai_score": 10,
+      "commercial_score": 10,
+      "subtema": "agtech",
+      "tema": "biomanufactura",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Inglés y jerga global de startups tecnológicas; no le importa a nadie en los pueblos de la zona.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 1,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "7df5ba43fed65883": {
+      "conversacion": 2,
+      "historia_concreta": 2,
+      "cercania_pba": 0,
+      "interes_productores": 3,
+      "impacto_economico": 3,
+      "cercania_argentina": 2,
+      "potencial_reel": 0,
+      "ai_score": 12,
+      "commercial_score": 15,
+      "subtema": "agtech",
+      "tema": "inversiones agtech",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Habla de fondos de inversión en tecnología a nivel global, totalmente ajeno al día a día local.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 1,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "ccdc18bd6ee90bd1": {
+      "conversacion": 6,
+      "historia_concreta": 4,
+      "cercania_pba": 5,
+      "interes_productores": 6,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 33,
+      "commercial_score": 40,
+      "subtema": "agro",
+      "tema": "mercado de carbono",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un anuncio oficial sobre exportaciones futuras basado en estimaciones, sin impacto directo hoy en el campo.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        43,
+        22
+      ]
+    },
+    "f03a9710141f1f7a": {
+      "conversacion": 18,
+      "historia_concreta": 12,
+      "cercania_pba": 15,
+      "interes_productores": 14,
+      "impacto_economico": 9,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 76,
+      "commercial_score": 75,
+      "subtema": "maquinaria",
+      "tema": "maquinaria agrícola",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "La crisis de la maquinaria agrícola y la caída de ventas de tractores golpea fuerte a talleres y contratistas de toda la provincia.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 7,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -24845,7 +25001,14 @@
       "https://news.agrofy.com.ar/noticia/217284/ley-cabotaje-santa-fe-apuesta-reactivar-puertos-norte-flete-se-lleva-19-valor-maiz": "2026-12-24",
       "https://news.agrofy.com.ar/noticia/217236/temer-fuera-ultima-agroactiva-sonar-disney-campo-historia-poco-conocida-rosana-nardi-arquitecta-pres": "2026-12-24",
       "https://maquinac.com/2026/12/las-ventas-de-tractores-en-alemania-repuntaron-63-en-noviembre": "2026-12-24",
-      "https://infogremiales.com.ar/paritaria-aceitera-2027-tras-el-contundente-paro-del-21-de-diciembre-el-salario-inicial-llegara-a-3-millones-en-marzo": "2026-12-24"
+      "https://infogremiales.com.ar/paritaria-aceitera-2027-tras-el-contundente-paro-del-21-de-diciembre-el-salario-inicial-llegara-a-3-millones-en-marzo": "2026-12-24",
+      "https://bichosdecampo.com/de-discutir-la-tasa-rural-a-breaking-bad-tras-un-tiroteo-detuvieron-al-celebre-ex-intendente-de-villa-saralegui-acusado-de-liderar-una-banda-narco": "2026-12-24",
+      "https://bichosdecampo.com/buena-o-mala-senal-el-stock-de-prestamos-en-moneda-extranjera-al-sector-agricola-argentino-es-el-mas-elevado-desde-el-ano-2001": "2026-12-24",
+      "https://bichosdecampo.com/donde-podria-descontrolarse-el-fuego-cruzando-datos-de-disponibilidad-de-pasto-y-antecedentes-de-incendios-el-inta-anguil-elaboro-un-mapa-que-identifica-las-zonas-mas-vulnerables-de-la-pampa": "2026-12-24",
+      "https://agfundernews.com/biomanufacturing-enters-its-prove-it-phase-hard-truths-new-tools-and-six-startups-to-watch-in-2027": "2026-12-24",
+      "https://agfundernews.com/forget-delivery-the-years-top-funded-agrifoodtech-startups-are-tackling-the-food-systems-toughest-problems": "2026-12-24",
+      "https://clarin.com/rural/sturzenegger-dijo-nueva-ley-mercado-carbono-podria-generar-exportaciones-us3900-millones_0_w2j2Gb7JGJ.html": "2026-12-24",
+      "https://infogremiales.com.ar/la-crisis-de-la-maquinaria-agricola-golpea-a-toda-la-cadena-la-camara-empresaria-cafma-advirtio-por-la-caida-del-consumo-y-el-avance-de-las-importaciones": "2026-12-24"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -26390,7 +26553,14 @@
       "ley de cabotaje santa fe apuesta a reactivar sus puertos del norte donde el flete se lleva hasta el 19 del valor del maiz": "2026-12-24",
       "de temer que fuera la ultima agroactiva a sonar con el disney del campo la historia poco conocida de rosana nardi la arquitecta que preside la megamuestra": "2026-12-24",
       "las ventas de tractores en alemania repuntaron 6 3 en noviembre": "2026-12-24",
-      "paritaria aceitera 2027 tras el contundente paro del 21 de diciembre el salario inicial llegara a 3 millones en marzo": "2026-12-24"
+      "paritaria aceitera 2027 tras el contundente paro del 21 de diciembre el salario inicial llegara a 3 millones en marzo": "2026-12-24",
+      "de discutir la tasa rural a breaking bad tras un tiroteo detuvieron al celebre ex intendente de villa saralegui acusado de liderar una banda narco": "2026-12-24",
+      "buena o mala senal el stock de prestamos en moneda extranjera al sector agricola argentino es el mas elevado desde el ano 2001": "2026-12-24",
+      "donde podria descontrolarse el fuego cruzando datos de disponibilidad de pasto y antecedentes de incendios el inta anguil elaboro un mapa que identifica las zonas mas vulnerables de la pampa": "2026-12-24",
+      "biomanufacturing enters its prove it phase hard truths new tools and six startups to watch in 2027": "2026-12-24",
+      "forget delivery the year s top funded agrifoodtech startups are tackling the food system s toughest problems": "2026-12-24",
+      "sturzenegger dijo que la nueva ley de mercado de carbono podria generar exportaciones de hasta us 3900 millones": "2026-12-24",
+      "la crisis de la maquinaria agricola golpea a toda la cadena la camara empresaria cafma advirtio por la caida del consumo y el avance de las importaciones": "2026-12-24"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -27935,66 +28105,17 @@
       "a9d395d50757c8c5": "2026-12-24",
       "1cb571372fcfa678": "2026-12-24",
       "08aee844877d9f2d": "2026-12-24",
-      "0f2005759aae13a6": "2026-12-24"
+      "0f2005759aae13a6": "2026-12-24",
+      "45b82ee3d019dfb0": "2026-12-24",
+      "c45f5ae374797247": "2026-12-24",
+      "09f8d039b32256e4": "2026-12-24",
+      "7c24fb6161ec1f9c": "2026-12-24",
+      "7df5ba43fed65883": "2026-12-24",
+      "ccdc18bd6ee90bd1": "2026-12-24",
+      "f03a9710141f1f7a": "2026-12-24"
     }
   },
   "elegidas": [
-    {
-      "id": "30bda7293801",
-      "cuando": "2026-12-16T14:02-03:00",
-      "titulo_original": "Tormentas y hasta 150 milímetros: ¿qué zonas recibirían las lluvias más abundantes en los próximos días?",
-      "descripcion": "La llegada de un frente de tormenta en los próximos días dejaría importantes acumulados sobre distintas regiones productivas del país. El sur de Santa Fe y de Entre Ríos, sectores de Buenos Aires y Uruguay aparecen entre las áreas con mayores aportes, mientras que otras zonas recibirían lluvias esca",
-      "fuente": "TodoAgro",
-      "url": "https://www.todoagro.com.ar/tormentas-y-hasta-150-milimetros-que-zonas-recibirian-las-lluvias-mas-abundantes-en-los-proximos-dias/",
-      "titular": "Lluvias de hasta 150 milímetros llegarán a zonas agrícolas bonaerenses",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 81,
-        "commercial_score": 75,
-        "subtema": "agro",
-        "tema": "lluvias",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Importa a toda la zona por el pronóstico de lluvias fuertes.",
-        "tema_doc": "clima",
-        "urgente": true,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-16T14:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "6db9dfee-5601-4ecf-87f0-f1705de35aee",
-          "slug": "pronostican-lluvias-de-hasta-150-milimetros-y-calor-intenso-en-409013",
-          "url": "https://www.diariolacampaña.com.ar/n/pronostican-lluvias-de-hasta-150-milimetros-y-calor-intenso-en-409013",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18081150959460295",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_30bda7293801_portada.jpg"
-    },
     {
       "id": "2263e28fc15a",
       "cuando": "2026-12-16T17:45-03:00",
@@ -30672,73 +30793,77 @@
   ],
   "pendientes": [
     {
-      "id": "6916080655af",
+      "id": "e4f8d96f6d49",
       "rep": {
-        "id": "6916080655af",
+        "id": "e4f8d96f6d49",
         "fuente": "Bichos de Campo",
         "tipo_fuente": "medio",
         "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/la-cadena-carnica-cerro-noviembre-con-tres-datos-a-favor-el-peso-por-res-siguio-alto-la-faena-de-hembras-se-volvio-a-reducir-y-el-consumo-alcanzo-su-maximo-anual/",
-        "canonical_url": "https://bichosdecampo.com/la-cadena-carnica-cerro-noviembre-con-tres-datos-a-favor-el-peso-por-res-siguio-alto-la-faena-de-hembras-se-volvio-a-reducir-y-el-consumo-alcanzo-su-maximo-anual",
-        "titulo": "La cadena cárnica cerró noviembre con tres datos a favor: El peso por res siguió alto, la faena de hembras se volvió a reducir y el consumo alcanzó su máximo anual",
-        "titulo_norm": "la cadena carnica cerro noviembre con tres datos a favor el peso por res siguio alto la faena de hembras se volvio a reducir y el consumo alcanzo su maximo anual",
-        "descripcion": "Noviembre dejó algunos indicadores positivos para el sector ganadero, donde comienzan a aparecer nubarrones en el cielo tras un primer semestre brillante, sobre todo para la cría vacuna. Un dato de los cambios que se dieron en los procesos productivos se expresa en el peso de la res faenada. Este año se consolidó la recría como […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2025/08/medias-reses-2.jpg",
-        "autor": "Nicolas Razzetti",
-        "publicado": "2026-12-24T10:25-03:00",
-        "capturado": "2026-12-24T12:05-03:00",
+        "url": "https://bichosdecampo.com/de-discutir-la-tasa-rural-a-breaking-bad-tras-un-tiroteo-detuvieron-al-celebre-ex-intendente-de-villa-saralegui-acusado-de-liderar-una-banda-narco/",
+        "canonical_url": "https://bichosdecampo.com/de-discutir-la-tasa-rural-a-breaking-bad-tras-un-tiroteo-detuvieron-al-celebre-ex-intendente-de-villa-saralegui-acusado-de-liderar-una-banda-narco",
+        "titulo": "De discutir la tasa rural a Breaking Bad: Tras un tiroteo, detuvieron al célebre ex intendente de Villa Saralegui, acusado de liderar una banda narco",
+        "titulo_norm": "de discutir la tasa rural a breaking bad tras un tiroteo detuvieron al celebre ex intendente de villa saralegui acusado de liderar una banda narco",
+        "descripcion": "Walter Sola llegó a la jefatura comunal de Villa Saralegui, Santa Fe, en 2013. El pueblo, en el departamento santafesino de San Cristóbal, es chico y de casas bajas, pero tiene un distrito de 109.000 hectáreas y 130 kilómetros de caminos rurales. En esa zona es bien conocida la actividad ganadera, y desde hace unos […]",
+        "imagen_url": "",
+        "autor": "Bichos de campo",
+        "publicado": "2026-12-24T13:24-03:00",
+        "capturado": "2026-12-24T14:01-03:00",
         "idioma": "es",
         "pais": "AR",
-        "hash": "cee830f97af32146",
+        "hash": "45b82ee3d019dfb0",
         "localidad_medio": ""
       },
       "grupo": [
         {
-          "id": "6916080655af",
+          "id": "e4f8d96f6d49",
           "fuente": "Bichos de Campo",
           "tipo_fuente": "medio",
           "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/la-cadena-carnica-cerro-noviembre-con-tres-datos-a-favor-el-peso-por-res-siguio-alto-la-faena-de-hembras-se-volvio-a-reducir-y-el-consumo-alcanzo-su-maximo-anual/",
-          "canonical_url": "https://bichosdecampo.com/la-cadena-carnica-cerro-noviembre-con-tres-datos-a-favor-el-peso-por-res-siguio-alto-la-faena-de-hembras-se-volvio-a-reducir-y-el-consumo-alcanzo-su-maximo-anual",
-          "titulo": "La cadena cárnica cerró noviembre con tres datos a favor: El peso por res siguió alto, la faena de hembras se volvió a reducir y el consumo alcanzó su máximo anual",
-          "titulo_norm": "la cadena carnica cerro noviembre con tres datos a favor el peso por res siguio alto la faena de hembras se volvio a reducir y el consumo alcanzo su maximo anual",
-          "descripcion": "Noviembre dejó algunos indicadores positivos para el sector ganadero, donde comienzan a aparecer nubarrones en el cielo tras un primer semestre brillante, sobre todo para la cría vacuna. Un dato de los cambios que se dieron en los procesos productivos se expresa en el peso de la res faenada. Este año se consolidó la recría como […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2025/08/medias-reses-2.jpg",
-          "autor": "Nicolas Razzetti",
-          "publicado": "2026-12-24T10:25-03:00",
-          "capturado": "2026-12-24T12:05-03:00",
+          "url": "https://bichosdecampo.com/de-discutir-la-tasa-rural-a-breaking-bad-tras-un-tiroteo-detuvieron-al-celebre-ex-intendente-de-villa-saralegui-acusado-de-liderar-una-banda-narco/",
+          "canonical_url": "https://bichosdecampo.com/de-discutir-la-tasa-rural-a-breaking-bad-tras-un-tiroteo-detuvieron-al-celebre-ex-intendente-de-villa-saralegui-acusado-de-liderar-una-banda-narco",
+          "titulo": "De discutir la tasa rural a Breaking Bad: Tras un tiroteo, detuvieron al célebre ex intendente de Villa Saralegui, acusado de liderar una banda narco",
+          "titulo_norm": "de discutir la tasa rural a breaking bad tras un tiroteo detuvieron al celebre ex intendente de villa saralegui acusado de liderar una banda narco",
+          "descripcion": "Walter Sola llegó a la jefatura comunal de Villa Saralegui, Santa Fe, en 2013. El pueblo, en el departamento santafesino de San Cristóbal, es chico y de casas bajas, pero tiene un distrito de 109.000 hectáreas y 130 kilómetros de caminos rurales. En esa zona es bien conocida la actividad ganadera, y desde hace unos […]",
+          "imagen_url": "",
+          "autor": "Bichos de campo",
+          "publicado": "2026-12-24T13:24-03:00",
+          "capturado": "2026-12-24T14:01-03:00",
           "idioma": "es",
           "pais": "AR",
-          "hash": "cee830f97af32146",
+          "hash": "45b82ee3d019dfb0",
           "localidad_medio": ""
         }
       ],
       "score": {
-        "conversacion": 12,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 6,
+        "conversacion": 20,
+        "historia_concreta": 16,
+        "cercania_pba": 2,
+        "interes_productores": 8,
+        "impacto_economico": 4,
         "cercania_argentina": 5,
         "potencial_reel": 3,
-        "ai_score": 65,
-        "commercial_score": 60,
-        "subtema": "ganaderia",
-        "tema": "faena",
+        "ai_score": 58,
+        "commercial_score": 58,
+        "subtema": "empresas",
+        "tema": "narcotráfico rural",
         "ambito": "argentina",
         "sensible": false,
-        "explicacion": "Datos sólidos sobre carne y consumo que interesan al criador local.",
-        "tema_doc": "ganaderia",
+        "explicacion": "Es un caso policial insólito en una zona rural pero pasa en Santa Fe, lejos de Chivilcoy.",
+        "tema_doc": "reglas",
         "urgente": false,
-        "potencial_carrusel": 7,
+        "potencial_carrusel": 4,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          59,
+          59
+        ],
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -5.8
+        "aprendido": 8.2
       },
-      "cuando": "2026-12-24T12:05-03:00"
+      "cuando": "2026-12-24T14:01-03:00"
     },
     {
       "id": "6536d4ab25c9",
@@ -32315,75 +32440,6 @@
       "cuando": "2026-12-23T17:45-03:00"
     },
     {
-      "id": "3620e19729c7",
-      "rep": {
-        "id": "3620e19729c7",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/la-crisis-de-la-maquinaria-agricola-ya-golpea-a-toda-la-cadena-luciana-mengo-desde-cafma-advierte-por-la-caida-del-consumo-y-el-avance-de-las-importaciones/",
-        "canonical_url": "https://bichosdecampo.com/la-crisis-de-la-maquinaria-agricola-ya-golpea-a-toda-la-cadena-luciana-mengo-desde-cafma-advierte-por-la-caida-del-consumo-y-el-avance-de-las-importaciones",
-        "titulo": "La crisis de la maquinaria agrícola ya golpea a toda la cadena: Luciana Mengo, desde CAFMA, advierte por la caída del consumo y el avance de las importaciones",
-        "titulo_norm": "la crisis de la maquinaria agricola ya golpea a toda la cadena luciana mengo desde cafma advierte por la caida del consumo y el avance de las importaciones",
-        "descripcion": "La crisis de la industria nacional de maquinaria agrícola empieza a mostrar consecuencias que van bastante más allá de las dificultades particulares de algunas fábricas. La caída de las ventas, el ingreso de equipos importados y la sustitución de componentes nacionales por piezas compradas en el exterior están deteriorando un entramado de empresas que incluye […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/IMG_4286-scaled.jpg",
-        "autor": "Diego Mañas",
-        "publicado": "2026-12-23T16:31-03:00",
-        "capturado": "2026-12-23T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "524872fd53dff233",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "3620e19729c7",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/la-crisis-de-la-maquinaria-agricola-ya-golpea-a-toda-la-cadena-luciana-mengo-desde-cafma-advierte-por-la-caida-del-consumo-y-el-avance-de-las-importaciones/",
-          "canonical_url": "https://bichosdecampo.com/la-crisis-de-la-maquinaria-agricola-ya-golpea-a-toda-la-cadena-luciana-mengo-desde-cafma-advierte-por-la-caida-del-consumo-y-el-avance-de-las-importaciones",
-          "titulo": "La crisis de la maquinaria agrícola ya golpea a toda la cadena: Luciana Mengo, desde CAFMA, advierte por la caída del consumo y el avance de las importaciones",
-          "titulo_norm": "la crisis de la maquinaria agricola ya golpea a toda la cadena luciana mengo desde cafma advierte por la caida del consumo y el avance de las importaciones",
-          "descripcion": "La crisis de la industria nacional de maquinaria agrícola empieza a mostrar consecuencias que van bastante más allá de las dificultades particulares de algunas fábricas. La caída de las ventas, el ingreso de equipos importados y la sustitución de componentes nacionales por piezas compradas en el exterior están deteriorando un entramado de empresas que incluye […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/IMG_4286-scaled.jpg",
-          "autor": "Diego Mañas",
-          "publicado": "2026-12-23T16:31-03:00",
-          "capturado": "2026-12-23T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "524872fd53dff233",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 10,
-        "cercania_pba": 12,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 65,
-        "commercial_score": 50,
-        "subtema": "maquinaria",
-        "tema": "maquinaria agrícola",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Toca de cerca a los contratistas y pueblos con talleres, aunque se queda en la queja general de CAFMA.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": true,
-        "aprendido": -1.4
-      },
-      "cuando": "2026-12-23T17:45-03:00"
-    },
-    {
       "id": "b76679a5e3fe",
       "rep": {
         "id": "b76679a5e3fe",
@@ -32879,75 +32935,6 @@
       "cuando": "2026-12-23T14:01-03:00"
     },
     {
-      "id": "9b8093adeabb",
-      "rep": {
-        "id": "9b8093adeabb",
-        "fuente": "Agrofy News",
-        "tipo_fuente": "medio",
-        "source_url": "https://news.agrofy.com.ar/rss.xml",
-        "url": "https://news.agrofy.com.ar/noticia/217277/pelear-alguien-tiene-revolver-vos-gomera-cestari-crecio-16-pide-bajar-impuestos-competir-importacion",
-        "canonical_url": "https://news.agrofy.com.ar/noticia/217277/pelear-alguien-tiene-revolver-vos-gomera-cestari-crecio-16-pide-bajar-impuestos-competir-importacion",
-        "titulo": "“Pelear contra alguien que tiene un revólver y vos una gomera”: Cestari creció 16% y pide bajar impuestos para competir con las importaciones",
-        "titulo_norm": "pelear contra alguien que tiene un revolver y vos una gomera cestari crecio 16 y pide bajar impuestos para competir con las importaciones",
-        "descripcion": "El fabricante de tolvas cierra 2026 con ventas en alza y exportaciones 17% arriba; en el Día de Cosecha de John Deere, Néstor Cestari pidió amortización acelerada y menos impuestos para competir con las máquinas importadas",
-        "imagen_url": "https://news.agrofystatic.com/portadas/20261216_151712-x860m.jpg",
-        "autor": "Nicolás Degano",
-        "publicado": "2026-12-23T12:59-03:00",
-        "capturado": "2026-12-23T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "0621b1b548377d5a",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "9b8093adeabb",
-          "fuente": "Agrofy News",
-          "tipo_fuente": "medio",
-          "source_url": "https://news.agrofy.com.ar/rss.xml",
-          "url": "https://news.agrofy.com.ar/noticia/217277/pelear-alguien-tiene-revolver-vos-gomera-cestari-crecio-16-pide-bajar-impuestos-competir-importacion",
-          "canonical_url": "https://news.agrofy.com.ar/noticia/217277/pelear-alguien-tiene-revolver-vos-gomera-cestari-crecio-16-pide-bajar-impuestos-competir-importacion",
-          "titulo": "“Pelear contra alguien que tiene un revólver y vos una gomera”: Cestari creció 16% y pide bajar impuestos para competir con las importaciones",
-          "titulo_norm": "pelear contra alguien que tiene un revolver y vos una gomera cestari crecio 16 y pide bajar impuestos para competir con las importaciones",
-          "descripcion": "El fabricante de tolvas cierra 2026 con ventas en alza y exportaciones 17% arriba; en el Día de Cosecha de John Deere, Néstor Cestari pidió amortización acelerada y menos impuestos para competir con las máquinas importadas",
-          "imagen_url": "https://news.agrofystatic.com/portadas/20261216_151712-x860m.jpg",
-          "autor": "Nicolás Degano",
-          "publicado": "2026-12-23T12:59-03:00",
-          "capturado": "2026-12-23T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "0621b1b548377d5a",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 18,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 81,
-        "commercial_score": 75,
-        "subtema": "maquinaria",
-        "tema": "cestari",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Fábrica nacional de tolvas conocida habla de impuestos y competencia; toca de cerca a la industria metalmecánica.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 2.9
-      },
-      "cuando": "2026-12-23T14:01-03:00"
-    },
-    {
       "id": "f1f51bc4a8de",
       "rep": {
         "id": "f1f51bc4a8de",
@@ -33017,75 +33004,6 @@
         "suceso": false,
         "empresa_agro": false,
         "aprendido": -6.0
-      },
-      "cuando": "2026-12-23T12:05-03:00"
-    },
-    {
-      "id": "e850e6a136fc",
-      "rep": {
-        "id": "e850e6a136fc",
-        "fuente": "Infocampo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.infocampo.com.ar/feed/",
-        "url": "https://www.infocampo.com.ar/nueva-toyota-hilux-cuando-llega-al-mercado-la-primera-version-electrica/",
-        "canonical_url": "https://infocampo.com.ar/nueva-toyota-hilux-cuando-llega-al-mercado-la-primera-version-electrica",
-        "titulo": "Nueva Toyota Hilux: ¿cuándo llega al mercado la primera versión eléctrica?",
-        "titulo_norm": "nueva toyota hilux cuando llega al mercado la primera version electrica",
-        "descripcion": "El director Comercial de Toyota, Andrés Massuh, describe los principales cambios que trae la nueva Hilux, confirma sus precios y anticipa detallas de la versión eléctrica, que contará con 196 caballos de potencia y una autonomía de alrededor de 300 kilómetros.",
-        "imagen_url": "",
-        "autor": "infocampo",
-        "publicado": "2026-12-23T10:42-03:00",
-        "capturado": "2026-12-23T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "bd04d0a473a1f167",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "e850e6a136fc",
-          "fuente": "Infocampo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.infocampo.com.ar/feed/",
-          "url": "https://www.infocampo.com.ar/nueva-toyota-hilux-cuando-llega-al-mercado-la-primera-version-electrica/",
-          "canonical_url": "https://infocampo.com.ar/nueva-toyota-hilux-cuando-llega-al-mercado-la-primera-version-electrica",
-          "titulo": "Nueva Toyota Hilux: ¿cuándo llega al mercado la primera versión eléctrica?",
-          "titulo_norm": "nueva toyota hilux cuando llega al mercado la primera version electrica",
-          "descripcion": "El director Comercial de Toyota, Andrés Massuh, describe los principales cambios que trae la nueva Hilux, confirma sus precios y anticipa detallas de la versión eléctrica, que contará con 196 caballos de potencia y una autonomía de alrededor de 300 kilómetros.",
-          "imagen_url": "",
-          "autor": "infocampo",
-          "publicado": "2026-12-23T10:42-03:00",
-          "capturado": "2026-12-23T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "bd04d0a473a1f167",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 79,
-        "commercial_score": 75,
-        "subtema": "maquinaria",
-        "tema": "toyota hilux",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "La camioneta es clave para el productor y genera mucha charla en los pueblos.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -8.1
       },
       "cuando": "2026-12-23T12:05-03:00"
     },
@@ -33369,7 +33287,7 @@
         "policial_rural": true,
         "suceso": true,
         "empresa_agro": false,
-        "aprendido": -3.5
+        "aprendido": 15
       },
       "cuando": "2026-12-23T12:05-03:00"
     },
@@ -34221,7 +34139,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -7.2
+        "aprendido": -14.4
       },
       "cuando": "2026-12-23T07:00-03:00"
     },
@@ -34290,7 +34208,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -7.6
+        "aprendido": -14.7
       },
       "cuando": "2026-12-23T07:00-03:00"
     },
@@ -34363,7 +34281,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -7.2
+        "aprendido": -14.4
       },
       "cuando": "2026-12-23T07:00-03:00"
     },
@@ -34579,7 +34497,7 @@
       "cuando": "2026-12-23T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-24T14:01:08-03:00",
+  "actualizado": "2026-12-24T14:05:40-03:00",
   "tema_ultimo": "grafito",
   "historias": {
     "2026-12-16T16:00:00-03:00": {
@@ -44559,7 +44477,11 @@
     "6281e0796c7f": "2026-12-24T12:05",
     "6536d4ab25c9": "2026-12-24T12:05",
     "a2d845ef6fc9": "2026-12-24T12:05",
-    "88c1928984d4": "2026-12-24T12:05"
+    "88c1928984d4": "2026-12-24T12:05",
+    "2b1f1438df92": "2026-12-24T14:01",
+    "75ea4221de01": "2026-12-24T14:01",
+    "e4f8d96f6d49": "2026-12-24T14:01",
+    "4f46bb5b2125": "2026-12-24T14:01"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
