@@ -23455,6 +23455,26 @@
       "urgente": false,
       "potencial_carrusel": 7,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "317738bb096c86ac": {
+      "conversacion": 2,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 6,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 25,
+      "commercial_score": 15,
+      "subtema": "agro",
+      "tema": "creditos agro",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un informe macroeconómico general que no menciona casos concretos ni localidades de la zona.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -25008,7 +25028,8 @@
       "https://agfundernews.com/biomanufacturing-enters-its-prove-it-phase-hard-truths-new-tools-and-six-startups-to-watch-in-2027": "2026-12-24",
       "https://agfundernews.com/forget-delivery-the-years-top-funded-agrifoodtech-startups-are-tackling-the-food-systems-toughest-problems": "2026-12-24",
       "https://clarin.com/rural/sturzenegger-dijo-nueva-ley-mercado-carbono-podria-generar-exportaciones-us3900-millones_0_w2j2Gb7JGJ.html": "2026-12-24",
-      "https://infogremiales.com.ar/la-crisis-de-la-maquinaria-agricola-golpea-a-toda-la-cadena-la-camara-empresaria-cafma-advirtio-por-la-caida-del-consumo-y-el-avance-de-las-importaciones": "2026-12-24"
+      "https://infogremiales.com.ar/la-crisis-de-la-maquinaria-agricola-golpea-a-toda-la-cadena-la-camara-empresaria-cafma-advirtio-por-la-caida-del-consumo-y-el-avance-de-las-importaciones": "2026-12-24",
+      "https://lanacion.com.ar/economia/campo/record-de-financiamiento-el-credito-al-agro-alcanzo-los-83-billones-y-el-75-fue-en-dolares-nid24122026": "2026-12-24"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -26560,7 +26581,8 @@
       "biomanufacturing enters its prove it phase hard truths new tools and six startups to watch in 2027": "2026-12-24",
       "forget delivery the year s top funded agrifoodtech startups are tackling the food system s toughest problems": "2026-12-24",
       "sturzenegger dijo que la nueva ley de mercado de carbono podria generar exportaciones de hasta us 3900 millones": "2026-12-24",
-      "la crisis de la maquinaria agricola golpea a toda la cadena la camara empresaria cafma advirtio por la caida del consumo y el avance de las importaciones": "2026-12-24"
+      "la crisis de la maquinaria agricola golpea a toda la cadena la camara empresaria cafma advirtio por la caida del consumo y el avance de las importaciones": "2026-12-24",
+      "record de financiamiento el credito al agro alcanzo los 8 3 billones y el 75 fue en dolares": "2026-12-24"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -28112,7 +28134,8 @@
       "7c24fb6161ec1f9c": "2026-12-24",
       "7df5ba43fed65883": "2026-12-24",
       "ccdc18bd6ee90bd1": "2026-12-24",
-      "f03a9710141f1f7a": "2026-12-24"
+      "f03a9710141f1f7a": "2026-12-24",
+      "317738bb096c86ac": "2026-12-24"
     }
   },
   "elegidas": [
@@ -30789,6 +30812,63 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_a8b2298a7a87_portada.jpg"
+    },
+    {
+      "id": "a63dd2a2c4ef",
+      "cuando": "2026-12-24T14:18-03:00",
+      "titulo_original": "Vietnam habilitó cuatro frigoríficos argentinos más",
+      "descripcion": "Se suman plantas de Entre Ríos, Buenos Aires y Santa Fe; otras cinco ampliaron categorías y diez esperan la aprobación",
+      "fuente": "Agroempresario",
+      "url": "https://agroempresario.com/publicacion/124955/vietnam-habilito-cuatro-frigorificos-argentinos-mas/",
+      "titular": "Vietnam habilitó cuatro nuevos frigoríficos de carne vacuna argentina",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 15,
+        "cercania_pba": 15,
+        "interes_productores": 12,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 72,
+        "commercial_score": 50,
+        "subtema": "empresas",
+        "tema": "frigoríficos",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "La apertura de mercados externos a plantas bonaerenses importa porque mueve la cadena ganadera regional.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": true,
+        "aprendido": -7.0
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-24T14:00:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "c73778b8-bffc-4c49-af11-c1f69a3046b3",
+          "slug": "vietnam-habilito-cuatro-nuevos-frigorificos-argentinos-para-86bb17",
+          "url": "https://www.diariolacampaña.com.ar/n/vietnam-habilito-cuatro-nuevos-frigorificos-argentinos-para-86bb17",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "17960607930320319",
+          "diapositivas": 5
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_a63dd2a2c4ef_portada.jpg"
     }
   ],
   "pendientes": [
@@ -31073,79 +31153,6 @@
         "suceso": false,
         "empresa_agro": false,
         "aprendido": -1.0
-      },
-      "cuando": "2026-12-24T12:05-03:00"
-    },
-    {
-      "id": "008ef285cfb7",
-      "rep": {
-        "id": "008ef285cfb7",
-        "fuente": "Agrofy News",
-        "tipo_fuente": "medio",
-        "source_url": "https://news.agrofy.com.ar/rss.xml",
-        "url": "https://news.agrofy.com.ar/noticia/217285/john-deere-prepara-lanzamiento-nueva-sembradora-ya-sembro-4000-hectareas-campos-argentinos",
-        "canonical_url": "https://news.agrofy.com.ar/noticia/217285/john-deere-prepara-lanzamiento-nueva-sembradora-ya-sembro-4000-hectareas-campos-argentinos",
-        "titulo": "John Deere prepara el lanzamiento de una nueva sembradora: ya sembró 4.000 hectáreas en campos argentinos",
-        "titulo_norm": "john deere prepara el lanzamiento de una nueva sembradora ya sembro 4 000 hectareas en campos argentinos",
-        "descripcion": "La 3100FT se fabrica en Brasil, viene de 18 a 31 líneas y trae fertilización incluida de fábrica; cuatro equipos ya trabajan en el país y la marca la presentará oficialmente el año próximo",
-        "imagen_url": "https://news.agrofystatic.com/portadas/sembradora_de_john_deere-gd3y2.jpg",
-        "autor": "Nicolás Degano",
-        "publicado": "2026-12-24T11:54-03:00",
-        "capturado": "2026-12-24T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "7c705a7353db4535",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "008ef285cfb7",
-          "fuente": "Agrofy News",
-          "tipo_fuente": "medio",
-          "source_url": "https://news.agrofy.com.ar/rss.xml",
-          "url": "https://news.agrofy.com.ar/noticia/217285/john-deere-prepara-lanzamiento-nueva-sembradora-ya-sembro-4000-hectareas-campos-argentinos",
-          "canonical_url": "https://news.agrofy.com.ar/noticia/217285/john-deere-prepara-lanzamiento-nueva-sembradora-ya-sembro-4000-hectareas-campos-argentinos",
-          "titulo": "John Deere prepara el lanzamiento de una nueva sembradora: ya sembró 4.000 hectáreas en campos argentinos",
-          "titulo_norm": "john deere prepara el lanzamiento de una nueva sembradora ya sembro 4 000 hectareas en campos argentinos",
-          "descripcion": "La 3100FT se fabrica en Brasil, viene de 18 a 31 líneas y trae fertilización incluida de fábrica; cuatro equipos ya trabajan en el país y la marca la presentará oficialmente el año próximo",
-          "imagen_url": "https://news.agrofystatic.com/portadas/sembradora_de_john_deere-gd3y2.jpg",
-          "autor": "Nicolás Degano",
-          "publicado": "2026-12-24T11:54-03:00",
-          "capturado": "2026-12-24T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "7c705a7353db4535",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 11,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 58,
-        "commercial_score": 55,
-        "subtema": "maquinaria",
-        "tema": "sembradora john deere",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Lanzamiento de maquinaria nueva que interesa a contratistas y productores grandes de la región.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          57,
-          60
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 13.5
       },
       "cuando": "2026-12-24T12:05-03:00"
     },
@@ -33287,7 +33294,7 @@
         "policial_rural": true,
         "suceso": true,
         "empresa_agro": false,
-        "aprendido": 15
+        "aprendido": 3.7
       },
       "cuando": "2026-12-23T12:05-03:00"
     },
@@ -34139,7 +34146,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -14.4
+        "aprendido": 4.8
       },
       "cuando": "2026-12-23T07:00-03:00"
     },
@@ -34208,7 +34215,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -14.7
+        "aprendido": 4.4
       },
       "cuando": "2026-12-23T07:00-03:00"
     },
@@ -34281,76 +34288,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -14.4
-      },
-      "cuando": "2026-12-23T07:00-03:00"
-    },
-    {
-      "id": "a63dd2a2c4ef",
-      "rep": {
-        "id": "a63dd2a2c4ef",
-        "fuente": "Agroempresario",
-        "tipo_fuente": "medio",
-        "source_url": "https://agroempresario.com/news-sitemap.xml/",
-        "url": "https://agroempresario.com/publicacion/124955/vietnam-habilito-cuatro-frigorificos-argentinos-mas/",
-        "canonical_url": "https://agroempresario.com/publicacion/124955/vietnam-habilito-cuatro-frigorificos-argentinos-mas",
-        "titulo": "Vietnam habilitó cuatro frigoríficos argentinos más",
-        "titulo_norm": "vietnam habilito cuatro frigorificos argentinos mas",
-        "descripcion": "Se suman plantas de Entre Ríos, Buenos Aires y Santa Fe; otras cinco ampliaron categorías y diez esperan la aprobación",
-        "imagen_url": "https://cdn.agroempresario.com/images/posts/ba2d3229e5cfdd322bc241eeec1f44ed030c147a7cba6b56_840.jpg",
-        "autor": "",
-        "publicado": "2026-12-23T04:50-03:00",
-        "capturado": "2026-12-23T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "973ff250d7c03818",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "a63dd2a2c4ef",
-          "fuente": "Agroempresario",
-          "tipo_fuente": "medio",
-          "source_url": "https://agroempresario.com/news-sitemap.xml/",
-          "url": "https://agroempresario.com/publicacion/124955/vietnam-habilito-cuatro-frigorificos-argentinos-mas/",
-          "canonical_url": "https://agroempresario.com/publicacion/124955/vietnam-habilito-cuatro-frigorificos-argentinos-mas",
-          "titulo": "Vietnam habilitó cuatro frigoríficos argentinos más",
-          "titulo_norm": "vietnam habilito cuatro frigorificos argentinos mas",
-          "descripcion": "Se suman plantas de Entre Ríos, Buenos Aires y Santa Fe; otras cinco ampliaron categorías y diez esperan la aprobación",
-          "imagen_url": "https://cdn.agroempresario.com/images/posts/ba2d3229e5cfdd322bc241eeec1f44ed030c147a7cba6b56_840.jpg",
-          "autor": "",
-          "publicado": "2026-12-23T04:50-03:00",
-          "capturado": "2026-12-23T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "973ff250d7c03818",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 72,
-        "commercial_score": 50,
-        "subtema": "empresas",
-        "tema": "frigoríficos",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "La apertura de mercados externos a plantas bonaerenses importa porque mueve la cadena ganadera regional.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": true,
-        "aprendido": -7.0
+        "aprendido": 4.8
       },
       "cuando": "2026-12-23T07:00-03:00"
     },
@@ -34497,8 +34435,8 @@
       "cuando": "2026-12-23T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-24T14:05:40-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-24T14:24:06-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-12-16T16:00:00-03:00": {
       "bloque": "prueba",
