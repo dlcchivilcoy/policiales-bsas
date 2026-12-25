@@ -24179,6 +24179,110 @@
         42,
         40
       ]
+    },
+    "c6d0c0a98c2ed340": {
+      "conversacion": 5,
+      "historia_concreta": 5,
+      "cercania_pba": 0,
+      "interes_productores": 3,
+      "impacto_economico": 2,
+      "cercania_argentina": 1,
+      "potencial_reel": 2,
+      "ai_score": 18,
+      "commercial_score": 15,
+      "subtema": "ganaderia",
+      "tema": "feedlot",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Es una nota de color sobre un feedlot gigante en Estados Unidos, demasiado lejana y sin impacto directo para el productor de Chivilcoy.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "7b20e946072af907": {
+      "conversacion": 22,
+      "historia_concreta": 20,
+      "cercania_pba": 15,
+      "interes_productores": 15,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 83,
+      "commercial_score": 40,
+      "subtema": "empresas",
+      "tema": "agroquímicos",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Tragedia por bidones de agroquímicos en Ayacucho; genera fuerte impacto, preocupación y toca de cerca a toda la provincia.",
+      "tema_doc": "sanidad",
+      "urgente": true,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "31ed1f7859bf5ad5": {
+      "conversacion": 20,
+      "historia_concreta": 18,
+      "cercania_pba": 10,
+      "interes_productores": 14,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 76,
+      "commercial_score": 50,
+      "subtema": "maquinaria",
+      "tema": "pauny",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Estafa con tractores Pauny y cheques rechazados; interesa mucho a contratistas y productores que compran maquinaria.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "2119e27027eff67b": {
+      "conversacion": 9,
+      "historia_concreta": 14,
+      "cercania_pba": 10,
+      "interes_productores": 8,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 52,
+      "commercial_score": 35,
+      "subtema": "empresas",
+      "tema": "inta amba",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Prórroga judicial por el cierre del INTA AMBA en Ituzaingó; afecta al conurbano y periferia bonaerense pero con foco institucional.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        48,
+        55
+      ]
+    },
+    "d9f3077f27ded553": {
+      "conversacion": 5,
+      "historia_concreta": 10,
+      "cercania_pba": 5,
+      "interes_productores": 8,
+      "impacto_economico": 3,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 38,
+      "commercial_score": 25,
+      "subtema": "ganaderia",
+      "tema": "sanidad animal",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Laboratorio en Tierra del Fuego cuidando el estatus sanitario; es positivo pero geográficamente muy lejano de la zona.",
+      "tema_doc": "sanidad",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -25773,7 +25877,15 @@
       "https://agroempresario.com/publicacion/125111/farm-bill-estados-unidos-refuerza-el-apoyo-a-sus-productores-y-el-agro-compara": "2026-12-25",
       "https://agroempresario.com/publicacion/125110/entre-rios-nacion-homologo-la-emergencia-para-ganaderos-y-apicultores-islenos": "2026-12-25",
       "https://agroempresario.com/publicacion/125109/aceiteros-industria-y-gremios-cerraron-la-paritaria-2027-con-un-10-inicial": "2026-12-25",
-      "https://agroempresario.com/publicacion/125108/uvas-en-rojo-en-el-valle-de-uco-cada-hectarea-de-vinedo-pierde-casi-3-millones": "2026-12-25"
+      "https://agroempresario.com/publicacion/125108/uvas-en-rojo-en-el-valle-de-uco-cada-hectarea-de-vinedo-pierde-casi-3-millones": "2026-12-25",
+      "https://infocampo.com.ar/una-encuesta-en-el-campo-trae-una-alerta-para-milei-para-la-mitad-de-los-productores-no-cumplio-las-expectativas": "2026-12-25",
+      "https://bichosdecampo.com/un-gigante-del-engorde-a-corral-five-rivers-cattle-feeding-tiene-13-feedlots-en-estados-unidos-y-engorda-casi-2-millones-de-vacunos-por-ano-el-equivalente-al-6-de-la-faena-de-ese-pais": "2026-12-25",
+      "https://bichosdecampo.com/una-muerte-que-deberia-avergonzar-a-productores-y-funcionarios-un-chico-de-18-anos-murio-intoxicado-tras-manipular-bidones-usados-de-agroquimicos-en-un-campo-de-tandil-y-llevarlos-a-un-deposito-truch": "2026-12-25",
+      "https://lanacion.com.ar/economia/campo/pulseada-por-sancor-la-justicia-rechazo-un-pedido-para-recusar-al-juez-y-sigue-una-millonaria-venta-nid25122026": "2026-12-25",
+      "https://agroempresario.com/publicacion/125124/colonia-ferrari-buenos-aires-se-opone-a-que-el-inta-venda-su-campo-experimental": "2026-12-25",
+      "https://agroempresario.com/publicacion/125121/pauny-productores-pampeanos-denuncian-que-pagaron-12-tractores-y-no-los-tienen": "2026-12-25",
+      "https://agroempresario.com/publicacion/125120/inta-amba-la-justicia-prorrogo-por-seis-meses-la-cautelar-que-frena-su-cierre": "2026-12-25",
+      "https://agroempresario.com/publicacion/125116/tierra-del-fuego-el-laboratorio-que-custodia-el-estatus-sanitario-ganadero": "2026-12-25"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -27366,7 +27478,15 @@
       "farm bill estados unidos refuerza el apoyo a sus productores y el agro compara": "2026-12-25",
       "entre rios nacion homologo la emergencia para ganaderos y apicultores islenos": "2026-12-25",
       "aceiteros industria y gremios cerraron la paritaria 2027 con un 10 inicial": "2026-12-25",
-      "uvas en rojo en el valle de uco cada hectarea de vinedo pierde casi 3 millones": "2026-12-25"
+      "uvas en rojo en el valle de uco cada hectarea de vinedo pierde casi 3 millones": "2026-12-25",
+      "una encuesta en el campo trae una alerta para milei para la mitad de los productores no cumplio las expectativas": "2026-12-25",
+      "un gigante del engorde a corral five rivers cattle feeding tiene 13 feedlots en estados unidos y engorda casi 2 millones de vacunos por ano el equivalente al 6 de la faena de ese pais": "2026-12-25",
+      "un caso que deberia avergonzar a productores y funcionarios un chico de 18 anos murio intoxicado tras manipular bidones usados de agroquimicos en un campo de tandil y llevarlos a un deposito trucho de ayacucho": "2026-12-25",
+      "pulseada por sancor la justicia rechazo un pedido para recusar al juez y sigue una millonaria venta de activos de la lactea": "2026-12-25",
+      "colonia ferrari buenos aires se opone a que el inta venda su campo experimental": "2026-12-25",
+      "pauny productores pampeanos denuncian que pagaron 12 tractores y no los tienen": "2026-12-25",
+      "inta amba la justicia prorrogo por seis meses la cautelar que frena su cierre": "2026-12-25",
+      "tierra del fuego el laboratorio que custodia el estatus sanitario ganadero": "2026-12-25"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -28959,7 +29079,15 @@
       "29eb7690230e8ed4": "2026-12-25",
       "3cd19408a298cf3a": "2026-12-25",
       "2f415e8e5e99eaca": "2026-12-25",
-      "8d3da2b65ccd271a": "2026-12-25"
+      "8d3da2b65ccd271a": "2026-12-25",
+      "0971ad6fc07cba05": "2026-12-25",
+      "c6d0c0a98c2ed340": "2026-12-25",
+      "7b20e946072af907": "2026-12-25",
+      "dbad43651df36aea": "2026-12-25",
+      "f9ed4a06c5c3da2f": "2026-12-25",
+      "31ed1f7859bf5ad5": "2026-12-25",
+      "2119e27027eff67b": "2026-12-25",
+      "d9f3077f27ded553": "2026-12-25"
     }
   },
   "elegidas": [
@@ -31660,9 +31788,139 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_96632f545db6_portada.jpg"
+    },
+    {
+      "id": "2e1c82f7b62a",
+      "cuando": "2026-12-25T17:45-03:00",
+      "titulo_original": "Los cultivos de gruesa se desarrollan en una buena condición hidrica",
+      "descripcion": "La siembra de soja a nivel nacional alcanza el 71 % de las 17 MHa proyectadas para la campaña 2026/27. La condición de cultivo se muestra de Normal a Excelente mejora, mientras que el 93 % del área presenta una condición hídrica Adecuada a Óptima, aunque persisten excesos en sectores de Córdoba, San",
+      "fuente": "El Regional Digital",
+      "url": "https://elregionaldigital.com.ar/los-cultivos-de-gruesa-se-desarrollan-en-una-buena-condicion-hidrica/",
+      "titular": "Soja y maíz avanzan con buena condición hídrica en el país",
+      "volanta": "Agricultura",
+      "score": {
+        "conversacion": 10,
+        "historia_concreta": 10,
+        "cercania_pba": 15,
+        "interes_productores": 14,
+        "impacto_economico": 7,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 63,
+        "commercial_score": 50,
+        "subtema": "agro",
+        "tema": "estado hídrico cultivos",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Informe sobre el estado de los cultivos y agua en el suelo, útil para la campaña gruesa.",
+        "tema_doc": "clima",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 4.5
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-25T17:45:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "453545c7-2b3d-41ac-b95e-22746eafee2b",
+          "slug": "soja-y-maiz-avanzan-con-buenas-reservas-de-agua-en-gran-parte-b98d43",
+          "url": "https://www.diariolacampaña.com.ar/n/soja-y-maiz-avanzan-con-buenas-reservas-de-agua-en-gran-parte-b98d43",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "17993608061881314",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_2e1c82f7b62a_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "e63704e7daae",
+      "rep": {
+        "id": "e63704e7daae",
+        "fuente": "Agroempresario",
+        "tipo_fuente": "medio",
+        "source_url": "https://agroempresario.com/news-sitemap.xml/",
+        "url": "https://agroempresario.com/publicacion/125120/inta-amba-la-justicia-prorrogo-por-seis-meses-la-cautelar-que-frena-su-cierre/",
+        "canonical_url": "https://agroempresario.com/publicacion/125120/inta-amba-la-justicia-prorrogo-por-seis-meses-la-cautelar-que-frena-su-cierre",
+        "titulo": "INTA AMBA: la Justicia prorrogó por seis meses la cautelar que frena su cierre",
+        "titulo_norm": "inta amba la justicia prorrogo por seis meses la cautelar que frena su cierre",
+        "descripcion": "Un juzgado federal de San Martín extendió la medida pedida por ATE y Apinta: impide traslados, despidos, movimientos de equipos y la venta del predio de Ituzaingó",
+        "imagen_url": "https://cdn.agroempresario.com/images/posts/c4b5d63703ae03bd834fff426a4f7a070e90fe374452bcdf_840.jpg",
+        "autor": "",
+        "publicado": "2026-12-25T13:00-03:00",
+        "capturado": "2026-12-25T17:45-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "2119e27027eff67b",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "e63704e7daae",
+          "fuente": "Agroempresario",
+          "tipo_fuente": "medio",
+          "source_url": "https://agroempresario.com/news-sitemap.xml/",
+          "url": "https://agroempresario.com/publicacion/125120/inta-amba-la-justicia-prorrogo-por-seis-meses-la-cautelar-que-frena-su-cierre/",
+          "canonical_url": "https://agroempresario.com/publicacion/125120/inta-amba-la-justicia-prorrogo-por-seis-meses-la-cautelar-que-frena-su-cierre",
+          "titulo": "INTA AMBA: la Justicia prorrogó por seis meses la cautelar que frena su cierre",
+          "titulo_norm": "inta amba la justicia prorrogo por seis meses la cautelar que frena su cierre",
+          "descripcion": "Un juzgado federal de San Martín extendió la medida pedida por ATE y Apinta: impide traslados, despidos, movimientos de equipos y la venta del predio de Ituzaingó",
+          "imagen_url": "https://cdn.agroempresario.com/images/posts/c4b5d63703ae03bd834fff426a4f7a070e90fe374452bcdf_840.jpg",
+          "autor": "",
+          "publicado": "2026-12-25T13:00-03:00",
+          "capturado": "2026-12-25T17:45-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "2119e27027eff67b",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 9,
+        "historia_concreta": 14,
+        "cercania_pba": 10,
+        "interes_productores": 8,
+        "impacto_economico": 4,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 52,
+        "commercial_score": 35,
+        "subtema": "empresas",
+        "tema": "inta amba",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Prórroga judicial por el cierre del INTA AMBA en Ituzaingó; afecta al conurbano y periferia bonaerense pero con foco institucional.",
+        "tema_doc": "reglas",
+        "urgente": false,
+        "potencial_carrusel": 4,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          48,
+          55
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 0.3
+      },
+      "cuando": "2026-12-25T17:45-03:00"
+    },
     {
       "id": "23d1906aff01",
       "rep": {
@@ -31732,7 +31990,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 2.3
+        "aprendido": 0.2
       },
       "cuando": "2026-12-25T12:05-03:00"
     },
@@ -31805,7 +32063,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 2.0
+        "aprendido": -1.3
       },
       "cuando": "2026-12-25T12:05-03:00"
     },
@@ -31878,7 +32136,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 7.1
+        "aprendido": 8.3
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -31951,7 +32209,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 12.7
+        "aprendido": 15
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -32020,7 +32278,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 2.9
+        "aprendido": -2.5
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -32089,7 +32347,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 1.7
+        "aprendido": -2.6
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -32162,7 +32420,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 0.0
+        "aprendido": -2.7
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -32231,7 +32489,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 1.8
+        "aprendido": 0.2
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -32300,7 +32558,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": true,
-        "aprendido": -0.9
+        "aprendido": -3.8
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -32369,7 +32627,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 0.0
+        "aprendido": -2.7
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -32442,7 +32700,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 7.2
+        "aprendido": 3.6
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -32511,145 +32769,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 5.1
-      },
-      "cuando": "2026-12-25T10:10-03:00"
-    },
-    {
-      "id": "986c64aeafc7",
-      "rep": {
-        "id": "986c64aeafc7",
-        "fuente": "Diario Noticias Pehuajó",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.diarionoticiaspehuajo.com/rss",
-        "url": "https://www.diarionoticiaspehuajo.com/2026-12-01/trigo-en-chacabuco-don-florencio-mostro-los-pasos-para-achicar-una-brecha-de-rinde-del-40-44067/",
-        "canonical_url": "https://diarionoticiaspehuajo.com/2026-12-01/trigo-en-chacabuco-don-florencio-mostro-los-pasos-para-achicar-una-brecha-de-rinde-del-40-44067",
-        "titulo": "Trigo: en Chacabuco, Don Florencio mostró los pasos para achicar una brecha de rinde del 40%",
-        "titulo_norm": "trigo en chacabuco don florencio mostro los pasos para achicar una brecha de rinde del 40",
-        "descripcion": "En su tradicional jornada DONMARIOMÁS de Trigo, especialistas de la marca analizaron el manejo del cultivo, la evolución genética y el impacto de Sembrá Evolución en la inversión y la calidad de las semillas. Además lanzaron 3 nuevas variedades.",
-        "imagen_url": "https://www.diarionoticiaspehuajo.com//adjuntos/1600/dpehua/2026/12/donmariotrigo-0843111196.jpg",
-        "autor": "",
-        "publicado": "2026-12-25T08:02-03:00",
-        "capturado": "2026-12-25T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "8c8997ddca2d3995",
-        "localidad_medio": "Pehuajo"
-      },
-      "grupo": [
-        {
-          "id": "986c64aeafc7",
-          "fuente": "Diario Noticias Pehuajó",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.diarionoticiaspehuajo.com/rss",
-          "url": "https://www.diarionoticiaspehuajo.com/2026-12-01/trigo-en-chacabuco-don-florencio-mostro-los-pasos-para-achicar-una-brecha-de-rinde-del-40-44067/",
-          "canonical_url": "https://diarionoticiaspehuajo.com/2026-12-01/trigo-en-chacabuco-don-florencio-mostro-los-pasos-para-achicar-una-brecha-de-rinde-del-40-44067",
-          "titulo": "Trigo: en Chacabuco, Don Florencio mostró los pasos para achicar una brecha de rinde del 40%",
-          "titulo_norm": "trigo en chacabuco don florencio mostro los pasos para achicar una brecha de rinde del 40",
-          "descripcion": "En su tradicional jornada DONMARIOMÁS de Trigo, especialistas de la marca analizaron el manejo del cultivo, la evolución genética y el impacto de Sembrá Evolución en la inversión y la calidad de las semillas. Además lanzaron 3 nuevas variedades.",
-          "imagen_url": "https://www.diarionoticiaspehuajo.com//adjuntos/1600/dpehua/2026/12/donmariotrigo-0843111196.jpg",
-          "autor": "",
-          "publicado": "2026-12-25T08:02-03:00",
-          "capturado": "2026-12-25T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "8c8997ddca2d3995",
-          "localidad_medio": "Pehuajo"
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 15,
-        "cercania_pba": 20,
-        "interes_productores": 15,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 76,
-        "commercial_score": 65,
-        "subtema": "agro",
-        "tema": "trigo chacabuco",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Pasa en Chacabuco, toca de cerca a los productores de la zona y habla de manejo de trigo.",
-        "tema_doc": "campana",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": true,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 3.6
-      },
-      "cuando": "2026-12-25T10:10-03:00"
-    },
-    {
-      "id": "2e1c82f7b62a",
-      "rep": {
-        "id": "2e1c82f7b62a",
-        "fuente": "El Regional Digital",
-        "tipo_fuente": "medio",
-        "source_url": "https://elregionaldigital.com.ar/feed/",
-        "url": "https://elregionaldigital.com.ar/los-cultivos-de-gruesa-se-desarrollan-en-una-buena-condicion-hidrica/",
-        "canonical_url": "https://elregionaldigital.com.ar/los-cultivos-de-gruesa-se-desarrollan-en-una-buena-condicion-hidrica",
-        "titulo": "Los cultivos de gruesa se desarrollan en una buena condición hidrica",
-        "titulo_norm": "los cultivos de gruesa se desarrollan en una buena condicion hidrica",
-        "descripcion": "La siembra de soja a nivel nacional alcanza el 71 % de las 17 MHa proyectadas para la campaña 2026/27. La condición de cultivo se muestra de Normal a Excelente mejora, mientras que el 93 % del área presenta una condición hídrica Adecuada a Óptima, aunque persisten excesos en sectores de Córdoba, Santa Fe, Entre Ríos y",
-        "imagen_url": "",
-        "autor": "ciri340043",
-        "publicado": "2026-12-25T08:31-03:00",
-        "capturado": "2026-12-25T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "4bd7b72d6be9b473",
-        "localidad_medio": "9 de Julio"
-      },
-      "grupo": [
-        {
-          "id": "2e1c82f7b62a",
-          "fuente": "El Regional Digital",
-          "tipo_fuente": "medio",
-          "source_url": "https://elregionaldigital.com.ar/feed/",
-          "url": "https://elregionaldigital.com.ar/los-cultivos-de-gruesa-se-desarrollan-en-una-buena-condicion-hidrica/",
-          "canonical_url": "https://elregionaldigital.com.ar/los-cultivos-de-gruesa-se-desarrollan-en-una-buena-condicion-hidrica",
-          "titulo": "Los cultivos de gruesa se desarrollan en una buena condición hidrica",
-          "titulo_norm": "los cultivos de gruesa se desarrollan en una buena condicion hidrica",
-          "descripcion": "La siembra de soja a nivel nacional alcanza el 71 % de las 17 MHa proyectadas para la campaña 2026/27. La condición de cultivo se muestra de Normal a Excelente mejora, mientras que el 93 % del área presenta una condición hídrica Adecuada a Óptima, aunque persisten excesos en sectores de Córdoba, Santa Fe, Entre Ríos y",
-          "imagen_url": "",
-          "autor": "ciri340043",
-          "publicado": "2026-12-25T08:31-03:00",
-          "capturado": "2026-12-25T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "4bd7b72d6be9b473",
-          "localidad_medio": "9 de Julio"
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 63,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "estado hídrico cultivos",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Informe sobre el estado de los cultivos y agua en el suelo, útil para la campaña gruesa.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 7.1
+        "aprendido": 0.7
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -32718,7 +32838,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 11.2
+        "aprendido": 9.9
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -32787,7 +32907,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": true,
-        "aprendido": 1.7
+        "aprendido": -2.6
       },
       "cuando": "2026-12-25T07:00-03:00"
     },
@@ -32856,7 +32976,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 0.0
+        "aprendido": -2.7
       },
       "cuando": "2026-12-25T07:00-03:00"
     },
@@ -32925,7 +33045,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 1.1
+        "aprendido": -0.1
       },
       "cuando": "2026-12-25T07:00-03:00"
     },
@@ -32998,7 +33118,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -2.1
+        "aprendido": -5.6
       },
       "cuando": "2026-12-25T07:00-03:00"
     },
@@ -33071,7 +33191,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": true,
-        "aprendido": 4.3
+        "aprendido": -0.1
       },
       "cuando": "2026-12-24T19:40-03:00"
     },
@@ -33144,7 +33264,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 11.9
+        "aprendido": 10.7
       },
       "cuando": "2026-12-24T17:45-03:00"
     },
@@ -33217,7 +33337,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 3.6
+        "aprendido": 6.4
       },
       "cuando": "2026-12-24T17:45-03:00"
     },
@@ -33290,7 +33410,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 7.8
+        "aprendido": 6.1
       },
       "cuando": "2026-12-24T12:05-03:00"
     },
@@ -33359,7 +33479,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 10.5
+        "aprendido": 10.9
       },
       "cuando": "2026-12-24T12:05-03:00"
     },
@@ -33428,7 +33548,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 10.2
+        "aprendido": 9.6
       },
       "cuando": "2026-12-24T12:05-03:00"
     },
@@ -33501,7 +33621,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 5.4
+        "aprendido": 4.7
       },
       "cuando": "2026-12-24T10:10-03:00"
     },
@@ -33574,7 +33694,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 10.5
+        "aprendido": 9.0
       },
       "cuando": "2026-12-24T10:10-03:00"
     },
@@ -33643,7 +33763,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -1.8
+        "aprendido": -4.1
       },
       "cuando": "2026-12-24T10:10-03:00"
     },
@@ -33716,7 +33836,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 1.4
+        "aprendido": 4.1
       },
       "cuando": "2026-12-24T10:10-03:00"
     },
@@ -33858,7 +33978,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 7.1
+        "aprendido": 8.3
       },
       "cuando": "2026-12-24T07:00-03:00"
     },
@@ -33931,13 +34051,13 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 1.4
+        "aprendido": 4.1
       },
       "cuando": "2026-12-24T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-25T16:41:55-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-25T17:50:41-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-12-17T18:00:00-03:00": {
       "bloque": "prueba",
@@ -43836,7 +43956,11 @@
     "23d1906aff01": "2026-12-25T12:05",
     "e035b465b1f9": "2026-12-25T12:05",
     "cc36bf9da30e": "2026-12-25T12:05",
-    "2689de378dfa": "2026-12-25T14:01"
+    "2689de378dfa": "2026-12-25T14:01",
+    "f7703b346cca": "2026-12-25T17:45",
+    "93e165964aeb": "2026-12-25T17:45",
+    "592d0537293c": "2026-12-25T17:45",
+    "e63704e7daae": "2026-12-25T17:45"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
