@@ -24115,6 +24115,70 @@
         60,
         76
       ]
+    },
+    "24dd188368c1c346": {
+      "conversacion": 5,
+      "historia_concreta": 10,
+      "cercania_pba": 0,
+      "interes_productores": 4,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 29,
+      "commercial_score": 15,
+      "subtema": "agro",
+      "tema": "mandioca",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un problema real de Misiones que no le mueve la aguja al productor de Chivilcoy.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "29eb7690230e8ed4": {
+      "conversacion": 2,
+      "historia_concreta": 2,
+      "cercania_pba": 0,
+      "interes_productores": 3,
+      "impacto_economico": 2,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 14,
+      "commercial_score": 10,
+      "subtema": "agro",
+      "tema": "subsidios ee.uu.",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Una ley de Estados Unidos y reclamos generales que quedan lejos de la realidad local.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "8d3da2b65ccd271a": {
+      "conversacion": 9,
+      "historia_concreta": 15,
+      "cercania_pba": 0,
+      "interes_productores": 6,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 42,
+      "commercial_score": 25,
+      "subtema": "agro",
+      "tema": "uvas mendoza",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Tiene números concretos de pérdidas pero pasa en Mendoza, muy lejos de la zona.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        42,
+        40
+      ]
     }
   },
   "indice": {
@@ -25704,7 +25768,12 @@
       "https://bichosdecampo.com/pensada-hace-treinta-anos-en-otro-pais-milkaut-del-noa-anuncio-el-despido-de-30-trabajadores-porque-cesara-la-actividad-lechera-en-catamarca-y-ahora-producira-solo-carne": "2026-12-25",
       "https://clarin.com/rural/trigo-nueva-campana-mejora-nivel-proteina-mantiene-debajo-promedio-mantiene-dificultades-peso-hectolitrico_0_TjjwpAxJb0.html": "2026-12-25",
       "https://agroempresario.com/publicacion/125107/productos-veterinarios-la-justicia-freno-el-registro-por-equivalencia-de-senasa": "2026-12-25",
-      "https://agroempresario.com/publicacion/125100/mercados-de-carbono-ya-es-ley-y-el-agro-apuesta-a-un-negocio-sin-retenciones": "2026-12-25"
+      "https://agroempresario.com/publicacion/125100/mercados-de-carbono-ya-es-ley-y-el-agro-apuesta-a-un-negocio-sin-retenciones": "2026-12-25",
+      "https://agroempresario.com/publicacion/125112/mandioca-tras-la-baja-del-iva-el-sector-sufre-importaciones-y-menor-cosecha": "2026-12-25",
+      "https://agroempresario.com/publicacion/125111/farm-bill-estados-unidos-refuerza-el-apoyo-a-sus-productores-y-el-agro-compara": "2026-12-25",
+      "https://agroempresario.com/publicacion/125110/entre-rios-nacion-homologo-la-emergencia-para-ganaderos-y-apicultores-islenos": "2026-12-25",
+      "https://agroempresario.com/publicacion/125109/aceiteros-industria-y-gremios-cerraron-la-paritaria-2027-con-un-10-inicial": "2026-12-25",
+      "https://agroempresario.com/publicacion/125108/uvas-en-rojo-en-el-valle-de-uco-cada-hectarea-de-vinedo-pierde-casi-3-millones": "2026-12-25"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -27292,7 +27361,12 @@
       "pensada hace treinta anos en otro pais milkaut del noa anuncio el despido de 30 trabajadores porque cesara la actividad lechera en catamarca y ahora producira solo carne": "2026-12-25",
       "el trigo de la nueva campana mejora su nivel de proteina aunque se mantiene por debajo del promedio y mantiene dificultades con el peso hectolitrico": "2026-12-25",
       "productos veterinarios la justicia freno el registro por equivalencia de senasa": "2026-12-25",
-      "mercados de carbono ya es ley y el agro apuesta a un negocio sin retenciones": "2026-12-25"
+      "mercados de carbono ya es ley y el agro apuesta a un negocio sin retenciones": "2026-12-25",
+      "mandioca tras la baja del iva el sector sufre importaciones y menor cosecha": "2026-12-25",
+      "farm bill estados unidos refuerza el apoyo a sus productores y el agro compara": "2026-12-25",
+      "entre rios nacion homologo la emergencia para ganaderos y apicultores islenos": "2026-12-25",
+      "aceiteros industria y gremios cerraron la paritaria 2027 con un 10 inicial": "2026-12-25",
+      "uvas en rojo en el valle de uco cada hectarea de vinedo pierde casi 3 millones": "2026-12-25"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -28880,7 +28954,12 @@
       "08fb052791854e43": "2026-12-25",
       "af39239a7d532f45": "2026-12-25",
       "716e6fd78a1a72e3": "2026-12-25",
-      "d0269d0e22975fee": "2026-12-25"
+      "d0269d0e22975fee": "2026-12-25",
+      "24dd188368c1c346": "2026-12-25",
+      "29eb7690230e8ed4": "2026-12-25",
+      "3cd19408a298cf3a": "2026-12-25",
+      "2f415e8e5e99eaca": "2026-12-25",
+      "8d3da2b65ccd271a": "2026-12-25"
     }
   },
   "elegidas": [
@@ -31524,6 +31603,63 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_3e2a50bde4f0_portada.jpg"
+    },
+    {
+      "id": "96632f545db6",
+      "cuando": "2026-12-25T14:01-03:00",
+      "titulo_original": "Eugenia Fuentes, mujer domadora y agradecida de por vida con los caballos, enseña los secretos de la doma racional y cuenta qué hace falta para que el animal “vaya a la guerra” por uno",
+      "descripcion": "“Cuando empecé fue difícil. No era común querer ser domadora mujer, y menos de doma racional, que recién estaba empezando, aunque todas las complicaciones me hicieron fuerte. Pasé por momentos difíciles, me sentía perdida, pero cuando encontré la senda supe que era por ahí, y hoy puedo decir que no ",
+      "fuente": "Bichos de Campo",
+      "url": "https://bichosdecampo.com/eugenia-fuentes-mujer-domadora-y-agradecida-de-por-vida-con-los-caballos-ensena-los-secretos-de-la-doma-racional-y-cuenta-que-hace-falta-para-que-el-animal-vaya-a-la-guerra-por-uno/",
+      "titular": "María Eugenia Fuentes enseña los secretos de la doma racional equina",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 16,
+        "cercania_pba": 15,
+        "interes_productores": 14,
+        "impacto_economico": 2,
+        "cercania_argentina": 5,
+        "potencial_reel": 5,
+        "ai_score": 75,
+        "commercial_score": 65,
+        "subtema": "ganaderia",
+        "tema": "doma racional",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Una historia humana y de oficio rural con caballos que genera mucha empatía y lectura en los pueblos.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 4.2
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-25T14:00:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "823ae43a-985b-4b96-aafa-fbcf8afdbe70",
+          "slug": "la-historia-de-maria-eugenia-fuentes-y-su-camino-en-la-doma-4f7fdb",
+          "url": "https://www.diariolacampaña.com.ar/n/la-historia-de-maria-eugenia-fuentes-y-su-camino-en-la-doma-4f7fdb",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18153464902569432",
+          "diapositivas": 5
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_96632f545db6_portada.jpg"
     }
   ],
   "pendientes": [
@@ -31597,75 +31733,6 @@
         "suceso": false,
         "empresa_agro": false,
         "aprendido": 2.3
-      },
-      "cuando": "2026-12-25T12:05-03:00"
-    },
-    {
-      "id": "e035b465b1f9",
-      "rep": {
-        "id": "e035b465b1f9",
-        "fuente": "Clarín Rural",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.clarin.com/rss/rural/",
-        "url": "https://www.clarin.com/rural/trigo-nueva-campana-mejora-nivel-proteina-mantiene-debajo-promedio-mantiene-dificultades-peso-hectolitrico_0_TjjwpAxJb0.html",
-        "canonical_url": "https://clarin.com/rural/trigo-nueva-campana-mejora-nivel-proteina-mantiene-debajo-promedio-mantiene-dificultades-peso-hectolitrico_0_TjjwpAxJb0.html",
-        "titulo": "El trigo de la nueva campaña mejora su nivel de proteína, aunque se mantiene por debajo del promedio y mantiene dificultades con el peso hectolítrico",
-        "titulo_norm": "el trigo de la nueva campana mejora su nivel de proteina aunque se mantiene por debajo del promedio y mantiene dificultades con el peso hectolitrico",
-        "descripcion": "Con un promedio de proteína del 10,2%, por encima del 9,5% registrado en la campaña anterior, el trigo 2026/27 muestra una recuperación parcial de su calidad en la región central. Sin embargo, el peso hectolítrico cayó a 75,7 kg/hl, uno de los registros más bajos de los últimos 29 años.",
-        "imagen_url": "https://www.clarin.com/img/2026/12/17/sbOELKQbU_1200x630__1.jpg",
-        "autor": "Clarin.com - Home",
-        "publicado": "2026-12-25T07:52-03:00",
-        "capturado": "2026-12-25T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "af39239a7d532f45",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "e035b465b1f9",
-          "fuente": "Clarín Rural",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.clarin.com/rss/rural/",
-          "url": "https://www.clarin.com/rural/trigo-nueva-campana-mejora-nivel-proteina-mantiene-debajo-promedio-mantiene-dificultades-peso-hectolitrico_0_TjjwpAxJb0.html",
-          "canonical_url": "https://clarin.com/rural/trigo-nueva-campana-mejora-nivel-proteina-mantiene-debajo-promedio-mantiene-dificultades-peso-hectolitrico_0_TjjwpAxJb0.html",
-          "titulo": "El trigo de la nueva campaña mejora su nivel de proteína, aunque se mantiene por debajo del promedio y mantiene dificultades con el peso hectolítrico",
-          "titulo_norm": "el trigo de la nueva campana mejora su nivel de proteina aunque se mantiene por debajo del promedio y mantiene dificultades con el peso hectolitrico",
-          "descripcion": "Con un promedio de proteína del 10,2%, por encima del 9,5% registrado en la campaña anterior, el trigo 2026/27 muestra una recuperación parcial de su calidad en la región central. Sin embargo, el peso hectolítrico cayó a 75,7 kg/hl, uno de los registros más bajos de los últimos 29 años.",
-          "imagen_url": "https://www.clarin.com/img/2026/12/17/sbOELKQbU_1200x630__1.jpg",
-          "autor": "Clarin.com - Home",
-          "publicado": "2026-12-25T07:52-03:00",
-          "capturado": "2026-12-25T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "af39239a7d532f45",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 63,
-        "commercial_score": 55,
-        "subtema": "agro",
-        "tema": "trigo",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Datos de calidad de la nueva campaña de trigo en la región central, útil para productores trigueros.",
-        "tema_doc": "campana",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 8.5
       },
       "cuando": "2026-12-25T12:05-03:00"
     },
@@ -31954,75 +32021,6 @@
         "suceso": false,
         "empresa_agro": false,
         "aprendido": 2.9
-      },
-      "cuando": "2026-12-25T10:10-03:00"
-    },
-    {
-      "id": "b58e929af42b",
-      "rep": {
-        "id": "b58e929af42b",
-        "fuente": "Agroempresario",
-        "tipo_fuente": "medio",
-        "source_url": "https://agroempresario.com/news-sitemap.xml/",
-        "url": "https://agroempresario.com/publicacion/125067/sancor-la-venta-de-sus-seis-plantas-y-sus-marcas-pasa-para-2027/",
-        "canonical_url": "https://agroempresario.com/publicacion/125067/sancor-la-venta-de-sus-seis-plantas-y-sus-marcas-pasa-para-2027",
-        "titulo": "SanCor: la venta de sus seis plantas y sus marcas pasa para 2027",
-        "titulo_norm": "sancor la venta de sus seis plantas y sus marcas pasa para 2027",
-        "descripcion": "La láctea cooperativa termina el año en quiebra, con activos valuados en US$52,1 millones que podrían licitarse entre enero y febrero",
-        "imagen_url": "https://cdn.agroempresario.com/images/posts/bb042de03d5b034114b1726baed539bc799285ec331f5c18_840.jpg",
-        "autor": "",
-        "publicado": "2026-12-25T06:30-03:00",
-        "capturado": "2026-12-25T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "84ee8704fdf02347",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "b58e929af42b",
-          "fuente": "Agroempresario",
-          "tipo_fuente": "medio",
-          "source_url": "https://agroempresario.com/news-sitemap.xml/",
-          "url": "https://agroempresario.com/publicacion/125067/sancor-la-venta-de-sus-seis-plantas-y-sus-marcas-pasa-para-2027/",
-          "canonical_url": "https://agroempresario.com/publicacion/125067/sancor-la-venta-de-sus-seis-plantas-y-sus-marcas-pasa-para-2027",
-          "titulo": "SanCor: la venta de sus seis plantas y sus marcas pasa para 2027",
-          "titulo_norm": "sancor la venta de sus seis plantas y sus marcas pasa para 2027",
-          "descripcion": "La láctea cooperativa termina el año en quiebra, con activos valuados en US$52,1 millones que podrían licitarse entre enero y febrero",
-          "imagen_url": "https://cdn.agroempresario.com/images/posts/bb042de03d5b034114b1726baed539bc799285ec331f5c18_840.jpg",
-          "autor": "",
-          "publicado": "2026-12-25T06:30-03:00",
-          "capturado": "2026-12-25T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "84ee8704fdf02347",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 15,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 71,
-        "commercial_score": 75,
-        "subtema": "empresas",
-        "tema": "sancor",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Afecta a toda la lechería nacional y toca a una cooperativa emblemática.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": true,
-        "aprendido": 6.8
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -33151,75 +33149,6 @@
       "cuando": "2026-12-24T17:45-03:00"
     },
     {
-      "id": "96632f545db6",
-      "rep": {
-        "id": "96632f545db6",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/eugenia-fuentes-mujer-domadora-y-agradecida-de-por-vida-con-los-caballos-ensena-los-secretos-de-la-doma-racional-y-cuenta-que-hace-falta-para-que-el-animal-vaya-a-la-guerra-por-uno/",
-        "canonical_url": "https://bichosdecampo.com/eugenia-fuentes-mujer-domadora-y-agradecida-de-por-vida-con-los-caballos-ensena-los-secretos-de-la-doma-racional-y-cuenta-que-hace-falta-para-que-el-animal-vaya-a-la-guerra-por-uno",
-        "titulo": "Eugenia Fuentes, mujer domadora y agradecida de por vida con los caballos, enseña los secretos de la doma racional y cuenta qué hace falta para que el animal “vaya a la guerra” por uno",
-        "titulo_norm": "eugenia fuentes mujer domadora y agradecida de por vida con los caballos ensena los secretos de la doma racional y cuenta que hace falta para que el animal vaya a la guerra por uno",
-        "descripcion": "“Cuando empecé fue difícil. No era común querer ser domadora mujer, y menos de doma racional, que recién estaba empezando, aunque todas las complicaciones me hicieron fuerte. Pasé por momentos difíciles, me sentía perdida, pero cuando encontré la senda supe que era por ahí, y hoy puedo decir que no lo hago para demostrar que […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/EUGENIA-CABALLO01.jpg",
-        "autor": "Juan I. Martínez Dodda",
-        "publicado": "2026-12-24T15:13-03:00",
-        "capturado": "2026-12-24T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "02cf60ff01cc818a",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "96632f545db6",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/eugenia-fuentes-mujer-domadora-y-agradecida-de-por-vida-con-los-caballos-ensena-los-secretos-de-la-doma-racional-y-cuenta-que-hace-falta-para-que-el-animal-vaya-a-la-guerra-por-uno/",
-          "canonical_url": "https://bichosdecampo.com/eugenia-fuentes-mujer-domadora-y-agradecida-de-por-vida-con-los-caballos-ensena-los-secretos-de-la-doma-racional-y-cuenta-que-hace-falta-para-que-el-animal-vaya-a-la-guerra-por-uno",
-          "titulo": "Eugenia Fuentes, mujer domadora y agradecida de por vida con los caballos, enseña los secretos de la doma racional y cuenta qué hace falta para que el animal “vaya a la guerra” por uno",
-          "titulo_norm": "eugenia fuentes mujer domadora y agradecida de por vida con los caballos ensena los secretos de la doma racional y cuenta que hace falta para que el animal vaya a la guerra por uno",
-          "descripcion": "“Cuando empecé fue difícil. No era común querer ser domadora mujer, y menos de doma racional, que recién estaba empezando, aunque todas las complicaciones me hicieron fuerte. Pasé por momentos difíciles, me sentía perdida, pero cuando encontré la senda supe que era por ahí, y hoy puedo decir que no lo hago para demostrar que […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/EUGENIA-CABALLO01.jpg",
-          "autor": "Juan I. Martínez Dodda",
-          "publicado": "2026-12-24T15:13-03:00",
-          "capturado": "2026-12-24T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "02cf60ff01cc818a",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 16,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 2,
-        "cercania_argentina": 5,
-        "potencial_reel": 5,
-        "ai_score": 75,
-        "commercial_score": 65,
-        "subtema": "ganaderia",
-        "tema": "doma racional",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Una historia humana y de oficio rural con caballos que genera mucha empatía y lectura en los pueblos.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 4.2
-      },
-      "cuando": "2026-12-24T17:45-03:00"
-    },
-    {
       "id": "feb229b9a78a",
       "rep": {
         "id": "feb229b9a78a",
@@ -34007,8 +33936,8 @@
       "cuando": "2026-12-24T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-25T14:01:33-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-25T14:11:29-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-12-17T15:00:00-03:00": {
       "bloque": "prueba",
@@ -43930,7 +43859,8 @@
     "7b742c1525f6": "2026-12-25T12:05",
     "23d1906aff01": "2026-12-25T12:05",
     "e035b465b1f9": "2026-12-25T12:05",
-    "cc36bf9da30e": "2026-12-25T12:05"
+    "cc36bf9da30e": "2026-12-25T12:05",
+    "2689de378dfa": "2026-12-25T14:01"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
