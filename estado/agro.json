@@ -23843,6 +23843,90 @@
       "urgente": true,
       "potencial_carrusel": 7,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "d1d36eef1a7c9c77": {
+      "conversacion": 5,
+      "historia_concreta": 15,
+      "cercania_pba": 0,
+      "interes_productores": 5,
+      "impacto_economico": 5,
+      "cercania_argentina": 1,
+      "potencial_reel": 0,
+      "ai_score": 31,
+      "commercial_score": 10,
+      "subtema": "maquinaria",
+      "tema": "daedong kioti",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Es una empresa global de tractores con problemas financieros, pero queda lejos del productor local.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "1cab11df1212264c": {
+      "conversacion": 2,
+      "historia_concreta": 10,
+      "cercania_pba": 0,
+      "interes_productores": 2,
+      "impacto_economico": 3,
+      "cercania_argentina": 0,
+      "potencial_reel": 0,
+      "ai_score": 17,
+      "commercial_score": 5,
+      "subtema": "empresas",
+      "tema": "frigoríficos uruguay",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Pasa en Uruguay, no afecta directamente al productor de Chivilcoy ni a la región.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "7c226cb5feb54acd": {
+      "conversacion": 5,
+      "historia_concreta": 8,
+      "cercania_pba": 8,
+      "interes_productores": 8,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 40,
+      "commercial_score": 25,
+      "subtema": "mercados",
+      "tema": "girasol",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Informe del USDA sobre girasol argentino, dato internacional que impacta en precios pero sin anclaje local fuerte.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        40,
+        38
+      ]
+    },
+    "db5b314a19b290e4": {
+      "conversacion": 22,
+      "historia_concreta": 20,
+      "cercania_pba": 15,
+      "interes_productores": 12,
+      "impacto_economico": 10,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 86,
+      "commercial_score": 40,
+      "subtema": "empresas",
+      "tema": "granja tres arroyos",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es la mayor avícola del país con concurso millonario y crisis laboral, un tema pesado que genera impacto.",
+      "tema_doc": "costos",
+      "urgente": false,
+      "potencial_carrusel": 7,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -25414,7 +25498,11 @@
       "https://bichosdecampo.com/navidad-con-seguidilla-de-alertas-naranja-y-lluvias-torrenciales-en-zonas-que-ya-estan-saturadas": "2026-12-24",
       "https://bichosdecampo.com/pesimismo-empedernido-los-fondos-agricolas-siguen-apostando-fuerte-contra-el-maiz-en-chicago": "2026-12-24",
       "https://bichosdecampo.com/te-presentamos-todos-los-ganadores-de-la-estatuilla-curabicheras-2026-para-premiar-los-personajes-y-hechos-mas-destacables-en-el-sector-agropecuario-de-este-ano": "2026-12-24",
-      "https://agroempresario.com/publicacion/125054/aftosa-mas-de-6500-veterinarios-privados-vacunaran-a-partir-de-2027": "2026-12-24"
+      "https://agroempresario.com/publicacion/125054/aftosa-mas-de-6500-veterinarios-privados-vacunaran-a-partir-de-2027": "2026-12-24",
+      "https://maquinac.com/2026/12/daedong-fabricante-de-los-tractores-kioti-pidio-la-convocatoria-de-acreedores": "2026-12-24",
+      "https://agroempresario.com/publicacion/125061/uruguay-paro-en-los-frigorificos-en-navidad-y-sin-faena-de-feedlot-en-enero": "2026-12-24",
+      "https://agroempresario.com/publicacion/125060/girasol-el-usda-recorta-la-cosecha-argentina-y-el-aceite-pierde-precio": "2026-12-24",
+      "https://agroempresario.com/publicacion/125056/granja-tres-arroyos-el-concurso-avanza-con-una-deuda-de-529-149-millones": "2026-12-24"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -26984,7 +27072,11 @@
       "navidad con seguidilla de alertas naranja y lluvias torrenciales en zonas que ya estan saturadas": "2026-12-24",
       "pesimismo empedernido los fondos agricolas siguen apostando fuerte contra el maiz en chicago": "2026-12-24",
       "te presentamos todos los ganadores de la estatuilla curabicheras 2026 para premiar los personajes y hechos mas destacables en el sector agropecuario de este ano": "2026-12-24",
-      "aftosa mas de 6500 veterinarios privados vacunaran a partir de 2027": "2026-12-24"
+      "aftosa mas de 6500 veterinarios privados vacunaran a partir de 2027": "2026-12-24",
+      "daedong fabricante de los tractores kioti pidio la convocatoria de acreedores": "2026-12-24",
+      "uruguay paro en los frigorificos en navidad y sin faena de feedlot en enero": "2026-12-24",
+      "girasol el usda recorta la cosecha argentina y el aceite pierde precio": "2026-12-24",
+      "granja tres arroyos el concurso avanza con una deuda de 529 149 millones": "2026-12-24"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -28554,66 +28646,14 @@
       "4794d7723be5f0c4": "2026-12-24",
       "7070100bc8d1fb53": "2026-12-24",
       "c3d714356896ee39": "2026-12-24",
-      "43f13ba30c4f065c": "2026-12-24"
+      "43f13ba30c4f065c": "2026-12-24",
+      "d1d36eef1a7c9c77": "2026-12-24",
+      "1cab11df1212264c": "2026-12-24",
+      "7c226cb5feb54acd": "2026-12-24",
+      "db5b314a19b290e4": "2026-12-24"
     }
   },
   "elegidas": [
-    {
-      "id": "46090e014059",
-      "cuando": "2026-12-16T21:35-03:00",
-      "titulo_original": "El Niño: el verano comenzará con fuertes tormentas, de más de 100 milímetros, y temperaturas de hasta 40°C",
-      "descripcion": "La Bolsa de Cereales de Buenos Aires anticipó importantes lluvias en distintas zonas de la región pampeana; hacia fin de año se espera el ingreso de un nuevo frente",
-      "fuente": "LA NACION Campo",
-      "url": "https://www.lanacion.com.ar/economia/campo/el-nino-el-verano-comenzara-con-fuertes-tormentas-de-mas-de-100-milimetros-y-temperaturas-de-hasta-nid16122026/",
-      "titular": "Lluvias de hasta 150 milímetros y calor extremo recibirán el verano",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 15,
-        "cercania_pba": 20,
-        "interes_productores": 15,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 90,
-        "commercial_score": 85,
-        "subtema": "agro",
-        "tema": "clima tormentas",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Alerta de tormentas fuertes y calor extremo en la región pampeana que preocupa a productores.",
-        "tema_doc": "clima",
-        "urgente": true,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-16T21:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "cdabcc6f-6c9a-48f8-b98a-f29e07f52d5a",
-          "slug": "el-verano-arranca-con-tormentas-de-hasta-150-milimetros-y-56a01b",
-          "url": "https://www.diariolacampaña.com.ar/n/el-verano-arranca-con-tormentas-de-hasta-150-milimetros-y-56a01b",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "17919295713493211",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_46090e014059_portada.jpg"
-    },
     {
       "id": "1cb5246fcc3e",
       "cuando": "2026-12-17T07:00-03:00",
@@ -31304,9 +31344,135 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_cf0f48d02b72_portada.jpg"
+    },
+    {
+      "id": "407660acf8fe",
+      "cuando": "2026-12-24T21:35-03:00",
+      "titulo_original": "Los excesos hídricos provocan el mayor atraso en la siembra de soja de segunda en cinco años",
+      "descripcion": "Todavía resta sembrar el 42% de la superficie de soja de segunda prevista en la región núcleo. Los técnicos advierten sobre posibles pérdidas de rendimiento por las demoras. Faltan cosechar 320.000 hectáreas de trigo",
+      "fuente": "Agroclave (La Capital)",
+      "url": "https://www.lacapital.com.ar/agro/los-excesos-hidricos-provocan-el-mayor-atraso-la-siembra-soja-segunda-cinco-anos-n10299392.html",
+      "titular": "Soja de segunda sufre el mayor atraso en cinco años por excesos",
+      "volanta": "Agricultura",
+      "score": {
+        "conversacion": 22,
+        "historia_concreta": 18,
+        "cercania_pba": 20,
+        "interes_productores": 15,
+        "impacto_economico": 9,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 92,
+        "commercial_score": 85,
+        "subtema": "agro",
+        "tema": "soja de segunda",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Atraso récord en siembra por excesos hídricos en la región núcleo; le pega directo al bolsillo del productor local.",
+        "tema_doc": "campana",
+        "urgente": true,
+        "potencial_carrusel": 9,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": -10.3
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-24T21:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "104a52f7-fb48-41c8-a8cc-edd6dd75a2ee",
+          "slug": "soja-de-segunda-sufre-el-mayor-atraso-en-cinco-anos-por-excesos-f00733",
+          "url": "https://www.diariolacampaña.com.ar/n/soja-de-segunda-sufre-el-mayor-atraso-en-cinco-anos-por-excesos-f00733",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18132567712903625",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_407660acf8fe_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "dfd9ead1ef75",
+      "rep": {
+        "id": "dfd9ead1ef75",
+        "fuente": "Agroempresario",
+        "tipo_fuente": "medio",
+        "source_url": "https://agroempresario.com/news-sitemap.xml/",
+        "url": "https://agroempresario.com/publicacion/125056/granja-tres-arroyos-el-concurso-avanza-con-una-deuda-de-529-149-millones/",
+        "canonical_url": "https://agroempresario.com/publicacion/125056/granja-tres-arroyos-el-concurso-avanza-con-una-deuda-de-529-149-millones",
+        "titulo": "Granja Tres Arroyos: el concurso avanza con una deuda de $529.149 millones",
+        "titulo_norm": "granja tres arroyos el concurso avanza con una deuda de 529 149 millones",
+        "descripcion": "La mayor avícola del país formalizó su concurso preventivo con más de 4800 acreedores, entre ellos Bunge como principal acreedor quirografario, y una fuerte crisis laboral",
+        "imagen_url": "https://cdn.agroempresario.com/images/posts/81f6cd8faeb4ded720945321a0dc130d8676046bce2e3b97_840.jpg",
+        "autor": "",
+        "publicado": "2026-12-24T17:00-03:00",
+        "capturado": "2026-12-24T21:35-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "db5b314a19b290e4",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "dfd9ead1ef75",
+          "fuente": "Agroempresario",
+          "tipo_fuente": "medio",
+          "source_url": "https://agroempresario.com/news-sitemap.xml/",
+          "url": "https://agroempresario.com/publicacion/125056/granja-tres-arroyos-el-concurso-avanza-con-una-deuda-de-529-149-millones/",
+          "canonical_url": "https://agroempresario.com/publicacion/125056/granja-tres-arroyos-el-concurso-avanza-con-una-deuda-de-529-149-millones",
+          "titulo": "Granja Tres Arroyos: el concurso avanza con una deuda de $529.149 millones",
+          "titulo_norm": "granja tres arroyos el concurso avanza con una deuda de 529 149 millones",
+          "descripcion": "La mayor avícola del país formalizó su concurso preventivo con más de 4800 acreedores, entre ellos Bunge como principal acreedor quirografario, y una fuerte crisis laboral",
+          "imagen_url": "https://cdn.agroempresario.com/images/posts/81f6cd8faeb4ded720945321a0dc130d8676046bce2e3b97_840.jpg",
+          "autor": "",
+          "publicado": "2026-12-24T17:00-03:00",
+          "capturado": "2026-12-24T21:35-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "db5b314a19b290e4",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 22,
+        "historia_concreta": 20,
+        "cercania_pba": 15,
+        "interes_productores": 12,
+        "impacto_economico": 10,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 86,
+        "commercial_score": 40,
+        "subtema": "empresas",
+        "tema": "granja tres arroyos",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Es la mayor avícola del país con concurso millonario y crisis laboral, un tema pesado que genera impacto.",
+        "tema_doc": "costos",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": true,
+        "aprendido": -6.9
+      },
+      "cuando": "2026-12-24T21:35-03:00"
+    },
     {
       "id": "0131bc6bad4d",
       "rep": {
@@ -31596,75 +31762,6 @@
       "cuando": "2026-12-24T17:45-03:00"
     },
     {
-      "id": "407660acf8fe",
-      "rep": {
-        "id": "407660acf8fe",
-        "fuente": "Agroclave (La Capital)",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lacapital.com.ar/sitemap-news.xml",
-        "url": "https://www.lacapital.com.ar/agro/los-excesos-hidricos-provocan-el-mayor-atraso-la-siembra-soja-segunda-cinco-anos-n10299392.html",
-        "canonical_url": "https://lacapital.com.ar/agro/los-excesos-hidricos-provocan-el-mayor-atraso-la-siembra-soja-segunda-cinco-anos-n10299392.html",
-        "titulo": "Los excesos hídricos provocan el mayor atraso en la siembra de soja de segunda en cinco años",
-        "titulo_norm": "los excesos hidricos provocan el mayor atraso en la siembra de soja de segunda en cinco anos",
-        "descripcion": "Todavía resta sembrar el 42% de la superficie de soja de segunda prevista en la región núcleo. Los técnicos advierten sobre posibles pérdidas de rendimiento por las demoras. Faltan cosechar 320.000 hectáreas de trigo",
-        "imagen_url": "https://media.lacapital.com.ar/p/1cbacab0ef2d4d656157196280508335/adjuntos/203/imagenes/103/582/0103582084/1200x675/smart/soja-cultivo.jpg",
-        "autor": "",
-        "publicado": "2026-12-24T17:15-03:00",
-        "capturado": "2026-12-24T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "3178a52f716e0478",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "407660acf8fe",
-          "fuente": "Agroclave (La Capital)",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lacapital.com.ar/sitemap-news.xml",
-          "url": "https://www.lacapital.com.ar/agro/los-excesos-hidricos-provocan-el-mayor-atraso-la-siembra-soja-segunda-cinco-anos-n10299392.html",
-          "canonical_url": "https://lacapital.com.ar/agro/los-excesos-hidricos-provocan-el-mayor-atraso-la-siembra-soja-segunda-cinco-anos-n10299392.html",
-          "titulo": "Los excesos hídricos provocan el mayor atraso en la siembra de soja de segunda en cinco años",
-          "titulo_norm": "los excesos hidricos provocan el mayor atraso en la siembra de soja de segunda en cinco anos",
-          "descripcion": "Todavía resta sembrar el 42% de la superficie de soja de segunda prevista en la región núcleo. Los técnicos advierten sobre posibles pérdidas de rendimiento por las demoras. Faltan cosechar 320.000 hectáreas de trigo",
-          "imagen_url": "https://media.lacapital.com.ar/p/1cbacab0ef2d4d656157196280508335/adjuntos/203/imagenes/103/582/0103582084/1200x675/smart/soja-cultivo.jpg",
-          "autor": "",
-          "publicado": "2026-12-24T17:15-03:00",
-          "capturado": "2026-12-24T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "3178a52f716e0478",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 18,
-        "cercania_pba": 20,
-        "interes_productores": 15,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 92,
-        "commercial_score": 85,
-        "subtema": "agro",
-        "tema": "soja de segunda",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Atraso récord en siembra por excesos hídricos en la región núcleo; le pega directo al bolsillo del productor local.",
-        "tema_doc": "campana",
-        "urgente": true,
-        "potencial_carrusel": 9,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -10.3
-      },
-      "cuando": "2026-12-24T17:45-03:00"
-    },
-    {
       "id": "9898bebc75bb",
       "rep": {
         "id": "9898bebc75bb",
@@ -31729,7 +31826,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 1.1
+        "aprendido": 13.1
       },
       "cuando": "2026-12-24T17:45-03:00"
     },
@@ -34155,7 +34252,7 @@
         "policial_rural": true,
         "suceso": true,
         "empresa_agro": false,
-        "aprendido": 15
+        "aprendido": -3.4
       },
       "cuando": "2026-12-23T12:05-03:00"
     },
@@ -34797,8 +34894,8 @@
       "cuando": "2026-12-23T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-24T21:04:51-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-24T21:41:17-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-12-16T21:45:00-03:00": {
       "dia": "2026-12-16",
@@ -44684,7 +44781,9 @@
     "91d09cafcc17": "2026-12-24T17:45",
     "6817fe577f3b": "2026-12-24T19:40",
     "cf0f48d02b72": "2026-12-24T19:40",
-    "0131bc6bad4d": "2026-12-24T19:40"
+    "0131bc6bad4d": "2026-12-24T19:40",
+    "dfd9ead1ef75": "2026-12-24T21:35",
+    "783dfc81fb7a": "2026-12-24T21:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
