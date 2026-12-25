@@ -24283,6 +24283,74 @@
       "urgente": false,
       "potencial_carrusel": 3,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "3939a41a63582acb": {
+      "conversacion": 9,
+      "historia_concreta": 5,
+      "cercania_pba": 10,
+      "interes_productores": 11,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 48,
+      "commercial_score": 42,
+      "subtema": "agro",
+      "tema": "maíz",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una charla técnica sobre maíz con un influencer del agro, útil pero muy general para el productor de la zona.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        48,
+        48
+      ]
+    },
+    "9f34d6f59776bd70": {
+      "conversacion": 8,
+      "historia_concreta": 3,
+      "cercania_pba": 10,
+      "interes_productores": 10,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 42,
+      "commercial_score": 38,
+      "subtema": "mercados",
+      "tema": "trigo y soja",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Análisis de mercado y precios para trigo y soja, interesa a la hora de comercializar pero carece de un hecho local concreto.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        52,
+        35
+      ]
+    },
+    "cf077485e2f27dcb": {
+      "conversacion": 5,
+      "historia_concreta": 0,
+      "cercania_pba": 0,
+      "interes_productores": 0,
+      "impacto_economico": 0,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 13,
+      "commercial_score": 20,
+      "subtema": "ganaderia",
+      "tema": "parrillas",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una nota de estilo de vida sobre parrillas que no tiene relación directa con la producción agropecuaria de la zona.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -25885,7 +25953,11 @@
       "https://agroempresario.com/publicacion/125124/colonia-ferrari-buenos-aires-se-opone-a-que-el-inta-venda-su-campo-experimental": "2026-12-25",
       "https://agroempresario.com/publicacion/125121/pauny-productores-pampeanos-denuncian-que-pagaron-12-tractores-y-no-los-tienen": "2026-12-25",
       "https://agroempresario.com/publicacion/125120/inta-amba-la-justicia-prorrogo-por-seis-meses-la-cautelar-que-frena-su-cierre": "2026-12-25",
-      "https://agroempresario.com/publicacion/125116/tierra-del-fuego-el-laboratorio-que-custodia-el-estatus-sanitario-ganadero": "2026-12-25"
+      "https://agroempresario.com/publicacion/125116/tierra-del-fuego-el-laboratorio-que-custodia-el-estatus-sanitario-ganadero": "2026-12-25",
+      "https://agrositio.com.ar/canal-agrositio/entrevistas/249961-bumper-crop-y-el-maiz-de-altos-rindes-como-produce-en-sus-campos-de-argentina-y-eeuuen-anos-lluviosos.html": "2026-12-25",
+      "https://agrositio.com.ar/canal-agrositio/entrevistas/249960-este-verano-es-clave-para-vender-trigo-y-soja-que-puede-pasar-con-los-precios-con-sergio-juve-analista.html": "2026-12-25",
+      "https://agrositio.com.ar/noticia/249959-cual-es-la-mejor-parrilla-para-hacer-un-buen-asado-argentino-las-opciones-para-elegir-segun-cada-necesidad.html": "2026-12-25",
+      "https://agroempresario.com/publicacion/125135/formosa-productores-del-norte-pidieron-a-insfran-la-emergencia-agricola-y-vial": "2026-12-25"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -27486,7 +27558,11 @@
       "colonia ferrari buenos aires se opone a que el inta venda su campo experimental": "2026-12-25",
       "pauny productores pampeanos denuncian que pagaron 12 tractores y no los tienen": "2026-12-25",
       "inta amba la justicia prorrogo por seis meses la cautelar que frena su cierre": "2026-12-25",
-      "tierra del fuego el laboratorio que custodia el estatus sanitario ganadero": "2026-12-25"
+      "tierra del fuego el laboratorio que custodia el estatus sanitario ganadero": "2026-12-25",
+      "bumper crop y el maiz de altos rindes como produce en sus campos de argentina y ee uu en anos lluviosos": "2026-12-25",
+      "este verano es clave para vender trigo y soja que puede pasar con los precios con sergio juve analista": "2026-12-25",
+      "cual es la mejor parrilla para hacer un buen asado argentino las opciones para elegir segun cada necesidad": "2026-12-25",
+      "formosa productores del norte pidieron a insfran la emergencia agricola y vial": "2026-12-25"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -29087,66 +29163,14 @@
       "f9ed4a06c5c3da2f": "2026-12-25",
       "31ed1f7859bf5ad5": "2026-12-25",
       "2119e27027eff67b": "2026-12-25",
-      "d9f3077f27ded553": "2026-12-25"
+      "d9f3077f27ded553": "2026-12-25",
+      "3939a41a63582acb": "2026-12-25",
+      "9f34d6f59776bd70": "2026-12-25",
+      "cf077485e2f27dcb": "2026-12-25",
+      "76ddc01d0ba67bfa": "2026-12-25"
     }
   },
   "elegidas": [
-    {
-      "id": "a15f9150f121",
-      "cuando": "2026-12-17T19:40-03:00",
-      "titulo_original": "Se llama “Tango” y es el primer toro Hereford argentino de la historia en ser campeón mundial",
-      "descripcion": "El ejemplar de Cabaña San Marón se consagró Campeón del Mundo 2026 en el certamen Hereford, donde se impuso por delante de machos de Dinamarca y Nueva Zelanda.",
-      "fuente": "Infocampo",
-      "url": "https://www.infocampo.com.ar/se-llama-tango-y-es-el-primer-toro-hereford-argentino-de-la-historia-en-ser-campeon-mundial/",
-      "titular": "Un toro Hereford argentino logra el campeonato mundial de la raza",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 18,
-        "cercania_pba": 15,
-        "interes_productores": 10,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 72,
-        "commercial_score": 60,
-        "subtema": "ganaderia",
-        "tema": "hereford",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Un toro argentino campeón mundial de Hereford es un orgullo federal que genera charla.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-17T19:40:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "98678482-3a09-4884-9487-4e4c2b11a8b9",
-          "slug": "un-toro-hereford-argentino-es-campeon-mundial-por-primera-vez-86118a",
-          "url": "https://www.diariolacampaña.com.ar/n/un-toro-hereford-argentino-es-campeon-mundial-por-primera-vez-86118a",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "17930693601200769",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_a15f9150f121_portada.jpg"
-    },
     {
       "id": "6a031b57ba3c",
       "cuando": "2026-12-17T21:35-03:00",
@@ -31845,6 +31869,63 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_2e1c82f7b62a_portada.jpg"
+    },
+    {
+      "id": "f06aba429842",
+      "cuando": "2026-12-25T19:40-03:00",
+      "titulo_original": "Vigilancia con cámaras en dos puntos clave de Chacabuco",
+      "descripcion": "Seguridad.El Centro de Monitoreo informó que se instalaron cámaras se seguridad del sistema público en dos puntos clave de la ciudad de Chacabuco. Volver a Chacabuquero. El primero es acceso Hipólito Yrigoyen y Gutman Frugone. Se trata del lugar donde se encuentra el predio de la Sociedad Rural. Per",
+      "fuente": "Chacabuquero",
+      "url": "https://www.chacabuquero.com.ar/2026/12/vigilancia-con-camara-en-dos-puntos.html",
+      "titular": "Chacabuco: instalan nuevas cámaras de vigilancia en dos zonas clave",
+      "volanta": "Seguridad",
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 18,
+        "cercania_pba": 20,
+        "interes_productores": 12,
+        "impacto_economico": 5,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 81,
+        "commercial_score": 55,
+        "subtema": "empresas",
+        "tema": "seguridad rural chacabuco",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Instalación de cámaras frente a la Sociedad Rural de Chacabuco, directo al interés de vecinos y productores.",
+        "tema_doc": "reglas",
+        "urgente": false,
+        "potencial_carrusel": 3,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": true,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 9.9
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-25T19:40:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "6fe94df5-9d47-43bd-bc98-ccd2fed4c2e0",
+          "slug": "chacabuco-instalan-nuevas-camaras-de-seguridad-frente-a-la-b548da",
+          "url": "https://www.diariolacampaña.com.ar/n/chacabuco-instalan-nuevas-camaras-de-seguridad-frente-a-la-b548da",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18120396401267958",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_f06aba429842_portada.jpg"
     }
   ],
   "pendientes": [
@@ -32283,75 +32364,6 @@
       "cuando": "2026-12-25T10:10-03:00"
     },
     {
-      "id": "225fd846b647",
-      "rep": {
-        "id": "225fd846b647",
-        "fuente": "Agroempresario",
-        "tipo_fuente": "medio",
-        "source_url": "https://agroempresario.com/news-sitemap.xml/",
-        "url": "https://agroempresario.com/publicacion/125065/lecheria-el-tambero-se-queda-con-apenas-el-267-del-precio-del-sachet/",
-        "canonical_url": "https://agroempresario.com/publicacion/125065/lecheria-el-tambero-se-queda-con-apenas-el-267-del-precio-del-sachet",
-        "titulo": "Lechería: el tambero se queda con apenas el 26,7% del precio del sachet",
-        "titulo_norm": "lecheria el tambero se queda con apenas el 26 7 del precio del sachet",
-        "descripcion": "Un informe del IERAL muestra que la leche cruda cayó 13% en términos reales en un año, la rentabilidad del tambo es nula y la deuda bancaria llegó a su máximo desde 2002",
-        "imagen_url": "https://cdn.agroempresario.com/images/posts/2464f74a4c08e1c85b3f47bf9fe3a2dd7a8b35327c27df09_840.jpg",
-        "autor": "",
-        "publicado": "2026-12-25T06:20-03:00",
-        "capturado": "2026-12-25T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "6915ddbd0a42e46d",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "225fd846b647",
-          "fuente": "Agroempresario",
-          "tipo_fuente": "medio",
-          "source_url": "https://agroempresario.com/news-sitemap.xml/",
-          "url": "https://agroempresario.com/publicacion/125065/lecheria-el-tambero-se-queda-con-apenas-el-267-del-precio-del-sachet/",
-          "canonical_url": "https://agroempresario.com/publicacion/125065/lecheria-el-tambero-se-queda-con-apenas-el-267-del-precio-del-sachet",
-          "titulo": "Lechería: el tambero se queda con apenas el 26,7% del precio del sachet",
-          "titulo_norm": "lecheria el tambero se queda con apenas el 26 7 del precio del sachet",
-          "descripcion": "Un informe del IERAL muestra que la leche cruda cayó 13% en términos reales en un año, la rentabilidad del tambo es nula y la deuda bancaria llegó a su máximo desde 2002",
-          "imagen_url": "https://cdn.agroempresario.com/images/posts/2464f74a4c08e1c85b3f47bf9fe3a2dd7a8b35327c27df09_840.jpg",
-          "autor": "",
-          "publicado": "2026-12-25T06:20-03:00",
-          "capturado": "2026-12-25T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "6915ddbd0a42e46d",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 16,
-        "historia_concreta": 10,
-        "cercania_pba": 10,
-        "interes_productores": 14,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 65,
-        "commercial_score": 60,
-        "subtema": "ganaderia",
-        "tema": "leche sachet",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Refleja la crisis crítica de los tamberos y la brecha con el precio en góndola.",
-        "tema_doc": "precios",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -2.6
-      },
-      "cuando": "2026-12-25T10:10-03:00"
-    },
-    {
       "id": "1353ec575801",
       "rep": {
         "id": "1353ec575801",
@@ -32770,75 +32782,6 @@
         "suceso": false,
         "empresa_agro": false,
         "aprendido": 0.7
-      },
-      "cuando": "2026-12-25T10:10-03:00"
-    },
-    {
-      "id": "f06aba429842",
-      "rep": {
-        "id": "f06aba429842",
-        "fuente": "Chacabuquero",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.chacabuquero.com.ar/feeds/posts/default",
-        "url": "https://www.chacabuquero.com.ar/2026/12/vigilancia-con-camara-en-dos-puntos.html",
-        "canonical_url": "https://chacabuquero.com.ar/2026/12/vigilancia-con-camara-en-dos-puntos.html",
-        "titulo": "Vigilancia con cámaras en dos puntos clave de Chacabuco",
-        "titulo_norm": "vigilancia con camaras en dos puntos clave de chacabuco",
-        "descripcion": "Seguridad.El Centro de Monitoreo informó que se instalaron cámaras se seguridad del sistema público en dos puntos clave de la ciudad de Chacabuco. Volver a Chacabuquero. El primero es acceso Hipólito Yrigoyen y Gutman Frugone. Se trata del lugar donde se encuentra el predio de la Sociedad Rural. Permitirá vigilar este sector muy transitado de día y de noche por encontrarse a pocos metros de la ruta nacional 7 y en la zona de quintas.El segundo es Primera Junta y Moreno. Una intersección con mucho movimiento porque son arterias que llevan tanto al centro comercial como al administrativo. Además, por las noche funcionan en las innediaciones varias confiterías, cervecerías y bares.Contacto por Whatsapp con Chacabuquero: 2352470278Recibir las noticias de Chacabuquero por Whatsapp: Canal de Noticias de Chacabuquero⁸- Últimas noticias- Cómo suscribirse a las noticias de Chacabuquero por Whatsa",
-        "imagen_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjl1onBW3ztqhXuJSsTSA9GvPAUxzF0hdpTFmGkPbol-5TdnvNOhy2_P2DaADn-CS3FmfVnV1OQ1jPIe6BBLL_FE_EbE9-7stgAnhzSOKddR6BXmaWjRL3MQ-4pz9oYpXgT1Oznd-XleTBBsNemx-jWM4pkQBceRDvIYGa8iZyqDCGrF0PKvwPJPOAdAw/s1600/1001827024.webp",
-        "autor": "Cristian Otegui (noreply@blogger.com)",
-        "publicado": "2026-12-25T08:57-03:00",
-        "capturado": "2026-12-25T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "21d278c0cde99b82",
-        "localidad_medio": "Chacabuco"
-      },
-      "grupo": [
-        {
-          "id": "f06aba429842",
-          "fuente": "Chacabuquero",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.chacabuquero.com.ar/feeds/posts/default",
-          "url": "https://www.chacabuquero.com.ar/2026/12/vigilancia-con-camara-en-dos-puntos.html",
-          "canonical_url": "https://chacabuquero.com.ar/2026/12/vigilancia-con-camara-en-dos-puntos.html",
-          "titulo": "Vigilancia con cámaras en dos puntos clave de Chacabuco",
-          "titulo_norm": "vigilancia con camaras en dos puntos clave de chacabuco",
-          "descripcion": "Seguridad.El Centro de Monitoreo informó que se instalaron cámaras se seguridad del sistema público en dos puntos clave de la ciudad de Chacabuco. Volver a Chacabuquero. El primero es acceso Hipólito Yrigoyen y Gutman Frugone. Se trata del lugar donde se encuentra el predio de la Sociedad Rural. Permitirá vigilar este sector muy transitado de día y de noche por encontrarse a pocos metros de la ruta nacional 7 y en la zona de quintas.El segundo es Primera Junta y Moreno. Una intersección con mucho movimiento porque son arterias que llevan tanto al centro comercial como al administrativo. Además, por las noche funcionan en las innediaciones varias confiterías, cervecerías y bares.Contacto por Whatsapp con Chacabuquero: 2352470278Recibir las noticias de Chacabuquero por Whatsapp: Canal de Noticias de Chacabuquero⁸- Últimas noticias- Cómo suscribirse a las noticias de Chacabuquero por Whatsa",
-          "imagen_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjl1onBW3ztqhXuJSsTSA9GvPAUxzF0hdpTFmGkPbol-5TdnvNOhy2_P2DaADn-CS3FmfVnV1OQ1jPIe6BBLL_FE_EbE9-7stgAnhzSOKddR6BXmaWjRL3MQ-4pz9oYpXgT1Oznd-XleTBBsNemx-jWM4pkQBceRDvIYGa8iZyqDCGrF0PKvwPJPOAdAw/s1600/1001827024.webp",
-          "autor": "Cristian Otegui (noreply@blogger.com)",
-          "publicado": "2026-12-25T08:57-03:00",
-          "capturado": "2026-12-25T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "21d278c0cde99b82",
-          "localidad_medio": "Chacabuco"
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 18,
-        "cercania_pba": 20,
-        "interes_productores": 12,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 81,
-        "commercial_score": 55,
-        "subtema": "empresas",
-        "tema": "seguridad rural chacabuco",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Instalación de cámaras frente a la Sociedad Rural de Chacabuco, directo al interés de vecinos y productores.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 3,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": true,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 9.9
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -33484,75 +33427,6 @@
       "cuando": "2026-12-24T12:05-03:00"
     },
     {
-      "id": "24a4fbb07704",
-      "rep": {
-        "id": "24a4fbb07704",
-        "fuente": "Clarín Rural",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.clarin.com/rss/rural/",
-        "url": "https://www.clarin.com/rural/2026-duro-precio-recibe-productor-leche-10-anos_0_AjgrgczmUi.html",
-        "canonical_url": "https://clarin.com/rural/2026-duro-precio-recibe-productor-leche-10-anos_0_AjgrgczmUi.html",
-        "titulo": "\"El 2026 fue muy duro\": el precio que recibe el productor por la leche es el más bajo en 10 años",
-        "titulo_norm": "el 2026 fue muy duro el precio que recibe el productor por la leche es el mas bajo en 10 anos",
-        "descripcion": "El valor percibido fue de $550 por litro en noviembre, que, medido en precios constantes, se ubica como el más bajo desde 2017.Cuáles son las previsiones de los productores para 2027.",
-        "imagen_url": "https://www.clarin.com/img/2018/09/14/BBC3H0pbY_1200x630__1.jpg",
-        "autor": "Clarin.com - Home",
-        "publicado": "2026-12-24T08:15-03:00",
-        "capturado": "2026-12-24T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "0f1f9ca1689ea390",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "24a4fbb07704",
-          "fuente": "Clarín Rural",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.clarin.com/rss/rural/",
-          "url": "https://www.clarin.com/rural/2026-duro-precio-recibe-productor-leche-10-anos_0_AjgrgczmUi.html",
-          "canonical_url": "https://clarin.com/rural/2026-duro-precio-recibe-productor-leche-10-anos_0_AjgrgczmUi.html",
-          "titulo": "\"El 2026 fue muy duro\": el precio que recibe el productor por la leche es el más bajo en 10 años",
-          "titulo_norm": "el 2026 fue muy duro el precio que recibe el productor por la leche es el mas bajo en 10 anos",
-          "descripcion": "El valor percibido fue de $550 por litro en noviembre, que, medido en precios constantes, se ubica como el más bajo desde 2017.Cuáles son las previsiones de los productores para 2027.",
-          "imagen_url": "https://www.clarin.com/img/2018/09/14/BBC3H0pbY_1200x630__1.jpg",
-          "autor": "Clarin.com - Home",
-          "publicado": "2026-12-24T08:15-03:00",
-          "capturado": "2026-12-24T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "0f1f9ca1689ea390",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 15,
-        "cercania_pba": 20,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 84,
-        "commercial_score": 75,
-        "subtema": "ganaderia",
-        "tema": "leche",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Golpe al tambero: el precio de la leche en su peor nivel en 10 años, clave en la cuenca.",
-        "tema_doc": "precios",
-        "urgente": false,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 9.6
-      },
-      "cuando": "2026-12-24T12:05-03:00"
-    },
-    {
       "id": "c4d803998c61",
       "rep": {
         "id": "c4d803998c61",
@@ -33908,156 +33782,10 @@
         "aprendido": 15
       },
       "cuando": "2026-12-24T10:10-03:00"
-    },
-    {
-      "id": "d94f9773a6dc",
-      "rep": {
-        "id": "d94f9773a6dc",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/la-quiebra-de-bioceres-va-para-largo-el-juez-aviso-que-extendera-el-plazo-para-la-presentacion-del-informe-general/",
-        "canonical_url": "https://bichosdecampo.com/la-quiebra-de-bioceres-va-para-largo-el-juez-aviso-que-extendera-el-plazo-para-la-presentacion-del-informe-general",
-        "titulo": "La quiebra de Bioceres va para largo: El juez avisó que extenderá el plazo para la presentación del informe general",
-        "titulo_norm": "la quiebra de bioceres va para largo el juez aviso que extendera el plazo para la presentacion del informe general",
-        "descripcion": "El juez encargado de la quiebra de Bioceres S.A., Fernando A. Mecoli, comunicó que “a la brevedad se procederá a fijar nuevas fechas” para la presentación del informe general por parte de la sindicatura. En otras palabras: el proceso se extenderá más de lo previsto inicialmente. El titular del Juzgado de Primera Instancia en lo […]",
-        "imagen_url": "",
-        "autor": "Bichos de campo",
-        "publicado": "2026-12-23T23:40-03:00",
-        "capturado": "2026-12-24T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "6c44ec181a6c2691",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "d94f9773a6dc",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/la-quiebra-de-bioceres-va-para-largo-el-juez-aviso-que-extendera-el-plazo-para-la-presentacion-del-informe-general/",
-          "canonical_url": "https://bichosdecampo.com/la-quiebra-de-bioceres-va-para-largo-el-juez-aviso-que-extendera-el-plazo-para-la-presentacion-del-informe-general",
-          "titulo": "La quiebra de Bioceres va para largo: El juez avisó que extenderá el plazo para la presentación del informe general",
-          "titulo_norm": "la quiebra de bioceres va para largo el juez aviso que extendera el plazo para la presentacion del informe general",
-          "descripcion": "El juez encargado de la quiebra de Bioceres S.A., Fernando A. Mecoli, comunicó que “a la brevedad se procederá a fijar nuevas fechas” para la presentación del informe general por parte de la sindicatura. En otras palabras: el proceso se extenderá más de lo previsto inicialmente. El titular del Juzgado de Primera Instancia en lo […]",
-          "imagen_url": "",
-          "autor": "Bichos de campo",
-          "publicado": "2026-12-23T23:40-03:00",
-          "capturado": "2026-12-24T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "6c44ec181a6c2691",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 18,
-        "cercania_pba": 8,
-        "interes_productores": 11,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 65,
-        "commercial_score": 45,
-        "subtema": "empresas",
-        "tema": "bioceres",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Afecta a una empresa grande del sector insumos, pero el trámite judicial es burocrático y alejado del día a día del productor.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 3,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          53,
-          76
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 8.3
-      },
-      "cuando": "2026-12-24T07:00-03:00"
-    },
-    {
-      "id": "2d23768d612d",
-      "rep": {
-        "id": "2d23768d612d",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/feliz-navidad-se-acordo-la-partitaria-aceitera-para-2027-con-un-ajuste-inicial-del-10/",
-        "canonical_url": "https://bichosdecampo.com/feliz-navidad-se-acordo-la-partitaria-aceitera-para-2027-con-un-ajuste-inicial-del-10",
-        "titulo": "Feliz Navidad: Se acordó la partitaria aceitera para 2027 con un ajuste inicial del 10%",
-        "titulo_norm": "feliz navidad se acordo la partitaria aceitera para 2027 con un ajuste inicial del 10",
-        "descripcion": "Los representantes de la Federación Aceitera y Desmotadora (FTCIODyARA) y del Sindicato de Obreros y Empleados Aceiteros de San Lorenzo (SOEA) alcanzaron un acuerdo paritario con los directivos de las cámaras Ciara (aceiteras) y Carbio (biocombustibles) relativo a la actualización salarial de todo el año 2027. En principio, se otorgará un 10% hasta junio en […]",
-        "imagen_url": "",
-        "autor": "Bichos de campo",
-        "publicado": "2026-12-23T22:17-03:00",
-        "capturado": "2026-12-24T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "e2a4a88e9be22fa0",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "2d23768d612d",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/feliz-navidad-se-acordo-la-partitaria-aceitera-para-2027-con-un-ajuste-inicial-del-10/",
-          "canonical_url": "https://bichosdecampo.com/feliz-navidad-se-acordo-la-partitaria-aceitera-para-2027-con-un-ajuste-inicial-del-10",
-          "titulo": "Feliz Navidad: Se acordó la partitaria aceitera para 2027 con un ajuste inicial del 10%",
-          "titulo_norm": "feliz navidad se acordo la partitaria aceitera para 2027 con un ajuste inicial del 10",
-          "descripcion": "Los representantes de la Federación Aceitera y Desmotadora (FTCIODyARA) y del Sindicato de Obreros y Empleados Aceiteros de San Lorenzo (SOEA) alcanzaron un acuerdo paritario con los directivos de las cámaras Ciara (aceiteras) y Carbio (biocombustibles) relativo a la actualización salarial de todo el año 2027. En principio, se otorgará un 10% hasta junio en […]",
-          "imagen_url": "",
-          "autor": "Bichos de campo",
-          "publicado": "2026-12-23T22:17-03:00",
-          "capturado": "2026-12-24T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "e2a4a88e9be22fa0",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 12,
-        "cercania_pba": 10,
-        "interes_productores": 10,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 58,
-        "commercial_score": 45,
-        "subtema": "empresas",
-        "tema": "paritaria aceitera",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Es un acuerdo salarial fuerte que marca el pulso gremial del complejo agroexportador, importante pero sin impacto local directo en el lote.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          59,
-          60
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 4.1
-      },
-      "cuando": "2026-12-24T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-25T19:00:26-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-25T19:48:22-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-12-17T20:40:00-03:00": {
       "bloque": "viral",
@@ -43949,7 +43677,9 @@
     "f7703b346cca": "2026-12-25T17:45",
     "93e165964aeb": "2026-12-25T17:45",
     "592d0537293c": "2026-12-25T17:45",
-    "e63704e7daae": "2026-12-25T17:45"
+    "e63704e7daae": "2026-12-25T17:45",
+    "8f3dac8619ba": "2026-12-25T19:40",
+    "91a351f1a520": "2026-12-25T19:40"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
