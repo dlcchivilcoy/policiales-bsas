@@ -24003,6 +24003,118 @@
       "urgente": false,
       "potencial_carrusel": 3,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "e33557981d7b1921": {
+      "conversacion": 12,
+      "historia_concreta": 8,
+      "cercania_pba": 18,
+      "interes_productores": 12,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 64,
+      "commercial_score": 58,
+      "subtema": "ganaderia",
+      "tema": "lecheria",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Reclamo sectorial genérico de una cámara sobre precios de la leche, sin un caso puntual de la zona.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        51,
+        75
+      ]
+    },
+    "6707fde208f3be58": {
+      "conversacion": 9,
+      "historia_concreta": 14,
+      "cercania_pba": 5,
+      "interes_productores": 7,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 48,
+      "commercial_score": 45,
+      "subtema": "empresas",
+      "tema": "cooperativa",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Buena historia de una cooperativa en Misiones que produce fruta abrillantada para las fiestas, pero queda lejos.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        52,
+        45
+      ]
+    },
+    "08fb052791854e43": {
+      "conversacion": 20,
+      "historia_concreta": 20,
+      "cercania_pba": 5,
+      "interes_productores": 12,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 73,
+      "commercial_score": 70,
+      "subtema": "empresas",
+      "tema": "milkaut",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Cierre de tambo y despido de 30 trabajadores en Catamarca; fuerte impacto laboral aunque geográficamente lejano.",
+      "tema_doc": "ganaderia",
+      "urgente": true,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "af39239a7d532f45": {
+      "conversacion": 12,
+      "historia_concreta": 10,
+      "cercania_pba": 15,
+      "interes_productores": 12,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 63,
+      "commercial_score": 55,
+      "subtema": "agro",
+      "tema": "trigo",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Datos de calidad de la nueva campaña de trigo en la región central, útil para productores trigueros.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 7,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "d0269d0e22975fee": {
+      "conversacion": 16,
+      "historia_concreta": 12,
+      "cercania_pba": 12,
+      "interes_productores": 11,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 66,
+      "commercial_score": 68,
+      "subtema": "agro",
+      "tema": "creditos de carbono",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Aprobación de ley sobre mercados de carbono sin retenciones; tema nacional de interés económico para productores.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        60,
+        76
+      ]
     }
   },
   "indice": {
@@ -25578,7 +25690,21 @@
       "https://agroempresario.com/publicacion/125079/frigerio-se-fijo-como-meta-intervenir-todas-las-rutas-y-caminos-rurales": "2026-12-25",
       "https://diarionoticiaspehuajo.com/2026-12-01/trigo-en-chacabuco-don-florencio-mostro-los-pasos-para-achicar-una-brecha-de-rinde-del-40-44067": "2026-12-25",
       "https://elregionaldigital.com.ar/los-cultivos-de-gruesa-se-desarrollan-en-una-buena-condicion-hidrica": "2026-12-25",
-      "https://chacabuquero.com.ar/2026/12/vigilancia-con-camara-en-dos-puntos.html": "2026-12-25"
+      "https://chacabuquero.com.ar/2026/12/vigilancia-con-camara-en-dos-puntos.html": "2026-12-25",
+      "https://infocampo.com.ar/dolar-blue-dolar-hoy-dolar-mep-en-mendoza-25-diciembre-2026": "2026-12-25",
+      "https://infocampo.com.ar/euro-blue-euro-hoy-euro-oficial-25-diciembre-2026": "2026-12-25",
+      "https://infocampo.com.ar/precio-del-maiz-hoy-25-diciembre-2026": "2026-12-25",
+      "https://infocampo.com.ar/precio-del-trigo-hoy-25-diciembre-2026": "2026-12-25",
+      "https://infocampo.com.ar/precio-del-girasol-hoy-25-diciembre-2026": "2026-12-25",
+      "https://infocampo.com.ar/precio-de-la-soja-hoy-25-diciembre-2026": "2026-12-25",
+      "https://infocampo.com.ar/precio-del-sorgo-hoy-25-diciembre-2026": "2026-12-25",
+      "https://infocampo.com.ar/riesgo-pais-hoy-25-12-2026": "2026-12-25",
+      "https://infocampo.com.ar/el-regalo-que-pide-la-lecheria-para-2027-es-imperioso-que-se-empiece-a-recomponer-el-precio": "2026-12-25",
+      "https://bichosdecampo.com/no-sera-la-favorita-de-todos-en-navidad-pero-la-fruta-abrillantada-mueve-toneladas-tanto-que-una-cooperativa-misionera-que-provee-a-muchos-elaboradores-de-pan-dulce-busca-duplicar-su-produccion": "2026-12-25",
+      "https://bichosdecampo.com/pensada-hace-treinta-anos-en-otro-pais-milkaut-del-noa-anuncio-el-despido-de-30-trabajadores-porque-cesara-la-actividad-lechera-en-catamarca-y-ahora-producira-solo-carne": "2026-12-25",
+      "https://clarin.com/rural/trigo-nueva-campana-mejora-nivel-proteina-mantiene-debajo-promedio-mantiene-dificultades-peso-hectolitrico_0_TjjwpAxJb0.html": "2026-12-25",
+      "https://agroempresario.com/publicacion/125107/productos-veterinarios-la-justicia-freno-el-registro-por-equivalencia-de-senasa": "2026-12-25",
+      "https://agroempresario.com/publicacion/125100/mercados-de-carbono-ya-es-ley-y-el-agro-apuesta-a-un-negocio-sin-retenciones": "2026-12-25"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -27152,7 +27278,21 @@
       "frigerio se fijo como meta intervenir todas las rutas y caminos rurales": "2026-12-25",
       "trigo en chacabuco don florencio mostro los pasos para achicar una brecha de rinde del 40": "2026-12-25",
       "los cultivos de gruesa se desarrollan en una buena condicion hidrica": "2026-12-25",
-      "vigilancia con camaras en dos puntos clave de chacabuco": "2026-12-25"
+      "vigilancia con camaras en dos puntos clave de chacabuco": "2026-12-25",
+      "dolar blue a cuanto cotizan hoy en mendoza 25 diciembre 2026": "2026-12-25",
+      "euro blue hoy precio y cotizacion de este 25 diciembre 2026": "2026-12-25",
+      "precio del maiz en rosario hoy 25 diciembre 2026": "2026-12-25",
+      "precio del trigo en rosario hoy 25 diciembre 2026": "2026-12-25",
+      "precio del girasol en rosario hoy 25 diciembre 2026": "2026-12-25",
+      "precio de la soja en rosario hoy 25 diciembre 2026": "2026-12-25",
+      "precio del sorgo en rosario hoy 25 diciembre 2026": "2026-12-25",
+      "riesgo pais hoy 25 de diciembre de 2026": "2026-12-25",
+      "el regalo que pide la lecheria para 2027 es imperioso que se empiece a recomponer el precio": "2026-12-25",
+      "no sera la favorita de todos en navidad pero la fruta abrillantada mueve toneladas tanto que una cooperativa misionera que provee a muchos elaboradores de pan dulce busca duplicar su produccion": "2026-12-25",
+      "pensada hace treinta anos en otro pais milkaut del noa anuncio el despido de 30 trabajadores porque cesara la actividad lechera en catamarca y ahora producira solo carne": "2026-12-25",
+      "el trigo de la nueva campana mejora su nivel de proteina aunque se mantiene por debajo del promedio y mantiene dificultades con el peso hectolitrico": "2026-12-25",
+      "productos veterinarios la justicia freno el registro por equivalencia de senasa": "2026-12-25",
+      "mercados de carbono ya es ley y el agro apuesta a un negocio sin retenciones": "2026-12-25"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -28726,66 +28866,24 @@
       "9327610166a869d7": "2026-12-25",
       "8c8997ddca2d3995": "2026-12-25",
       "4bd7b72d6be9b473": "2026-12-25",
-      "21d278c0cde99b82": "2026-12-25"
+      "21d278c0cde99b82": "2026-12-25",
+      "dd0608282b8730e0": "2026-12-25",
+      "60b427004ecd78b2": "2026-12-25",
+      "30c12bc1b0f535bc": "2026-12-25",
+      "b302bb9184e8aafd": "2026-12-25",
+      "24c5f7012f473387": "2026-12-25",
+      "22fbfeaa94f8df82": "2026-12-25",
+      "bd335a369a75e85a": "2026-12-25",
+      "a7df9cc1bbc8e674": "2026-12-25",
+      "e33557981d7b1921": "2026-12-25",
+      "6707fde208f3be58": "2026-12-25",
+      "08fb052791854e43": "2026-12-25",
+      "af39239a7d532f45": "2026-12-25",
+      "716e6fd78a1a72e3": "2026-12-25",
+      "d0269d0e22975fee": "2026-12-25"
     }
   },
   "elegidas": [
-    {
-      "id": "a1e519290111",
-      "cuando": "2026-12-17T12:05-03:00",
-      "titulo_original": "El Niño sostendrá su intensidad en enero y febrero, renovando las expectativas de lluvias para la campaña gruesa",
-      "descripcion": "El fenómeno climático tendría un declive más lento de lo previsto y ofrecería mejores condiciones de humedad durante dos meses decisivos para la soja y el maíz. Sin embargo, el enfriamiento del Atlántico podría seguir condicionando las precipitaciones en el este de la región pampeana. La entrada El ",
-      "fuente": "TodoAgro",
-      "url": "https://www.todoagro.com.ar/el-nino-sostendra-su-intensidad-en-enero-y-febrero-renovando-las-expectativas-de-lluvias-para-la-campana-gruesa/",
-      "titular": "El Niño mantendrá fuerza en enero y febrero con más lluvias",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 15,
-        "cercania_pba": 20,
-        "interes_productores": 15,
-        "impacto_economico": 10,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 89,
-        "commercial_score": 75,
-        "subtema": "agro",
-        "tema": "clima",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "El pronóstico de El Niño para la campaña gruesa le importa directamente a todo productor de la zona.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-17T12:05:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "ac159e64-e50c-4a4a-a3bd-c5ff4d3631b5",
-          "slug": "el-nino-mantendra-su-intensidad-en-enero-y-febrero-y-mejorara-e8fd0d",
-          "url": "https://www.diariolacampaña.com.ar/n/el-nino-mantendra-su-intensidad-en-enero-y-febrero-y-mejorara-e8fd0d",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18126092068966394",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_a1e519290111_portada.jpg"
-    },
     {
       "id": "7454e821cfc0",
       "cuando": "2026-12-17T14:01-03:00",
@@ -31408,9 +31506,281 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_977f9f97259f_portada.jpg"
+    },
+    {
+      "id": "3e2a50bde4f0",
+      "cuando": "2026-12-25T12:05-03:00",
+      "titulo_original": "Chaco: palomas, cotorras y chicharrita amenazan la producción",
+      "descripcion": "La Bolsa de Comercio del Chaco estimó pérdidas por más de $149.000 millones en girasol por las aves y advirtió por el aumento de la chicharrita en el maíz",
+      "fuente": "Agroempresario",
+      "url": "https://agroempresario.com/publicacion/125070/chaco-palomas-cotorras-y-chicharrita-amenazan-la-produccion/",
+      "titular": "Chaco: aves y chicharrita amenazan girasol y maíz con millonarias pérdidas",
+      "volanta": "Agricultura",
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 15,
+        "cercania_pba": 5,
+        "interes_productores": 15,
+        "impacto_economico": 9,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 71,
+        "commercial_score": 65,
+        "subtema": "agro",
+        "tema": "plagas y chicharrita",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Alerta por plagas destructivas (chicharrita y aves) que genera gran preocupación en productores.",
+        "tema_doc": "sanidad",
+        "urgente": true,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 13.5
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-25T12:05:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "0dd89261-0211-48ae-a86d-cba009a8c881",
+          "slug": "chaco-aves-causan-perdidas-millonarias-en-girasol-y-alertan-por-bc1f31",
+          "url": "https://www.diariolacampaña.com.ar/n/chaco-aves-causan-perdidas-millonarias-en-girasol-y-alertan-por-bc1f31",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18158885710541975",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_3e2a50bde4f0_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "23d1906aff01",
+      "rep": {
+        "id": "23d1906aff01",
+        "fuente": "Infocampo",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.infocampo.com.ar/feed/",
+        "url": "https://www.infocampo.com.ar/el-regalo-que-pide-la-lecheria-para-2027-es-imperioso-que-se-empiece-a-recomponer-el-precio/",
+        "canonical_url": "https://infocampo.com.ar/el-regalo-que-pide-la-lecheria-para-2027-es-imperioso-que-se-empiece-a-recomponer-el-precio",
+        "titulo": "El regalo que pide la lechería para 2027: “Es imperioso que se empiece a recomponer el precio”",
+        "titulo_norm": "el regalo que pide la lecheria para 2027 es imperioso que se empiece a recomponer el precio",
+        "descripcion": "Para la Cámara de Productores de Leche del Oeste de Buenos Aires, hay varias condiciones que justifican una mejora de los valores que reciben por la mercadería entregada en tranquera.",
+        "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/12/caprolecoba-precio.png",
+        "autor": "infocampo",
+        "publicado": "2026-12-25T10:37-03:00",
+        "capturado": "2026-12-25T12:05-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "e33557981d7b1921",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "23d1906aff01",
+          "fuente": "Infocampo",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.infocampo.com.ar/feed/",
+          "url": "https://www.infocampo.com.ar/el-regalo-que-pide-la-lecheria-para-2027-es-imperioso-que-se-empiece-a-recomponer-el-precio/",
+          "canonical_url": "https://infocampo.com.ar/el-regalo-que-pide-la-lecheria-para-2027-es-imperioso-que-se-empiece-a-recomponer-el-precio",
+          "titulo": "El regalo que pide la lechería para 2027: “Es imperioso que se empiece a recomponer el precio”",
+          "titulo_norm": "el regalo que pide la lecheria para 2027 es imperioso que se empiece a recomponer el precio",
+          "descripcion": "Para la Cámara de Productores de Leche del Oeste de Buenos Aires, hay varias condiciones que justifican una mejora de los valores que reciben por la mercadería entregada en tranquera.",
+          "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/12/caprolecoba-precio.png",
+          "autor": "infocampo",
+          "publicado": "2026-12-25T10:37-03:00",
+          "capturado": "2026-12-25T12:05-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "e33557981d7b1921",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 8,
+        "cercania_pba": 18,
+        "interes_productores": 12,
+        "impacto_economico": 7,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 64,
+        "commercial_score": 58,
+        "subtema": "ganaderia",
+        "tema": "lecheria",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Reclamo sectorial genérico de una cámara sobre precios de la leche, sin un caso puntual de la zona.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          51,
+          75
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 2.3
+      },
+      "cuando": "2026-12-25T12:05-03:00"
+    },
+    {
+      "id": "e035b465b1f9",
+      "rep": {
+        "id": "e035b465b1f9",
+        "fuente": "Clarín Rural",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.clarin.com/rss/rural/",
+        "url": "https://www.clarin.com/rural/trigo-nueva-campana-mejora-nivel-proteina-mantiene-debajo-promedio-mantiene-dificultades-peso-hectolitrico_0_TjjwpAxJb0.html",
+        "canonical_url": "https://clarin.com/rural/trigo-nueva-campana-mejora-nivel-proteina-mantiene-debajo-promedio-mantiene-dificultades-peso-hectolitrico_0_TjjwpAxJb0.html",
+        "titulo": "El trigo de la nueva campaña mejora su nivel de proteína, aunque se mantiene por debajo del promedio y mantiene dificultades con el peso hectolítrico",
+        "titulo_norm": "el trigo de la nueva campana mejora su nivel de proteina aunque se mantiene por debajo del promedio y mantiene dificultades con el peso hectolitrico",
+        "descripcion": "Con un promedio de proteína del 10,2%, por encima del 9,5% registrado en la campaña anterior, el trigo 2026/27 muestra una recuperación parcial de su calidad en la región central. Sin embargo, el peso hectolítrico cayó a 75,7 kg/hl, uno de los registros más bajos de los últimos 29 años.",
+        "imagen_url": "https://www.clarin.com/img/2026/12/17/sbOELKQbU_1200x630__1.jpg",
+        "autor": "Clarin.com - Home",
+        "publicado": "2026-12-25T07:52-03:00",
+        "capturado": "2026-12-25T12:05-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "af39239a7d532f45",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "e035b465b1f9",
+          "fuente": "Clarín Rural",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.clarin.com/rss/rural/",
+          "url": "https://www.clarin.com/rural/trigo-nueva-campana-mejora-nivel-proteina-mantiene-debajo-promedio-mantiene-dificultades-peso-hectolitrico_0_TjjwpAxJb0.html",
+          "canonical_url": "https://clarin.com/rural/trigo-nueva-campana-mejora-nivel-proteina-mantiene-debajo-promedio-mantiene-dificultades-peso-hectolitrico_0_TjjwpAxJb0.html",
+          "titulo": "El trigo de la nueva campaña mejora su nivel de proteína, aunque se mantiene por debajo del promedio y mantiene dificultades con el peso hectolítrico",
+          "titulo_norm": "el trigo de la nueva campana mejora su nivel de proteina aunque se mantiene por debajo del promedio y mantiene dificultades con el peso hectolitrico",
+          "descripcion": "Con un promedio de proteína del 10,2%, por encima del 9,5% registrado en la campaña anterior, el trigo 2026/27 muestra una recuperación parcial de su calidad en la región central. Sin embargo, el peso hectolítrico cayó a 75,7 kg/hl, uno de los registros más bajos de los últimos 29 años.",
+          "imagen_url": "https://www.clarin.com/img/2026/12/17/sbOELKQbU_1200x630__1.jpg",
+          "autor": "Clarin.com - Home",
+          "publicado": "2026-12-25T07:52-03:00",
+          "capturado": "2026-12-25T12:05-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "af39239a7d532f45",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 10,
+        "cercania_pba": 15,
+        "interes_productores": 12,
+        "impacto_economico": 7,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 63,
+        "commercial_score": 55,
+        "subtema": "agro",
+        "tema": "trigo",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Datos de calidad de la nueva campaña de trigo en la región central, útil para productores trigueros.",
+        "tema_doc": "campana",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 8.5
+      },
+      "cuando": "2026-12-25T12:05-03:00"
+    },
+    {
+      "id": "7b742c1525f6",
+      "rep": {
+        "id": "7b742c1525f6",
+        "fuente": "Agroempresario",
+        "tipo_fuente": "medio",
+        "source_url": "https://agroempresario.com/news-sitemap.xml/",
+        "url": "https://agroempresario.com/publicacion/125100/mercados-de-carbono-ya-es-ley-y-el-agro-apuesta-a-un-negocio-sin-retenciones/",
+        "canonical_url": "https://agroempresario.com/publicacion/125100/mercados-de-carbono-ya-es-ley-y-el-agro-apuesta-a-un-negocio-sin-retenciones",
+        "titulo": "Mercados de carbono: ya es ley y el agro apuesta a un negocio sin retenciones",
+        "titulo_norm": "mercados de carbono ya es ley y el agro apuesta a un negocio sin retenciones",
+        "descripcion": "Diputados aprobó el marco regulatorio con 201 votos a favor y habilitó la venta de créditos al exterior sin autorización previa y sin derechos de exportación",
+        "imagen_url": "https://cdn.agroempresario.com/images/posts/01ee0edf7d5371f75e66b21c2c20e20e77a70da8fcc7137e_840.jpg",
+        "autor": "",
+        "publicado": "2026-12-25T08:00-03:00",
+        "capturado": "2026-12-25T12:05-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "d0269d0e22975fee",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "7b742c1525f6",
+          "fuente": "Agroempresario",
+          "tipo_fuente": "medio",
+          "source_url": "https://agroempresario.com/news-sitemap.xml/",
+          "url": "https://agroempresario.com/publicacion/125100/mercados-de-carbono-ya-es-ley-y-el-agro-apuesta-a-un-negocio-sin-retenciones/",
+          "canonical_url": "https://agroempresario.com/publicacion/125100/mercados-de-carbono-ya-es-ley-y-el-agro-apuesta-a-un-negocio-sin-retenciones",
+          "titulo": "Mercados de carbono: ya es ley y el agro apuesta a un negocio sin retenciones",
+          "titulo_norm": "mercados de carbono ya es ley y el agro apuesta a un negocio sin retenciones",
+          "descripcion": "Diputados aprobó el marco regulatorio con 201 votos a favor y habilitó la venta de créditos al exterior sin autorización previa y sin derechos de exportación",
+          "imagen_url": "https://cdn.agroempresario.com/images/posts/01ee0edf7d5371f75e66b21c2c20e20e77a70da8fcc7137e_840.jpg",
+          "autor": "",
+          "publicado": "2026-12-25T08:00-03:00",
+          "capturado": "2026-12-25T12:05-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "d0269d0e22975fee",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 16,
+        "historia_concreta": 12,
+        "cercania_pba": 12,
+        "interes_productores": 11,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 66,
+        "commercial_score": 68,
+        "subtema": "agro",
+        "tema": "creditos de carbono",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Aprobación de ley sobre mercados de carbono sin retenciones; tema nacional de interés económico para productores.",
+        "tema_doc": "reglas",
+        "urgente": false,
+        "potencial_carrusel": 8,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          60,
+          76
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 2.0
+      },
+      "cuando": "2026-12-25T12:05-03:00"
+    },
     {
       "id": "5218f7df7d16",
       "rep": {
@@ -31623,75 +31993,6 @@
         "suceso": false,
         "empresa_agro": false,
         "aprendido": 2.9
-      },
-      "cuando": "2026-12-25T10:10-03:00"
-    },
-    {
-      "id": "3e2a50bde4f0",
-      "rep": {
-        "id": "3e2a50bde4f0",
-        "fuente": "Agroempresario",
-        "tipo_fuente": "medio",
-        "source_url": "https://agroempresario.com/news-sitemap.xml/",
-        "url": "https://agroempresario.com/publicacion/125070/chaco-palomas-cotorras-y-chicharrita-amenazan-la-produccion/",
-        "canonical_url": "https://agroempresario.com/publicacion/125070/chaco-palomas-cotorras-y-chicharrita-amenazan-la-produccion",
-        "titulo": "Chaco: palomas, cotorras y chicharrita amenazan la producción",
-        "titulo_norm": "chaco palomas cotorras y chicharrita amenazan la produccion",
-        "descripcion": "La Bolsa de Comercio del Chaco estimó pérdidas por más de $149.000 millones en girasol por las aves y advirtió por el aumento de la chicharrita en el maíz",
-        "imagen_url": "https://cdn.agroempresario.com/images/posts/0e739231ef4dadf5fe0d177b706a425701f5c6331023a3dc_840.jpg",
-        "autor": "",
-        "publicado": "2026-12-25T06:45-03:00",
-        "capturado": "2026-12-25T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "da5aa0b0f02ae000",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "3e2a50bde4f0",
-          "fuente": "Agroempresario",
-          "tipo_fuente": "medio",
-          "source_url": "https://agroempresario.com/news-sitemap.xml/",
-          "url": "https://agroempresario.com/publicacion/125070/chaco-palomas-cotorras-y-chicharrita-amenazan-la-produccion/",
-          "canonical_url": "https://agroempresario.com/publicacion/125070/chaco-palomas-cotorras-y-chicharrita-amenazan-la-produccion",
-          "titulo": "Chaco: palomas, cotorras y chicharrita amenazan la producción",
-          "titulo_norm": "chaco palomas cotorras y chicharrita amenazan la produccion",
-          "descripcion": "La Bolsa de Comercio del Chaco estimó pérdidas por más de $149.000 millones en girasol por las aves y advirtió por el aumento de la chicharrita en el maíz",
-          "imagen_url": "https://cdn.agroempresario.com/images/posts/0e739231ef4dadf5fe0d177b706a425701f5c6331023a3dc_840.jpg",
-          "autor": "",
-          "publicado": "2026-12-25T06:45-03:00",
-          "capturado": "2026-12-25T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "da5aa0b0f02ae000",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 15,
-        "cercania_pba": 5,
-        "interes_productores": 15,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 71,
-        "commercial_score": 65,
-        "subtema": "agro",
-        "tema": "plagas y chicharrita",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Alerta por plagas destructivas (chicharrita y aves) que genera gran preocupación en productores.",
-        "tema_doc": "sanidad",
-        "urgente": true,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 13.5
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -33745,33 +34046,9 @@
       "cuando": "2026-12-24T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-25T11:00:28-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-25T12:11:26-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-17T11:05:00-03:00": {
-      "bloque": "prueba",
-      "items": [
-        {
-          "titular": "El caballo criollo y su legado en el campo argentino",
-          "url": "https://www.infocampo.com.ar/caballo-criollo-origen-caracteristicas-historia/",
-          "fuente": "Infocampo",
-          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-12-17_1105_prueba/viral.mp4",
-          "duracion": 22.0,
-          "con": "foto",
-          "titulo_original": "El caballo criollo que cruzó América: historia, secretos y el legado argentino",
-          "nivel": 2,
-          "resumen": "Descubrí el origen, las características y la historia del caballo criollo, la raza emblemática argentina que cruzó América y sigue siendo clave en la ganadería.",
-          "aprendido": [
-            "aprendido +3 (sin_dato ×1.86, ganaderia ×0.79)"
-          ]
-        }
-      ],
-      "publicado": {
-        "instagram_prueba": {
-          "id": "18022358369983941"
-        }
-      }
-    },
     "2026-12-17T13:00:00-03:00": {
       "bloque": "prueba",
       "items": [
@@ -43711,7 +43988,12 @@
     "d866caa6049c": "2026-12-25T10:10",
     "e2f00d19b30c": "2026-12-25T10:10",
     "4a23a5203646": "2026-12-25T10:10",
-    "e1b42471bd50": "2026-12-25T10:10"
+    "e1b42471bd50": "2026-12-25T10:10",
+    "5f806955f255": "2026-12-25T12:05",
+    "7b742c1525f6": "2026-12-25T12:05",
+    "23d1906aff01": "2026-12-25T12:05",
+    "e035b465b1f9": "2026-12-25T12:05",
+    "cc36bf9da30e": "2026-12-25T12:05"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
