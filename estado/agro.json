@@ -28885,45 +28885,6 @@
   },
   "elegidas": [
     {
-      "id": "7454e821cfc0",
-      "cuando": "2026-12-17T14:01-03:00",
-      "titulo_original": "Con cuatro grupos interesados que siguen en carrera, antes de Navidad se define la modalidad para la venta de las plantas de la quebrada ARSA",
-      "descripcion": "El proceso de quiebra de Alimentos Refrigerados SA (ARSA), que se diera en noviembre de 2025, parece ahora reactivarse, luego de una reunión desarrollada este miércoles para avanzar en la liquidación de los activos de esa industria láctea. El Juzgado Nacional de Primera Instancia en lo Comercial 29 ",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/con-cuatro-grupos-interesados-que-siguen-en-carrera-antes-de-navidad-se-define-la-modalidad-para-la-venta-de-las-plantas-de-la-quebrada-arsa/",
-      "titular": "Cuatro grupos pujan por la compra de las plantas lácteas de ARSA",
-      "volanta": "Empresas",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 15,
-        "cercania_pba": 10,
-        "interes_productores": 10,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 65,
-        "commercial_score": 65,
-        "subtema": "empresas",
-        "tema": "arsa",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Definición sobre la venta de plantas lácteas de ARSA, de impacto en la cadena lechera.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": true
-      },
-      "apta": false,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-17T14:00:00-03:00"
-    },
-    {
       "id": "a15f9150f121",
       "cuando": "2026-12-17T19:40-03:00",
       "titulo_original": "Se llama “Tango” y es el primer toro Hereford argentino de la historia en ser campeón mundial",
@@ -34046,46 +34007,9 @@
       "cuando": "2026-12-24T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-25T13:21:42-03:00",
+  "actualizado": "2026-12-25T14:01:33-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-17T14:00:00-03:00": {
-      "dia": "2026-12-17",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué lote estás recorriendo primero?",
-          "opciones": [],
-          "publico": "peones",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18125380930952288"
-            },
-            "facebook": {
-              "id": "1498373881621559"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18125380930952288"
-              },
-              "facebook": {
-                "id": "1498373881621559"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-17T15:00:00-03:00": {
       "bloque": "prueba",
       "items": [
@@ -37536,6 +37460,43 @@
       "publicado": {
         "instagram": {
           "id": "18190586497421860"
+        }
+      }
+    },
+    "2026-12-25T14:00:00-03:00": {
+      "dia": "2026-12-25",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué animal te tocó atender primero?",
+          "opciones": [],
+          "publico": "peones",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18119232277864907"
+            },
+            "facebook": {
+              "id": "995451920090761"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18119232277864907"
+              },
+              "facebook": {
+                "id": "995451920090761"
+              }
+            }
+          ]
         }
       }
     }
