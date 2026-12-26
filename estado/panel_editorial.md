@@ -1,57 +1,57 @@
 # Panel editorial — Diario y Radio
-Actualizado: 24/12/2026 23:33 (hora AR). Se rehace al final de cada pasada.
+Actualizado: 25/12/2026 23:32 (hora AR). Se rehace al final de cada pasada.
 
 Íconos: ✅ salió · ⏳ esperando otra temática · 🚫 cupo · — no le tocaba · ❌ falló · ⛔ rechazado · ❔ sin confirmar
 
-## Hoy (2026-12-24)
+## Hoy (2026-12-25)
 
 ### 22:30 — 3 de 6 hechos policiales
-Notas policiales leídas: 52 · fuera del radio: 40 · ubicación pendiente: 0 · repetidas: 1 · armadas: 4
+Notas policiales leídas: 38 · fuera del radio: 27 · ubicación pendiente: 0 · repetidas: 2 · armadas: 4
 
 | Hecho | Lugar | YouTube | Web | Facebook | Instagram |
 |---|---|---|---|---|---|
-| Una mujer de 70 años fue atropellada por un motociclista que huyó en B | Bragado (49.3 km) | ✅ | ✅ | ✅ | ✅ |
-| Dos jóvenes ilesas tras volcar su auto en la Ruta 5 en Alberti | Bragado (28.1 km) | ✅ | ✅ | ✅ | ✅ |
-| Detuvieron a un sujeto de 35 años y hay otro de 18 imputado por estafa | Mercedes (60.3 km) | ✅ | ✅ | ✅ | ✅ |
+| Hallaron el cuerpo del hombre buscado en el río Salto este viernes | Salto (70.7 km) | ✅ | ✅ | ✅ | ✅ |
+| Dos aprehendidos y destrozos tras una pelea a la salida de un boliche  | Bragado (49.3 km) | ✅ | ✅ | ✅ | ✅ |
+| Chocó contra una columna de fibra óptica y salió ileso | Bragado (49.3 km) | ✅ | ✅ | ✅ | ✅ |
 
 **No salieron en esta pasada:**
-- Choques y secuestro de un vehículo en Chacabuco — no apta: No es del temario de policiales (según la IA): La nota trata sobre choques de tránsito y un vehículo secuestrado, sin aportar detalles de heridos de gravedad, gravedad institucional ni un operativo policial 
+- Vecinos de Alberti reclaman controles por el uso masivo de pirotecnia sonora en  — no apta: No es del temario de policiales (según la IA): reclamos de vecinos por uso de pirotecnia y debate sobre ordenanza municipal
 
 **Fuera del radio de 100 km:**
-- 9 de Julio (99.4 km) ×7 · Junín (91.2 km) ×6 · Arrecifes (92.6 km) ×5 · Luján (90.1 km) ×5 · Rojas (101.6 km) ×3 · Trenque Lauquen (273.4 km) ×3 · General Villegas (273.4 km) ×2 · Las Flores (149.6 km) ×2 · Pehuajó (198.5 km) ×2 · Pergamino (122.9 km) ×2 · San Carlos de Bolívar (178.3 km) ×1 · Carlos Casares (146.5 km) ×1 · San Andrés de Giles (72.7 km) ×1
+- Pergamino (122.9 km) ×6 · 9 de Julio (99.4 km) ×5 · Junín (91.2 km) ×4 · San Carlos de Bolívar (178.3 km) ×3 · Luján (90.1 km) ×2 · Pehuajó (198.5 km) ×2 · Arrecifes (92.6 km) ×1 · General Villegas (273.4 km) ×1 · Lincoln (137.8 km) ×1 · San Andrés de Giles (72.7 km) ×1 · Acevedo (132.7 km) ×1
 
 ## Últimos 7 días: volumen por destino
 
 | Origen | YouTube | Web | Facebook (reel/posteo) | FB enlace | Instagram | IG prueba |
 |---|---:|---:|---:|---:|---:|---:|
-| Policiales | 18 | 18 | 18 | 0 | 18 | 0 |
-| Nacionales | 59 | 349 | 3 | 0 | 0 | 38 |
+| Policiales | 17 | 17 | 17 | 0 | 17 | 0 |
+| Nacionales | 59 | 343 | 3 | 0 | 0 | 39 |
 
 Topes vigentes: policiales 3 hechos por pasada (6 pasadas); nacionales 3 por pasada y 12 por día (1 de las categorías nuevas); X y TikTok en el [panel del distribuidor](https://github.com/dlcchivilcoy/social_publisher/blob/main/state/distribuidor_panel.md).
 Ajuste semanal: con esto y las métricas de abajo se decide a mano; nada sube solo.
 
 ## Métricas a 24-72 h de publicadas (últimos 7 días)
 
-### YouTube — 67 piezas · mediana vistas 318 · mediana likes 1
+### YouTube — 69 piezas · mediana vistas 354 · mediana likes 2
 
-- **Por categoría:** policiales: 53, vistas 313, likes 1 · virales: 14, vistas 674, likes 5
-- **Por franja:** madrugada (0-6): 15, vistas 471, likes 5 · noche (18-24): 31, vistas 550, likes 1 · tarde (12-18): 21, vistas 207, likes 1
-- **Por día:** domingo: 14, vistas 616.5, likes 3 · lunes: 7, vistas 550, likes 5 · martes: 10, vistas 590.5, likes 1.5 · miércoles: 15, vistas 138, likes 1 · sábado: 11, vistas 482, likes 1 · viernes: 10, vistas 295, likes 1
-- **Por distancia:** 50 a 100 km: 14, vistas 531, likes 0 · hasta 50 km: 2, vistas 425, likes 0.5 ⚠️muestra chica
+- **Por categoría:** policiales: 58, vistas 315.5, likes 1.5 · virales: 11, vistas 877, likes 5
+- **Por franja:** madrugada (0-6): 12, vistas 674, likes 5 · noche (18-24): 35, vistas 550, likes 1 · tarde (12-18): 22, vistas 263, likes 2
+- **Por día:** domingo: 14, vistas 616.5, likes 3 · jueves: 11, vistas 904, likes 2 · lunes: 7, vistas 550, likes 5 · martes: 10, vistas 590.5, likes 1.5 · miércoles: 16, vistas 102, likes 1 · sábado: 11, vistas 482, likes 1
+- **Por distancia:** 50 a 100 km: 14, vistas 452, likes 0 · hasta 50 km: 4, vistas 448.5, likes 1 ⚠️muestra chica
 
-### Instagram — 16 piezas · mediana vistas s/d · mediana likes 8
+### Instagram — 18 piezas · mediana vistas s/d · mediana likes 13.5
 
-- **Por categoría:** policiales: 16, likes 8
-- **Por franja:** madrugada (0-6): 1, likes 25 ⚠️muestra chica · noche (18-24): 15, likes 8
-- **Por día:** domingo: 1, likes 11 ⚠️muestra chica · lunes: 1, likes 19 ⚠️muestra chica · martes: 4, likes 4 ⚠️muestra chica · miércoles: 4, likes 21.5 ⚠️muestra chica · sábado: 4, likes 5.5 ⚠️muestra chica · viernes: 2, likes 4 ⚠️muestra chica
-- **Por distancia:** 50 a 100 km: 14, likes 8 · hasta 50 km: 2, likes 10.5 ⚠️muestra chica
+- **Por categoría:** policiales: 18, likes 13.5
+- **Por franja:** madrugada (0-6): 1, likes 25 ⚠️muestra chica · noche (18-24): 17, likes 11
+- **Por día:** domingo: 1, likes 11 ⚠️muestra chica · jueves: 3, likes 20 ⚠️muestra chica · lunes: 1, likes 19 ⚠️muestra chica · martes: 4, likes 4 ⚠️muestra chica · miércoles: 5, likes 18 · sábado: 4, likes 5.5 ⚠️muestra chica
+- **Por distancia:** 50 a 100 km: 14, likes 9.5 · hasta 50 km: 4, likes 17 ⚠️muestra chica
 
 _No disponible: Instagram: alcance, reproducciones, guardados, compartidos y retención — falta el permiso instagram_manage_insights en el token. Facebook: alcance (falta read_insights) y los posteos con placa de nacionales (falta pages_read_user_content). Web: vistas por nota — sin integración en este sistema._
 _Con menos de 5 piezas por grupo no se saca conclusión (franja, día o categoría)._
 
 ## Shorts en Radio del Centro (memoria de 5-7 días)
 
-procesado: 80 · subido, se verifica en la pasada siguiente: 11
+procesado: 78 · subido, se verifica en la pasada siguiente: 11
 
 ## Controles (sin tocar código)
 
