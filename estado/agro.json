@@ -23183,6 +23183,114 @@
         53,
         40
       ]
+    },
+    "5f3e4752dfda7d33": {
+      "conversacion": 15,
+      "historia_concreta": 5,
+      "cercania_pba": 20,
+      "interes_productores": 12,
+      "impacto_economico": 9,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 68,
+      "commercial_score": 60,
+      "subtema": "mercados",
+      "tema": "retenciones",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Afecta directo el bolsillo del productor de la zona, pero habla de un futuro a dos años.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "a1d97e7b2e5040b1": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 10,
+      "interes_productores": 5,
+      "impacto_economico": 3,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 31,
+      "commercial_score": 30,
+      "subtema": "agtech",
+      "tema": "inteligencia artificial",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una nota de opinión y análisis tecnológico sin un caso práctico local.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "da6506af0d3a51ec": {
+      "conversacion": 9,
+      "historia_concreta": 12,
+      "cercania_pba": 5,
+      "interes_productores": 7,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 47,
+      "commercial_score": 40,
+      "subtema": "ganaderia",
+      "tema": "liebres",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Cuenta la historia de la plaga y la caída de la faena, pero queda lejos de Chivilcoy.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        49,
+        44
+      ]
+    },
+    "68048a3aaec01294": {
+      "conversacion": 6,
+      "historia_concreta": 12,
+      "cercania_pba": 8,
+      "interes_productores": 6,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 44,
+      "commercial_score": 40,
+      "subtema": "agtech",
+      "tema": "arroz genético",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Hito científico de empresa argentina, aunque el cultivo no es fuerte en la zona.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        56,
+        34
+      ]
+    },
+    "2d2078cbffd333ac": {
+      "conversacion": 0,
+      "historia_concreta": 0,
+      "cercania_pba": 0,
+      "interes_productores": 0,
+      "impacto_economico": 0,
+      "cercania_argentina": 0,
+      "potencial_reel": 0,
+      "ai_score": 0,
+      "commercial_score": 0,
+      "subtema": "empresas",
+      "tema": "leyes ee.uu.",
+      "ambito": "internacional",
+      "sensible": false,
+      "explicacion": "Noticia internacional de Estados Unidos que no afecta al productor local.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -24718,7 +24826,12 @@
       "https://agroempresario.com/publicacion/125102/maquinaria-agricola-cafma-advierte-que-la-crisis-ya-alcanza-a-toda-la-cadena": "2026-12-26",
       "https://agroempresario.com/publicacion/125098/trigo-ya-ingresaron-casi-17-millones-de-toneladas-y-el-precio-supera-la-paridad": "2026-12-26",
       "https://agroempresario.com/publicacion/125185/el-molino-de-afa-cumple-diez-anos-y-suma-energia-solar-a-su-planta": "2026-12-26",
-      "https://agroempresario.com/publicacion/125183/abigeato-en-comallo-la-justicia-resguardo-199-ovinos-tras-un-allanamiento": "2026-12-26"
+      "https://agroempresario.com/publicacion/125183/abigeato-en-comallo-la-justicia-resguardo-199-ovinos-tras-un-allanamiento": "2026-12-26",
+      "https://bichosdecampo.com/adios-retenciones-los-productores-argentinos-se-preparan-para-recibir-un-gran-regalo-de-navidad-dentro-de-dos-anos": "2026-12-26",
+      "https://bichosdecampo.com/la-letra-chica-bien-explicada-la-inteligencia-artificial-no-reemplaza-el-criterio-de-negocio-pero-si-puede-jubilar-la-burocracia-administrativa-en-el-agro": "2026-12-26",
+      "https://bichosdecampo.com/llegaron-ocho-ejemplares-se-multiplicaron-hasta-convertirse-en-plaga-y-dieron-origen-a-un-negocio-millonario-que-hoy-esta-en-jaque-por-que-cae-la-faena-de-liebres": "2026-12-26",
+      "https://lanacion.com.ar/economia/campo/hito-mundial-por-primera-vez-cosecharon-y-cocinaron-arroz-editado-geneticamente-nid26122026": "2026-12-26",
+      "https://croplife.com/management/legislation/tfi-applauds-congressional-passage-of-bipartisan-wrda-bill": "2026-12-26"
     },
     "titulo": {
       "manuel fernandez inicio su segundo ciclo como dt de agropecuario": "2026-12-16",
@@ -26252,7 +26365,12 @@
       "maquinaria agricola cafma advierte que la crisis ya alcanza a toda la cadena": "2026-12-26",
       "trigo ya ingresaron casi 17 millones de toneladas y el precio supera la paridad": "2026-12-26",
       "el molino de afa cumple diez anos y suma energia solar a su planta": "2026-12-26",
-      "abigeato en comallo la justicia resguardo 199 ovinos tras un allanamiento": "2026-12-26"
+      "abigeato en comallo la justicia resguardo 199 ovinos tras un allanamiento": "2026-12-26",
+      "adios retenciones los productores argentinos se preparan para recibir un gran regalo de navidad dentro de dos anos": "2026-12-26",
+      "la letra chica bien explicada la inteligencia artificial no reemplaza el criterio de negocio pero si puede jubilar la burocracia administrativa en el agro": "2026-12-26",
+      "llegaron ocho ejemplares se multiplicaron hasta convertirse en plaga y dieron origen a un negocio millonario que hoy esta en jaque por que cae la faena de liebres": "2026-12-26",
+      "hito mundial por primera vez cosecharon y cocinaron arroz editado geneticamente": "2026-12-26",
+      "tfi applauds congressional passage of bipartisan wrda bill": "2026-12-26"
     },
     "hash": {
       "359110a1f926019d": "2026-12-16",
@@ -27786,66 +27904,15 @@
       "31628cb3cc85c27f": "2026-12-26",
       "107c5a3d3b763227": "2026-12-26",
       "9ab33475d779f6ed": "2026-12-26",
-      "553c5bf6831ff8e8": "2026-12-26"
+      "553c5bf6831ff8e8": "2026-12-26",
+      "5f3e4752dfda7d33": "2026-12-26",
+      "a1d97e7b2e5040b1": "2026-12-26",
+      "da6506af0d3a51ec": "2026-12-26",
+      "68048a3aaec01294": "2026-12-26",
+      "2d2078cbffd333ac": "2026-12-26"
     }
   },
   "elegidas": [
-    {
-      "id": "3310dbebdc1a",
-      "cuando": "2026-12-18T17:45-03:00",
-      "titulo_original": "Malezas resistentes: Argentina suma un caso inédito y pone bajo presión a los herbicidas ALS",
-      "descripcion": "Chinchilla resistente a ALS: Argentina reporta el primer caso del mundo para esta maleza. Investigadores de la UNCPBA confirmaron que biotipos de Tagetes minuta de Azul y Benito Juárez sobreviven al imazapir, incluso con ocho veces la dosis recomendada. La Red de Manejo de Plagas de Aapresid emitió ",
-      "fuente": "Agrositio",
-      "url": "https://www.agrositio.com.ar/noticia/249869-chinchilla-resistente-a-als-argentina-reporta-el-primer-caso-del-mundo-para-esta-maleza.html",
-      "titular": "Chinchilla resistente a ALS: alerta roja por un caso inédito",
-      "volanta": "Agricultura",
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 18,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 82,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "maleza resistente",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Alerta roja de Aapresid por un caso inédito de maleza resistente en la provincia de Buenos Aires.",
-        "tema_doc": "sanidad",
-        "urgente": true,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-18T17:45:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "d9ad689e-9e96-4d45-ae5d-e00e3b17d295",
-          "slug": "alerta-roja-en-el-campo-detectan-el-primer-caso-mundial-de-c332d2",
-          "url": "https://www.diariolacampaña.com.ar/n/alerta-roja-en-el-campo-detectan-el-primer-caso-mundial-de-c332d2",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18379148632244565",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_3310dbebdc1a_portada.jpg"
-    },
     {
       "id": "e3bc82183e8f",
       "cuando": "2026-12-18T21:35-03:00",
@@ -30550,9 +30617,141 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_8ec3cf49a23d_portada.jpg"
+    },
+    {
+      "id": "1736bf80003f",
+      "cuando": "2026-12-26T17:45-03:00",
+      "titulo_original": "La hacienda estaba lista, pero los camiones no llegaron: El productor Matías de Velasco, de González Chaves, se quedó afuera de un remate por el mal estado de los caminos y denuncia la poca atención de las autoridades",
+      "descripcion": "El mal estado de los caminos rurales volvió a complicar la actividad ganadera en el sur bonaerense. El problema es tal que esta vez impidió que Matías de Velasco, productor de González Chaves y expresidente de Carbap, pudiera enviar hacienda al tradicional remate especial de fin de año que organiza ",
+      "fuente": "Bichos de Campo",
+      "url": "https://bichosdecampo.com/la-hacienda-estaba-lista-pero-los-camiones-no-llegaron-el-productor-matias-de-velasco-de-gonzalez-chaves-se-quedo-afuera-de-un-remate-por-el-mal-estado-de-los-caminos-y-denuncia-la-poca-atencion-d/",
+      "titular": "Caminos rurales rotos dejan a productor de González Chaves fuera de remate",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 18,
+        "cercania_pba": 15,
+        "interes_productores": 14,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 80,
+        "commercial_score": 60,
+        "subtema": "ganaderia",
+        "tema": "caminos rurales",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Un productor conocido que se pierde un remate por los caminos rotos en provincia de Buenos Aires.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 0.3
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "reel",
+      "turno": "2026-12-26T17:45:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "212d6b30-0d4e-4ae4-9e52-361e88a340fe",
+          "slug": "caminos-rurales-intransitables-productor-de-gonzalez-chaves-se-8ce8ca",
+          "url": "https://www.diariolacampaña.com.ar/n/caminos-rurales-intransitables-productor-de-gonzalez-chaves-se-8ce8ca",
+          "foto": true,
+          "video": false
+        },
+        "facebook": {
+          "omitido": "en Facebook de agro solo van los reels de datos y los sucesos (AGRO_FB_SOLO_DATOS=0 sube todo)"
+        },
+        "instagram": {
+          "id": "18117306626180233",
+          "portada": "propia"
+        },
+        "historia_instagram": {
+          "id": "18201472798399378"
+        },
+        "historia_facebook": {
+          "id": "1326700596322946"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_1736bf80003f_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "352d65b34ab5",
+      "rep": {
+        "id": "352d65b34ab5",
+        "fuente": "Bichos de Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://bichosdecampo.com/feed/",
+        "url": "https://bichosdecampo.com/adios-retenciones-los-productores-argentinos-se-preparan-para-recibir-un-gran-regalo-de-navidad-dentro-de-dos-anos/",
+        "canonical_url": "https://bichosdecampo.com/adios-retenciones-los-productores-argentinos-se-preparan-para-recibir-un-gran-regalo-de-navidad-dentro-de-dos-anos",
+        "titulo": "Adiós retenciones: Los productores argentinos se preparan para recibir un gran regalo de Navidad dentro de dos años",
+        "titulo_norm": "adios retenciones los productores argentinos se preparan para recibir un gran regalo de navidad dentro de dos anos",
+        "descripcion": "Faltan pocos días para que comience a regir el cronograma de reducción de derechos de exportación instrumentado por el Gobierno de Javier Milei para los próximos dos años. Si bien toda reducción impositiva es bien recibida por el sector agroindustrial, la noticia más importante en la materia pasó casi desapercibida por tratarse de una medida […]",
+        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/recuadro-2.png",
+        "autor": "Valor Soja",
+        "publicado": "2026-12-26T16:25-03:00",
+        "capturado": "2026-12-26T17:45-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "5f3e4752dfda7d33",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "352d65b34ab5",
+          "fuente": "Bichos de Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://bichosdecampo.com/feed/",
+          "url": "https://bichosdecampo.com/adios-retenciones-los-productores-argentinos-se-preparan-para-recibir-un-gran-regalo-de-navidad-dentro-de-dos-anos/",
+          "canonical_url": "https://bichosdecampo.com/adios-retenciones-los-productores-argentinos-se-preparan-para-recibir-un-gran-regalo-de-navidad-dentro-de-dos-anos",
+          "titulo": "Adiós retenciones: Los productores argentinos se preparan para recibir un gran regalo de Navidad dentro de dos años",
+          "titulo_norm": "adios retenciones los productores argentinos se preparan para recibir un gran regalo de navidad dentro de dos anos",
+          "descripcion": "Faltan pocos días para que comience a regir el cronograma de reducción de derechos de exportación instrumentado por el Gobierno de Javier Milei para los próximos dos años. Si bien toda reducción impositiva es bien recibida por el sector agroindustrial, la noticia más importante en la materia pasó casi desapercibida por tratarse de una medida […]",
+          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/recuadro-2.png",
+          "autor": "Valor Soja",
+          "publicado": "2026-12-26T16:25-03:00",
+          "capturado": "2026-12-26T17:45-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "5f3e4752dfda7d33",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 5,
+        "cercania_pba": 20,
+        "interes_productores": 12,
+        "impacto_economico": 9,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 68,
+        "commercial_score": 60,
+        "subtema": "mercados",
+        "tema": "retenciones",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Afecta directo el bolsillo del productor de la zona, pero habla de un futuro a dos años.",
+        "tema_doc": "reglas",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": -2.4
+      },
+      "cuando": "2026-12-26T17:45-03:00"
+    },
     {
       "id": "c8870e1acf3f",
       "rep": {
@@ -30618,7 +30817,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 1.9
+        "aprendido": 2.7
       },
       "cuando": "2026-12-26T12:05-03:00"
     },
@@ -30687,7 +30886,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 10.1
+        "aprendido": 10.5
       },
       "cuando": "2026-12-26T12:05-03:00"
     },
@@ -30760,7 +30959,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -6.4
+        "aprendido": -6.0
       },
       "cuando": "2026-12-26T12:05-03:00"
     },
@@ -30833,7 +31032,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -4.1
+        "aprendido": -3.6
       },
       "cuando": "2026-12-26T12:05-03:00"
     },
@@ -30906,76 +31105,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -0.3
-      },
-      "cuando": "2026-12-26T10:10-03:00"
-    },
-    {
-      "id": "1736bf80003f",
-      "rep": {
-        "id": "1736bf80003f",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/la-hacienda-estaba-lista-pero-los-camiones-no-llegaron-el-productor-matias-de-velasco-de-gonzalez-chaves-se-quedo-afuera-de-un-remate-por-el-mal-estado-de-los-caminos-y-denuncia-la-poca-atencion-d/",
-        "canonical_url": "https://bichosdecampo.com/la-hacienda-estaba-lista-pero-los-camiones-no-llegaron-el-productor-matias-de-velasco-de-gonzalez-chaves-se-quedo-afuera-de-un-remate-por-el-mal-estado-de-los-caminos-y-denuncia-la-poca-atencion-d",
-        "titulo": "La hacienda estaba lista, pero los camiones no llegaron: El productor Matías de Velasco, de González Chaves, se quedó afuera de un remate por el mal estado de los caminos y denuncia la poca atención de las autoridades",
-        "titulo_norm": "la hacienda estaba lista pero los camiones no llegaron el productor matias de velasco de gonzalez chaves se quedo afuera de un remate por el mal estado de los caminos y denuncia la poca atencion de las autoridades",
-        "descripcion": "El mal estado de los caminos rurales volvió a complicar la actividad ganadera en el sur bonaerense. El problema es tal que esta vez impidió que Matías de Velasco, productor de González Chaves y expresidente de Carbap, pudiera enviar hacienda al tradicional remate especial de fin de año que organiza Sáenz Valiente Bullrich en el […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/de-velaxco.jpg",
-        "autor": "Nicolas Razzetti",
-        "publicado": "2026-12-26T08:36-03:00",
-        "capturado": "2026-12-26T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "798cc1c3eea6f84f",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "1736bf80003f",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/la-hacienda-estaba-lista-pero-los-camiones-no-llegaron-el-productor-matias-de-velasco-de-gonzalez-chaves-se-quedo-afuera-de-un-remate-por-el-mal-estado-de-los-caminos-y-denuncia-la-poca-atencion-d/",
-          "canonical_url": "https://bichosdecampo.com/la-hacienda-estaba-lista-pero-los-camiones-no-llegaron-el-productor-matias-de-velasco-de-gonzalez-chaves-se-quedo-afuera-de-un-remate-por-el-mal-estado-de-los-caminos-y-denuncia-la-poca-atencion-d",
-          "titulo": "La hacienda estaba lista, pero los camiones no llegaron: El productor Matías de Velasco, de González Chaves, se quedó afuera de un remate por el mal estado de los caminos y denuncia la poca atención de las autoridades",
-          "titulo_norm": "la hacienda estaba lista pero los camiones no llegaron el productor matias de velasco de gonzalez chaves se quedo afuera de un remate por el mal estado de los caminos y denuncia la poca atencion de las autoridades",
-          "descripcion": "El mal estado de los caminos rurales volvió a complicar la actividad ganadera en el sur bonaerense. El problema es tal que esta vez impidió que Matías de Velasco, productor de González Chaves y expresidente de Carbap, pudiera enviar hacienda al tradicional remate especial de fin de año que organiza Sáenz Valiente Bullrich en el […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/de-velaxco.jpg",
-          "autor": "Nicolas Razzetti",
-          "publicado": "2026-12-26T08:36-03:00",
-          "capturado": "2026-12-26T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "798cc1c3eea6f84f",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 18,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 80,
-        "commercial_score": 60,
-        "subtema": "ganaderia",
-        "tema": "caminos rurales",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Un productor conocido que se pierde un remate por los caminos rotos en provincia de Buenos Aires.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -0.4
+        "aprendido": -0.2
       },
       "cuando": "2026-12-26T10:10-03:00"
     },
@@ -31044,7 +31174,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -9.3
+        "aprendido": -9.2
       },
       "cuando": "2026-12-26T10:10-03:00"
     },
@@ -31117,7 +31247,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -3.9
+        "aprendido": -3.2
       },
       "cuando": "2026-12-26T07:00-03:00"
     },
@@ -31186,7 +31316,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -6.0
+        "aprendido": -5.5
       },
       "cuando": "2026-12-26T07:00-03:00"
     },
@@ -31332,7 +31462,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -5.1
+        "aprendido": -4.7
       },
       "cuando": "2026-12-25T12:05-03:00"
     },
@@ -31405,7 +31535,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 1.7
+        "aprendido": 2.5
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -31478,7 +31608,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 4.2
+        "aprendido": 4.0
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -31547,7 +31677,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -5.9
+        "aprendido": -5.5
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -31620,7 +31750,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -6.7
+        "aprendido": -6.1
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -31689,7 +31819,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -6.7
+        "aprendido": -6.1
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -31762,7 +31892,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -0.1
+        "aprendido": 0.5
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -31831,7 +31961,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -1.8
+        "aprendido": -1.2
       },
       "cuando": "2026-12-25T10:10-03:00"
     },
@@ -31900,7 +32030,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": true,
-        "aprendido": -4.6
+        "aprendido": -4.1
       },
       "cuando": "2026-12-25T07:00-03:00"
     },
@@ -31969,7 +32099,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -6.7
+        "aprendido": -6.1
       },
       "cuando": "2026-12-25T07:00-03:00"
     },
@@ -32038,7 +32168,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -3.4
+        "aprendido": -3.0
       },
       "cuando": "2026-12-25T07:00-03:00"
     },
@@ -32111,13 +32241,13 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -9.9
+        "aprendido": -9.7
       },
       "cuando": "2026-12-25T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-26T16:38:47-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-26T17:51:22-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-12-18T18:25:00-03:00": {
       "bloque": "viral",
@@ -41958,7 +42088,10 @@
     "c8870e1acf3f": "2026-12-26T12:05",
     "e9f6a465a0ba": "2026-12-26T12:05",
     "aa9448a6edd9": "2026-12-26T12:05",
-    "25cb112826f5": "2026-12-26T12:05"
+    "25cb112826f5": "2026-12-26T12:05",
+    "352d65b34ab5": "2026-12-26T17:45",
+    "d8b3561464b1": "2026-12-26T17:45",
+    "2abe66b77ce3": "2026-12-26T17:45"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
