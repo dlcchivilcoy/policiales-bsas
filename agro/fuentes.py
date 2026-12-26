@@ -180,7 +180,7 @@ MAS_CAMPO = ("granizo", "ganado", "novillo-", "ternero-", "productores rurales",
              "campo de la zona", "maquinaria agricola", "tractor-", "quema de pastizales", "incendio rural", "cuatrero-")
 
 # Lo policial (delito, incendio, accidente) — con una palabra del campo, la nota es un POLICIAL DEL CAMPO.
-POLICIAL = re.compile(r"\b(rob[oóa]\w*|hurt\w*|delincuent\w*|ladr[oó]n\w*|detenid\w*|deten[ce]\w*|allanamient\w*|"
+POLICIAL = re.compile(r"\b(rob(?![oó]t)[oóa]\w*|hurt\w*|delincuent\w*|ladr[oó]n\w*|detenid\w*|deten[ce]\w*|allanamient\w*|"
                       r"abigeato|cuatrer\w*|faena clandestina|estaf\w*|incendi\w*|fuego|choque|choc[oó]|vuelc\w*|volc[oó]|"
                       r"accident\w*|muri[oó]|muert[eo]\w*|homicid\w*|asesin\w*|secuestr\w*|baleado|disparo\w*|"
                       r"usurpaci[oó]n|intrus\w*|polic[ií]a\w*)\b", re.I)

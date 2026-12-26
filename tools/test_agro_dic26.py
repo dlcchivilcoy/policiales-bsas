@@ -80,7 +80,9 @@ FUERTES = ("Estación Herrera: un rayo mató a siete vacunos refugiados bajo un 
            "Le robaron un ternero y le pidió al ladrón que no se lo coma porque la carne está envenenada",
            "Investigan una repentina desaparición de 199 ovejas",
            "Temporal en Gualeguaychú: el campo, entre los más golpeados por los cortes")
-FLOJAS = ("Desarrollan un mapa para anticipar el riesgo de incendios rurales",
+FLOJAS = ("Burro Grande 44: el robot agrícola autónomo que marca el paso de la IA en el campo",
+          "La hacienda estaba lista, pero los camiones no llegaron: un productor denuncia el estado de los caminos",
+          "Desarrollan un mapa para anticipar el riesgo de incendios rurales",
           "Murió Luis Landriscina a los 91 años: el humorista chaqueño que llevó el campo al país",
           "Fiscalías rurales: buscan reflotar el proyecto en la Legislatura bonaerense",
           "La Sociedad Rural de Lincoln recibirá un nuevo patrullero",
