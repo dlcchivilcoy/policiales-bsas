@@ -73,7 +73,8 @@ chequear("el diario sigue por vistas", M._vistas(fila, "ig") == 900)
 chequear("agro, por personas alcanzadas", M._vistas(fila, "ig", AA.METRICA) == 100)
 
 # ── 2. Reels de prueba: solo hechos fuertes ──────────────────────────────────
-FUERTES = ("Estación Herrera: un rayo mató a siete vacunos refugiados bajo un árbol",
+FUERTES = ("De discutir la tasa rural a Breaking Bad: tras un tiroteo, detuvieron al ex intendente de Villa Saralegui",
+           "Estación Herrera: un rayo mató a siete vacunos refugiados bajo un árbol",
            "Navidad a piedrazos: granizo como pelotas de tenis en Villaguay",
            "Golpe al narcotráfico en Córdoba: hallaron una avioneta con 450 kilos de cocaína en un campo",
            "Falleció un hombre y otro resultó herido por la caída de un árbol en la zona rural de Anguil",

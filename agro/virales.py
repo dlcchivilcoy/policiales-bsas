@@ -429,6 +429,7 @@ NO_ES_HECHO = re.compile(
 
 
 # Un reclamo o una denuncia solos tampoco: «denuncia el mal estado de los caminos» no es un hecho.
+POLICIAL_TITULO = re.compile(r"\b(tiroteo|detuvieron|narco\w*|robaron|abigeato|cuatrer\w*|allanaron|baleado|asesin\w*)\b")
 SOLO_RECLAMO = re.compile(r"\b(denunci\w*|protest\w*|reclam\w*|fumig\w*|inseguridad|patruller\w*)\b")
 
 
@@ -436,7 +437,11 @@ def hecho_fuerte(nota: dict) -> bool:
     """¿La nota cuenta un hecho fuerte del campo? Un policial del campo, o un suceso dicho en el título."""
     titulo = _norm(nota.get("titulo") or "")
     n = nivel_prueba(nota)
-    if n not in (0, 1) or NO_ES_HECHO.search(titulo):
+    if n is None or NO_ES_HECHO.search(titulo):
+        return False
+    if POLICIAL_TITULO.search(titulo):                     # aunque otra palabra del título lo haga «del montón»
+        return True
+    if n not in (0, 1):
         return False
     return n == 0 or bool(SUCESO.search(SOLO_RECLAMO.sub(" ", titulo)))
 
