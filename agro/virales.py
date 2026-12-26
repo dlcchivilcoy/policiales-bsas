@@ -416,6 +416,32 @@ def tecnica(nota: dict) -> bool:
     return not FU.nombra_la_zona(nota.get("titulo") or "")
 
 
+# 26/12/2026 (análisis de agro; el usuario: «Sí, los cuatro»): de 76 reels de prueba, los que cuentan un hecho fuerte
+# (policial, rayo, granizo, temporal) llegaron a unas 490 personas y 4 de 12 pasaron las 900; los demás a 126 y ninguno
+# de 64 llegó a 900. Ahora solo salen esos: si en el turno no hay ninguno, no sale nada (antes se completaba con
+# cualquier nota del campo). Una necrológica o un proyecto de ley no son un hecho fuerte. AGRO_PRUEBA_RELLENO=1 vuelve
+# a completar.
+NO_ES_HECHO = re.compile(
+    r"\b(murio|fallecio|adios a|despiden a)\b.*\b(a los \d{2,3} anos|humorista|cantante|actor|actriz|ingenier[oa]|"
+    r"dirigente|historic[oa]|referente)\b|\b(proyecto|legislatura|legislador\w*|senado\w*|diputad\w*|ordenanza|"
+    r"licitacion|recibir\w* un nuevo|capacitacion|jornada\w*|mapas?|anticipar\w*|prevenir|prevencion|evitar|"
+    r"riesgo de|como (prevenir|evitar|actuar|proteger)|recomendaciones|consejos)\b")
+
+
+def hecho_fuerte(nota: dict) -> bool:
+    """¿La nota cuenta un hecho fuerte del campo? Un policial del campo, o un suceso dicho en el título."""
+    titulo = _norm(nota.get("titulo") or "")
+    n = nivel_prueba(nota)
+    if n not in (0, 1) or NO_ES_HECHO.search(titulo):
+        return False
+    return n == 0 or bool(SUCESO.search(titulo))
+
+
+def prueba_relleno() -> bool:
+    import os
+    return (os.environ.get("AGRO_PRUEBA_RELLENO") or "0").strip() == "1"
+
+
 def prueba_sucesos() -> bool:
     import os
     return (os.environ.get("AGRO_PRUEBA_SUCESOS") or "1").strip() != "0"
@@ -681,6 +707,11 @@ def pasada(publicar: bool, horario: datetime, log=print, publicador=None, carpet
             cands = [c for c in cands if not tecnica(c)]
             conteos["Técnicas sin gancho (afuera)"] = len(fuera)
             log(f"   técnicas sin gancho, afuera: {len(fuera)} (p. ej. «{(fuera[0].get('titulo') or '')[:60]}»)")
+    if prueba and not prueba_relleno():
+        antes = len(cands)
+        cands = [c for c in cands if hecho_fuerte(c)]
+        conteos["Sin un hecho fuerte (afuera)"] = antes - len(cands)
+        log(f"   con un hecho fuerte: {len(cands)} de {antes}")
     conteos["Notas del campo encontradas"] = len(cands)
     conteos["Policiales / virales / otras del campo"] = " / ".join(
         str(sum(1 for c in cands if c.get("nivel", 1) in k)) for k in ((0,), (1,), (2, 3)))
@@ -708,7 +739,8 @@ def pasada(publicar: bool, horario: datetime, log=print, publicador=None, carpet
         if elegida:
             break
     if not elegida:
-        conteos["No se publicó"] = ("ninguna del campo trae video ni foto original usable" if foto_activa()
+        conteos["No se publicó"] = ("no hay ningún hecho fuerte del campo sin publicar" if prueba and not cands
+                                    and not prueba_relleno() else "ninguna del campo trae video ni foto original usable" if foto_activa()
                                     else "ninguna trae video propio corto")
         log(f"   {conteos['No se publicó']}: no sale")
     else:

@@ -167,7 +167,61 @@ def va_a_facebook(pieza: dict) -> bool:
         return True
     s = pieza.get("score") or {}
     return bool(pieza.get("datos") or (pieza.get("imagen") or {}).get("origen") == "datos"
-                or s.get("policial_rural") or s.get("suceso"))
+                # 26/12/2026: un suceso va como video solo si es SU video; el reel armado con la foto, no.
+                or ((s.get("policial_rural") or s.get("suceso")) and pieza.get("con_video", True)))
+
+
+# 26/12/2026 (análisis de agro; el usuario: «Sí, los cuatro»): PRUEBA de fotos en el Facebook de agro. Los videos quedan
+# clavados en 230 a 250 vistas sin una compartida; en @diarioyradio la foto con la portada escrita rinde bastante más que
+# el reel. Hasta AGRO_FB_FOTOS_DIA (2; 0 la apaga) noticias por día de sucesos o clima salen como UNA foto, la portada,
+# con el texto y el link a la nota. El clima usa un solo lugar hasta las 17, para dejarle el otro a un suceso. Medir
+# alrededor del 10/1/2027.
+FB_FOTO_CLIMA_DESDE = 17
+
+
+def fb_fotos_dia() -> int:
+    return _entero("AGRO_FB_FOTOS_DIA", 2)
+
+
+def fotos_facebook_de(mem: dict, ahora) -> int:
+    """Cuántas noticias salieron hoy como foto en el Facebook de agro (la memoria de la pasada)."""
+    hoy = ahora.strftime("%Y-%m-%d")
+    return sum(1 for p in (mem.get("elegidas") or []) if (p.get("cuando") or "").startswith(hoy)
+               and isinstance(p.get("publicado"), dict)
+               and ((p["publicado"].get("facebook") or {}).get("formato") == "foto"))
+
+
+def toca_foto_facebook(score: dict, ya_hoy: int, ahora, titulo: str = "") -> bool:
+    """`titulo`: la marca «suceso» sola es ancha (un asado, un mapa satelital la traían): tiene que decirlo el título."""
+    from agro import virales as VI
+    s = score or {}
+    libres = fb_fotos_dia() - ya_hoy
+    if libres <= 0:
+        return False
+    if s.get("policial_rural") or (s.get("suceso") and VI.SUCESO.search(VI._norm(titulo))):
+        return True
+    return s.get("tema_doc") == "clima" and (libres > 1 or fb_fotos_dia() == 1 or ahora.hour >= FB_FOTO_CLIMA_DESDE)
+
+
+def foto_facebook(pieza: dict, url_web: str = "", log=print):
+    """La portada como foto en la página ACTIVA (adentro de credenciales_agro). None si a esta pieza no le toca."""
+    portada = pieza.get("portada")
+    if not pieza.get("fb_foto") or pieza.get("datos") or not portada or not Path(portada).is_file():
+        return None
+    lleno = lugar_facebook(reserva=1)                      # un lugar queda siempre para la lluvia y los datos
+    if lleno:
+        log(f"   Facebook: {lleno['omitido']}")
+        return lleno
+    from agro import guion as GU
+    from nacionales import pasada as NPA
+    try:
+        salida = dict(NPA.publicar_foto_facebook(Path(portada), GU.texto_red(pieza["guion"], "facebook", url_web)),
+                      formato="foto")
+        log(f"   Facebook (foto con portada): {salida.get('id')}")
+        return salida
+    except Exception as e:                                 # noqa: BLE001
+        log(f"   Facebook (foto) FALLÓ: {type(e).__name__}: {str(e)[:200]}")
+        return {"error": f"{type(e).__name__}: {str(e)[:200]}"}
 
 
 def es_de_lluvia(pieza: dict) -> bool:
@@ -391,8 +445,11 @@ def publicar_reel(pieza: dict, ya: dict = None, redes=REDES, log=print, portada_
     url_web = (salida.get("web") or {}).get("url", "") if hecho("web") else ""
 
     with credenciales_agro():
-        lleno = lugar_facebook() if ("facebook" in redes and not hecho("facebook")) else None
-        if "facebook" in redes and not hecho("facebook") and not va_a_facebook(pieza):
+        foto_fb = foto_facebook(pieza, url_web, log) if ("facebook" in redes and not hecho("facebook")) else None
+        lleno = lugar_facebook() if ("facebook" in redes and not hecho("facebook") and not foto_fb) else None
+        if foto_fb:
+            salida["facebook"] = foto_fb
+        elif "facebook" in redes and not hecho("facebook") and not va_a_facebook(pieza):
             salida["facebook"] = {"omitido": "en Facebook de agro solo van los reels de datos y los sucesos "
                                              "(AGRO_FB_SOLO_DATOS=0 sube todo)"}
             log(f"   Facebook: {salida['facebook']['omitido']}")
@@ -647,7 +704,10 @@ def publicar_carrusel(pieza: dict, ya: dict = None, log=print) -> dict:
             except Exception as e:                         # noqa: BLE001
                 salida["instagram"] = {"error": f"{type(e).__name__}: {str(e)[:200]}"}
                 log(f"   Instagram FALLÓ: {salida['instagram']['error']}")
-        if not hecho("facebook") and not fb_carruseles():
+        foto_fb = foto_facebook(pieza, url_web, log) if not hecho("facebook") else None
+        if foto_fb:
+            salida["facebook"] = foto_fb
+        elif not hecho("facebook") and not fb_carruseles():
             salida["facebook"] = {"omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"}
             log(f"   Facebook: {salida['facebook']['omitido']}")
         elif not hecho("facebook"):

@@ -209,6 +209,36 @@ def parsear(html: str, slug: str) -> dict:
     return d
 
 
+# 26/12/2026: la actualización del 16/12 trajo una sola campaña de cada cultivo (ArgenFields dejó de mostrar la serie) y
+# pisó las de 1923 a hoy: seis temas del reel de la zona se quedaron sin datos. Ahora lo nuevo se SUMA a lo guardado.
+def unir_series(vieja: list, nueva: list) -> list:
+    """Las campañas de las dos, ordenadas; si una está en las dos, vale la nueva."""
+    por = {x[0]: x for x in vieja or []}
+    por.update({x[0]: x for x in nueva or []})
+    return [por[k] for k in sorted(por)]
+
+
+def unir_rindes(viejo: dict, nuevo: dict) -> dict:
+    """{partido: {cultivo: filas}} con la historia de los dos."""
+    return {p: {c: unir_series((viejo.get(p) or {}).get(c), (nuevo.get(p) or {}).get(c))
+                for c in {**(viejo.get(p) or {}), **(nuevo.get(p) or {})}} for p in {**viejo, **nuevo}}
+
+
+def unir_ficha(vieja: dict, nueva: dict) -> dict:
+    """La ficha nueva; lo que ahora vino vacío queda como estaba, y las series de rindes se suman."""
+    salida = dict(vieja or {})
+    salida.update({k: v for k, v in (nueva or {}).items() if v not in (None, "", [], {})})
+    rindes = {}
+    for c in {**((vieja or {}).get("rindes") or {}), **((nueva or {}).get("rindes") or {})}:
+        a, b = ((vieja or {}).get("rindes") or {}).get(c) or {}, ((nueva or {}).get("rindes") or {}).get(c) or {}
+        r = dict(a)
+        r.update({k: v for k, v in b.items() if v not in (None, "", [], {})})
+        r["serie"] = unir_series(a.get("serie"), b.get("serie"))
+        rindes[c] = r
+    salida["rindes"] = rindes
+    return salida
+
+
 def traer(slugs: list, get=None, log=print) -> dict:
     import httpx
     get = get or (lambda u: httpx.get(u, headers={"User-Agent": UA}, timeout=40, follow_redirects=True))
@@ -278,14 +308,18 @@ def main():
     ap.add_argument("--solo", nargs="*")
     a = ap.parse_args()
     previo = json.loads(DESTINO.read_text(encoding="utf-8")) if DESTINO.exists() else {"partidos": {}}
+
+    def sumar(fichas):
+        for s, ficha in fichas.items():
+            previo["partidos"][s] = unir_ficha(previo["partidos"].get(s) or {}, ficha)
     if a.solo:
         slugs = a.solo
     else:
         chiv = traer(["chivilcoy"])
-        previo["partidos"].update(chiv)
+        sumar(chiv)
         slugs = [re.sub(r"[^a-z0-9]+", "-", _sin_tildes(v["partido"]).lower()).strip("-")
                  for v in (chiv.get("chivilcoy") or {}).get("vecinos") or [] if v["partido"] != "Chivilcoy"]
-    previo["partidos"].update(traer(slugs))
+    sumar(traer(slugs))
     previo["traido"] = datetime.now().strftime("%Y-%m-%d")
     previo["fuente"] = ("ArgenFields (www.argenfields.com), con datos del INTA, el Ministerio de Agricultura, "
                         "NOAA e IGN")
@@ -296,6 +330,8 @@ def main():
         nombres = [v.get("partido") or s for s, v in previo["partidos"].items()]
         rindes = traer_rindes(nombres)
         if rindes:
+            antes = json.loads(RINDES.read_text(encoding="utf-8")) if RINDES.exists() else {}
+            rindes = unir_rindes(antes.get("partidos") or {}, rindes)
             RINDES.write_text(json.dumps({"traido": previo["traido"], "licencia": "CC BY 4.0",
                                           "fuente": "ArgenFields, datos abiertos (https://www.argenfields.com/"
                                                     "datos-abiertos), con datos de Estimaciones Agrícolas del "

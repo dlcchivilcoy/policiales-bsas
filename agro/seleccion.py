@@ -268,8 +268,28 @@ def formato_tema() -> bool:
     return (os.environ.get("AGRO_FORMATO_TEMA") or "1").strip() != "0"
 
 
+# 26/12/2026 (análisis del 24/11 al 24/12, 587 posteos; el usuario: «Sí, los cuatro»): por PERSONAS ALCANZADAS la noticia
+# en carrusel llega a 91 (n=236), el reel con la foto original a 222 (n=135) y el reel con video propio a 2.165 (n=6); a
+# igual tema también gana el reel (clima 327 contra 143, granos 175 contra 60). Las vistas engañaban: el carrusel suma una
+# por lámina. Ahora la noticia sale en REEL, con su video o con su foto original, y quedan hasta AGRO_CARRUSELES_DIA (2)
+# carruseles por día para lo que de verdad se explica (TEMAS_CARRUSEL con potencial 7 o más), nunca dos seguidos.
+# AGRO_NOTICIA_REEL=0 vuelve a lo de antes (sin video propio, carrusel).
+POTENCIAL_CARRUSEL_MIN = 7
+
+
+def noticia_reel() -> bool:
+    return (os.environ.get("AGRO_NOTICIA_REEL") or "1").strip() != "0"
+
+
+def carruseles_dia() -> int:
+    return _entero("AGRO_CARRUSELES_DIA", 2)
+
+
 def formato_ideal(s: dict) -> str:
     """«reel» o «carrusel» según el tema de la nota (y si trae video propio)."""
+    if noticia_reel():
+        return ("carrusel" if s.get("tema_doc") in TEMAS_CARRUSEL and not s.get("con_video")
+                and s.get("potencial_carrusel", 5) >= POTENCIAL_CARRUSEL_MIN else "reel")
     if s.get("con_video"):
         if (s.get("tema_doc") in TEMAS_REEL or s.get("subtema") in SUBTEMAS_REEL or s.get("policial_rural")
                 or s.get("urgente") or s.get("potencial_carrusel", 5) < 6):
@@ -294,8 +314,18 @@ def formato_turno(candidatos: list, nominal: str, ultimos: list, minimo: int = N
                                                                      >= minimo - URGENTE_TOLERANCIA):
             continue
         v = prioridad(sc, f)
+        if noticia_reel():                              # con la misma vara: el carrusel no arranca con ventaja
+            v = prioridad(sc, "reel")
         if f not in mejor or v > mejor[f][0]:
             mejor[f] = (v, (sc.get("titulo") or c.get("id") or "")[:50])
+    if noticia_reel():
+        if "carrusel" not in mejor or ("reel" in mejor and mejor["reel"][0] >= mejor["carrusel"][0]):
+            return "reel", "las noticias van en reel"
+        if ultimos.count("carrusel") >= carruseles_dia():
+            return "reel", f"ya salieron {ultimos.count('carrusel')} carruseles hoy"
+        if ultimos and ultimos[-1] == "carrusel":
+            return "reel", "el último ya fue carrusel"
+        return "carrusel", "la mejor nota es para explicar en láminas"
     if not mejor:
         return nominal, "sin notas que pasen el mínimo"
     # 24/11/2026: la tarde (análisis) se inclina al carrusel y la noche (sucesos) al reel.

@@ -130,7 +130,7 @@ for i in range(150):
     v = 200 * (3 if tema == "policial" else 1) * (2 if hora == 19 else 1) * math.exp(rng.gauss(0, 0.3))
     f = AA._fila(str(i), i % 2 == 0, t.isoformat(), "noticia", "Infobae", f"https://x/{i}", temas_txt[tema],
                  temas_txt[tema], "reel")
-    f["redes"]["ig"]["m"] = {"views": round(v), "final": True, "formato": "reel"}
+    f["redes"]["ig"]["m"] = {"reach": round(v), "final": True, "formato": "reel"}
     base["reels"][f"ig:{i}"] = f
 mod = AA.ajustar(base, datetime(2026, 12, 14, tzinfo=TZ))
 tabla = {k: x for k, x, _, _ in M.tabla(mod, "tema")}

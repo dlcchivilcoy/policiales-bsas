@@ -11,6 +11,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+os.environ["AGRO_NOTICIA_REEL"] = "0"   # lo de antes del 26/12/2026; lo nuevo, en test_agro_dic26.py
 from agro import seleccion as SE  # noqa: E402
 from aprendiz import agro as AA  # noqa: E402
 

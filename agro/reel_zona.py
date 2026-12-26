@@ -61,7 +61,8 @@ FUNDIDO = 0.35
 CONTAR = 1.1                 # segundos que tarda el número en llegar a su valor
 CRECER = 1.4                 # segundos que tardan las barras en crecer
 ALTO_VIDEO = 810             # 1080x810 arriba (los videos del banco vienen así)
-DIAS_SIN_REPETIR = 10
+DIAS_SIN_REPETIR = 20        # 26/12/2026: de 10 a 20 (repetido a los 10 días rendía la mitad)
+DIAS_MINIMO = 14             # si no hay ninguno de 20 días, el más viejo de al menos 14; si tampoco, ese día no sale
 DIAS_DATOS_VIEJOS = 45       # El Niño: si la copia de ArgenFields es más vieja, ese tema no va
 WHATSAPP = "2346-533450"
 FUENTE_CORTA = "Fuente: ArgenFields, con datos del INTA y del Ministerio de Agricultura"
@@ -108,7 +109,9 @@ def lluvia_min() -> float:
 # 28/11/2026 (métricas 14-27/11: los reels de datos de la zona hicieron 3 a 4,3 mil vistas, de lo mejor de la cuenta):
 # DOS por día, el de las 11:25 y otro a la noche (19:22, entre dos posteos de la grilla), con temas distintos.
 # AGRO_ZONA_VENTANAS="11:00-12:30,19:00-20:00"; con una sola ventana vuelve a uno por día.
-VENTANAS_DEFECTO = "11:00-12:30,19:00-20:00"
+# 26/12/2026 (análisis de agro; el usuario: «Sí, los cuatro»): vuelve a UNO por día, el de las 11:25. Con dos los temas
+# volvían a los 10 días: la primera vez hacían 433 vistas y repetidos 205. AGRO_ZONA_VENTANAS vuelve a los dos.
+VENTANAS_DEFECTO = "11:00-12:30"
 
 
 def ventanas(dia) -> list:
@@ -717,6 +720,9 @@ def elegir_tema(mem: dict, disponibles: dict, hoy, lluvia_mm: float | None = Non
         return "magyp"
     limite = (hoy - timedelta(days=DIAS_SIN_REPETIR)).isoformat()
     libres = [t for t in ("nino",) + ORDEN if t in disponibles and usos.get(t, "") < limite]
+    if not libres:
+        limite = (hoy - timedelta(days=DIAS_MINIMO - 1)).isoformat()
+        libres = [t for t in ORDEN if t in disponibles and usos.get(t, "") < limite]
     if not libres:
         return None
     if "nino" in libres:

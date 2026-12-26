@@ -15,6 +15,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 os.environ["AGRO_PRONOSTICO"] = "0"   # 10/12/2026: acá la mecánica de antes; el pronóstico, en test_pronostico_zona
 os.environ["AGRO_MAGYP"] = "0"       # 24/11/2026: sin red; el informe del MAGyP se prueba en tools/test_magyp.py
+os.environ["AGRO_ZONA_VENTANAS"] = "11:00-12:30,19:00-20:00"   # dos por día, como antes del 26/12/2026
 from agro import publicar as PUB  # noqa: E402
 from agro import reel_clima as RC  # noqa: E402
 from agro import reel_zona as RZ  # noqa: E402

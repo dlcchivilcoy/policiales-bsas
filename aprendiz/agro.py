@@ -7,7 +7,7 @@ corrección, y que se activen los reels de prueba de policiales nacionales, conu
 agro; que se usen los 11 por día».
 
 Qué aprende: de TODOS los posteos de agro de Instagram que salen de estado/agro.json (las noticias del feed, reel o
-carrusel; los virales del campo; los reels de prueba), cuánto suma o resta cada rasgo a las vistas a las 72 h: el
+carrusel; los virales del campo; los reels de prueba), cuánto suma o resta cada rasgo a las personas alcanzadas a las 72 h: el
 tema (policial del campo, suceso, clima, plaga, ganadería, granos, mercados, maquinaria, empresas), el medio, el
 lugar del hecho, la hora, el día, el formato y si salió como reel de prueba. Con eso:
 - ordena las candidatas de los reels de prueba de agro (`bonus`),
@@ -173,14 +173,19 @@ def desde_git(base: dict, raiz: Path = RAIZ) -> int:
     return n
 
 
+# 26/12/2026: agro aprende por PERSONAS ALCANZADAS y no por vistas. En un carrusel cada lámina suma una vista: por vistas
+# el carrusel «ganaba» (187 contra 142 de un reel de prueba) y por personas pierde (91 contra 126).
+METRICA = "reach"
+
+
 def ajustar(base: dict, ahora: datetime | None = None) -> dict | None:
-    """El modelo de Instagram de agro (vistas a las 72 h), o None si hay pocos posteos medidos."""
+    """El modelo de Instagram de agro (personas alcanzadas a las 72 h), o None si hay pocos posteos medidos."""
     filas = list(base.get("reels", {}).values())
     for f in filas:                                          # el formato real, si ya se midió
         m = (f.get("redes", {}).get("ig") or {}).get("m") or {}
         if not m.get("formato") and f.get("formato_pub"):
             m.setdefault("formato", f["formato_pub"])
-    m = M.ajustar(filas, "ig", ahora)
+    m = M.ajustar(filas, "ig", ahora, METRICA)
     return m if m and m.get("filas", 0) >= MIN_FILAS else None
 
 
@@ -236,7 +241,7 @@ def bonus(nota: dict, dia: str, para: str = "candidatas") -> tuple[float, list[s
 # ─── El feed (21/12/2026) ────────────────────────────────────────────────────
 # Pedido del editor («Sí, hacelo», sobre el informe del aprendiz del 21/12): hasta acá lo aprendido ordenaba solo los
 # reels de prueba; el feed (las noticias de la grilla) seguía cargado de granos, mercados y Agrositio, lo que menos
-# rinde, y el carrusel rinde más que el reel. Ahora la grilla suma lo aprendido del tema, el medio y el lugar de cada
+# rinde (que «el carrusel rinde más» era por vistas; por personas, no: ver METRICA). Ahora la grilla suma lo aprendido del tema, el medio y el lugar de cada
 # nota (con tope, para que ordene sin tapar el criterio editorial: el mínimo de puntaje se mira igual) y lo aprendido
 # del formato al elegir reel o carrusel en el turno. AGRO_FEED_APRENDIDO=0 lo apaga (y APRENDIZ_AGRO=0, todo).
 TOPE_FEED = 15
@@ -293,7 +298,7 @@ def horas_prueba(dia, lugares: list[tuple[int, int]], n: int, paso_min: int) -> 
 # ─── El informe ──────────────────────────────────────────────────────────────
 
 def informe(base: dict, mod: dict | None, ahora: datetime) -> tuple[str, str]:
-    vistas = lambda f: M._vistas(f, "ig")                    # noqa: E731
+    vistas = lambda f: M._vistas(f, "ig", METRICA)           # noqa: E731 — personas alcanzadas
     medidos = [f for f in base.get("reels", {}).values() if vistas(f) is not None]
     titulo = f"Lo que aprendió el sistema de @diarioyradioagro ({ahora:%d/%m/%Y})"
     L = [f"# {titulo}", ""]
@@ -302,15 +307,15 @@ def informe(base: dict, mod: dict | None, ahora: datetime) -> tuple[str, str]:
               "siempre."]
         return titulo, "\n".join(L)
     L += [f"Aprendió de **{mod['filas']} posteos de Instagram** de agro medidos a las 72 h (mediana "
-          f"{mod['mediana_vistas']:,.0f} vistas).".replace(",", "."),
-          "«Rinde ×1,50» = a igualdad de todo lo demás, ese rasgo saca 50 % más vistas que el promedio. «Con dudas» = "
+          f"{mod['mediana_vistas']:,.0f} personas alcanzadas).".replace(",", "."),
+          "«Rinde ×1,50» = a igualdad de todo lo demás, ese rasgo llega a 50 % más personas que el promedio. «Con dudas» = "
           "hay pocos posteos y lo va a seguir probando.", ""]
     semana = (ahora - timedelta(days=7)).isoformat()
     for nombre, cond in (("Reels de prueba", lambda f: f.get("prueba_ig")), ("Feed", lambda f: not f.get("prueba_ig"))):
         recientes = sorted((f for f in medidos if f["cuando"] >= semana and cond(f)), key=lambda f: -vistas(f))
         if recientes:
             L += [f"## {nombre}: los 5 mejores de la última semana", ""]
-            L += [f"- **{vistas(f):,.0f} vistas** — {f['titular']} ({f['medio']}, {', '.join(f['temas'])}, "
+            L += [f"- **{vistas(f):,.0f} personas** — {f['titular']} ({f['medio']}, {', '.join(f['temas'])}, "
                   f"{R.hora_ar(f['cuando']):%d/%m %H:%M})".replace(",", ".", 1) for f in recientes[:5]] + [""]
     from aprendiz import run as RUN
     L += RUN._seccion(mod, "tema", "Temas", 3, 16)
@@ -357,7 +362,7 @@ def correr(ahora: datetime, simular: bool = False, medir: bool = True, con_infor
             log(f"Agro seguidores (días): {D.medir_seguidores(base, cred['INSTAGRAM_USER_ID'], cred['INSTAGRAM_ACCESS_TOKEN'])}")
     mod = ajustar(base, ahora)
     if mod:
-        log(f"Modelo agro: {mod['filas']} posteos, R² {mod['r2']}, mediana {mod['mediana_vistas']:.0f} vistas")
+        log(f"Modelo agro: {mod['filas']} posteos, R² {mod['r2']}, mediana {mod['mediana_vistas']:.0f} personas")
     if not simular:
         guardar(base)
         if mod:

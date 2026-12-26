@@ -37,9 +37,10 @@ CIUDAD_MIN = 3          # ciudades con menos reels van todas juntas a «otra»
 MIN_FILAS = 60          # con menos reels medidos no se decide nada: se sigue con las reglas de siempre
 
 
-def _vistas(fila: dict, red: str):
+def _vistas(fila: dict, red: str, metrica: str = "views"):
+    """El número final de un posteo. `metrica`: «views» (el diario) o «reach» (agro, desde el 26/12/2026)."""
     m = (fila.get("redes", {}).get(red) or {}).get("m") or {}
-    v = m.get("views")
+    v = m.get(metrica)
     return v if isinstance(v, (int, float)) and not m.get("error") else None
 
 
@@ -73,9 +74,9 @@ def _grupo(nombre: str) -> str:
     return nombre.split("=")[0]
 
 
-def ajustar(filas: list[dict], red: str, ahora: datetime | None = None) -> dict | None:
+def ajustar(filas: list[dict], red: str, ahora: datetime | None = None, metrica: str = "views") -> dict | None:
     """Ajusta el modelo de una red con los renglones que ya tienen su número final. None si hay pocos."""
-    medidas = [(f, _vistas(f, red)) for f in filas]
+    medidas = [(f, _vistas(f, red, metrica)) for f in filas]
     medidas = [(f, v) for f, v in medidas if v is not None]
     if len(medidas) < MIN_FILAS:
         return None
@@ -120,7 +121,7 @@ def ajustar(filas: list[dict], red: str, ahora: datetime | None = None) -> dict 
     L = np.linalg.cholesky(cov + np.eye(len(mu)) * 1e-9)
     pred = X @ mu
     r2 = 1 - float(((y - pred) ** 2).sum()) / max(1e-9, float(((y - y.mean()) ** 2).sum()))
-    return {"red": red, "filas": len(y), "base": round(float(mu[-1]), 4), "ruido_sd": round(math.sqrt(sigma2), 4),
+    return {"red": red, "metrica": metrica, "filas": len(y), "base": round(float(mu[-1]), 4), "ruido_sd": round(math.sqrt(sigma2), 4),
             "r2": round(r2, 3), "t0": t0.isoformat(timespec="seconds"), "ciudades": sorted(ciudades_ok),
             "mediana_vistas": float(np.median(np.expm1(y))), "efectos": efectos,
             "orden": nombres + ["(base)"], "mu": [round(float(v), 5) for v in mu],

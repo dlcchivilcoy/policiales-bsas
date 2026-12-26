@@ -590,13 +590,15 @@ def pasada(max_piezas: int = 0, con_reel: bool = True, horas: int = 48, log=prin
                  "youtube": con_youtube(horario)}
         from agro import publicar as _PUB
         pieza["colab_diario"] = _PUB.colab_sucesos(s)      # 28/11/2026: colab solo en sucesos rurales
+        pieza["fb_foto"] = _PUB.toca_foto_facebook(s, _PUB.fotos_facebook_de(mem, ahora), ahora,
+                                                         rep.get("titulo") or "")                  # 26/12/2026
         tema = tema_siguiente(mem)
         clip = None
         carrusel_pieza = carrusel
         if g["apta"] and con_reel and not carrusel:
             clip = (Path(c["clip"]) if c.get("clip") and Path(c["clip"]).is_file()
                     else _clip_de_la_fuente(rep, completo, base))
-            if not clip and formato == "reel" and AG.grilla():
+            if not clip and formato == "reel" and AG.grilla() and not SE.noticia_reel():   # 26/12: va SU foto
                 ilustrativo = video_ilustrativo(g, rep, s, mem, ahora, base, log)
                 if ilustrativo:
                     clip, pieza["ilustrativo"] = ilustrativo
@@ -605,6 +607,9 @@ def pasada(max_piezas: int = 0, con_reel: bool = True, horas: int = 48, log=prin
             pieza["formato"] = "carrusel" if carrusel_pieza else "reel"
             if clip and not pieza.get("ilustrativo"):
                 pieza["youtube"] = True                # los reels con video son pocos: entran en el cupo
+            elif not clip and SE.noticia_reel():
+                pieza["youtube"] = False               # 26/12: el reel con foto no gasta el cupo de Shorts (como antes)
+            pieza["con_video"] = bool(clip)
         if g["apta"]:
             pieza["imagen"] = imagen_previa or IMG.elegir(rep, completo.get("imagen", ""), g["prompt_imagen"],
                                                           base.with_name(base.name + "_imagen.jpg"),
@@ -726,7 +731,9 @@ def formato_segun_video(formato: str, clip) -> str:
     """6/11/2026 (pedido del editor: «cambiar los reels a carrusel y mantener el reel solo si hay video»):
     en un turno de reel, la nota sin video propio sale en carrusel. AGRO_FORMATO=reel vuelve a hacer reel
     con todas."""
-    if formato != "reel" or clip or (os.environ.get("AGRO_FORMATO") or "").strip().lower() == "reel":
+    # 26/12/2026: desde ahora, con la foto original también es reel (agro/seleccion.noticia_reel).
+    if (formato != "reel" or clip or SE.noticia_reel()
+            or (os.environ.get("AGRO_FORMATO") or "").strip().lower() == "reel"):
         return formato
     return "carrusel"
 

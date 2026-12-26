@@ -31,6 +31,7 @@ from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.stdout.reconfigure(encoding="utf-8")
+os.environ["AGRO_NOTICIA_REEL"] = "0"   # lo de antes del 26/12/2026; lo nuevo, en test_agro_dic26.py
 from agro import captura as CA  # noqa: E402
 from agro import dedup as DD  # noqa: E402
 from agro import guion as GU  # noqa: E402
@@ -1141,6 +1142,7 @@ _el, _ = SE.elegir([_cand("a", "agro", 82, tema_doc="reglas"), _cand("b", "agro"
                     _cand("c", "mercados", 68, urgente=True, tema_doc="sanidad")], [], cupo_dia=6)
 chequear("una URGENTE va primero (aunque tenga 68) y clima (78) le gana a reglas (82)",
          [c["id"] for c in _el] == ["c", "b", "a"])
+SE.FRANJA = ""   # sin esto, corrida después de las 12 fallaba (la tarde suma al carrusel)
 _x, _y = _cand("x", "agtech", 80, potencial_carrusel=10), _cand("y", "agtech", 84, potencial_carrusel=2)
 chequear("para el carrusel pesa lo que se puede explicar; para el reel, el puntaje",
          SE.elegir([_x, _y], [], formato="carrusel")[0][0]["id"] == "x"
