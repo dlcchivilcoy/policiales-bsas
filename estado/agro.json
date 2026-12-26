@@ -24351,6 +24351,90 @@
       "urgente": false,
       "potencial_carrusel": 2,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "ed642b9ca7871691": {
+      "conversacion": 10,
+      "historia_concreta": 5,
+      "cercania_pba": 10,
+      "interes_productores": 10,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 48,
+      "commercial_score": 40,
+      "subtema": "mercados",
+      "tema": "trigo brasil",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un dato positivo para el trigo nacional, pero al productor local le queda lejos del día a día.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        48,
+        48
+      ]
+    },
+    "89b53967d890831e": {
+      "conversacion": 5,
+      "historia_concreta": 5,
+      "cercania_pba": 10,
+      "interes_productores": 8,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 38,
+      "commercial_score": 30,
+      "subtema": "empresas",
+      "tema": "control comercial",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Un cambio burocrático nacional que no le cambia la realidad inmediata al productor de Chivilcoy.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "cd87d0e680930f39": {
+      "conversacion": 18,
+      "historia_concreta": 18,
+      "cercania_pba": 15,
+      "interes_productores": 10,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 75,
+      "commercial_score": 50,
+      "subtema": "ganaderia",
+      "tema": "vacunos varados",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Tiene drama humano y animal por la crecida, genera indignación y es muy comentado.",
+      "tema_doc": "ganaderia",
+      "urgente": true,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "a1baa9fa33ea66f0": {
+      "conversacion": 15,
+      "historia_concreta": 18,
+      "cercania_pba": 10,
+      "interes_productores": 12,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 68,
+      "commercial_score": 45,
+      "subtema": "ganaderia",
+      "tema": "robo vacunos",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "El delito rural siempre preocupa y genera charla, aunque haya pasado en Ayacucho.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -25957,7 +26041,11 @@
       "https://agrositio.com.ar/canal-agrositio/entrevistas/249961-bumper-crop-y-el-maiz-de-altos-rindes-como-produce-en-sus-campos-de-argentina-y-eeuuen-anos-lluviosos.html": "2026-12-25",
       "https://agrositio.com.ar/canal-agrositio/entrevistas/249960-este-verano-es-clave-para-vender-trigo-y-soja-que-puede-pasar-con-los-precios-con-sergio-juve-analista.html": "2026-12-25",
       "https://agrositio.com.ar/noticia/249959-cual-es-la-mejor-parrilla-para-hacer-un-buen-asado-argentino-las-opciones-para-elegir-segun-cada-necesidad.html": "2026-12-25",
-      "https://agroempresario.com/publicacion/125135/formosa-productores-del-norte-pidieron-a-insfran-la-emergencia-agricola-y-vial": "2026-12-25"
+      "https://agroempresario.com/publicacion/125135/formosa-productores-del-norte-pidieron-a-insfran-la-emergencia-agricola-y-vial": "2026-12-25",
+      "https://bichosdecampo.com/ee-uu-reconoce-que-no-puede-competir-con-la-argentina-en-el-mercado-brasileno-de-trigo": "2026-12-25",
+      "https://agroempresario.com/publicacion/125127/control-comercial-agropecuario-la-ex-oncca-cambia-de-nombre-y-pierde-rango": "2026-12-25",
+      "https://agroempresario.com/publicacion/125126/san-pedro-buscan-al-dueno-de-50-vacunos-varados-por-la-crecida-del-parana": "2026-12-25",
+      "https://diariojunin.com/noticias/103611_lograron-recuperar-15-vaquillonas.html": "2026-12-25"
     },
     "titulo": {
       "plagas y enfermedades nuevos mapas interactivos muestran el panorama en 31 millones de hectareas": "2026-12-14",
@@ -27562,7 +27650,11 @@
       "bumper crop y el maiz de altos rindes como produce en sus campos de argentina y ee uu en anos lluviosos": "2026-12-25",
       "este verano es clave para vender trigo y soja que puede pasar con los precios con sergio juve analista": "2026-12-25",
       "cual es la mejor parrilla para hacer un buen asado argentino las opciones para elegir segun cada necesidad": "2026-12-25",
-      "formosa productores del norte pidieron a insfran la emergencia agricola y vial": "2026-12-25"
+      "formosa productores del norte pidieron a insfran la emergencia agricola y vial": "2026-12-25",
+      "ee uu reconoce que no puede competir con la argentina en el mercado brasileno de trigo": "2026-12-25",
+      "control comercial agropecuario la ex oncca cambia de nombre y pierde rango": "2026-12-25",
+      "san pedro buscan al dueno de 50 vacunos varados por la crecida del parana": "2026-12-25",
+      "lograron recuperar 15 vaquillonas": "2026-12-25"
     },
     "hash": {
       "fbd02d3de43915ce": "2026-12-14",
@@ -29167,66 +29259,14 @@
       "3939a41a63582acb": "2026-12-25",
       "9f34d6f59776bd70": "2026-12-25",
       "cf077485e2f27dcb": "2026-12-25",
-      "76ddc01d0ba67bfa": "2026-12-25"
+      "76ddc01d0ba67bfa": "2026-12-25",
+      "ed642b9ca7871691": "2026-12-25",
+      "89b53967d890831e": "2026-12-25",
+      "cd87d0e680930f39": "2026-12-25",
+      "a1baa9fa33ea66f0": "2026-12-25"
     }
   },
   "elegidas": [
-    {
-      "id": "6a031b57ba3c",
-      "cuando": "2026-12-17T21:35-03:00",
-      "titulo_original": "El clima sorprendió al campo: El Niño no trajo las lluvias esperadas y diciembre abre otra expectativa - CCA/Agrositio",
-      "descripcion": "A pesar de la fuerte actividad de El Niño, las lluvias primaverales quedaron por debajo de lo esperado en gran parte de la región pampeana y el litoral. Mientras las reservas invernales y los auxilios oportunos sostuvieron a la fina, la falta de agua obligó a recortar el área de maíz temprano antes ",
-      "fuente": "Agrositio",
-      "url": "https://www.agrositio.com.ar/noticia/249835-el-nino-no-cumplio-el-guion-en-primavera-deficits-marcados-y-un-cierre-con-senales-de-cambio-ccaagrositio.html",
-      "titular": "El Niño defraudó al agro pampeano y recortó el maíz temprano",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 15,
-        "cercania_pba": 18,
-        "interes_productores": 15,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 85,
-        "commercial_score": 65,
-        "subtema": "agro",
-        "tema": "maíz",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Toca de lleno la preocupación de los chacareros de la zona por la falta de agua y el maíz.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-17T21:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "09a8fa0b-b865-4eeb-9318-cff0b2c6e145",
-          "slug": "el-clima-sorprendio-al-campo-el-nino-no-dejo-las-lluvias-9e5be3",
-          "url": "https://www.diariolacampaña.com.ar/n/el-clima-sorprendio-al-campo-el-nino-no-dejo-las-lluvias-9e5be3",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18032528504696972",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_6a031b57ba3c_portada.jpg"
-    },
     {
       "id": "e4b043a4692b",
       "cuando": "2026-12-18T07:00-03:00",
@@ -31926,9 +31966,135 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_f06aba429842_portada.jpg"
+    },
+    {
+      "id": "a01855759a43",
+      "cuando": "2026-12-25T21:35-03:00",
+      "titulo_original": "San Pedro: buscan al dueño de 50 vacunos varados por la crecida del Paraná",
+      "descripcion": "Los animales permanecen hace unas dos semanas en una franja de tierra sin pasto en una isla cercana a la Laguna de Celis, y se abrió una causa por maltrato animal",
+      "fuente": "Agroempresario",
+      "url": "https://agroempresario.com/publicacion/125126/san-pedro-buscan-al-dueno-de-50-vacunos-varados-por-la-crecida-del-parana/",
+      "titular": "San Pedro: buscan al dueño de 50 vacunos varados en una isla",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 18,
+        "cercania_pba": 15,
+        "interes_productores": 10,
+        "impacto_economico": 5,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 75,
+        "commercial_score": 50,
+        "subtema": "ganaderia",
+        "tema": "vacunos varados",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Tiene drama humano y animal por la crecida, genera indignación y es muy comentado.",
+        "tema_doc": "ganaderia",
+        "urgente": true,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 2.6
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "carrusel",
+      "turno": "2026-12-25T21:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "9d2dd516-140d-4569-aa3e-3fe6cc66648a",
+          "slug": "san-pedro-buscan-al-dueno-de-50-vacunos-varados-sin-pasto-por-fa3fc7",
+          "url": "https://www.diariolacampaña.com.ar/n/san-pedro-buscan-al-dueno-de-50-vacunos-varados-sin-pasto-por-fa3fc7",
+          "foto": true,
+          "video": false
+        },
+        "instagram": {
+          "id": "18083941088751735",
+          "diapositivas": 6
+        },
+        "facebook": {
+          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_a01855759a43_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "2a9e65174c0c",
+      "rep": {
+        "id": "2a9e65174c0c",
+        "fuente": "Diario Junín",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.diariojunin.com/noticiasrss/rss.html",
+        "url": "https://www.diariojunin.com/noticias/103611_lograron-recuperar-15-vaquillonas.html",
+        "canonical_url": "https://diariojunin.com/noticias/103611_lograron-recuperar-15-vaquillonas.html",
+        "titulo": "Lograron recuperar 15 vaquillonas",
+        "titulo_norm": "lograron recuperar 15 vaquillonas",
+        "descripcion": "robadas en un establecimiento rural en un predio rural del Partido de Ayacucho",
+        "imagen_url": "",
+        "autor": "",
+        "publicado": "",
+        "capturado": "2026-12-25T21:35-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "a1baa9fa33ea66f0",
+        "localidad_medio": "Junin"
+      },
+      "grupo": [
+        {
+          "id": "2a9e65174c0c",
+          "fuente": "Diario Junín",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.diariojunin.com/noticiasrss/rss.html",
+          "url": "https://www.diariojunin.com/noticias/103611_lograron-recuperar-15-vaquillonas.html",
+          "canonical_url": "https://diariojunin.com/noticias/103611_lograron-recuperar-15-vaquillonas.html",
+          "titulo": "Lograron recuperar 15 vaquillonas",
+          "titulo_norm": "lograron recuperar 15 vaquillonas",
+          "descripcion": "robadas en un establecimiento rural en un predio rural del Partido de Ayacucho",
+          "imagen_url": "",
+          "autor": "",
+          "publicado": "",
+          "capturado": "2026-12-25T21:35-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "a1baa9fa33ea66f0",
+          "localidad_medio": "Junin"
+        }
+      ],
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 18,
+        "cercania_pba": 10,
+        "interes_productores": 12,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 68,
+        "commercial_score": 45,
+        "subtema": "ganaderia",
+        "tema": "robo vacunos",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "El delito rural siempre preocupa y genera charla, aunque haya pasado en Ayacucho.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 3,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": true,
+        "suceso": true,
+        "empresa_agro": false,
+        "aprendido": 0.5
+      },
+      "cuando": "2026-12-25T21:35-03:00"
+    },
     {
       "id": "e63704e7daae",
       "rep": {
@@ -33784,8 +33950,8 @@
       "cuando": "2026-12-24T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-25T21:06:05-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-25T21:41:03-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-12-17T21:45:00-03:00": {
       "dia": "2026-12-17",
@@ -43686,7 +43852,10 @@
     "592d0537293c": "2026-12-25T17:45",
     "e63704e7daae": "2026-12-25T17:45",
     "8f3dac8619ba": "2026-12-25T19:40",
-    "91a351f1a520": "2026-12-25T19:40"
+    "91a351f1a520": "2026-12-25T19:40",
+    "a01855759a43": "2026-12-25T21:35",
+    "2a9e65174c0c": "2026-12-25T21:35",
+    "d4ee23fde410": "2026-12-25T21:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
