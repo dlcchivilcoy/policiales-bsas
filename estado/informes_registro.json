@@ -1303,87 +1303,104 @@
         "granos"
       ],
       "motivo": "temas ['bolsillo', 'granos']; fuente 7; 0 días; tema repetido ['bolsillo']; poco material"
+    },
+    "c82b0dd3e6fc81": {
+      "url": "https://idesa.org/el-empleo-es-el-principal-desafio-pendiente",
+      "fuente": "idesa",
+      "institucion": "IDESA",
+      "titulo": "El empleo es el principal desafío pendiente",
+      "fecha": "2026-12-27",
+      "consultado": "2026-12-27",
+      "estado": "en_cola",
+      "hash": "1e9a939d1444e9868849",
+      "pdf": "https://idesa.org/wp-content/uploads/2026/12/Informe-Nacional-27-12-26.docx.pdf",
+      "puntaje": 26,
+      "temas": [
+        "bolsillo",
+        "empleo"
+      ],
+      "motivo": "temas ['bolsillo', 'empleo']; fuente 6; 0 días; tema repetido ['bolsillo', 'empleo']"
     }
   },
   "fuentes": {
     "fada": {
-      "ultima": "2026-12-26T19:30-03:00",
+      "ultima": "2026-12-27T19:30-03:00",
       "ok": false,
       "error": "TooManyRedirects: Exceeded maximum allowed redirects.",
       "items": 1
     },
     "came": {
-      "ultima": "2026-12-26T19:30-03:00",
+      "ultima": "2026-12-27T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "iaraf": {
-      "ultima": "2026-12-26T19:30-03:00",
+      "ultima": "2026-12-27T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 4
     },
     "ieral": {
-      "ultima": "2026-12-26T19:30-03:00",
+      "ultima": "2026-12-27T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "coninagro": {
-      "ultima": "2026-12-26T19:30-03:00",
+      "ultima": "2026-12-27T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "bcr": {
-      "ultima": "2026-12-26T19:30-03:00",
+      "ultima": "2026-12-27T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 4
     },
     "ipcva": {
-      "ultima": "2026-12-26T19:30-03:00",
+      "ultima": "2026-12-27T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 2
     },
     "ocla": {
-      "ultima": "2026-12-26T19:30-03:00",
+      "ultima": "2026-12-27T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "crea": {
-      "ultima": "2026-12-26T19:30-03:00",
+      "ultima": "2026-12-27T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 4
     },
     "crea_agroseries": {
-      "ultima": "2026-12-26T19:30-03:00",
+      "ultima": "2026-12-27T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "bcba": {
-      "ultima": "2026-12-26T19:30-03:00",
+      "ultima": "2026-12-27T19:30-03:00",
       "ok": false,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.bolsadecereales.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "ciara": {
-      "ultima": "2026-12-26T19:30-03:00",
+      "ultima": "2026-12-27T19:30-03:00",
       "ok": false,
       "error": "RuntimeError: pendiente: la página se arma con JavaScript: hace falta un navegador"
     },
     "idesa": {
-      "ultima": "2026-12-26T19:30-03:00",
+      "ultima": "2026-12-27T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "cepa": {
-      "ultima": "2026-12-26T19:30-03:00",
+      "ultima": "2026-12-27T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 15
