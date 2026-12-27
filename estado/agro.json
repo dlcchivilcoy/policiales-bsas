@@ -29877,46 +29877,9 @@
       "cuando": "2026-12-26T12:05-03:00"
     }
   ],
-  "actualizado": "2026-12-27T18:25:52-03:00",
+  "actualizado": "2026-12-27T19:00:25-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-19T19:00:00-03:00": {
-      "dia": "2026-12-19",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué plaga te obligó a entrar al lote?",
-          "opciones": [],
-          "publico": "agronomos",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18126611260985401"
-            },
-            "facebook": {
-              "id": "1729041102079410"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18126611260985401"
-              },
-              "facebook": {
-                "id": "1729041102079410"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-19T20:40:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -33098,6 +33061,43 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2026-12-27T19:00:00-03:00": {
+      "dia": "2026-12-27",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué andás mirando en las recorridas?",
+          "opciones": [],
+          "publico": "agronomos",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18121667057132812"
+            },
+            "facebook": {
+              "id": "1857463571843909"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18121667057132812"
+              },
+              "facebook": {
+                "id": "1857463571843909"
+              }
+            }
+          ]
+        }
       }
     }
   },
