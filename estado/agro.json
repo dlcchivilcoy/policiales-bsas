@@ -29154,46 +29154,9 @@
       "cuando": "2026-12-26T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-27T10:51:34-03:00",
+  "actualizado": "2026-12-27T11:00:20-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-19T11:00:00-03:00": {
-      "dia": "2026-12-19",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cómo arrancó la parición en tu campo?",
-          "opciones": [],
-          "publico": "ganaderia",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18107524187555343"
-            },
-            "facebook": {
-              "id": "2668761493635099"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18107524187555343"
-              },
-              "facebook": {
-                "id": "2668761493635099"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-19T13:00:00-03:00": {
       "bloque": "prueba",
       "items": [
@@ -32408,6 +32371,47 @@
       "publicado": {
         "instagram": {
           "id": "18140424409816738"
+        }
+      }
+    },
+    "2026-12-27T11:00:00-03:00": {
+      "dia": "2026-12-27",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cómo viene la hacienda en tu campo?",
+          "opciones": [
+            "Bien",
+            "Regular",
+            "Mal"
+          ],
+          "publico": "ganaderia",
+          "via": "lista",
+          "publicado": {
+            "instagram": {
+              "id": "18135738205619784"
+            },
+            "facebook": {
+              "id": "1212208304696216"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18135738205619784"
+              },
+              "facebook": {
+                "id": "1212208304696216"
+              }
+            }
+          ]
         }
       }
     }
