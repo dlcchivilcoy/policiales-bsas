@@ -22019,6 +22019,70 @@
         56,
         48
       ]
+    },
+    "3327150eea22ccc0": {
+      "conversacion": 6,
+      "historia_concreta": 6,
+      "cercania_pba": 10,
+      "interes_productores": 11,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 47,
+      "commercial_score": 40,
+      "subtema": "mercados",
+      "tema": "trigo",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un análisis general de mercado y cosecha, útil pero sin la cercanía ni el impacto local directo para hacer ruido.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        42,
+        51
+      ]
+    },
+    "e226ea2b1595c1e3": {
+      "conversacion": 2,
+      "historia_concreta": 3,
+      "cercania_pba": 5,
+      "interes_productores": 5,
+      "impacto_economico": 2,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 22,
+      "commercial_score": 20,
+      "subtema": "empresas",
+      "tema": "inta",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un reclamo institucional de una gremial empresaria que no le cambia el día a día al productor de la zona.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "5e9d18208f1e0fe8": {
+      "conversacion": 18,
+      "historia_concreta": 20,
+      "cercania_pba": 5,
+      "interes_productores": 10,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 67,
+      "commercial_score": 60,
+      "subtema": "empresas",
+      "tema": "milkaut",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Cierre de tambo con nombre y apellido y despidos en Catamarca; genera fuerte repercusión laboral y productiva.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -23481,7 +23545,11 @@
       "https://agroempresario.com/publicacion/125309/descargas-de-camiones-el-trigo-lidera-y-crecen-bahia-blanca-y-necochea": "2026-12-27",
       "https://agroempresario.com/publicacion/125306/hlb-que-exige-el-senasa-a-los-citricultores-y-como-trasladar-plantas": "2026-12-27",
       "https://agroempresario.com/publicacion/125305/campo-alquilado-la-suba-de-la-soja-encarecio-el-arriendo-y-achico-margenes": "2026-12-27",
-      "https://agroempresario.com/publicacion/125301/ley-de-competitividad-financiera-pagares-en-granos-esperan-a-febrero": "2026-12-27"
+      "https://agroempresario.com/publicacion/125301/ley-de-competitividad-financiera-pagares-en-granos-esperan-a-febrero": "2026-12-27",
+      "https://infocampo.com.ar/ante-las-crecidas-por-primera-vez-santa-fe-declarara-la-emergencia-agropecuaria-en-zonas-de-islas": "2026-12-27",
+      "https://agrositio.com.ar/canal-agrositio/30-online/249965-trigo-esperan-26-mill-tons-y-advierten-que-la-calidad-sera-clave-para-exportar-a-brasil-con-nico-udaquiola-az-group.html": "2026-12-27",
+      "https://agroempresario.com/publicacion/125313/consejo-directivo-del-inta-cra-reclama-su-silla-tras-un-ano-de-espera": "2026-12-27",
+      "https://infogremiales.com.ar/milkaut-del-noa-anuncio-el-cierre-de-su-tambo-y-el-despido-de-mas-de-35-trabajadores-en-catamarca": "2026-12-27"
     },
     "titulo": {
       "manuel fernandez inicio su segundo ciclo como dt de agropecuario": "2026-12-16",
@@ -24942,7 +25010,11 @@
       "descargas de camiones el trigo lidera y crecen bahia blanca y necochea": "2026-12-27",
       "hlb que exige el senasa a los citricultores y como trasladar plantas": "2026-12-27",
       "campo alquilado la suba de la soja encarecio el arriendo y achico margenes": "2026-12-27",
-      "ley de competitividad financiera pagares en granos esperan a febrero": "2026-12-27"
+      "ley de competitividad financiera pagares en granos esperan a febrero": "2026-12-27",
+      "ante las crecidas por primera vez santa fe declarara la emergencia agropecuaria en zonas de islas": "2026-12-27",
+      "trigo esperan 26 mill tons y advierten que la calidad sera clave para exportar a brasil con nico udaquiola az group": "2026-12-27",
+      "consejo directivo del inta cra reclama su silla tras un ano de espera": "2026-12-27",
+      "milkaut del noa anuncio el cierre de su tambo y el despido de mas de 35 trabajadores en catamarca": "2026-12-27"
     },
     "hash": {
       "359110a1f926019d": "2026-12-16",
@@ -26403,66 +26475,14 @@
       "20fe9c767f1db71a": "2026-12-27",
       "c2a972d250f42fdc": "2026-12-27",
       "23ed93ea88c2ddda": "2026-12-27",
-      "da6884e56d904535": "2026-12-27"
+      "da6884e56d904535": "2026-12-27",
+      "bd1f343a89fb5b0b": "2026-12-27",
+      "3327150eea22ccc0": "2026-12-27",
+      "e226ea2b1595c1e3": "2026-12-27",
+      "5e9d18208f1e0fe8": "2026-12-27"
     }
   },
   "elegidas": [
-    {
-      "id": "9d6e1caffb3f",
-      "cuando": "2026-12-19T19:40-03:00",
-      "titulo_original": "Fiebre aftosa: Más de 9.800 establecimientos eligieron a un veterinario privado como vacunador para la campaña 2027",
-      "descripcion": "En el marco de la próxima campaña anual de vacunación contra la fiebre aftosa y la brucelosis bovina, el Servicio Nacional de Sanidad y Calidad Agroalimentaria (SENASA) registró que 9.873 unidades productivas designaron a un veterinario privado acreditado (VPA) como vacunador oficial. La iniciativa,",
-      "fuente": "Senasa",
-      "url": "https://www.argentina.gob.ar/noticias/fiebre-aftosa-mas-de-9800-establecimientos-eligieron-un-veterinario-privado-como-vacunador",
-      "titular": "Aftosa: 9.873 campos eligen veterinario privado para vacunar",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 75,
-        "commercial_score": 65,
-        "subtema": "ganaderia",
-        "tema": "vacunación aftosa",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Novedades sobre la elección de veterinarios para la campaña de aftosa que afecta directamente a todos los ganaderos.",
-        "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-19T19:40:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "da970422-f6fb-42bd-894c-a47a8a7544d9",
-          "slug": "fiebre-aftosa-9-873-establecimientos-eligieron-veterinario-85a3c8",
-          "url": "https://www.diariolacampaña.com.ar/n/fiebre-aftosa-9-873-establecimientos-eligieron-veterinario-85a3c8",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18095909456702048",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_9d6e1caffb3f_portada.jpg"
-    },
     {
       "id": "5958be9f0317",
       "cuando": "2026-12-20T07:00-03:00",
@@ -29362,82 +29382,76 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_ace1f009d8ee_portada.jpg"
-    }
-  ],
-  "pendientes": [
+    },
     {
-      "id": "15b1f17076c6",
-      "rep": {
-        "id": "15b1f17076c6",
-        "fuente": "Agrositio",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-        "url": "https://www.agrositio.com.ar/canal-agrositio/30-online/249964-ganaderia-la-baja-de-precios-no-freno-el-negocio-y-hay-buenas-oportunidades-2027-con-santillan-consignatario.html",
-        "canonical_url": "https://agrositio.com.ar/canal-agrositio/30-online/249964-ganaderia-la-baja-de-precios-no-freno-el-negocio-y-hay-buenas-oportunidades-2027-con-santillan-consignatario.html",
-        "titulo": "Ganadería: la baja de precios no frenó el negocio y hay buenas oportunidades 2027; con Santillán - consignatario",
-        "titulo_norm": "ganaderia la baja de precios no freno el negocio y hay buenas oportunidades 2027 con santillan consignatario",
-        "descripcion": "La baja de precios creo cierto desalientoi en algunos ganaderos. Otros entendieron que los precios nunca suben eternamente. Una nota con Juan Santillán, VP de Lanuesse & Santillán Consignatarios, que analizó en Agrositio el balance del año y la proyección de la ganadería. Advierte que, pese a la baja reciente de precios, la cadena fue rentable y el horizonte sigue siendo positivo, con oportunidades de inversión y desafíos en los mercados de exportación...",
-        "imagen_url": "https://agrotv.agrositio.com/placas/1QKaVrak5zQ.jpg",
-        "autor": "info@agrositio.com (Canal Agrositio)",
-        "publicado": "2026-12-27T17:40-03:00",
-        "capturado": "2026-12-27T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "869d610cd4ceb242",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "15b1f17076c6",
-          "fuente": "Agrositio",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
-          "url": "https://www.agrositio.com.ar/canal-agrositio/30-online/249964-ganaderia-la-baja-de-precios-no-freno-el-negocio-y-hay-buenas-oportunidades-2027-con-santillan-consignatario.html",
-          "canonical_url": "https://agrositio.com.ar/canal-agrositio/30-online/249964-ganaderia-la-baja-de-precios-no-freno-el-negocio-y-hay-buenas-oportunidades-2027-con-santillan-consignatario.html",
-          "titulo": "Ganadería: la baja de precios no frenó el negocio y hay buenas oportunidades 2027; con Santillán - consignatario",
-          "titulo_norm": "ganaderia la baja de precios no freno el negocio y hay buenas oportunidades 2027 con santillan consignatario",
-          "descripcion": "La baja de precios creo cierto desalientoi en algunos ganaderos. Otros entendieron que los precios nunca suben eternamente. Una nota con Juan Santillán, VP de Lanuesse & Santillán Consignatarios, que analizó en Agrositio el balance del año y la proyección de la ganadería. Advierte que, pese a la baja reciente de precios, la cadena fue rentable y el horizonte sigue siendo positivo, con oportunidades de inversión y desafíos en los mercados de exportación...",
-          "imagen_url": "https://agrotv.agrositio.com/placas/1QKaVrak5zQ.jpg",
-          "autor": "info@agrositio.com (Canal Agrositio)",
-          "publicado": "2026-12-27T17:40-03:00",
-          "capturado": "2026-12-27T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "869d610cd4ceb242",
-          "localidad_medio": ""
-        }
-      ],
+      "id": "fdb16e473433",
+      "cuando": "2026-12-27T19:40-03:00",
+      "titulo_original": "Drones pulverizadores: crece la demanda de formación para aplicar bien",
+      "descripcion": "Los drones pulverizadores se multiplican en el campo, pero los especialistas advierten que la clave ya no es volarlos sino saber aplicar fitosanitarios con criterio agronómico",
+      "fuente": "Agroempresario",
+      "url": "https://agroempresario.com/publicacion/125294/drones-pulverizadores-crece-la-demanda-de-formacion-para-aplicar-bien/",
+      "titular": "Drones pulverizadores: crece la demanda de capacitación en aplicación fitosanitaria",
+      "volanta": "AgTech",
       "score": {
-        "conversacion": 12,
+        "conversacion": 10,
         "historia_concreta": 8,
-        "cercania_pba": 12,
-        "interes_productores": 11,
-        "impacto_economico": 6,
+        "cercania_pba": 10,
+        "interes_productores": 10,
+        "impacto_economico": 5,
         "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 56,
-        "commercial_score": 52,
-        "subtema": "ganaderia",
-        "tema": "precios ganaderos",
+        "potencial_reel": 4,
+        "ai_score": 52,
+        "commercial_score": 48,
+        "subtema": "agtech",
+        "tema": "drones",
         "ambito": "argentina",
         "sensible": false,
-        "explicacion": "Es una entrevista de balance general sobre ganadería sin anclaje local directo.",
-        "tema_doc": "ganaderia",
+        "explicacion": "Toca un tema de adopción tecnológica actual que genera debate entre aplicadores.",
+        "tema_doc": "tecnologia",
         "urgente": false,
-        "potencial_carrusel": 4,
+        "potencial_carrusel": 6,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "dobles": [
-          49,
-          63
+          56,
+          48
         ],
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -11.7
+        "aprendido": -7.3
       },
-      "cuando": "2026-12-27T17:45-03:00"
-    },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "reel",
+      "turno": "2026-12-27T19:40:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "bfd4ba95-028b-4c3a-b099-3c3e72b8ed4e",
+          "slug": "drones-pulverizadores-crece-la-demanda-de-formacion-para-34a55a",
+          "url": "https://www.diariolacampaña.com.ar/n/drones-pulverizadores-crece-la-demanda-de-formacion-para-34a55a",
+          "foto": true,
+          "video": false
+        },
+        "facebook": {
+          "omitido": "en Facebook de agro solo van los reels de datos y los sucesos (AGRO_FB_SOLO_DATOS=0 sube todo)"
+        },
+        "instagram": {
+          "id": "18659928877052581",
+          "portada": "propia"
+        },
+        "historia_instagram": {
+          "id": "17979260301192523"
+        },
+        "historia_facebook": {
+          "id": "1851111012830736"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_fdb16e473433_portada.jpg"
+    }
+  ],
+  "pendientes": [
     {
       "id": "1eec39e790b6",
       "rep": {
@@ -29583,79 +29597,6 @@
         "aprendido": -10.3
       },
       "cuando": "2026-12-27T17:45-03:00"
-    },
-    {
-      "id": "fdb16e473433",
-      "rep": {
-        "id": "fdb16e473433",
-        "fuente": "Agroempresario",
-        "tipo_fuente": "medio",
-        "source_url": "https://agroempresario.com/news-sitemap.xml/",
-        "url": "https://agroempresario.com/publicacion/125294/drones-pulverizadores-crece-la-demanda-de-formacion-para-aplicar-bien/",
-        "canonical_url": "https://agroempresario.com/publicacion/125294/drones-pulverizadores-crece-la-demanda-de-formacion-para-aplicar-bien",
-        "titulo": "Drones pulverizadores: crece la demanda de formación para aplicar bien",
-        "titulo_norm": "drones pulverizadores crece la demanda de formacion para aplicar bien",
-        "descripcion": "Los drones pulverizadores se multiplican en el campo, pero los especialistas advierten que la clave ya no es volarlos sino saber aplicar fitosanitarios con criterio agronómico",
-        "imagen_url": "https://cdn.agroempresario.com/images/posts/0568c55b1d2c776547d58ff9689c904af503db3045b3b89f_840.jpg",
-        "autor": "",
-        "publicado": "2026-12-27T10:15-03:00",
-        "capturado": "2026-12-27T14:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "00d9ed6b6b8a960a",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "fdb16e473433",
-          "fuente": "Agroempresario",
-          "tipo_fuente": "medio",
-          "source_url": "https://agroempresario.com/news-sitemap.xml/",
-          "url": "https://agroempresario.com/publicacion/125294/drones-pulverizadores-crece-la-demanda-de-formacion-para-aplicar-bien/",
-          "canonical_url": "https://agroempresario.com/publicacion/125294/drones-pulverizadores-crece-la-demanda-de-formacion-para-aplicar-bien",
-          "titulo": "Drones pulverizadores: crece la demanda de formación para aplicar bien",
-          "titulo_norm": "drones pulverizadores crece la demanda de formacion para aplicar bien",
-          "descripcion": "Los drones pulverizadores se multiplican en el campo, pero los especialistas advierten que la clave ya no es volarlos sino saber aplicar fitosanitarios con criterio agronómico",
-          "imagen_url": "https://cdn.agroempresario.com/images/posts/0568c55b1d2c776547d58ff9689c904af503db3045b3b89f_840.jpg",
-          "autor": "",
-          "publicado": "2026-12-27T10:15-03:00",
-          "capturado": "2026-12-27T14:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "00d9ed6b6b8a960a",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 8,
-        "cercania_pba": 10,
-        "interes_productores": 10,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 52,
-        "commercial_score": 48,
-        "subtema": "agtech",
-        "tema": "drones",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Toca un tema de adopción tecnológica actual que genera debate entre aplicadores.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          56,
-          48
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -7.3
-      },
-      "cuando": "2026-12-27T14:00-03:00"
     },
     {
       "id": "ffa4ff83603f",
@@ -29877,8 +29818,8 @@
       "cuando": "2026-12-26T12:05-03:00"
     }
   ],
-  "actualizado": "2026-12-27T19:00:25-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-27T19:47:26-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-12-19T20:40:00-03:00": {
       "bloque": "viral",
@@ -39646,7 +39587,9 @@
     "6505f5038c1a": "2026-12-27T17:45",
     "cb03373a5cad": "2026-12-27T17:45",
     "1eec39e790b6": "2026-12-27T17:45",
-    "a34fbfc985f5": "2026-12-27T17:45"
+    "a34fbfc985f5": "2026-12-27T17:45",
+    "cbd10d0a6294": "2026-12-27T19:40",
+    "e4fc6d2ee016": "2026-12-27T19:40"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
