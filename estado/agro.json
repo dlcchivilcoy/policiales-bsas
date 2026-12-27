@@ -21623,6 +21623,98 @@
       "urgente": false,
       "potencial_carrusel": 2,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "7fe0998a32550e5d": {
+      "conversacion": 5,
+      "historia_concreta": 15,
+      "cercania_pba": 0,
+      "interes_productores": 5,
+      "impacto_economico": 0,
+      "cercania_argentina": 5,
+      "potencial_reel": 5,
+      "ai_score": 35,
+      "commercial_score": 10,
+      "subtema": "ganaderia",
+      "tema": "historia fueguina",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una historia de interés humano pero pasa demasiado lejos de la zona de Chivilcoy.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "ff7ee9faeec7dfb4": {
+      "conversacion": 9,
+      "historia_concreta": 8,
+      "cercania_pba": 10,
+      "interes_productores": 14,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 56,
+      "commercial_score": 45,
+      "subtema": "mercados",
+      "tema": "maíz",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Informa sobre ventas y proyecciones de precios del maíz que interesan al productor local.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        60,
+        50
+      ]
+    },
+    "c7b9d0062e61892b": {
+      "conversacion": 6,
+      "historia_concreta": 8,
+      "cercania_pba": 2,
+      "interes_productores": 8,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 36,
+      "commercial_score": 25,
+      "subtema": "agro",
+      "tema": "seguro multirriesgo",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Trata sobre un seguro agrícola en Córdoba, una provincia que no toca de cerca al lector de Chivilcoy.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        48,
+        26
+      ]
+    },
+    "e24e7ccc982864c8": {
+      "conversacion": 14,
+      "historia_concreta": 20,
+      "cercania_pba": 0,
+      "interes_productores": 1,
+      "impacto_economico": 2,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 46,
+      "commercial_score": 8,
+      "subtema": "agro",
+      "tema": "incendio rural",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un hecho dramático pero ocurre en San Juan, muy lejos de la región de influencia de Chivilcoy.",
+      "tema_doc": "clima",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        42,
+        49
+      ]
     }
   },
   "indice": {
@@ -23060,7 +23152,18 @@
       "https://agroempresario.com/publicacion/125203/zafra-record-el-noa-molio-casi-26-millones-de-toneladas-de-cana": "2026-12-27",
       "https://agroempresario.com/publicacion/125200/rosario-se-prepara-para-el-mundial-de-la-soja-del-4-al-7-de-abril": "2026-12-27",
       "https://agroempresario.com/publicacion/125205/fruticultura-la-cosecha-de-pera-williams-arrancara-el-13-de-enero": "2026-12-27",
-      "https://noticiasagropecuarias.com/2026/12/27/las-bodegas-deberan-continuar-con-el-pago-del-aporte-a-coviar": "2026-12-27"
+      "https://noticiasagropecuarias.com/2026/12/27/las-bodegas-deberan-continuar-con-el-pago-del-aporte-a-coviar": "2026-12-27",
+      "https://infocampo.com.ar/dolar-blue-dolar-hoy-dolar-mep-en-mendoza-27-diciembre-2026": "2026-12-27",
+      "https://infocampo.com.ar/euro-blue-euro-hoy-euro-oficial-27-diciembre-2026": "2026-12-27",
+      "https://infocampo.com.ar/precio-del-maiz-hoy-27-diciembre-2026": "2026-12-27",
+      "https://infocampo.com.ar/precio-del-trigo-hoy-27-diciembre-2026": "2026-12-27",
+      "https://infocampo.com.ar/precio-del-girasol-hoy-27-diciembre-2026": "2026-12-27",
+      "https://infocampo.com.ar/precio-de-la-soja-hoy-27-diciembre-2026": "2026-12-27",
+      "https://infocampo.com.ar/precio-del-sorgo-hoy-27-diciembre-2026": "2026-12-27",
+      "https://bichosdecampo.com/la-historia-no-se-jubila-julio-tutak-dejo-las-aulas-de-la-escuela-salesiana-de-rio-grande-pero-sigue-ensenando-desde-un-museo-que-conserva-la-memoria-de-los-pueblos-originarios-y-la-ganaderia-fuegui": "2026-12-27",
+      "https://agroempresario.com/publicacion/125204/maiz-202627-ventas-anticipadas-firmes-y-una-cosecha-que-apunta-a-57-millones": "2026-12-27",
+      "https://agroempresario.com/publicacion/125196/cordoba-amplia-su-seguro-multirriesgo-a-casi-un-millon-de-hectareas": "2026-12-27",
+      "https://noticiasyasj.com.ar/san-martin-caucete-incendio-destruyo-vivienda-los-compartos-familia-colecta-solidaria": "2026-12-27"
     },
     "titulo": {
       "manuel fernandez inicio su segundo ciclo como dt de agropecuario": "2026-12-16",
@@ -24496,7 +24599,18 @@
       "zafra record el noa molio casi 26 millones de toneladas de cana": "2026-12-27",
       "rosario se prepara para el mundial de la soja del 4 al 7 de abril": "2026-12-27",
       "fruticultura la cosecha de pera williams arrancara el 13 de enero": "2026-12-27",
-      "las bodegas deberan continuar con el pago del aporte a coviar": "2026-12-27"
+      "las bodegas deberan continuar con el pago del aporte a coviar": "2026-12-27",
+      "dolar blue a cuanto cotizan hoy en mendoza 27 diciembre 2026": "2026-12-27",
+      "euro blue hoy precio y cotizacion de este 27 diciembre 2026": "2026-12-27",
+      "precio del maiz en rosario hoy 27 diciembre 2026": "2026-12-27",
+      "precio del trigo en rosario hoy 27 diciembre 2026": "2026-12-27",
+      "precio del girasol en rosario hoy 27 diciembre 2026": "2026-12-27",
+      "precio de la soja en rosario hoy 27 diciembre 2026": "2026-12-27",
+      "precio del sorgo en rosario hoy 27 diciembre 2026": "2026-12-27",
+      "la historia no se jubila julio tutak dejo las aulas de la escuela salesiana de rio grande pero sigue ensenando desde un museo que conserva la memoria de los pueblos originarios y la ganaderia fueguina": "2026-12-27",
+      "maiz 2026 27 ventas anticipadas firmes y una cosecha que apunta a 57 millones": "2026-12-27",
+      "cordoba amplia su seguro multirriesgo a casi un millon de hectareas": "2026-12-27",
+      "san martin y caucete un incendio destruyo una vivienda en los compartos y una familia pide ayuda para empezar de nuevo": "2026-12-27"
     },
     "hash": {
       "359110a1f926019d": "2026-12-16",
@@ -25932,7 +26046,18 @@
       "506cbfbf740de670": "2026-12-27",
       "e582fa9e5e5eba23": "2026-12-27",
       "d99d63510c62be82": "2026-12-27",
-      "aa7eac4c01b79900": "2026-12-27"
+      "aa7eac4c01b79900": "2026-12-27",
+      "c56fd6506a3559ee": "2026-12-27",
+      "34b1f1a1b408dfa2": "2026-12-27",
+      "c1e8b7ae61a016a8": "2026-12-27",
+      "63dbec50b850940f": "2026-12-27",
+      "0d0cd37fb713b374": "2026-12-27",
+      "8d492c8a8e58d34a": "2026-12-27",
+      "a871e36ce0560048": "2026-12-27",
+      "7fe0998a32550e5d": "2026-12-27",
+      "ff7ee9faeec7dfb4": "2026-12-27",
+      "c7b9d0062e61892b": "2026-12-27",
+      "e24e7ccc982864c8": "2026-12-27"
     }
   },
   "elegidas": [
@@ -28720,9 +28845,189 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_1e2ea9baac4b_portada.jpg"
+    },
+    {
+      "id": "1791a1c49d28",
+      "cuando": "2026-12-27T12:05-03:00",
+      "titulo_original": "San Martín y Caucete: un incendio destruyó una vivienda en Los Compartos y una familia pide ayuda para empezar de nuevo",
+      "descripcion": "Una familia que vive en Los Compartos, una zona rural ubicada en el límite entre San Martín y Caucete, atraviesa un difícil momento luego de que un incendio destruyera su vivienda y sus pertenencias durante la siesta del viernes 25 de diciembre.",
+      "fuente": "Noticias YA (9 de Julio)",
+      "url": "https://noticiasyasj.com.ar/san-martin-caucete-incendio-destruyo-vivienda-los-compartos-familia-colecta-solidaria/",
+      "titular": "Incendio destruye vivienda rural en el límite entre San Martín y Caucete",
+      "volanta": "Actualidad",
+      "score": {
+        "conversacion": 14,
+        "historia_concreta": 20,
+        "cercania_pba": 0,
+        "interes_productores": 1,
+        "impacto_economico": 2,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 46,
+        "commercial_score": 8,
+        "subtema": "agro",
+        "tema": "incendio rural",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Es un hecho dramático pero ocurre en San Juan, muy lejos de la región de influencia de Chivilcoy.",
+        "tema_doc": "clima",
+        "urgente": false,
+        "potencial_carrusel": 2,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          42,
+          49
+        ],
+        "de_zona": false,
+        "policial_rural": true,
+        "suceso": true,
+        "empresa_agro": false,
+        "aprendido": -15
+      },
+      "apta": false,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "reel",
+      "turno": "2026-12-27T12:05:00-03:00"
+    },
+    {
+      "id": "da1ee6c4fb95",
+      "cuando": "2026-12-27T12:05-03:00",
+      "titulo_original": "Urea y glifosato en baja: el alivio en los insumos llegó tarde para la campaña",
+      "descripcion": "Los precios tocaron mínimos del año cuando la mayoría de las empresas ya había comprado, mientras la relación de precios empeoró para la ganadería",
+      "fuente": "Agroempresario",
+      "url": "https://agroempresario.com/publicacion/125188/urea-y-glifosato-en-baja-el-alivio-en-los-insumos-llego-tarde-para-la-campana/",
+      "titular": "Urea y glifosato caen a mínimos pero tarde para la campaña",
+      "volanta": "Insumos",
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 8,
+        "cercania_pba": 15,
+        "interes_productores": 15,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 69,
+        "commercial_score": 65,
+        "subtema": "agro",
+        "tema": "insumos",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "La baja de urea y glifosato que llega tarde interesa y duele a los productores locales.",
+        "tema_doc": "costos",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": -15
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "reel",
+      "turno": "2026-12-27T12:05:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "33ff7bd9-4300-415a-99bf-d25327417cd4",
+          "slug": "urea-y-glifosato-en-baja-el-alivio-llego-tarde-para-la-campana-388453",
+          "url": "https://www.diariolacampaña.com.ar/n/urea-y-glifosato-en-baja-el-alivio-llego-tarde-para-la-campana-388453",
+          "foto": true,
+          "video": false
+        },
+        "facebook": {
+          "omitido": "en Facebook de agro solo van los reels de datos y los sucesos (AGRO_FB_SOLO_DATOS=0 sube todo)"
+        },
+        "instagram": {
+          "id": "18392507923239593",
+          "portada": "propia"
+        },
+        "historia_instagram": {
+          "id": "17928865029221344"
+        },
+        "historia_facebook": {
+          "id": "1044645802025635"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_da1ee6c4fb95_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "ffa4ff83603f",
+      "rep": {
+        "id": "ffa4ff83603f",
+        "fuente": "Agroempresario",
+        "tipo_fuente": "medio",
+        "source_url": "https://agroempresario.com/news-sitemap.xml/",
+        "url": "https://agroempresario.com/publicacion/125204/maiz-202627-ventas-anticipadas-firmes-y-una-cosecha-que-apunta-a-57-millones/",
+        "canonical_url": "https://agroempresario.com/publicacion/125204/maiz-202627-ventas-anticipadas-firmes-y-una-cosecha-que-apunta-a-57-millones",
+        "titulo": "Maíz 2026/27: ventas anticipadas firmes y una cosecha que apunta a 57 millones",
+        "titulo_norm": "maiz 2026 27 ventas anticipadas firmes y una cosecha que apunta a 57 millones",
+        "descripcion": "Con más de 8 millones de toneladas ya comprometidas por la exportación y precios a cosecha cerca de US$190, el cereal llega a enero con mejor tono que la soja",
+        "imagen_url": "https://cdn.agroempresario.com/images/posts/d63d70d930e3221eee3d2dbf18edaa9053875aa5b50a9942_840.jpg",
+        "autor": "",
+        "publicado": "2026-12-27T08:10-03:00",
+        "capturado": "2026-12-27T12:05-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "ff7ee9faeec7dfb4",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "ffa4ff83603f",
+          "fuente": "Agroempresario",
+          "tipo_fuente": "medio",
+          "source_url": "https://agroempresario.com/news-sitemap.xml/",
+          "url": "https://agroempresario.com/publicacion/125204/maiz-202627-ventas-anticipadas-firmes-y-una-cosecha-que-apunta-a-57-millones/",
+          "canonical_url": "https://agroempresario.com/publicacion/125204/maiz-202627-ventas-anticipadas-firmes-y-una-cosecha-que-apunta-a-57-millones",
+          "titulo": "Maíz 2026/27: ventas anticipadas firmes y una cosecha que apunta a 57 millones",
+          "titulo_norm": "maiz 2026 27 ventas anticipadas firmes y una cosecha que apunta a 57 millones",
+          "descripcion": "Con más de 8 millones de toneladas ya comprometidas por la exportación y precios a cosecha cerca de US$190, el cereal llega a enero con mejor tono que la soja",
+          "imagen_url": "https://cdn.agroempresario.com/images/posts/d63d70d930e3221eee3d2dbf18edaa9053875aa5b50a9942_840.jpg",
+          "autor": "",
+          "publicado": "2026-12-27T08:10-03:00",
+          "capturado": "2026-12-27T12:05-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "ff7ee9faeec7dfb4",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 9,
+        "historia_concreta": 8,
+        "cercania_pba": 10,
+        "interes_productores": 14,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 56,
+        "commercial_score": 45,
+        "subtema": "mercados",
+        "tema": "maíz",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Informa sobre ventas y proyecciones de precios del maíz que interesan al productor local.",
+        "tema_doc": "precios",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          60,
+          50
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": -13.6
+      },
+      "cuando": "2026-12-27T12:05-03:00"
+    },
     {
       "id": "aa9448a6edd9",
       "rep": {
@@ -28870,221 +29175,6 @@
       "cuando": "2026-12-26T12:05-03:00"
     },
     {
-      "id": "2954a22470a7",
-      "rep": {
-        "id": "2954a22470a7",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/falto-llamar-a-los-simuladores-en-la-pampa-denuncian-que-el-operativo-olmo-un-plan-municipal-para-eliminar-esos-arboles-de-las-banquinas-dejo-caminos-bloqueados-y-alambrados-rotos/",
-        "canonical_url": "https://bichosdecampo.com/falto-llamar-a-los-simuladores-en-la-pampa-denuncian-que-el-operativo-olmo-un-plan-municipal-para-eliminar-esos-arboles-de-las-banquinas-dejo-caminos-bloqueados-y-alambrados-rotos",
-        "titulo": "Faltó llamar a Los Simuladores: En La Pampa denuncian que el “Operativo Olmo”, un plan municipal para eliminar esos árboles de las banquinas, dejó caminos bloqueados y alambrados rotos",
-        "titulo_norm": "falto llamar a los simuladores en la pampa denuncian que el operativo olmo un plan municipal para eliminar esos arboles de las banquinas dejo caminos bloqueados y alambrados rotos",
-        "descripcion": "En la localidad de Eduardo Castex, al norte de la provincia de La Pampa, una iniciativa municipal acumula quejas entre los productores de la zona. Se trata del “Operativo Olmo”, que, aunque no fue ejecutado por Los Simuladores, por su nombre bien podría haberlo sido. Aquel plan, lanzado por las autoridades a finales de 2024, […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/olmo-castex-2.png",
-        "autor": "Bichos de campo",
-        "publicado": "2026-12-26T10:00-03:00",
-        "capturado": "2026-12-26T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "c0abe952686086b1",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "2954a22470a7",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/falto-llamar-a-los-simuladores-en-la-pampa-denuncian-que-el-operativo-olmo-un-plan-municipal-para-eliminar-esos-arboles-de-las-banquinas-dejo-caminos-bloqueados-y-alambrados-rotos/",
-          "canonical_url": "https://bichosdecampo.com/falto-llamar-a-los-simuladores-en-la-pampa-denuncian-que-el-operativo-olmo-un-plan-municipal-para-eliminar-esos-arboles-de-las-banquinas-dejo-caminos-bloqueados-y-alambrados-rotos",
-          "titulo": "Faltó llamar a Los Simuladores: En La Pampa denuncian que el “Operativo Olmo”, un plan municipal para eliminar esos árboles de las banquinas, dejó caminos bloqueados y alambrados rotos",
-          "titulo_norm": "falto llamar a los simuladores en la pampa denuncian que el operativo olmo un plan municipal para eliminar esos arboles de las banquinas dejo caminos bloqueados y alambrados rotos",
-          "descripcion": "En la localidad de Eduardo Castex, al norte de la provincia de La Pampa, una iniciativa municipal acumula quejas entre los productores de la zona. Se trata del “Operativo Olmo”, que, aunque no fue ejecutado por Los Simuladores, por su nombre bien podría haberlo sido. Aquel plan, lanzado por las autoridades a finales de 2024, […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/olmo-castex-2.png",
-          "autor": "Bichos de campo",
-          "publicado": "2026-12-26T10:00-03:00",
-          "capturado": "2026-12-26T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "c0abe952686086b1",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 16,
-        "cercania_pba": 5,
-        "interes_productores": 11,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 59,
-        "commercial_score": 45,
-        "subtema": "agro",
-        "tema": "caminos rurales",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Un conflicto municipal con árboles y caminos que enoja a productores, aunque pasa en La Pampa.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          55,
-          63
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -2.0
-      },
-      "cuando": "2026-12-26T10:10-03:00"
-    },
-    {
-      "id": "da1ee6c4fb95",
-      "rep": {
-        "id": "da1ee6c4fb95",
-        "fuente": "Agroempresario",
-        "tipo_fuente": "medio",
-        "source_url": "https://agroempresario.com/news-sitemap.xml/",
-        "url": "https://agroempresario.com/publicacion/125188/urea-y-glifosato-en-baja-el-alivio-en-los-insumos-llego-tarde-para-la-campana/",
-        "canonical_url": "https://agroempresario.com/publicacion/125188/urea-y-glifosato-en-baja-el-alivio-en-los-insumos-llego-tarde-para-la-campana",
-        "titulo": "Urea y glifosato en baja: el alivio en los insumos llegó tarde para la campaña",
-        "titulo_norm": "urea y glifosato en baja el alivio en los insumos llego tarde para la campana",
-        "descripcion": "Los precios tocaron mínimos del año cuando la mayoría de las empresas ya había comprado, mientras la relación de precios empeoró para la ganadería",
-        "imagen_url": "https://cdn.agroempresario.com/images/posts/d561efbfb9214272d18622d7d30abc5f01889a9c89f2429a_840.jpg",
-        "autor": "",
-        "publicado": "2026-12-26T05:45-03:00",
-        "capturado": "2026-12-26T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "67107d615435ef0b",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "da1ee6c4fb95",
-          "fuente": "Agroempresario",
-          "tipo_fuente": "medio",
-          "source_url": "https://agroempresario.com/news-sitemap.xml/",
-          "url": "https://agroempresario.com/publicacion/125188/urea-y-glifosato-en-baja-el-alivio-en-los-insumos-llego-tarde-para-la-campana/",
-          "canonical_url": "https://agroempresario.com/publicacion/125188/urea-y-glifosato-en-baja-el-alivio-en-los-insumos-llego-tarde-para-la-campana",
-          "titulo": "Urea y glifosato en baja: el alivio en los insumos llegó tarde para la campaña",
-          "titulo_norm": "urea y glifosato en baja el alivio en los insumos llego tarde para la campana",
-          "descripcion": "Los precios tocaron mínimos del año cuando la mayoría de las empresas ya había comprado, mientras la relación de precios empeoró para la ganadería",
-          "imagen_url": "https://cdn.agroempresario.com/images/posts/d561efbfb9214272d18622d7d30abc5f01889a9c89f2429a_840.jpg",
-          "autor": "",
-          "publicado": "2026-12-26T05:45-03:00",
-          "capturado": "2026-12-26T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "67107d615435ef0b",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 8,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 69,
-        "commercial_score": 65,
-        "subtema": "agro",
-        "tema": "insumos",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "La baja de urea y glifosato que llega tarde interesa y duele a los productores locales.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -15
-      },
-      "cuando": "2026-12-26T10:10-03:00"
-    },
-    {
-      "id": "947bad5dc4a0",
-      "rep": {
-        "id": "947bad5dc4a0",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/trigo-la-calidad-de-la-nueva-cosecha-marca-diferencias-en-los-precios-nid26122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/trigo-la-calidad-de-la-nueva-cosecha-marca-diferencias-en-los-precios-nid26122026",
-        "titulo": "Trigo: la calidad de la nueva cosecha marca diferencias en los precios",
-        "titulo_norm": "trigo la calidad de la nueva cosecha marca diferencias en los precios",
-        "descripcion": "Los molinos pagan importantes primas por los lotes con aptitud panadera, mientras los exportadores buscan asegurar mercadería",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/W5EFKGXLJBCBXGA7IYIYNTLAI4.JPG?auth=3733241eaf399d7b97f92732c11e849de2d258a9c2be34cbb705ce10a2fb702a&smart=true",
-        "autor": "Pablo Adreani",
-        "publicado": "2026-12-26T05:00-03:00",
-        "capturado": "2026-12-26T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "24be724a32c76ad8",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "947bad5dc4a0",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/trigo-la-calidad-de-la-nueva-cosecha-marca-diferencias-en-los-precios-nid26122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/trigo-la-calidad-de-la-nueva-cosecha-marca-diferencias-en-los-precios-nid26122026",
-          "titulo": "Trigo: la calidad de la nueva cosecha marca diferencias en los precios",
-          "titulo_norm": "trigo la calidad de la nueva cosecha marca diferencias en los precios",
-          "descripcion": "Los molinos pagan importantes primas por los lotes con aptitud panadera, mientras los exportadores buscan asegurar mercadería",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/W5EFKGXLJBCBXGA7IYIYNTLAI4.JPG?auth=3733241eaf399d7b97f92732c11e849de2d258a9c2be34cbb705ce10a2fb702a&smart=true",
-          "autor": "Pablo Adreani",
-          "publicado": "2026-12-26T05:00-03:00",
-          "capturado": "2026-12-26T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "24be724a32c76ad8",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 11,
-        "historia_concreta": 9,
-        "cercania_pba": 14,
-        "interes_productores": 13,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 61,
-        "commercial_score": 52,
-        "subtema": "agro",
-        "tema": "trigo",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Interesa al productor triguero por las diferencias de precios según calidad.",
-        "tema_doc": "precios",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          54,
-          66
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -7.5
-      },
-      "cuando": "2026-12-26T07:00-03:00"
-    },
-    {
       "id": "d9a1fd73a10c",
       "rep": {
         "id": "d9a1fd73a10c",
@@ -29154,8 +29244,8 @@
       "cuando": "2026-12-26T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-27T11:00:20-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-27T12:11:58-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-12-19T13:00:00-03:00": {
       "bloque": "prueba",
@@ -38950,7 +39040,9 @@
     "16b4c3e513ad": "2026-12-27T07:00",
     "1e2ea9baac4b": "2026-12-27T10:10",
     "40555df857db": "2026-12-27T10:10",
-    "914de55b1628": "2026-12-27T10:10"
+    "914de55b1628": "2026-12-27T10:10",
+    "1791a1c49d28": "2026-12-27T12:05",
+    "ffa4ff83603f": "2026-12-27T12:05"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
