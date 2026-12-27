@@ -21715,6 +21715,110 @@
         42,
         49
       ]
+    },
+    "90b044947663c47b": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 10,
+      "interes_productores": 6,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 34,
+      "commercial_score": 20,
+      "subtema": "ganaderia",
+      "tema": "feedlots",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un panorama general sobre feedlots sin datos concretos para la zona.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "4fe95f51c05e0a24": {
+      "conversacion": 15,
+      "historia_concreta": 12,
+      "cercania_pba": 15,
+      "interes_productores": 12,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 68,
+      "commercial_score": 45,
+      "subtema": "agro",
+      "tema": "maíz",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Ofrece una solución puntual tras las tormentas que afectaron lotes.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "aa0f3f40e80c497e": {
+      "conversacion": 5,
+      "historia_concreta": 2,
+      "cercania_pba": 5,
+      "interes_productores": 6,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 31,
+      "commercial_score": 25,
+      "subtema": "mercados",
+      "tema": "aceite de soja",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un informe macroeconómico de comercio exterior que no le cambia el día a día al productor local.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "c20647cf9bbec486": {
+      "conversacion": 5,
+      "historia_concreta": 4,
+      "cercania_pba": 0,
+      "interes_productores": 2,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 23,
+      "commercial_score": 20,
+      "subtema": "agro",
+      "tema": "limón",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es una economía regional del NOA que no afecta a la zona de Chivilcoy.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "00d9ed6b6b8a960a": {
+      "conversacion": 10,
+      "historia_concreta": 8,
+      "cercania_pba": 10,
+      "interes_productores": 10,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 52,
+      "commercial_score": 48,
+      "subtema": "agtech",
+      "tema": "drones",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Toca un tema de adopción tecnológica actual que genera debate entre aplicadores.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        56,
+        48
+      ]
     }
   },
   "indice": {
@@ -23163,7 +23267,12 @@
       "https://bichosdecampo.com/la-historia-no-se-jubila-julio-tutak-dejo-las-aulas-de-la-escuela-salesiana-de-rio-grande-pero-sigue-ensenando-desde-un-museo-que-conserva-la-memoria-de-los-pueblos-originarios-y-la-ganaderia-fuegui": "2026-12-27",
       "https://agroempresario.com/publicacion/125204/maiz-202627-ventas-anticipadas-firmes-y-una-cosecha-que-apunta-a-57-millones": "2026-12-27",
       "https://agroempresario.com/publicacion/125196/cordoba-amplia-su-seguro-multirriesgo-a-casi-un-millon-de-hectareas": "2026-12-27",
-      "https://noticiasyasj.com.ar/san-martin-caucete-incendio-destruyo-vivienda-los-compartos-familia-colecta-solidaria": "2026-12-27"
+      "https://noticiasyasj.com.ar/san-martin-caucete-incendio-destruyo-vivienda-los-compartos-familia-colecta-solidaria": "2026-12-27",
+      "https://tn.com.ar/campo/2026/12/27/feedlots-menos-estacionalidad-en-el-encierre-y-mas-incertidumbre-en-los-precios": "2026-12-27",
+      "https://agroempresario.com/publicacion/125256/resiembra-de-maiz-stine-ofrece-un-hibrido-corto-a-us60-tras-las-tormentas": "2026-12-27",
+      "https://agroempresario.com/publicacion/125230/aceite-de-soja-india-gana-peso-y-abre-oportunidades-para-la-argentina": "2026-12-27",
+      "https://agroempresario.com/publicacion/125299/limon-cosecha-record-de-23-millones-de-toneladas-y-precios-bajo-presion": "2026-12-27",
+      "https://agroempresario.com/publicacion/125294/drones-pulverizadores-crece-la-demanda-de-formacion-para-aplicar-bien": "2026-12-27"
     },
     "titulo": {
       "manuel fernandez inicio su segundo ciclo como dt de agropecuario": "2026-12-16",
@@ -24610,7 +24719,12 @@
       "la historia no se jubila julio tutak dejo las aulas de la escuela salesiana de rio grande pero sigue ensenando desde un museo que conserva la memoria de los pueblos originarios y la ganaderia fueguina": "2026-12-27",
       "maiz 2026 27 ventas anticipadas firmes y una cosecha que apunta a 57 millones": "2026-12-27",
       "cordoba amplia su seguro multirriesgo a casi un millon de hectareas": "2026-12-27",
-      "san martin y caucete un incendio destruyo una vivienda en los compartos y una familia pide ayuda para empezar de nuevo": "2026-12-27"
+      "san martin y caucete un incendio destruyo una vivienda en los compartos y una familia pide ayuda para empezar de nuevo": "2026-12-27",
+      "feedlots menos estacionalidad en el encierre y mas incertidumbre en los precios": "2026-12-27",
+      "resiembra de maiz stine ofrece un hibrido corto a us 60 tras las tormentas": "2026-12-27",
+      "aceite de soja india gana peso y abre oportunidades para la argentina": "2026-12-27",
+      "limon cosecha record de 2 3 millones de toneladas y precios bajo presion": "2026-12-27",
+      "drones pulverizadores crece la demanda de formacion para aplicar bien": "2026-12-27"
     },
     "hash": {
       "359110a1f926019d": "2026-12-16",
@@ -26057,7 +26171,12 @@
       "7fe0998a32550e5d": "2026-12-27",
       "ff7ee9faeec7dfb4": "2026-12-27",
       "c7b9d0062e61892b": "2026-12-27",
-      "e24e7ccc982864c8": "2026-12-27"
+      "e24e7ccc982864c8": "2026-12-27",
+      "90b044947663c47b": "2026-12-27",
+      "4fe95f51c05e0a24": "2026-12-27",
+      "aa0f3f40e80c497e": "2026-12-27",
+      "c20647cf9bbec486": "2026-12-27",
+      "00d9ed6b6b8a960a": "2026-12-27"
     }
   },
   "elegidas": [
@@ -28952,9 +29071,214 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_da1ee6c4fb95_portada.jpg"
+    },
+    {
+      "id": "d9a1fd73a10c",
+      "cuando": "2026-12-27T14:00-03:00",
+      "titulo_original": "El precio de la leche al productor tocó un piso de diez años y achica el margen de los tambos",
+      "descripcion": "La caída del consumo interno y la presión sobre los costos complican el negocio. Crea relevó que el precio que reciben los productores está más de un 20% por debajo del promedio de la última década. El impacto varía según la escala y la eficiencia de cada establecimiento. Qué pasa en Santa Fe",
+      "fuente": "Agroclave (La Capital)",
+      "url": "https://www.lacapital.com.ar/agro/el-precio-la-leche-al-productor-toco-un-piso-diez-anos-y-achica-el-margen-los-tambos-n10299381.html",
+      "titular": "Leche: el valor al productor cae a su mínimo en diez años",
+      "volanta": "Lechería",
+      "score": {
+        "conversacion": 14,
+        "historia_concreta": 12,
+        "cercania_pba": 10,
+        "interes_productores": 12,
+        "impacto_economico": 7,
+        "cercania_argentina": 5,
+        "potencial_reel": 1,
+        "ai_score": 61,
+        "commercial_score": 40,
+        "subtema": "ganaderia",
+        "tema": "leche",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Golpea fuerte a los tamberos, aunque geográficamente esté enfocado en Santa Fe.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": -9.0
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "reel",
+      "turno": "2026-12-27T14:00:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "036e87e5-9b75-47ee-ae32-cfdb044a7da7",
+          "slug": "el-precio-de-la-leche-al-productor-cae-a-un-piso-de-diez-anos-y-3455b3",
+          "url": "https://www.diariolacampaña.com.ar/n/el-precio-de-la-leche-al-productor-cae-a-un-piso-de-diez-anos-y-3455b3",
+          "foto": true,
+          "video": false
+        },
+        "facebook": {
+          "omitido": "en Facebook de agro solo van los reels de datos y los sucesos (AGRO_FB_SOLO_DATOS=0 sube todo)"
+        },
+        "instagram": {
+          "id": "18121949570083354",
+          "portada": "propia"
+        },
+        "historia_instagram": {
+          "id": "18255668290314454"
+        },
+        "historia_facebook": {
+          "id": "3039499036448523"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_d9a1fd73a10c_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "ace1f009d8ee",
+      "rep": {
+        "id": "ace1f009d8ee",
+        "fuente": "Agroempresario",
+        "tipo_fuente": "medio",
+        "source_url": "https://agroempresario.com/news-sitemap.xml/",
+        "url": "https://agroempresario.com/publicacion/125256/resiembra-de-maiz-stine-ofrece-un-hibrido-corto-a-us60-tras-las-tormentas/",
+        "canonical_url": "https://agroempresario.com/publicacion/125256/resiembra-de-maiz-stine-ofrece-un-hibrido-corto-a-us60-tras-las-tormentas",
+        "titulo": "Resiembra de maíz: Stine ofrece un híbrido corto a US$60 tras las tormentas",
+        "titulo_norm": "resiembra de maiz stine ofrece un hibrido corto a us 60 tras las tormentas",
+        "descripcion": "Stine Semillas lanzó una propuesta de resiembra de maíz para productores de la región núcleo y Córdoba que perdieron lotes por tormentas, con un híbrido de ciclo corto",
+        "imagen_url": "https://cdn.agroempresario.com/images/posts/7e6fd2392f81b234a20261204b4c1e93dc3c59cc3a370067_840.jpg",
+        "autor": "",
+        "publicado": "2026-12-28T05:50-03:00",
+        "capturado": "2026-12-27T14:00-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "4fe95f51c05e0a24",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "ace1f009d8ee",
+          "fuente": "Agroempresario",
+          "tipo_fuente": "medio",
+          "source_url": "https://agroempresario.com/news-sitemap.xml/",
+          "url": "https://agroempresario.com/publicacion/125256/resiembra-de-maiz-stine-ofrece-un-hibrido-corto-a-us60-tras-las-tormentas/",
+          "canonical_url": "https://agroempresario.com/publicacion/125256/resiembra-de-maiz-stine-ofrece-un-hibrido-corto-a-us60-tras-las-tormentas",
+          "titulo": "Resiembra de maíz: Stine ofrece un híbrido corto a US$60 tras las tormentas",
+          "titulo_norm": "resiembra de maiz stine ofrece un hibrido corto a us 60 tras las tormentas",
+          "descripcion": "Stine Semillas lanzó una propuesta de resiembra de maíz para productores de la región núcleo y Córdoba que perdieron lotes por tormentas, con un híbrido de ciclo corto",
+          "imagen_url": "https://cdn.agroempresario.com/images/posts/7e6fd2392f81b234a20261204b4c1e93dc3c59cc3a370067_840.jpg",
+          "autor": "",
+          "publicado": "2026-12-28T05:50-03:00",
+          "capturado": "2026-12-27T14:00-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "4fe95f51c05e0a24",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 12,
+        "cercania_pba": 15,
+        "interes_productores": 12,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 68,
+        "commercial_score": 45,
+        "subtema": "agro",
+        "tema": "maíz",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Ofrece una solución puntual tras las tormentas que afectaron lotes.",
+        "tema_doc": "tecnologia",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": -9.3
+      },
+      "cuando": "2026-12-27T14:00-03:00"
+    },
+    {
+      "id": "fdb16e473433",
+      "rep": {
+        "id": "fdb16e473433",
+        "fuente": "Agroempresario",
+        "tipo_fuente": "medio",
+        "source_url": "https://agroempresario.com/news-sitemap.xml/",
+        "url": "https://agroempresario.com/publicacion/125294/drones-pulverizadores-crece-la-demanda-de-formacion-para-aplicar-bien/",
+        "canonical_url": "https://agroempresario.com/publicacion/125294/drones-pulverizadores-crece-la-demanda-de-formacion-para-aplicar-bien",
+        "titulo": "Drones pulverizadores: crece la demanda de formación para aplicar bien",
+        "titulo_norm": "drones pulverizadores crece la demanda de formacion para aplicar bien",
+        "descripcion": "Los drones pulverizadores se multiplican en el campo, pero los especialistas advierten que la clave ya no es volarlos sino saber aplicar fitosanitarios con criterio agronómico",
+        "imagen_url": "https://cdn.agroempresario.com/images/posts/0568c55b1d2c776547d58ff9689c904af503db3045b3b89f_840.jpg",
+        "autor": "",
+        "publicado": "2026-12-27T10:15-03:00",
+        "capturado": "2026-12-27T14:00-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "00d9ed6b6b8a960a",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "fdb16e473433",
+          "fuente": "Agroempresario",
+          "tipo_fuente": "medio",
+          "source_url": "https://agroempresario.com/news-sitemap.xml/",
+          "url": "https://agroempresario.com/publicacion/125294/drones-pulverizadores-crece-la-demanda-de-formacion-para-aplicar-bien/",
+          "canonical_url": "https://agroempresario.com/publicacion/125294/drones-pulverizadores-crece-la-demanda-de-formacion-para-aplicar-bien",
+          "titulo": "Drones pulverizadores: crece la demanda de formación para aplicar bien",
+          "titulo_norm": "drones pulverizadores crece la demanda de formacion para aplicar bien",
+          "descripcion": "Los drones pulverizadores se multiplican en el campo, pero los especialistas advierten que la clave ya no es volarlos sino saber aplicar fitosanitarios con criterio agronómico",
+          "imagen_url": "https://cdn.agroempresario.com/images/posts/0568c55b1d2c776547d58ff9689c904af503db3045b3b89f_840.jpg",
+          "autor": "",
+          "publicado": "2026-12-27T10:15-03:00",
+          "capturado": "2026-12-27T14:00-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "00d9ed6b6b8a960a",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 10,
+        "historia_concreta": 8,
+        "cercania_pba": 10,
+        "interes_productores": 10,
+        "impacto_economico": 5,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 52,
+        "commercial_score": 48,
+        "subtema": "agtech",
+        "tema": "drones",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Toca un tema de adopción tecnológica actual que genera debate entre aplicadores.",
+        "tema_doc": "tecnologia",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          56,
+          48
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": -8.2
+      },
+      "cuando": "2026-12-27T14:00-03:00"
+    },
     {
       "id": "ffa4ff83603f",
       "rep": {
@@ -29173,79 +29497,10 @@
         "aprendido": -11.9
       },
       "cuando": "2026-12-26T12:05-03:00"
-    },
-    {
-      "id": "d9a1fd73a10c",
-      "rep": {
-        "id": "d9a1fd73a10c",
-        "fuente": "Agroclave (La Capital)",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lacapital.com.ar/sitemap-news.xml",
-        "url": "https://www.lacapital.com.ar/agro/el-precio-la-leche-al-productor-toco-un-piso-diez-anos-y-achica-el-margen-los-tambos-n10299381.html",
-        "canonical_url": "https://lacapital.com.ar/agro/el-precio-la-leche-al-productor-toco-un-piso-diez-anos-y-achica-el-margen-los-tambos-n10299381.html",
-        "titulo": "El precio de la leche al productor tocó un piso de diez años y achica el margen de los tambos",
-        "titulo_norm": "el precio de la leche al productor toco un piso de diez anos y achica el margen de los tambos",
-        "descripcion": "La caída del consumo interno y la presión sobre los costos complican el negocio. Crea relevó que el precio que reciben los productores está más de un 20% por debajo del promedio de la última década. El impacto varía según la escala y la eficiencia de cada establecimiento. Qué pasa en Santa Fe",
-        "imagen_url": "https://media.lacapital.com.ar/p/261c3e10cedee61490920b46dafa6ddd/adjuntos/203/imagenes/100/140/0100140694/1200x675/smart/tambojpg.jpg",
-        "autor": "",
-        "publicado": "2026-12-26T06:15-03:00",
-        "capturado": "2026-12-26T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "1fac093e40a2876f",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "d9a1fd73a10c",
-          "fuente": "Agroclave (La Capital)",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lacapital.com.ar/sitemap-news.xml",
-          "url": "https://www.lacapital.com.ar/agro/el-precio-la-leche-al-productor-toco-un-piso-diez-anos-y-achica-el-margen-los-tambos-n10299381.html",
-          "canonical_url": "https://lacapital.com.ar/agro/el-precio-la-leche-al-productor-toco-un-piso-diez-anos-y-achica-el-margen-los-tambos-n10299381.html",
-          "titulo": "El precio de la leche al productor tocó un piso de diez años y achica el margen de los tambos",
-          "titulo_norm": "el precio de la leche al productor toco un piso de diez anos y achica el margen de los tambos",
-          "descripcion": "La caída del consumo interno y la presión sobre los costos complican el negocio. Crea relevó que el precio que reciben los productores está más de un 20% por debajo del promedio de la última década. El impacto varía según la escala y la eficiencia de cada establecimiento. Qué pasa en Santa Fe",
-          "imagen_url": "https://media.lacapital.com.ar/p/261c3e10cedee61490920b46dafa6ddd/adjuntos/203/imagenes/100/140/0100140694/1200x675/smart/tambojpg.jpg",
-          "autor": "",
-          "publicado": "2026-12-26T06:15-03:00",
-          "capturado": "2026-12-26T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "1fac093e40a2876f",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 12,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 61,
-        "commercial_score": 40,
-        "subtema": "ganaderia",
-        "tema": "leche",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Golpea fuerte a los tamberos, aunque geográficamente esté enfocado en Santa Fe.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -9.0
-      },
-      "cuando": "2026-12-26T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-27T14:00:18-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-27T14:06:32-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-12-19T15:00:00-03:00": {
       "bloque": "prueba",
@@ -39043,7 +39298,9 @@
     "40555df857db": "2026-12-27T10:10",
     "914de55b1628": "2026-12-27T10:10",
     "1791a1c49d28": "2026-12-27T12:05",
-    "ffa4ff83603f": "2026-12-27T12:05"
+    "ffa4ff83603f": "2026-12-27T12:05",
+    "ace1f009d8ee": "2026-12-27T14:00",
+    "fdb16e473433": "2026-12-27T14:00"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
