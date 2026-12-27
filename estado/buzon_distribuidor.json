@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T02:05:00.000Z",
+  "actualizado": "2026-12-27T02:17:08.000Z",
   "eventos": [
     {
       "id": "policiales:https://www.bragadoinforma.com.ar/nota/31397/vuelco-en-la-ruta-5-dos-jovenes-resultaron-ilesas-tras-un-choque-en-alberti.html",
@@ -138,6 +138,30 @@
       "localidad": "Chacabuco",
       "volanta": "Choque en Chacabuco",
       "categoria": "accidente_vial",
+      "distancia_km": 50.1,
+      "radio_ok": true,
+      "plataformas": [
+        "x",
+        "tiktok"
+      ]
+    },
+    {
+      "id": "policiales:https://chacabucoenred.com/incendio-de-una-cosechadora-y-un-campo-de-trigo-sobre-la-ruta-7/",
+      "origen": "policiales",
+      "tipo": "video",
+      "generado": "2026-12-27T02:17:08.000Z",
+      "titulo": "Fuego destruyó una cosechadora y un campo de trigo en la Ruta 7",
+      "descripcion": "Las llamas afectaron a una cosechadora y a un sector sembrado con trigo este sábado por la tarde. El siniestro ocurrió sobre el kilómetro 190 de la Ruta Nacional 7, con la intervención de los Bomberos Voluntarios.",
+      "texto_tiktok": "Un incendio de gran magnitud afectó a una cosechadora y a un cultivo de trigo este sábado por la tarde.\n\nEl episodio ocurrió a la altura del kilómetro 190 de la Ruta Nacional 7.\n\nPersonal de Bomberos Voluntarios trabajó en el lugar para controlar las llamas.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Incendio #BomberosVoluntarios #Ruta7 #BuenosAires",
+      "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-27_0136_04_chacabuco_fuego-destruy-una-cosechadora-.mp4",
+      "duracion_seg": 13.0,
+      "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-incendio-de-una-cosechadora-y-un-campo-de-trigo-en-la-03217b",
+      "youtube_url": "https://youtube.com/shorts/7F8Ue0ErRDM",
+      "prioridad": 6,
+      "urgente": false,
+      "localidad": "Chacabuco",
+      "volanta": "Incendio en Chacabuco",
+      "categoria": "incendio",
       "distancia_km": 50.1,
       "radio_ok": true,
       "plataformas": [
