@@ -23443,6 +23443,26 @@
         53,
         70
       ]
+    },
+    "a048af7df1ecc2ae": {
+      "conversacion": 3,
+      "historia_concreta": 5,
+      "cercania_pba": 0,
+      "interes_productores": 2,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 21,
+      "commercial_score": 15,
+      "subtema": "empresas",
+      "tema": "sunrice",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "A los productores de Chivilcoy no les cambia nada la expansión de una arrocera australiana.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -24991,7 +25011,8 @@
       "https://chacabucoenred.com/incendio-de-una-cosechadora-y-un-campo-de-trigo-sobre-la-ruta-7": "2026-12-26",
       "https://chacabuquero.com.ar/2026/12/acc26122026.html": "2026-12-26",
       "https://chacabuquero.com.ar/2026/12/incendio-en-una-cosechadora-en-chacabuco.html": "2026-12-26",
-      "https://chacabuquero.com.ar/2026/12/accidente-en-la-ruta-7-en-chacabuco.html": "2026-12-26"
+      "https://chacabuquero.com.ar/2026/12/accidente-en-la-ruta-7-en-chacabuco.html": "2026-12-26",
+      "https://bichosdecampo.com/quien-es-sunrice-la-gigante-arrocera-australiana-que-nacio-como-cooperativa-y-ahora-busca-ampliar-su-produccion-en-sudamerica": "2026-12-26"
     },
     "titulo": {
       "manuel fernandez inicio su segundo ciclo como dt de agropecuario": "2026-12-16",
@@ -26538,7 +26559,8 @@
       "incendio de una cosechadora y un campo de trigo sobre la ruta 7": "2026-12-26",
       "choque en un sector alejado de chacabuco": "2026-12-26",
       "incendio en una cosechadora en chacabuco": "2026-12-26",
-      "accidente en la ruta 7 en chacabuco": "2026-12-26"
+      "accidente en la ruta 7 en chacabuco": "2026-12-26",
+      "quien es sunrice la gigante arrocera australiana que nacio como cooperativa y ahora busca ampliar su produccion en sudamerica": "2026-12-26"
     },
     "hash": {
       "359110a1f926019d": "2026-12-16",
@@ -28085,70 +28107,11 @@
       "2fc772ea4bf9fcca": "2026-12-26",
       "dec3de8c68eeadeb": "2026-12-26",
       "826bff3a4226c656": "2026-12-26",
-      "0ce632ee7d78be7e": "2026-12-26"
+      "0ce632ee7d78be7e": "2026-12-26",
+      "a048af7df1ecc2ae": "2026-12-26"
     }
   },
   "elegidas": [
-    {
-      "id": "e3bc82183e8f",
-      "cuando": "2026-12-18T21:35-03:00",
-      "titulo_original": "Muy complicado: Alerta roja por tormentas intensas y peligro de crecidas fuertes en el río Paraná",
-      "descripcion": "El Servicio Meteorológico Nacional (SMN) mantiene hasta este sábado una “alerta roja” (fenómenos excepcionales con potencial de provocar emergencias o desastres) para el norte de Corrientes, el este de Formosa y Misiones por lluvias y tormentas intensas. Además, se extiende una “alerta naranja” sobr",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/muy-complicado-alerta-roja-por-tormentas-intensas-y-peligro-de-crecidas-fuertes-en-el-rio-parana/",
-      "titular": "Alerta roja por tormentas intensas y crecida del Paraná",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 12,
-        "cercania_pba": 8,
-        "interes_productores": 8,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 53,
-        "commercial_score": 45,
-        "subtema": "agro",
-        "tema": "alerta tormentas",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Alerta meteorológica fuerte aunque lejos de nuestra zona, afecta a varias provincias.",
-        "tema_doc": "clima",
-        "urgente": true,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          53,
-          52
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-18T21:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "a16cd7bc-6b43-49dd-b655-f9187ee8c452",
-          "slug": "alerta-roja-por-tormentas-severas-y-crecida-del-rio-parana-en-b20c73",
-          "url": "https://www.diariolacampaña.com.ar/n/alerta-roja-por-tormentas-severas-y-crecida-del-rio-parana-en-b20c73",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18144167497627322",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_e3bc82183e8f_portada.jpg"
-    },
     {
       "id": "f1e7b7a7e7e1",
       "cuando": "2026-12-19T07:00-03:00",
@@ -30856,6 +30819,69 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_1736bf80003f_portada.jpg"
+    },
+    {
+      "id": "352d65b34ab5",
+      "cuando": "2026-12-26T21:35-03:00",
+      "titulo_original": "Adiós retenciones: Los productores argentinos se preparan para recibir un gran regalo de Navidad dentro de dos años",
+      "descripcion": "Faltan pocos días para que comience a regir el cronograma de reducción de derechos de exportación instrumentado por el Gobierno de Javier Milei para los próximos dos años. Si bien toda reducción impositiva es bien recibida por el sector agroindustrial, la noticia más importante en la materia pasó ca",
+      "fuente": "Bichos de Campo",
+      "url": "https://bichosdecampo.com/adios-retenciones-los-productores-argentinos-se-preparan-para-recibir-un-gran-regalo-de-navidad-dentro-de-dos-anos/",
+      "titular": "Acuerdo Mercosur-UE fija el fin de las retenciones para 2029",
+      "volanta": "Mercados",
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 5,
+        "cercania_pba": 20,
+        "interes_productores": 12,
+        "impacto_economico": 9,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 68,
+        "commercial_score": 60,
+        "subtema": "mercados",
+        "tema": "retenciones",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Afecta directo el bolsillo del productor de la zona, pero habla de un futuro a dos años.",
+        "tema_doc": "reglas",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": -2.4
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "reel",
+      "turno": "2026-12-26T21:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "1e7cb88f-6693-4d67-b345-b70481221bad",
+          "slug": "acuerdo-mercosur-ue-el-tratado-que-fija-el-fin-de-las-e88fe0",
+          "url": "https://www.diariolacampaña.com.ar/n/acuerdo-mercosur-ue-el-tratado-que-fija-el-fin-de-las-e88fe0",
+          "foto": true,
+          "video": false
+        },
+        "facebook": {
+          "omitido": "en Facebook de agro solo van los reels de datos y los sucesos (AGRO_FB_SOLO_DATOS=0 sube todo)"
+        },
+        "instagram": {
+          "id": "18066521480539281",
+          "portada": "propia"
+        },
+        "historia_instagram": {
+          "id": "18145235797540058"
+        },
+        "historia_facebook": {
+          "id": "1208703998158823"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_352d65b34ab5_portada.jpg"
     }
   ],
   "pendientes": [
@@ -30946,144 +30972,6 @@
         "aprendido": 15
       },
       "cuando": "2026-12-26T19:40-03:00"
-    },
-    {
-      "id": "352d65b34ab5",
-      "rep": {
-        "id": "352d65b34ab5",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/adios-retenciones-los-productores-argentinos-se-preparan-para-recibir-un-gran-regalo-de-navidad-dentro-de-dos-anos/",
-        "canonical_url": "https://bichosdecampo.com/adios-retenciones-los-productores-argentinos-se-preparan-para-recibir-un-gran-regalo-de-navidad-dentro-de-dos-anos",
-        "titulo": "Adiós retenciones: Los productores argentinos se preparan para recibir un gran regalo de Navidad dentro de dos años",
-        "titulo_norm": "adios retenciones los productores argentinos se preparan para recibir un gran regalo de navidad dentro de dos anos",
-        "descripcion": "Faltan pocos días para que comience a regir el cronograma de reducción de derechos de exportación instrumentado por el Gobierno de Javier Milei para los próximos dos años. Si bien toda reducción impositiva es bien recibida por el sector agroindustrial, la noticia más importante en la materia pasó casi desapercibida por tratarse de una medida […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/recuadro-2.png",
-        "autor": "Valor Soja",
-        "publicado": "2026-12-26T16:25-03:00",
-        "capturado": "2026-12-26T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "5f3e4752dfda7d33",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "352d65b34ab5",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/adios-retenciones-los-productores-argentinos-se-preparan-para-recibir-un-gran-regalo-de-navidad-dentro-de-dos-anos/",
-          "canonical_url": "https://bichosdecampo.com/adios-retenciones-los-productores-argentinos-se-preparan-para-recibir-un-gran-regalo-de-navidad-dentro-de-dos-anos",
-          "titulo": "Adiós retenciones: Los productores argentinos se preparan para recibir un gran regalo de Navidad dentro de dos años",
-          "titulo_norm": "adios retenciones los productores argentinos se preparan para recibir un gran regalo de navidad dentro de dos anos",
-          "descripcion": "Faltan pocos días para que comience a regir el cronograma de reducción de derechos de exportación instrumentado por el Gobierno de Javier Milei para los próximos dos años. Si bien toda reducción impositiva es bien recibida por el sector agroindustrial, la noticia más importante en la materia pasó casi desapercibida por tratarse de una medida […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/recuadro-2.png",
-          "autor": "Valor Soja",
-          "publicado": "2026-12-26T16:25-03:00",
-          "capturado": "2026-12-26T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "5f3e4752dfda7d33",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 5,
-        "cercania_pba": 20,
-        "interes_productores": 12,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 68,
-        "commercial_score": 60,
-        "subtema": "mercados",
-        "tema": "retenciones",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Afecta directo el bolsillo del productor de la zona, pero habla de un futuro a dos años.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -2.4
-      },
-      "cuando": "2026-12-26T17:45-03:00"
-    },
-    {
-      "id": "252b95b86b1e",
-      "rep": {
-        "id": "252b95b86b1e",
-        "fuente": "Clarín Rural",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.clarin.com/rss/rural/",
-        "url": "https://www.clarin.com/rural/cria-gran-2026-ahora-invierte-ganancias-busca-mayor-productividad_0_oInsVregsL.html",
-        "canonical_url": "https://clarin.com/rural/cria-gran-2026-ahora-invierte-ganancias-busca-mayor-productividad_0_oInsVregsL.html",
-        "titulo": "La cría tuvo un gran 2026 y ahora invierte ganancias en busca de una mayor productividad",
-        "titulo_norm": "la cria tuvo un gran 2026 y ahora invierte ganancias en busca de una mayor productividad",
-        "descripcion": "La demanda de terneros y la valorización de las vacas generaron buenos resultados para los criadores. Los productores empiezan a retener vientres y mejorar pasturas e instalaciones.",
-        "imagen_url": "https://www.clarin.com/img/2022/06/22/ZlEpnCowQ_1200x630__1.jpg",
-        "autor": "Clarin.com - Home",
-        "publicado": "2026-12-26T05:52-03:00",
-        "capturado": "2026-12-26T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "5884b2bcbcd8ddab",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "252b95b86b1e",
-          "fuente": "Clarín Rural",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.clarin.com/rss/rural/",
-          "url": "https://www.clarin.com/rural/cria-gran-2026-ahora-invierte-ganancias-busca-mayor-productividad_0_oInsVregsL.html",
-          "canonical_url": "https://clarin.com/rural/cria-gran-2026-ahora-invierte-ganancias-busca-mayor-productividad_0_oInsVregsL.html",
-          "titulo": "La cría tuvo un gran 2026 y ahora invierte ganancias en busca de una mayor productividad",
-          "titulo_norm": "la cria tuvo un gran 2026 y ahora invierte ganancias en busca de una mayor productividad",
-          "descripcion": "La demanda de terneros y la valorización de las vacas generaron buenos resultados para los criadores. Los productores empiezan a retener vientres y mejorar pasturas e instalaciones.",
-          "imagen_url": "https://www.clarin.com/img/2022/06/22/ZlEpnCowQ_1200x630__1.jpg",
-          "autor": "Clarin.com - Home",
-          "publicado": "2026-12-26T05:52-03:00",
-          "capturado": "2026-12-26T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "5884b2bcbcd8ddab",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 10,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 61,
-        "commercial_score": 50,
-        "subtema": "ganaderia",
-        "tema": "cría vacunos",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Balance positivo para la cría y reinversión, un tema que toca de cerca a los ganaderos de la zona.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 10.5
-      },
-      "cuando": "2026-12-26T12:05-03:00"
     },
     {
       "id": "aa9448a6edd9",
@@ -32088,16 +31976,9 @@
       "cuando": "2026-12-25T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-26T20:59:12-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-26T21:43:49-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-18T21:00:00-03:00": {
-      "bloque": "prueba",
-      "items": [],
-      "publicado": {
-        "omitido": "el guion no la dio por apta (calca 21 palabras seguidas del original (nota_web))"
-      }
-    },
     "2026-12-18T21:45:00-03:00": {
       "dia": "2026-12-18",
       "bloque": "participa",
