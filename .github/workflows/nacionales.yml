@@ -2,8 +2,9 @@ name: Noticias nacionales
 
 # LAS CORRIDAS PROPIAS DE NACIONALES (nacionales/agenda.py). Desde el 24/10/2026 (v8), todos los días:
 #
-#   04:00  SOLO WEB: 5 notas de cada categoría (política, economía, sociedad, espectáculos, cine y series,
-#          tecnología/IA, mundo y virales), sin redes.
+#   04:00  SOLO WEB, sin redes: 10 notas (28/12/2026, por el gasto de Gemini): hasta 4 de ANSES, jubilaciones y dólar,
+#          y el resto, las más importantes para Chivilcoy. NAC_WEB_COMPLETA=1 vuelve a las de antes (5 de cada
+#          categoría: unas 46 por día); NAC_WEB_TOTAL cambia las 10.
 #   22:00  APAGADA desde el 25/10/2026 a pedido del editor (era el carrusel en Instagram y álbum en Facebook con
 #          las 10 generales del día para Chivilcoy, a las 23). Para volver: hora 22 en cron-job.org (job 8677866)
 #          y el respaldo «20 1 * * *» acá abajo.
@@ -104,6 +105,8 @@ jobs:
           # Reels de PRUEBA (fila del 12/11/2026): virales a la fila (11), los de Instagram por día (11) y la franja.
           # La de las 4 ya no deja virales para la fila de prueba (14/11/2026): las busca la corrida de las 17:35.
           NAC_IG_PRUEBA_VIRALES: ${{ vars.NAC_IG_PRUEBA_VIRALES || '0' }}
+          NAC_WEB_COMPLETA: ${{ vars.NAC_WEB_COMPLETA }}
+          NAC_WEB_TOTAL: ${{ vars.NAC_WEB_TOTAL }}
           NAC_PRUEBA_CUANTOS: ${{ vars.NAC_PRUEBA_CUANTOS }}
           NAC_PRUEBA_FB: ${{ vars.NAC_PRUEBA_FB }}
           NAC_PRUEBA_PASO_MIN: ${{ vars.NAC_PRUEBA_PASO_MIN }}

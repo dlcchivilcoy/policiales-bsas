@@ -879,6 +879,7 @@ _ok_red = lambda p, r: (p.get(r) or {}).get("estado") in ("ok", "simulado")     
 # --- 11. La AGENDA propia de nacionales. v8 (24/10/2026): 04 solo web, 22 el carrusel del día ------------
 from nacionales import agenda as AGE
 os.environ["NAC_TODO_REEL"] = "1"
+os.environ["NAC_WEB_COMPLETA"] = "1"      # las cantidades de antes del 28/12/2026; las nuevas, en test_nacionales_web10.py
 _lun = lambda h, m=0: datetime(2026, 10, 19, h, m, tzinfo=AR)      # noqa: E731 — lunes
 _sab = lambda h, m=0: datetime(2026, 10, 24, h, m, tzinfo=AR)      # noqa: E731 — sábado
 _WEB = {"politica": 5, "economia": 5, "sociedad": 5, "espectaculos": 5, "cine_series": 5, "tecnologia_ia": 5,

@@ -1233,7 +1233,10 @@ def pasada(publicar: bool, cuantos: int = 0, solo_carrusel: bool = False, espera
         # Variedad (deportes, espectáculos, mundo, virales, cine y series, IA): todos los portales del PDF.
         if notas_variedad is None:
             notas_variedad = []
-            if notas_inyectadas is None:             # en las pruebas, solo lo que se le pasa
+            # 28/12/2026: si la corrida no lleva ninguna categoría de variedad (la web de las 4 con 10 notas), ni se
+            # bajan esos portales ni se le pide a la IA que marque los virales.
+            con_variedad = not agenda or any(c in CAT.CATEGORIAS or c == AG.VIRALES_SHORT for c in AG.topes(inicio))
+            if notas_inyectadas is None and con_variedad:      # en las pruebas, solo lo que se le pasa
                 notas_variedad, fallas_var, conteo = CAT.bajar()
                 informe.setdefault("avisos", []).extend(f"portal {f}" for f in fallas_var)
                 informe["fuentes_variedad"] = conteo
@@ -1570,6 +1573,7 @@ def corrida_web(colas: dict, topes: dict, mem: dict, publicar: bool, carpeta: Pa
     de otra (en la web no hace falta espaciarlas)."""
     contadas = []
     paginas = {}
+    total, subidas = AG.web_total(), 0               # 28/12/2026: 10 notas entre todas
 
     def leer_una(url):
         if url not in paginas:
@@ -1583,7 +1587,7 @@ def corrida_web(colas: dict, topes: dict, mem: dict, publicar: bool, carpeta: Pa
                 + [c for c in topes if c not in AG.WEB and c not in primero]):
         hechas = intentos = 0
         for c in colas.get(cat) or []:
-            if hechas >= topes[cat] or intentos >= topes[cat] * INTENTOS_POR_NOTA:
+            if hechas >= topes[cat] or intentos >= topes[cat] * INTENTOS_POR_NOTA or (total and subidas >= total):
                 break
             if not elegir([c], mem, 1, ahora, contadas):
                 continue
@@ -1591,6 +1595,7 @@ def corrida_web(colas: dict, topes: dict, mem: dict, publicar: bool, carpeta: Pa
             if _una_pieza_web(c, mem, publicar, carpeta, ahora, dia, redactar, leer_una, informe, contadas,
                               con_short=cat == AG.VIRALES_SHORT, con_firma=cat == AG.SERVICIOS):
                 hechas += 1
+                subidas += 1
         informe.setdefault("por_categoria", {})[cat] = hechas
 
 

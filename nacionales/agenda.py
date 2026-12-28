@@ -3,7 +3,7 @@
 
 24/10/2026 (v8, pedido del editor): DOS corridas por día, todos los días (también sábado y domingo):
 
-    04:00  SOLO WEB: 5 notas de cada categoría —política, economía y sociedad (las nacionales generales),
+    04:00  (Desde el 28/12/2026 son 10 en total: ver v15, abajo.) SOLO WEB: 5 notas de cada categoría —política, economía y sociedad (las nacionales generales),
            espectáculos, cine y series, tecnología/IA, mundo y virales—, como nota de la web y nada más
            (sin redes, sin Short). NAC_WEB_<CATEGORIA> cambia cuántas.
            Desde el 25/10/2026 (v11), además, las 10 GENERALES más importantes del día para Chivilcoy (los
@@ -57,6 +57,11 @@ van de a una (grupo de concurrencia): si la anterior todavía publica, la que si
 y corre sus turnos desde ese momento (nunca dos posteos de nacionales a la misma hora).
 
 Los policiales siguen con sus pasadas (reels/turnos.py).
+
+28/12/2026 (v15, el gasto de Gemini se había duplicado): la web de las 4 sube 10 notas y nada más (WEB_TOTAL): hasta 4
+de servicio (ANSES, jubilaciones, dólar: las que Google lleva a Discover) y el resto, las generales de más puntos para
+Chivilcoy. Antes eran unas 46 por día, con espectáculos, cine, tecnología, mundo, virales y sus Shorts.
+NAC_WEB_COMPLETA=1 vuelve a esas cantidades; NAC_WEB_TOTAL cambia las 10.
 """
 from __future__ import annotations
 
@@ -94,6 +99,7 @@ WEB_SHORTS = 5
 # que hablan de eso (`es_servicio`), y cada una lleva la firma al pie (pasada._firma_servicio).
 SERVICIOS = "servicios"
 WEB_SERVICIOS = 4
+WEB_TOTAL = 10                         # 28/12/2026 (v15): cuántas notas sube la web de las 4 en total
 CARRUSEL_NOTAS = 10
 # Lo que NO es de alcance nacional (nacionales/filtro.py, «nivel»): lo local, la región y la provincia.
 NIVELES_NO_NACIONALES = {"Chivilcoy", "directa", "región", "provincia"}
@@ -211,6 +217,16 @@ def modo(inicio: datetime) -> str:
     return {CORRIDA_WEB: "web", CORRIDA_CARRUSEL: "carrusel"}.get(hm, "")
 
 
+def web_completa() -> bool:
+    """NAC_WEB_COMPLETA=1: la web de las 4 como hasta el 28/12/2026 (WEB, las generales, las virales con Short)."""
+    return (os.environ.get("NAC_WEB_COMPLETA") or "0").strip() == "1"
+
+
+def web_total():
+    """Cuántas notas como mucho en la web de las 4 entre todas las categorías; None = sin tope."""
+    return None if web_completa() else (_entero("NAC_WEB_TOTAL", WEB_TOTAL) or None)
+
+
 def topes(inicio: datetime) -> dict:
     """{categoría: cuántas en esta corrida}. v8: a las 4, WEB (NAC_WEB_<CAT>) y, desde la v11, las generales
     (NAC_WEB_GENERALES) y, desde la v12, las virales con Short (NAC_SHORT_VIRALES); a las 22, las generales
@@ -219,14 +235,15 @@ def topes(inicio: datetime) -> dict:
         return {}
     if modo(inicio) == "web":
         salida = {}
+        completa = web_completa()
         for cat, defecto in WEB.items():
-            n = _entero(f"NAC_WEB_{cat.upper()}", defecto)
+            n = _entero(f"NAC_WEB_{cat.upper()}", defecto if completa else 0)
             if n:
                 salida[cat] = n
         n = _entero("NAC_WEB_GENERALES", WEB_GENERALES)
         if n:
             salida[GENERALES] = n
-        n = _entero("NAC_SHORT_VIRALES", WEB_SHORTS)
+        n = _entero("NAC_SHORT_VIRALES", WEB_SHORTS if completa else 0)
         if n:
             salida[VIRALES_SHORT] = n
         n = _entero("NAC_WEB_SERVICIOS", WEB_SERVICIOS)
