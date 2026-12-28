@@ -25614,66 +25614,6 @@
   },
   "elegidas": [
     {
-      "id": "a47e06324831",
-      "cuando": "2026-12-20T14:01-03:00",
-      "titulo_original": "El reverso del ¡boom! ganadero argentino: La industria de semillas forrajeras cierra un año pésimo",
-      "descripcion": "Mientras que muchos artículos y comunicados oficiales hablaron en el transcurso del 2026 del buen momento de la ganadería, un sector clave de la cadena de valor pecuaria la estaba pasando mal. En términos generales, la industria de las semillas forrajeras generó ingresos que no lograron compensar lo",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/el-reverso-del-boom-ganadero-argentino-la-industria-de-semillas-forrajeras-cierra-un-ano-pesimo/",
-      "titular": "Semillas forrajeras cierran un año pésimo pese al boom ganadero",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 10,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 55,
-        "commercial_score": 52,
-        "subtema": "agro",
-        "tema": "semillas forrajeras",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Analiza el mal año de las semillas forrajeras, un dato útil para productores ganaderos de la región.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          57,
-          54
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-20T14:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "cff271f2-2938-4af9-ba8f-43dd1385e6d2",
-          "slug": "el-reverso-de-la-ganaderia-la-industria-de-semillas-forrajeras-8c3f16",
-          "url": "https://www.diariolacampaña.com.ar/n/el-reverso-de-la-ganaderia-la-industria-de-semillas-forrajeras-8c3f16",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18081933875765339",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_a47e06324831_portada.jpg"
-    },
-    {
       "id": "182e59f87deb",
       "cuando": "2026-12-20T17:45-03:00",
       "titulo_original": "“Hay que pensar en producir hacienda que tenga un valor diferencial, que no sea un commodity”",
@@ -30291,46 +30231,9 @@
       "cuando": "2026-12-27T17:45-03:00"
     }
   ],
-  "actualizado": "2026-12-28T13:22:39-03:00",
+  "actualizado": "2026-12-28T14:01:05-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-20T14:00:00-03:00": {
-      "dia": "2026-12-20",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué te tocó revisar en la manga?",
-          "opciones": [],
-          "publico": "veterinarios",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18150904396586447"
-            },
-            "facebook": {
-              "id": "2707416749687916"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18150904396586447"
-              },
-              "facebook": {
-                "id": "2707416749687916"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-20T16:00:00-03:00": {
       "bloque": "prueba",
       "items": [
@@ -33436,6 +33339,43 @@
       "publicado": {
         "instagram": {
           "id": "18145935685650163"
+        }
+      }
+    },
+    "2026-12-28T14:00:00-03:00": {
+      "dia": "2026-12-28",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué categoría te toca revisar primero?",
+          "opciones": [],
+          "publico": "veterinarios",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18045568280850613"
+            },
+            "facebook": {
+              "id": "4540525742882809"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18045568280850613"
+              },
+              "facebook": {
+                "id": "4540525742882809"
+              }
+            }
+          ]
         }
       }
     }
