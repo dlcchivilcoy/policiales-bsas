@@ -1320,87 +1320,117 @@
         "empleo"
       ],
       "motivo": "temas ['bolsillo', 'empleo']; fuente 6; 0 días; tema repetido ['bolsillo', 'empleo']"
+    },
+    "d0bdd6d1e36c42": {
+      "url": "https://www.iaraf.org/index.php/13-areas-de-estudio/area-fiscal/779-informe-economico-28-12-26",
+      "fuente": "iaraf",
+      "institucion": "IARAF",
+      "titulo": "Informe economico 28 12 26",
+      "fecha": "2026-12-28",
+      "consultado": "2026-12-28",
+      "estado": "en_cola",
+      "hash": "0313a28c6e92e4c87e19",
+      "pdf": "https://drive.google.com/uc?export=download&id=1lzbpt1JtRHnkcPPSKS-FR8kLG20O3ElQ",
+      "puntaje": 18,
+      "temas": [
+        "empleo"
+      ],
+      "motivo": "temas ['empleo']; fuente 8; 0 días; tema repetido ['empleo']"
+    },
+    "6382b2d143277c": {
+      "url": "https://centrocepa.com.ar/documentos/informes/917-fondo-hidrico-obras-paradas-y-plata-en-letras-ejecucion-del-ffih-e-inundaciones-en-el-litoral-actualizacion-diciembre-2026",
+      "fuente": "cepa",
+      "institucion": "Centro CEPA",
+      "titulo": "Fondo hidrico obras paradas y plata en letras ejecucion del ffih e inundaciones en el litoral actualizacion diciembre 2026",
+      "fecha": "2026-12-28",
+      "consultado": "2026-12-28",
+      "estado": "nuevo",
+      "hash": "7dc805116c7a8d1e8ef0",
+      "pdf": "",
+      "puntaje": 12,
+      "temas": [],
+      "motivo": "temas []; fuente 6; 0 días"
     }
   },
   "fuentes": {
     "fada": {
-      "ultima": "2026-12-27T19:30-03:00",
+      "ultima": "2026-12-28T19:30-03:00",
       "ok": false,
       "error": "TooManyRedirects: Exceeded maximum allowed redirects.",
       "items": 1
     },
     "came": {
-      "ultima": "2026-12-27T19:30-03:00",
+      "ultima": "2026-12-28T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "iaraf": {
-      "ultima": "2026-12-27T19:30-03:00",
+      "ultima": "2026-12-28T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 4
     },
     "ieral": {
-      "ultima": "2026-12-27T19:30-03:00",
+      "ultima": "2026-12-28T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "coninagro": {
-      "ultima": "2026-12-27T19:30-03:00",
+      "ultima": "2026-12-28T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "bcr": {
-      "ultima": "2026-12-27T19:30-03:00",
+      "ultima": "2026-12-28T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 4
     },
     "ipcva": {
-      "ultima": "2026-12-27T19:30-03:00",
+      "ultima": "2026-12-28T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 2
     },
     "ocla": {
-      "ultima": "2026-12-27T19:30-03:00",
+      "ultima": "2026-12-28T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "crea": {
-      "ultima": "2026-12-27T19:30-03:00",
+      "ultima": "2026-12-28T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 4
     },
     "crea_agroseries": {
-      "ultima": "2026-12-27T19:30-03:00",
+      "ultima": "2026-12-28T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "bcba": {
-      "ultima": "2026-12-27T19:30-03:00",
+      "ultima": "2026-12-28T19:30-03:00",
       "ok": false,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.bolsadecereales.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "ciara": {
-      "ultima": "2026-12-27T19:30-03:00",
+      "ultima": "2026-12-28T19:30-03:00",
       "ok": false,
       "error": "RuntimeError: pendiente: la página se arma con JavaScript: hace falta un navegador"
     },
     "idesa": {
-      "ultima": "2026-12-27T19:30-03:00",
+      "ultima": "2026-12-28T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "cepa": {
-      "ultima": "2026-12-27T19:30-03:00",
+      "ultima": "2026-12-28T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 15
