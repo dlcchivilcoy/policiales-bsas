@@ -54,6 +54,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import sys
 import tempfile
 import time
@@ -81,7 +82,11 @@ MEMORIA = RAIZ / "estado" / "nacionales.json"
 SALIDA = RAIZ / "salida_nacionales"
 TZ_AR = timezone(timedelta(hours=-3))
 DIAS_MEMORIA = 7
-SECCION_WEB = f"https://{WEB.SITIO}/seccion/nacionales"
+ES_POLICIAL = re.compile(r"\b(polic[ií]a\w*|detuv\w+|deten(?:ido|ida|idos|idas)|rob(?:o|os|aron|ó)|asalt\w+|allan\w+|"
+                         r"cri(?:men|menes)|homicid\w+|femicid\w+|asesin\w+|estaf\w+|narco\w*|conden(?:a|ó|aron)|banda|"
+                         r"choque|chocar\w*|chocó|accidente|muri[óo]|murieron|vuelco|volcó)\b")
+# 28/12/2026: la web ya no tiene la sección Nacionales (ni las de variedad): el enlace general es /noticias.
+SECCION_WEB = f"https://{WEB.SITIO}/noticias"
 
 POR_PASADA = 3              # nacionales generales por pasada (la fila de 15 min, 18/10/2026)
 POR_DIA = 18                # y por día (eran 12)
@@ -799,8 +804,19 @@ def publicar_pieza(pieza: dict, a_facebook: bool, publicar: bool, con_youtube: b
     return res
 
 
+def seccion_local(pieza: dict) -> str:
+    """Si el título nombra a Chivilcoy, la sección visible que le toca (Locales, o Policiales si es un hecho
+    policial); si no, vacío: la nota queda sin sección a la vista."""
+    g = pieza.get("guion") or {}
+    titulo = " ".join(str(x or "") for x in (g.get("titulo_web"), g.get("titular"))).lower()
+    if "chivilco" not in titulo:
+        return ""
+    return WEB.POLICIALES_ID if ES_POLICIAL.search(titulo) else WEB.LOCALES_ID
+
+
 def publicar_web(pieza: dict, yt_id: str = "") -> dict:
-    """La nota en la web (Wix), en la sección de su categoría y en «Nacionales (auto)»."""
+    """La nota en la web (Wix), en la sección de su categoría y en «Nacionales (auto)». Desde el 28/12/2026 esas
+    secciones no se ven en la web (la nota sí); si es de Chivilcoy va a la que corresponda de las que quedan."""
     cat = pieza["nota"].get("categoria") or ""
     nombre = f"nacional_{hashlib.sha1(pieza['url_original'].encode()).hexdigest()[:10]}_web.jpg"
     placa_web = lambda: PUB.subir_a_release(Path(pieza["portada_web"]), nombre)   # noqa: E731
@@ -810,7 +826,7 @@ def publicar_web(pieza: dict, yt_id: str = "") -> dict:
     pieza["imagen_url"] = foto.get("url") if foto.get("archivo") else placa_web()
     return WEB.publicar(lambda m, u, **kw: PUB._pedir(m, u, "", **kw), pieza, yt_id or "",
                         placa_web if foto.get("archivo") else "",
-                        categorias=[CAT.seccion_web(cat) if cat else WEB.NACIONALES_ID,
+                        categorias=[seccion_local(pieza) or (CAT.seccion_web(cat) if cat else WEB.NACIONALES_ID),
                                     WEB.NACIONALES_AUTO_ID])
 
 
@@ -876,7 +892,7 @@ def caption_carrusel(titulares: list, cuando: datetime) -> str:
     lista = "\n".join(f"{numeros[i]} {t.rstrip(' .')}" for i, t in enumerate(titulares[:10]))
     texto = (f"Noticias nacionales de hoy, {P.fecha_larga(cuando)} de {cuando.year}: lo más importante "
              f"de la Argentina y de la provincia de Buenos Aires en un solo resumen.\n\n{lista}\n\n"
-             f"📲 Leelas completas en {WEB.SITIO}, sección Nacionales.\n\n"
+             f"📲 Más noticias en {WEB.SITIO}\n\n"
              "#NoticiasNacionales #NoticiasDeHoy #ResumenDeNoticias #Argentina #ProvinciaDeBuenosAires #Chivilcoy")
     return texto[:PUB.MAX_CAPTION_IG]
 
@@ -899,8 +915,7 @@ def publicar_carrusel(jpgs: list, caption: str, marca: str, colab: bool = True) 
 
 def texto_album_facebook(titulares: list, cuando: datetime) -> str:
     """El mismo texto del carrusel, con el link a la sección (en Facebook los links se tocan)."""
-    return caption_carrusel(titulares, cuando).replace(f"Leelas completas en {WEB.SITIO}, sección Nacionales.",
-                                                       f"Leelas completas en {SECCION_WEB}")
+    return caption_carrusel(titulares, cuando).replace(f"Más noticias en {WEB.SITIO}", f"Más noticias en {SECCION_WEB}")
 
 
 def publicar_album_facebook(jpgs: list, mensaje: str) -> dict:

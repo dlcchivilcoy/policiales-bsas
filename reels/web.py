@@ -33,6 +33,9 @@ REGION_ID = "55c5c23e-4ac1-43c4-ae24-125fce001311"
 # interna, «Nacionales automáticas», creada ese día para poder separarlas. Van TAMBIÉN a la
 # portada (pedido del editor del mismo 06/10): la web hoy solo excluye Región.
 NACIONALES_ID = "b646fede-00cb-4f10-aca5-56fdda96094a"
+# Las secciones que se ven en la web (28/12/2026: para las nacionales que son de Chivilcoy).
+LOCALES_ID = "4558c237-6a14-4ed8-b17f-cd4fd84010f2"
+POLICIALES_ID = "f673ced4-0912-4b90-a4e5-312a7c69bc4b"
 NACIONALES_AUTO_ID = "b4cdfc99-ec74-4581-8ce1-3de7d5d1f59b"
 SITIO = "www.diariolacampaña.com.ar"          # con la Ñ: es lo que se lee en el posteo
 MARCA = "Diario La Campaña"
