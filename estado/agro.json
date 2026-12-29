@@ -22431,6 +22431,90 @@
         50,
         24
       ]
+    },
+    "524ff636dfd6de97": {
+      "conversacion": 5,
+      "historia_concreta": 5,
+      "cercania_pba": 5,
+      "interes_productores": 8,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 35,
+      "commercial_score": 40,
+      "subtema": "agro",
+      "tema": "calidad de trigo",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un informe técnico del INTA sobre trigo que no afecta directamente al bolsillo local.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "c543639e05f17352": {
+      "conversacion": 8,
+      "historia_concreta": 5,
+      "cercania_pba": 8,
+      "interes_productores": 10,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 45,
+      "commercial_score": 45,
+      "subtema": "mercados",
+      "tema": "precio soja chicago",
+      "ambito": "internacional",
+      "sensible": true,
+      "explicacion": "La caída de la soja en Chicago impacta en toda la economía local y despierta charlas entre productores.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        42,
+        48
+      ]
+    },
+    "fedc37791f042ccb": {
+      "conversacion": 22,
+      "historia_concreta": 18,
+      "cercania_pba": 20,
+      "interes_productores": 15,
+      "impacto_economico": 10,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 94,
+      "commercial_score": 90,
+      "subtema": "empresas",
+      "tema": "adecoagro chivilcoy",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Inversión millonaria directa en la planta de Chivilcoy que afecta el empleo y la lechería local.",
+      "tema_doc": "",
+      "urgente": false,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "39d8740a1b9c6dfe": {
+      "conversacion": 2,
+      "historia_concreta": 4,
+      "cercania_pba": 0,
+      "interes_productores": 3,
+      "impacto_economico": 2,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 17,
+      "commercial_score": 10,
+      "subtema": "agro",
+      "tema": "maíz en misiones",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Ensayos de maíz en Misiones sin ninguna relevancia ni cercanía para el productor de la zona.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -23928,7 +24012,13 @@
       "https://agroempresario.com/publicacion/125358/maiz-en-mexico-importaciones-record-de-236-millones-de-toneladas": "2026-12-28",
       "https://agroempresario.com/publicacion/125286/tambo-robot-en-la-pampa-tecnologia-para-la-lecheria-y-la-ganaderia": "2026-12-28",
       "https://agroempresario.com/publicacion/125278/tabaco-en-jujuy-aportes-de-160-000-por-hectarea-para-la-cosecha": "2026-12-28",
-      "https://agroempresario.com/publicacion/125249/fitosanitarios-en-corrientes-ya-hay-mas-de-1-200-aplicadores-con-carnet": "2026-12-28"
+      "https://agroempresario.com/publicacion/125249/fitosanitarios-en-corrientes-ya-hay-mas-de-1-200-aplicadores-con-carnet": "2026-12-28",
+      "https://bichosdecampo.com/en-que-zona-del-norte-de-la-region-pampeana-se-lograron-obtener-las-partidas-de-trigo-con-los-mejores-niveles-de-calidad-panadera": "2026-12-28",
+      "https://bichosdecampo.com/que-pasa-con-los-mosquitos-en-cordoba-productores-del-norte-provincial-denuncian-una-invasion-que-ya-provoca-mortandad-de-animales": "2026-12-28",
+      "https://lanacion.com.ar/economia/campo/maiz-tardio-el-abece-para-ganar-rendimiento-ante-la-buena-disponibilidad-de-agua-nid28122026": "2026-12-28",
+      "https://clarin.com/rural/precio-soja-cayo-2-chicago-lluvias-brasil-tension-comercial-estados-unidos-china_0_JCrhSdWpLY.html": "2026-12-28",
+      "https://agroempresario.com/publicacion/125357/adecoagro-invertira-us100-millones-para-duplicar-su-produccion-lactea": "2026-12-28",
+      "https://agroempresario.com/publicacion/125348/maiz-en-montecarlo-inta-ensaya-hibridos-y-densidades": "2026-12-28"
     },
     "titulo": {
       "investigaron 79 pastizales en 15 paises y revelaron que el pastoreo puede ayudar a su conservacion": "2026-12-20",
@@ -25424,7 +25514,13 @@
       "maiz en mexico importaciones record de 23 6 millones de toneladas": "2026-12-28",
       "tambo robot en la pampa tecnologia para la lecheria y la ganaderia": "2026-12-28",
       "tabaco en jujuy aportes de 160 000 por hectarea para la cosecha": "2026-12-28",
-      "fitosanitarios en corrientes ya hay mas de 1 200 aplicadores con carnet": "2026-12-28"
+      "fitosanitarios en corrientes ya hay mas de 1 200 aplicadores con carnet": "2026-12-28",
+      "en que zona del norte de la region pampeana se lograron obtener las partidas de trigo con los mejores niveles de calidad panadera": "2026-12-28",
+      "que pasa con los mosquitos en cordoba productores del norte provincial denuncian una invasion que ya provoca mortandad de animales": "2026-12-28",
+      "maiz tardio el abece para ganar rendimiento ante la buena disponibilidad de agua": "2026-12-28",
+      "el precio de la soja cayo casi 2 en chicago por las lluvias en brasil y la tension comercial entre estados unidos y china": "2026-12-28",
+      "adecoagro invertira us 100 millones para duplicar su produccion lactea": "2026-12-28",
+      "maiz en montecarlo inta ensaya hibridos y densidades": "2026-12-28"
     },
     "hash": {
       "e2de5a8f606f8712": "2026-12-20",
@@ -26920,7 +27016,13 @@
       "2afc00cadd9d677e": "2026-12-28",
       "f64e6899d4c8adf0": "2026-12-28",
       "4e9d760e16afe8e5": "2026-12-28",
-      "38af3b94643e3096": "2026-12-28"
+      "38af3b94643e3096": "2026-12-28",
+      "524ff636dfd6de97": "2026-12-28",
+      "ecb709a4dce6eb5f": "2026-12-28",
+      "8ad5ed01fe783961": "2026-12-28",
+      "c543639e05f17352": "2026-12-28",
+      "fedc37791f042ccb": "2026-12-28",
+      "39d8740a1b9c6dfe": "2026-12-28"
     }
   },
   "elegidas": [
@@ -30048,9 +30150,142 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_490094401542_portada.jpg"
+    },
+    {
+      "id": "f3232a62ab76",
+      "cuando": "2026-12-28T21:35-03:00",
+      "titulo_original": "Faena clandestina en Córdoba: clausuraron dos establecimientos de aves",
+      "descripcion": "El Ministerio de Bioagroindustria clausuró en Berrotarán y Elena dos predios rurales donde se faenaba y vendía carne aviar sin habilitación ni condiciones sanitarias ni análisis de laboratorio",
+      "fuente": "Agroempresario",
+      "url": "https://agroempresario.com/publicacion/125290/faena-clandestina-en-cordoba-clausuraron-dos-establecimientos-de-aves/",
+      "titular": "Clausuran dos predios por faena clandestina de aves en Córdoba",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 20,
+        "historia_concreta": 18,
+        "cercania_pba": 5,
+        "interes_productores": 10,
+        "impacto_economico": 5,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 65,
+        "commercial_score": 40,
+        "subtema": "ganaderia",
+        "tema": "faena clandestina",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Clausura por faena clandestina en Córdoba; genera indignación pero al ser de otra provincia baja la cercanía.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 4,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": true,
+        "suceso": true,
+        "empresa_agro": false,
+        "aprendido": 8.4
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "reel",
+      "turno": "2026-12-28T21:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "a142d21c-491a-49bf-b851-a9b91fc82255",
+          "slug": "clausuran-dos-predios-rurales-por-faena-clandestina-de-aves-en-587acb",
+          "url": "https://www.diariolacampaña.com.ar/n/clausuran-dos-predios-rurales-por-faena-clandestina-de-aves-en-587acb",
+          "foto": true,
+          "video": false
+        },
+        "facebook": {
+          "id": "101271341650483_1816102693854060",
+          "formato": "foto"
+        },
+        "instagram": {
+          "id": "18093850562287712",
+          "portada": "propia"
+        },
+        "historia_instagram": {
+          "id": "18106081244435963"
+        },
+        "historia_facebook": {
+          "id": "29743770711970889"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_f3232a62ab76_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "e6ae3695bdeb",
+      "rep": {
+        "id": "e6ae3695bdeb",
+        "fuente": "Agroempresario",
+        "tipo_fuente": "medio",
+        "source_url": "https://agroempresario.com/news-sitemap.xml/",
+        "url": "https://agroempresario.com/publicacion/125357/adecoagro-invertira-us100-millones-para-duplicar-su-produccion-lactea/",
+        "canonical_url": "https://agroempresario.com/publicacion/125357/adecoagro-invertira-us100-millones-para-duplicar-su-produccion-lactea",
+        "titulo": "Adecoagro invertirá US$100 millones para duplicar su producción láctea",
+        "titulo_norm": "adecoagro invertira us 100 millones para duplicar su produccion lactea",
+        "descripcion": "El CEO de Adecoagro, Mariano Bosch, anunció una inversión de US$100 millones para ampliar las plantas de Chivilcoy y Morteros y confirmó que la empresa compite por activos de SanCor",
+        "imagen_url": "https://cdn.agroempresario.com/images/posts/8470ab5c04a8cde51382550a37e99f0c5bc4eeb4af402b4d_840.jpg",
+        "autor": "",
+        "publicado": "2026-12-28T17:30-03:00",
+        "capturado": "2026-12-28T21:35-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "fedc37791f042ccb",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "e6ae3695bdeb",
+          "fuente": "Agroempresario",
+          "tipo_fuente": "medio",
+          "source_url": "https://agroempresario.com/news-sitemap.xml/",
+          "url": "https://agroempresario.com/publicacion/125357/adecoagro-invertira-us100-millones-para-duplicar-su-produccion-lactea/",
+          "canonical_url": "https://agroempresario.com/publicacion/125357/adecoagro-invertira-us100-millones-para-duplicar-su-produccion-lactea",
+          "titulo": "Adecoagro invertirá US$100 millones para duplicar su producción láctea",
+          "titulo_norm": "adecoagro invertira us 100 millones para duplicar su produccion lactea",
+          "descripcion": "El CEO de Adecoagro, Mariano Bosch, anunció una inversión de US$100 millones para ampliar las plantas de Chivilcoy y Morteros y confirmó que la empresa compite por activos de SanCor",
+          "imagen_url": "https://cdn.agroempresario.com/images/posts/8470ab5c04a8cde51382550a37e99f0c5bc4eeb4af402b4d_840.jpg",
+          "autor": "",
+          "publicado": "2026-12-28T17:30-03:00",
+          "capturado": "2026-12-28T21:35-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "fedc37791f042ccb",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 22,
+        "historia_concreta": 18,
+        "cercania_pba": 20,
+        "interes_productores": 15,
+        "impacto_economico": 10,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 94,
+        "commercial_score": 90,
+        "subtema": "empresas",
+        "tema": "adecoagro chivilcoy",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Inversión millonaria directa en la planta de Chivilcoy que afecta el empleo y la lechería local.",
+        "tema_doc": "",
+        "urgente": false,
+        "potencial_carrusel": 8,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": true,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": true,
+        "aprendido": 4.3
+      },
+      "cuando": "2026-12-28T21:35-03:00"
+    },
     {
       "id": "9d1fb7e88c7e",
       "rep": {
@@ -30116,7 +30351,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -11.6
+        "aprendido": -11.7
       },
       "cuando": "2026-12-28T19:40-03:00"
     },
@@ -30185,7 +30420,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -11.6
+        "aprendido": -11.7
       },
       "cuando": "2026-12-28T19:40-03:00"
     },
@@ -30254,7 +30489,7 @@
         "policial_rural": true,
         "suceso": true,
         "empresa_agro": false,
-        "aprendido": -5.9
+        "aprendido": -6.1
       },
       "cuando": "2026-12-28T19:40-03:00"
     },
@@ -30323,7 +30558,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -6.2
+        "aprendido": -6.7
       },
       "cuando": "2026-12-28T19:40-03:00"
     },
@@ -30392,7 +30627,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 0.9
+        "aprendido": 0.5
       },
       "cuando": "2026-12-28T19:40-03:00"
     },
@@ -30465,7 +30700,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -9.1
+        "aprendido": -10.4
       },
       "cuando": "2026-12-28T19:40-03:00"
     },
@@ -30534,7 +30769,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -1.3
+        "aprendido": -1.4
       },
       "cuando": "2026-12-28T17:45-03:00"
     },
@@ -30603,7 +30838,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 1.5
+        "aprendido": 1.3
       },
       "cuando": "2026-12-28T17:45-03:00"
     },
@@ -30676,7 +30911,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -6.0
+        "aprendido": -5.9
       },
       "cuando": "2026-12-28T17:45-03:00"
     },
@@ -30749,7 +30984,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -3.0
+        "aprendido": -3.1
       },
       "cuando": "2026-12-28T17:45-03:00"
     },
@@ -30818,7 +31053,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -4.2
+        "aprendido": -4.1
       },
       "cuando": "2026-12-28T17:45-03:00"
     },
@@ -30887,7 +31122,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 10.4,
+        "aprendido": 9.7,
         "con_video": true
       },
       "cuando": "2026-12-28T17:45-03:00"
@@ -30957,7 +31192,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -5.0
+        "aprendido": -5.1
       },
       "cuando": "2026-12-28T17:45-03:00"
     },
@@ -31030,7 +31265,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 7.3
+        "aprendido": 6.6
       },
       "cuando": "2026-12-28T17:45-03:00"
     },
@@ -31103,7 +31338,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 3.4
+        "aprendido": 2.8
       },
       "cuando": "2026-12-28T17:45-03:00"
     },
@@ -31172,7 +31407,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -0.1
+        "aprendido": -0.7
       },
       "cuando": "2026-12-28T17:45-03:00"
     },
@@ -31241,76 +31476,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -11.0
-      },
-      "cuando": "2026-12-28T17:45-03:00"
-    },
-    {
-      "id": "f3232a62ab76",
-      "rep": {
-        "id": "f3232a62ab76",
-        "fuente": "Agroempresario",
-        "tipo_fuente": "medio",
-        "source_url": "https://agroempresario.com/news-sitemap.xml/",
-        "url": "https://agroempresario.com/publicacion/125290/faena-clandestina-en-cordoba-clausuraron-dos-establecimientos-de-aves/",
-        "canonical_url": "https://agroempresario.com/publicacion/125290/faena-clandestina-en-cordoba-clausuraron-dos-establecimientos-de-aves",
-        "titulo": "Faena clandestina en Córdoba: clausuraron dos establecimientos de aves",
-        "titulo_norm": "faena clandestina en cordoba clausuraron dos establecimientos de aves",
-        "descripcion": "El Ministerio de Bioagroindustria clausuró en Berrotarán y Elena dos predios rurales donde se faenaba y vendía carne aviar sin habilitación ni condiciones sanitarias ni análisis de laboratorio",
-        "imagen_url": "https://cdn.agroempresario.com/images/posts/01106ba10dafd68de16020c1022e03b05412804dde6e3dbf_840.jpg",
-        "autor": "",
-        "publicado": "2026-12-28T14:55-03:00",
-        "capturado": "2026-12-28T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "886081952465dd78",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "f3232a62ab76",
-          "fuente": "Agroempresario",
-          "tipo_fuente": "medio",
-          "source_url": "https://agroempresario.com/news-sitemap.xml/",
-          "url": "https://agroempresario.com/publicacion/125290/faena-clandestina-en-cordoba-clausuraron-dos-establecimientos-de-aves/",
-          "canonical_url": "https://agroempresario.com/publicacion/125290/faena-clandestina-en-cordoba-clausuraron-dos-establecimientos-de-aves",
-          "titulo": "Faena clandestina en Córdoba: clausuraron dos establecimientos de aves",
-          "titulo_norm": "faena clandestina en cordoba clausuraron dos establecimientos de aves",
-          "descripcion": "El Ministerio de Bioagroindustria clausuró en Berrotarán y Elena dos predios rurales donde se faenaba y vendía carne aviar sin habilitación ni condiciones sanitarias ni análisis de laboratorio",
-          "imagen_url": "https://cdn.agroempresario.com/images/posts/01106ba10dafd68de16020c1022e03b05412804dde6e3dbf_840.jpg",
-          "autor": "",
-          "publicado": "2026-12-28T14:55-03:00",
-          "capturado": "2026-12-28T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "886081952465dd78",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 18,
-        "cercania_pba": 5,
-        "interes_productores": 10,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 65,
-        "commercial_score": 40,
-        "subtema": "ganaderia",
-        "tema": "faena clandestina",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Clausura por faena clandestina en Córdoba; genera indignación pero al ser de otra provincia baja la cercanía.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": true,
-        "suceso": true,
-        "empresa_agro": false,
-        "aprendido": 8.2
+        "aprendido": -11.2
       },
       "cuando": "2026-12-28T17:45-03:00"
     },
@@ -31383,7 +31549,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -3.7
+        "aprendido": -4.6
       },
       "cuando": "2026-12-28T17:45-03:00"
     },
@@ -31456,7 +31622,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": true,
-        "aprendido": -0.5
+        "aprendido": -0.9
       },
       "cuando": "2026-12-28T17:45-03:00"
     },
@@ -31651,7 +31817,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 2.2
+        "aprendido": 1.8
       },
       "cuando": "2026-12-28T14:01-03:00"
     },
@@ -31720,7 +31886,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -3.0
+        "aprendido": -4.1
       },
       "cuando": "2026-12-28T14:01-03:00"
     },
@@ -31793,7 +31959,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 3.4
+        "aprendido": 2.4
       },
       "cuando": "2026-12-28T14:01-03:00"
     },
@@ -31862,7 +32028,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": true,
-        "aprendido": -3.7
+        "aprendido": -4.6
       },
       "cuando": "2026-12-28T14:01-03:00"
     },
@@ -31935,7 +32101,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -4.8
+        "aprendido": -5.2
       },
       "cuando": "2026-12-28T14:01-03:00"
     },
@@ -32008,7 +32174,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 5.3
+        "aprendido": 5.0
       },
       "cuando": "2026-12-28T14:01-03:00"
     },
@@ -32077,7 +32243,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 6.1
+        "aprendido": 5.7
       },
       "cuando": "2026-12-28T14:01-03:00"
     },
@@ -32146,7 +32312,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -4.3
+        "aprendido": -4.2
       },
       "cuando": "2026-12-28T12:05-03:00"
     },
@@ -32215,7 +32381,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -5.1,
+        "aprendido": -5.3,
         "con_video": true
       },
       "cuando": "2026-12-28T12:05-03:00"
@@ -32285,7 +32451,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 7.5
+        "aprendido": 6.6
       },
       "cuando": "2026-12-28T12:05-03:00"
     },
@@ -32354,7 +32520,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -1.5
+        "aprendido": -2.3
       },
       "cuando": "2026-12-28T12:05-03:00"
     },
@@ -32427,7 +32593,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 4.3
+        "aprendido": 3.5
       },
       "cuando": "2026-12-28T12:05-03:00"
     },
@@ -32638,7 +32804,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -5.1
+        "aprendido": -5.4
       },
       "cuando": "2026-12-28T10:10-03:00"
     },
@@ -32707,7 +32873,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -6.6
+        "aprendido": -6.8
       },
       "cuando": "2026-12-28T10:10-03:00"
     },
@@ -32776,7 +32942,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -4.6
+        "aprendido": -4.5
       },
       "cuando": "2026-12-28T10:10-03:00"
     },
@@ -32845,7 +33011,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 4.8
+        "aprendido": 4.9
       },
       "cuando": "2026-12-28T10:10-03:00"
     },
@@ -32918,7 +33084,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 0.1
+        "aprendido": -1.3
       },
       "cuando": "2026-12-28T10:10-03:00"
     },
@@ -32991,7 +33157,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 7.3
+        "aprendido": 6.4
       },
       "cuando": "2026-12-28T10:10-03:00"
     },
@@ -33064,7 +33230,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -5.1
+        "aprendido": -6.0
       },
       "cuando": "2026-12-28T10:10-03:00"
     },
@@ -33133,7 +33299,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -7.7
+        "aprendido": -8.0
       },
       "cuando": "2026-12-28T10:10-03:00"
     },
@@ -33202,7 +33368,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -5.8
+        "aprendido": -6.3
       },
       "cuando": "2026-12-28T07:00-03:00"
     },
@@ -33271,7 +33437,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 2.1
+        "aprendido": 1.0
       },
       "cuando": "2026-12-28T07:00-03:00"
     },
@@ -33340,7 +33506,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 2.3
+        "aprendido": 1.9
       },
       "cuando": "2026-12-28T07:00-03:00"
     },
@@ -33413,13 +33579,13 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -0.4
+        "aprendido": -1.2
       },
       "cuando": "2026-12-27T17:45-03:00"
     }
   ],
-  "actualizado": "2026-12-28T21:04:53-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-28T21:43:28-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-12-20T21:45:00-03:00": {
       "dia": "2026-12-20",
@@ -43242,7 +43408,13 @@
     "030d5489baf0": "2026-12-28T19:40",
     "9d1fb7e88c7e": "2026-12-28T19:40",
     "6869529c916b": "2026-12-28T19:40",
-    "397c2e834756": "2026-12-28T19:40"
+    "397c2e834756": "2026-12-28T19:40",
+    "e6ae3695bdeb": "2026-12-28T21:35",
+    "1b38b7aec681": "2026-12-28T14:01",
+    "36ca6ff52390": "2026-12-28T17:45",
+    "887bfaaa9c6a": "2026-12-28T19:40",
+    "7a64b19932b5": "2026-12-28T17:45",
+    "3e2b5806705b": "2026-12-28T21:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
