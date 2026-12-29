@@ -87,6 +87,30 @@ chequear("sin notas de servicio, las 10 son generales", r == {"servicios": 0, ""
 r = correr({"": GEN, "servicios": SER}, sirve=lambda c: c is not GEN[0] and c is not SER[0])
 chequear("si una se cae (sin foto, por ejemplo), entra la que sigue", sum(r.values()) == 10 and len(pedidas) == 12)
 
+# Las de un día que ya pasó no salen (29/12/2026: el martes se subió «quiénes cobran hoy, lunes 28»).
+AYER, HOY_1 = LAS4.timestamp() - 14 * 3600, LAS4.timestamp() - 3600
+
+
+def vence(titulo, fecha=AYER):
+    return AG.vencida({"titulo": titulo, "fecha": fecha}, LAS4)
+
+
+chequear("vencida: la fecha del título ya pasó", vence("ANSES: quiénes cobran hoy, lunes 28 de diciembre de 2026"))
+chequear("vencida: «hoy» o «este lunes», publicada ayer",
+         vence("Dólar hoy: a cuánto cotiza") and vence("ANSES: quiénes cobran este lunes"))
+chequear("vigente: la de hoy, la de mañana y un rango que incluye hoy",
+         not vence("ANSES: quiénes cobran hoy, martes 29 de diciembre") and not vence("Dólar hoy: a cuánto cotiza", HOY_1)
+         and not vence("ANSES: quiénes cobran este martes")
+         and not vence("ANSES: quiénes cobran del 28 al 31 de diciembre"))
+chequear("vigente: el cambio de año", not vence("ANSES: quiénes cobran hoy, 4 de enero"))
+chequear("no toca las que no son de un día ni las que no son de servicio",
+         not vence("De cuánto será la PUAM de ANSES en enero 2027") and not vence("Paro de trenes hoy, lunes 28 de diciembre")
+         and not vence("Jubilaciones: qué cambió con la ley del 10 de diciembre"))
+_vieja = dict(SER[0], titulo="ANSES: quiénes cobran hoy, lunes 28 de diciembre de 2026", url="vieja")
+r = correr({"": [_vieja] + GEN, "servicios": [_vieja] + SER})
+chequear("la vencida no sale por ningún lado y su lugar lo ocupa otra",
+         "vieja" not in pedidas and sum(r.values()) == 10 and r["servicios"] == 4)
+
 # Los portales de variedad no se bajan (ni se le pide a la IA que marque los virales) si nadie los va a usar.
 bajadas = []
 _guard = (CAT.bajar, PA.IB.bajar, PA.PO.bajar, PA.SE.juntar, PA._ahora, PA.MEMORIA, PA.corrida_web)

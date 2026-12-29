@@ -67,7 +67,7 @@ from __future__ import annotations
 
 import os
 import re
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 
 TZ_AR = timezone(timedelta(hours=-3))
 CORRIDA_WEB = (4, 0)
@@ -174,6 +174,46 @@ def es_servicio(c: dict) -> bool:
     titulo = str(c.get("titulo") or "")
     return bool(_SERVICIO.search(titulo)) and not re.search(
         r"\b(rob\w*|asalt\w*|estaf\w*|detenid\w*|polic[ií]\w*|crimen|muri[oó]|muert\w*)\b", titulo, re.I)
+
+
+# 29/12/2026: a las 4 de la mañana lo de Infobae es de AYER, y «ANSES: quiénes cobran hoy, lunes 28» se subía el
+# martes 29. Las notas de servicio que valen para un día puntual no se suben si ese día ya pasó.
+_MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
+          "noviembre", "diciembre")
+_DIAS = {"lunes": 0, "martes": 1, "miércoles": 2, "miercoles": 2, "jueves": 3, "viernes": 4, "sábado": 5,
+         "sabado": 5, "domingo": 6}
+_DE_UN_DIA = re.compile(r"\b(qui[eé]n(es)? cobran?|cobran?|a cu[aá]nto|cotiz\w*|minuto a minuto|en vivo|hoy)\b", re.I)
+_FECHA = re.compile(r"\b(\d{1,2}) de (" + "|".join(_MESES) + r")(?: (?:de|del) (\d{4}))?\b", re.I)
+_DIA_SEMANA = re.compile(r"\b(?:hoy,?|este|ma[ñn]ana,?) (" + "|".join(_DIAS) + r")\b", re.I)
+
+
+def vencida(c: dict, ahora: datetime) -> bool:
+    """¿Una nota de servicio de un día que ya pasó? Manda la fecha del título; si no la dice, el día de la semana
+    o el «hoy» se cuentan desde que se publicó."""
+    titulo = str(c.get("titulo") or "")
+    if not es_servicio(c) or not _DE_UN_DIA.search(titulo):
+        return False
+    hoy = ahora.date()
+    fechas = []
+    for d, mes, anio in _FECHA.findall(titulo):
+        try:
+            f = date(int(anio or hoy.year), _MESES.index(mes.lower()) + 1, int(d))
+        except ValueError:
+            continue
+        if not anio and (hoy - f).days > 180:            # «2 de enero», leído a fines de diciembre
+            f = f.replace(year=f.year + 1)
+        elif not anio and (f - hoy).days > 180:          # «30 de diciembre», leído a principios de enero
+            f = f.replace(year=f.year - 1)
+        fechas.append(f)
+    if fechas:
+        return max(fechas) < hoy
+    if not c.get("fecha"):
+        return False
+    publicada = datetime.fromtimestamp(c["fecha"], ahora.tzinfo).date()
+    dia = _DIA_SEMANA.search(titulo)
+    if dia:
+        return publicada + timedelta(days=(_DIAS[dia.group(1).lower()] - publicada.weekday()) % 7) < hoy
+    return bool(re.search(r"\bhoy\b", titulo, re.I)) and publicada < hoy
 
 
 def _entero(nombre: str, defecto: int) -> int:

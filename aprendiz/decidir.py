@@ -198,13 +198,14 @@ def horas_yt(dia, n: int, paso_min: int) -> list[datetime] | None:
 # 14/12/2026 (informe del aprendiz: en YouTube las 9 de la mañana rinden ×1,81 en 65 Shorts, contra ×0,35-0,55 del
 # resto del día; eran de la zona, de fines de septiembre y octubre): prueba de 2 Shorts por día a la mañana siguiente.
 # Van en los lugares 2 y 5 de la fila del día, así hay uno de la corrida de la tarde y otro de la noche.
-# NAC_PRUEBA_YT_MANANA=0 apaga la prueba (vuelven todos a la noche).
+# 29/12/2026: no rindió (mediana de 21 vistas en 18 Shorts, contra 250 a las 21 y 484 a las 22): vuelven todos a
+# la noche. NAC_PRUEBA_YT_MANANA=2 la prende de nuevo.
 MANANA_YT = "09:00"
 LUGARES_MANANA_YT = (2, 5)
 
 
 def manana_yt() -> int:
     try:
-        return max(0, min(len(LUGARES_MANANA_YT), int((os.environ.get("NAC_PRUEBA_YT_MANANA") or "2").strip())))
+        return max(0, min(len(LUGARES_MANANA_YT), int((os.environ.get("NAC_PRUEBA_YT_MANANA") or "0").strip())))
     except ValueError:
-        return len(LUGARES_MANANA_YT)
+        return 0

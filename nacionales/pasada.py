@@ -1604,6 +1604,9 @@ def corrida_web(colas: dict, topes: dict, mem: dict, publicar: bool, carpeta: Pa
         for c in colas.get(cat) or []:
             if hechas >= topes[cat] or intentos >= topes[cat] * INTENTOS_POR_NOTA or (total and subidas >= total):
                 break
+            if AG.vencida(c, ahora):                     # «quiénes cobran hoy» de ayer (29/12/2026)
+                informe.setdefault("avisos", []).append(f"nota de un día que ya pasó: {c['titulo'][:90]}")
+                continue
             if not elegir([c], mem, 1, ahora, contadas):
                 continue
             intentos += 1
