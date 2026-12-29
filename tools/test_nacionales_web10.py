@@ -28,8 +28,8 @@ def chequear(nombre, condicion):
 
 
 AR = timezone(timedelta(hours=-3))
-LAS4 = datetime(2026, 12, 29, 4, 2, tzinfo=AR)
-INICIO = LAS4.replace(minute=0)
+LAS7 = datetime(2026, 12, 29, 7, 2, tzinfo=AR)
+INICIO = LAS7.replace(minute=0)
 
 chequear("de fábrica: solo servicio (4) y generales (10), 10 en total",
          AG.topes(INICIO) == {"": 10, "servicios": 4} and AG.web_total() == 10)
@@ -53,7 +53,7 @@ TEMAS = ("peajes acceso oeste", "paro docente suteba", "tarifas luz hogares", "c
 
 def cand(i, titulo, puntos, seccion="economia"):
     return {"url": f"https://www.infobae.com/{seccion}/2026/12/29/n{i}/", "titulo": titulo, "puntos": puntos,
-            "fecha": LAS4.timestamp() - 3600, "tema": titulo.lower().split(), "resumen": "", "cuerpo": titulo}
+            "fecha": LAS7.timestamp() - 3600, "tema": titulo.lower().split(), "resumen": "", "cuerpo": titulo}
 
 
 GEN = [cand(i, t, 90 - i) for i, t in enumerate(TEMAS)]
@@ -73,7 +73,7 @@ def correr(colas, sirve=lambda c: True):
     inf = {}
     try:
         PA.corrida_web(colas, AG.topes(INICIO), {"piezas": {}, "descartadas": {}, "carruseles": {}}, False,
-                       Path(tempfile.gettempdir()), LAS4, "2026-12-29", None, None, inf)
+                       Path(tempfile.gettempdir()), LAS7, "2026-12-29", None, None, inf)
     finally:
         PA._una_pieza_web = antes
     return inf["por_categoria"]
@@ -88,11 +88,11 @@ r = correr({"": GEN, "servicios": SER}, sirve=lambda c: c is not GEN[0] and c is
 chequear("si una se cae (sin foto, por ejemplo), entra la que sigue", sum(r.values()) == 10 and len(pedidas) == 12)
 
 # Las de un día que ya pasó no salen (29/12/2026: el martes se subió «quiénes cobran hoy, lunes 28»).
-AYER, HOY_1 = LAS4.timestamp() - 14 * 3600, LAS4.timestamp() - 3600
+AYER, HOY_1 = LAS7.timestamp() - 14 * 3600, LAS7.timestamp() - 3600
 
 
 def vence(titulo, fecha=AYER):
-    return AG.vencida({"titulo": titulo, "fecha": fecha}, LAS4)
+    return AG.vencida({"titulo": titulo, "fecha": fecha}, LAS7)
 
 
 chequear("vencida: la fecha del título ya pasó", vence("ANSES: quiénes cobran hoy, lunes 28 de diciembre de 2026"))
@@ -111,6 +111,26 @@ r = correr({"": [_vieja] + GEN, "servicios": [_vieja] + SER})
 chequear("la vencida no sale por ningún lado y su lugar lo ocupa otra",
          "vieja" not in pedidas and sum(r.values()) == 10 and r["servicios"] == 4)
 
+# La de hoy se llama casi igual que la de ayer: el «tema ya contado en 24 h» no la frena, y sale una sola vez.
+_hoy = dict(SER[0], titulo="ANSES: quiénes cobran hoy, martes 29 de diciembre de 2026", url="hoy",
+            tema=["*anses", "29", "anses", "cobran"])
+_ayer = {"titular": "ANSES: quiénes cobran este lunes 28 de diciembre de 2026", "tema": ["*anses", "28", "anses", "cobran"],
+         "cuando": (LAS7 - timedelta(hours=23, minutes=58)).isoformat(timespec="seconds")}
+_memoria = {"piezas": {"ayer": _ayer}, "descartadas": {}, "carruseles": {}}
+pedidas.clear()
+_antes, PA._una_pieza_web = PA._una_pieza_web, lambda c, mem, *a, **k: pedidas.append(c["url"]) or mem["piezas"].update(
+    {c["url"]: {"titular": c["titulo"], "tema": c["tema"], "cuando": LAS7.isoformat(timespec="seconds")}}) or {"t": 1}
+try:
+    for _ in range(2):
+        PA.corrida_web({"servicios": [_hoy, dict(_hoy, url="hoy2")]}, AG.topes(INICIO), _memoria, False,
+                       Path(tempfile.gettempdir()), LAS7 + timedelta(minutes=1), "2026-12-29", None, None, {})
+finally:
+    PA._una_pieza_web = _antes
+chequear("la de ANSES de hoy sale aunque ayer haya salido la de ayer, y una sola vez", pedidas == ["hoy"])
+chequear("un tema común contado ayer sí frena",
+         not PA.elegir([_hoy], {"piezas": {"ayer": _ayer}, "descartadas": {}}, 1, LAS7))
+chequear("la corrida web es la de las 7", AG.CORRIDA_WEB == (7, 0) and AG.modo(INICIO) == "web")
+
 # Los portales de variedad no se bajan (ni se le pide a la IA que marque los virales) si nadie los va a usar.
 bajadas = []
 _guard = (CAT.bajar, PA.IB.bajar, PA.PO.bajar, PA.SE.juntar, PA._ahora, PA.MEMORIA, PA.corrida_web)
@@ -118,7 +138,7 @@ CAT.bajar = lambda *a, **k: bajadas.append(1) or ([], [], {})
 PA.IB.bajar = lambda *a, **k: ([dict(g, seccion_feed="economia") for g in GEN], [])
 PA.PO.bajar = lambda *a, **k: ([], [], {})
 PA.SE.juntar = lambda *a, **k: PA.SE.vacias()
-PA._ahora = lambda: LAS4
+PA._ahora = lambda: LAS7
 PA.MEMORIA = Path(tempfile.mkdtemp()) / "nacionales.json"
 PA.corrida_web = lambda *a, **k: None
 try:
@@ -127,6 +147,10 @@ try:
     os.environ["NAC_WEB_COMPLETA"] = "1"
     PA.pasada(False, agenda=True)
     chequear("la web completa sí los baja", len(bajadas) == 1)
+    PA._ahora = lambda: LAS7.replace(hour=4)
+    _r = PA.pasada(True, agenda=True)
+    chequear("un aviso a las 4 no dispara el carrusel de las 22 (apagado)",
+             _r["estado"] == "fuera_de_hora" and not _r["piezas"])
 finally:
     os.environ.pop("NAC_WEB_COMPLETA", None)
     CAT.bajar, PA.IB.bajar, PA.PO.bajar, PA.SE.juntar, PA._ahora, PA.MEMORIA, PA.corrida_web = _guard

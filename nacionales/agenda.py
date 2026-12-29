@@ -3,7 +3,7 @@
 
 24/10/2026 (v8, pedido del editor): DOS corridas por día, todos los días (también sábado y domingo):
 
-    04:00  (Desde el 28/12/2026 son 10 en total: ver v15, abajo.) SOLO WEB: 5 notas de cada categoría —política, economía y sociedad (las nacionales generales),
+    07:00  (A las 4 hasta el 29/12/2026: v16. Desde el 28/12/2026 son 10 en total: v15, abajo.) SOLO WEB: 5 notas de cada categoría —política, economía y sociedad (las nacionales generales),
            espectáculos, cine y series, tecnología/IA, mundo y virales—, como nota de la web y nada más
            (sin redes, sin Short). NAC_WEB_<CATEGORIA> cambia cuántas.
            Desde el 25/10/2026 (v11), además, las 10 GENERALES más importantes del día para Chivilcoy (los
@@ -62,6 +62,8 @@ Los policiales siguen con sus pasadas (reels/turnos.py).
 de servicio (ANSES, jubilaciones, dólar: las que Google lleva a Discover) y el resto, las generales de más puntos para
 Chivilcoy. Antes eran unas 46 por día, con espectáculos, cine, tecnología, mundo, virales y sus Shorts.
 NAC_WEB_COMPLETA=1 vuelve a esas cantidades; NAC_WEB_TOTAL cambia las 10.
+29/12/2026 (v16, pedido del editor): LA WEB PASA DE LAS 4 A LAS 7. Infobae publica «ANSES: quiénes cobran hoy» a las
+6:00-6:20, así que a las 4 solo estaba la de ayer. Donde este archivo dice «la web de las 4», es la de las 7.
 """
 from __future__ import annotations
 
@@ -70,7 +72,7 @@ import re
 from datetime import date, datetime, timedelta, timezone
 
 TZ_AR = timezone(timedelta(hours=-3))
-CORRIDA_WEB = (4, 0)
+CORRIDA_WEB = (7, 0)                           # v16 (29/12/2026); antes, las 4
 CORRIDA_CARRUSEL = (22, 0)
 CORRIDAS_SEMANA = (CORRIDA_WEB, CORRIDA_CARRUSEL)          # v8 (24/10/2026): las mismas todos los días
 CORRIDAS_FINDE = CORRIDAS_SEMANA
@@ -176,7 +178,7 @@ def es_servicio(c: dict) -> bool:
         r"\b(rob\w*|asalt\w*|estaf\w*|detenid\w*|polic[ií]\w*|crimen|muri[oó]|muert\w*)\b", titulo, re.I)
 
 
-# 29/12/2026: a las 4 de la mañana lo de Infobae es de AYER, y «ANSES: quiénes cobran hoy, lunes 28» se subía el
+# 29/12/2026: a la mañana temprano casi todo lo de Infobae es de AYER, y «ANSES: quiénes cobran hoy, lunes 28» se subía el
 # martes 29. Las notas de servicio que valen para un día puntual no se suben si ese día ya pasó.
 _MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
           "noviembre", "diciembre")
@@ -187,11 +189,16 @@ _FECHA = re.compile(r"\b(\d{1,2}) de (" + "|".join(_MESES) + r")(?: (?:de|del) (
 _DIA_SEMANA = re.compile(r"\b(?:hoy,?|este|ma[ñn]ana,?) (" + "|".join(_DIAS) + r")\b", re.I)
 
 
+def de_un_dia(c: dict) -> bool:
+    """¿Servicio que sale todos los días y vale por ese día? («quiénes cobran hoy», «dólar hoy»)"""
+    return es_servicio(c) and bool(_DE_UN_DIA.search(str(c.get("titulo") or "")))
+
+
 def vencida(c: dict, ahora: datetime) -> bool:
     """¿Una nota de servicio de un día que ya pasó? Manda la fecha del título; si no la dice, el día de la semana
     o el «hoy» se cuentan desde que se publicó."""
     titulo = str(c.get("titulo") or "")
-    if not es_servicio(c) or not _DE_UN_DIA.search(titulo):
+    if not de_un_dia(c):
         return False
     hoy = ahora.date()
     fechas = []

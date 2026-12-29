@@ -885,25 +885,25 @@ _sab = lambda h, m=0: datetime(2026, 10, 24, h, m, tzinfo=AR)      # noqa: E731 
 _WEB = {"politica": 5, "economia": 5, "sociedad": 5, "espectaculos": 5, "cine_series": 5, "tecnologia_ia": 5,
         "internacionales": 5, "virales": 5, "": 10, "virales_short": 5, "servicios": 4}
 chequear("agenda v8: a las 4, 5 de cada categoría y las 10 generales del día para la web (también el sábado)",
-         AGE.topes(_lun(4)) == AGE.topes(_sab(4)) == _WEB and AGE.modo(_lun(4)) == AGE.modo(_sab(4)) == "web")
+         AGE.topes(_lun(7)) == AGE.topes(_sab(7)) == _WEB and AGE.modo(_lun(7)) == AGE.modo(_sab(7)) == "web")
 chequear("agenda v8: a las 22, el carrusel con las 10 generales del día (también el sábado)",
          AGE.topes(_lun(22)) == AGE.topes(_sab(22)) == {"": 10} and AGE.modo(_sab(22)) == "carrusel")
 chequear("agenda v8: ninguna otra corrida (ni las 18 y 21 de antes ni las 10 y 14 del finde)",
          all(not AGE.topes(_lun(h)) and not AGE.topes(_sab(h)) for h in (10, 14, 18, 21)))
 chequear("agenda v8: deportes ya no sale",
-         "deportes" not in AGE.topes(_lun(4)) and "deportes" not in AGE.topes(_sab(4)))
+         "deportes" not in AGE.topes(_lun(7)) and "deportes" not in AGE.topes(_sab(7)))
 os.environ["NAC_WEB_VIRALES"] = "2"
 os.environ["NAC_CARRUSEL_NOTAS"] = "8"
 chequear("agenda v8: NAC_WEB_<CAT> y NAC_CARRUSEL_NOTAS cambian cuántas",
-         AGE.topes(_lun(4))["virales"] == 2 and AGE.topes(_lun(22)) == {"": 8})
+         AGE.topes(_lun(7))["virales"] == 2 and AGE.topes(_lun(22)) == {"": 8})
 os.environ.pop("NAC_WEB_VIRALES")
 os.environ.pop("NAC_CARRUSEL_NOTAS")
 os.environ["NAC_WEB_GENERALES"] = "0"
-chequear("agenda v11: NAC_WEB_GENERALES=0 saca las generales de la web de las 4", "" not in AGE.topes(_lun(4)))
+chequear("agenda v11: NAC_WEB_GENERALES=0 saca las generales de la web de las 4", "" not in AGE.topes(_lun(7)))
 os.environ.pop("NAC_WEB_GENERALES")
 chequear("agenda: a qué corrida pertenece cada hora (cron-job.org puede llegar unos minutos antes)",
-         AGE.corrida(_lun(3, 55)) == _lun(4) and AGE.corrida(_lun(4, 20)) == _lun(4)
-         and AGE.corrida(_lun(12)) == _lun(4) and AGE.corrida(_lun(22, 5)) == _lun(22)
+         AGE.corrida(_lun(6, 55)) == _lun(7) and AGE.corrida(_lun(7, 20)) == _lun(7)
+         and AGE.corrida(_lun(12)) == _lun(7) and AGE.corrida(_lun(22, 5)) == _lun(22)
          and AGE.corrida(_lun(2)) == _lun(22) - timedelta(days=1))
 chequear("agenda: la sección de cada general; para las redes, lo provincial o local no es nacional",
          [AGE.subgeneral({"url": f"https://www.infobae.com/{x}/2026/10/20/n/"}) for x in
@@ -933,7 +933,7 @@ Image.new("RGB", (1200, 800), (120, 90, 60)).save(FOTO_OK, "JPEG")
 # Lunes 04:00: SOLO WEB. Las generales (también la provincial), los virales sin video, el mundo que no es
 # violento… todo a la web; deportes no; nada a las redes.
 PA.MEMORIA = estado_tmp / "nacionales_agenda.json"
-reloj["ahora"] = _lun(4, 2)
+reloj["ahora"] = _lun(7, 2)
 _gen = [dict(nota_cat("Aumentan las tarifas de luz y gas desde noviembre en todo el país", "economia", "ag1"),
              fecha=_lun(3).timestamp()),
         dict(nota_cat("La CGT anunció un paro general para fin de mes", "politica", "ag2"), fecha=_lun(3).timestamp()),
@@ -941,10 +941,10 @@ _gen = [dict(nota_cat("Aumentan las tarifas de luz y gas desde noviembre en todo
              fecha=_lun(3).timestamp()),
         dict(nota_cat("Vacunación antigripal: amplían la campaña a los mayores de 50", "sociedad", "ag4"),
              fecha=_lun(3).timestamp())]
-_var = [_nv("El video del perro que aprendió a abrir la heladera", "virales", "av1", "virales", _lun(4)),
-        _nv("Elecciones en Estados Unidos: qué votan este martes", "america", "av2", "internacionales", _lun(4)),
-        _nv("Netflix estrena en noviembre la serie de Mafalda", "que-puedo-ver", "av5", "cine_series", _lun(4)),
-        _nv("Boca le ganó a Racing y quedó puntero del Torneo Clausura", "deportes", "av4", "deportes", _lun(4))]
+_var = [_nv("El video del perro que aprendió a abrir la heladera", "virales", "av1", "virales", _lun(7)),
+        _nv("Elecciones en Estados Unidos: qué votan este martes", "america", "av2", "internacionales", _lun(7)),
+        _nv("Netflix estrena en noviembre la serie de Mafalda", "que-puedo-ver", "av5", "cine_series", _lun(7)),
+        _nv("Boca le ganó a Racing y quedó puntero del Torneo Clausura", "deportes", "av4", "deportes", _lun(7))]
 llamadas.clear()
 inf_a = PA.pasada(True, redactar=redactar_lam, notas=_gen, notas_variedad=_var, agenda=True,
                   leer_pagina=lambda u: SIN)
@@ -982,7 +982,7 @@ for _k in ("POLITICA", "ECONOMIA", "SOCIEDAD"):
 # v12 (25/10/2026, noche): 5 virales más, con su video, como Short + web. Sin Facebook ni Instagram; la viral
 # sin video no va al Short pero sí a la web.
 PA.MEMORIA = estado_tmp / "nacionales_v12.json"
-_vir = [_nv(t, "virales", f"vs{i}", "virales", _lun(4)) for i, t in enumerate((
+_vir = [_nv(t, "virales", f"vs{i}", "virales", _lun(7)) for i, t in enumerate((
     "Un gato se subió al techo de un colectivo y recorrió la ciudad",
     "La reacción de una abuela al probar sushi por primera vez",
     "Un bebé imitó a su padre tocando la batería en un recital",
@@ -1020,7 +1020,7 @@ chequear("virales: las solo web no llevan reel de prueba",
 # Los policiales de la fila viven en la memoria de policiales: un ledger de prueba.
 _ledger_antes = PUB.LEDGER
 PUB.LEDGER = estado_tmp / "publicados_fila.json"
-_dia_v = _lun(4).date()
+_dia_v = _lun(7).date()
 _utc = lambda h: (datetime.combine(_dia_v, datetime.strptime(h, "%H:%M").time(), PA.TZ_AR)  # noqa: E731
                   .astimezone(timezone.utc).replace(tzinfo=None).isoformat(timespec="seconds"))
 PUB.guardar_ledger({
@@ -1116,13 +1116,13 @@ chequear("...", PA.ig_prueba_hora() == "18:00" and PA.ig_prueba_virales_fin() ==
          and PA.ig_prueba_pol_hora() == "20:00" and PA.ig_prueba_fin() == "22:00")
 os.environ.pop("NAC_IG_PRUEBA_HORA")
 os.environ["NAC_SHORT_VIRALES"] = "0"
-chequear("agenda v12: NAC_SHORT_VIRALES=0 saca los Shorts de las virales", "virales_short" not in AGE.topes(_lun(4)))
+chequear("agenda v12: NAC_SHORT_VIRALES=0 saca los Shorts de las virales", "virales_short" not in AGE.topes(_lun(7)))
 os.environ.pop("NAC_SHORT_VIRALES")
 PA.MEMORIA = _mem_agenda
 
 # 26/10/2026: la IA marca los virales entre las últimas noticias generales (las secciones de virales casi no
 # publican). Un policial no se le pasa nunca, ni lo que ya tiene categoría.
-_ahora_v = _lun(4).timestamp()
+_ahora_v = _lun(7).timestamp()
 _gen_v = [dict(url=f"https://tn.com.ar/sociedad/2026/10/19/g{i}/", titulo=t, categoria="", fecha=_ahora_v - 3600)
           for i, t in enumerate(("Una pareja construyó una casa con 1100 neumáticos",
                                  "El Gobierno anunció una baja de retenciones",
@@ -1153,7 +1153,7 @@ os.environ.pop("NAC_VIRALES_IA")
 
 # Una nota que Gemini se niega a redactar (contenido bloqueado) es un descarte, no una falla de la corrida.
 PA.MEMORIA = estado_tmp / "nacionales_bloqueo.json"
-reloj["ahora"] = _lun(4, 2)
+reloj["ahora"] = _lun(7, 2)
 
 
 def _bloqueada(system, material):
@@ -1287,7 +1287,7 @@ for _t in ("Le robaron los dólares a un jubilado en Mercedes", "Milei habló en
            "Boca ganó el clásico"):
     chequear(f"no es servicio: «{_t}»", not AGE.es_servicio({"titulo": _t}))
 os.environ["NAC_WEB_SERVICIOS"] = "0"
-chequear("NAC_WEB_SERVICIOS=0 apaga la fila de servicio", "servicios" not in AGE.topes(_lun(4)))
+chequear("NAC_WEB_SERVICIOS=0 apaga la fila de servicio", "servicios" not in AGE.topes(_lun(7)))
 os.environ.pop("NAC_WEB_SERVICIOS")
 
 chequear("10/12: de fábrica, sin carrusel de nacionales y sin firma personal en las notas de servicio",
@@ -1312,14 +1312,14 @@ try:
     PA.corrida_web({"servicios": [{"titulo": "ANSES paga", "url": "s1"}, {"titulo": "Dólar hoy", "url": "s2"}],
                     "politica": [{"titulo": "Política", "url": "p1"}],
                     "virales_short": [{"titulo": "Viral", "url": "v1"}]},
-                   {"servicios": 2, "politica": 1, "virales_short": 1}, {}, False, Path("."), _lun(4), "x",
+                   {"servicios": 2, "politica": 1, "virales_short": 1}, {}, False, Path("."), _lun(7), "x",
                    None, lambda u: {}, {})
 finally:
     PA._una_pieza_web, PA.elegir = _orig_upw, _orig_elegir
 chequear("corrida web: las de servicio salen PRIMERAS y firmadas; las demás sin firma",
          _vistas[:2] == [("ANSES paga", True, False), ("Dólar hoy", True, False)]
          and all(not f for _t, f, _s in _vistas[2:]))
-_ts = _lun(4).timestamp()
+_ts = _lun(7).timestamp()
 _cola_s = PA.cola_servicios(
     [{"titulo": "Jubilaciones: cuánto cobran en noviembre", "url": "g1", "puntos": 90, "fecha": _ts - 3600},
      {"titulo": "Milei viajó a Brasil", "url": "g2", "puntos": 99, "fecha": _ts - 3600}],

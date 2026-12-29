@@ -43,7 +43,8 @@ Cómo queda, por pasada (corre en las mismas pasadas que policiales, en un traba
    foto arriba y las demás van a sangre con el titular en una caja que no tapa caras. Es un
    posteo NORMAL del feed: los «reels de prueba» de Instagram son solo para reels.
 
-DESDE EL 24/10/2026 (agenda v8, nacionales/agenda.py) las corridas propias son dos: a las 4, SOLO WEB (5 notas
+DESDE EL 24/10/2026 (agenda v8, nacionales/agenda.py) las corridas propias son dos: a las 4 (a las 7 desde el
+29/12/2026), SOLO WEB (5 notas
 de cada categoría, sin redes: corrida_web) y a las 22, UN CARRUSEL con las 10 generales más importantes del
 día (corrida_carrusel), en Instagram y como álbum en Facebook. Lo de arriba sigue valiendo para las pasadas
 sin agenda.
@@ -161,10 +162,10 @@ def de_hoy(mem: dict, dia: str) -> list:
 # Elegir
 # =============================================================================
 
-def elegir(candidatas: list, mem: dict, cupo: int, ahora: datetime, extra: list = ()) -> list:
+def elegir(candidatas: list, mem: dict, cupo: int, ahora: datetime, extra: list = (), horas: float = 0) -> list:
     """Las candidatas que van en esta pasada: nuevas, sin descartar y de un tema no contado (en las
     últimas 24 h de la memoria, o en `extra`: lo de esta misma pasada)."""
-    desde = (ahora - timedelta(hours=HORAS_TEMA)).isoformat(timespec="seconds")
+    desde = (ahora - timedelta(hours=horas or HORAS_TEMA)).isoformat(timespec="seconds")
     hechas = [{"titulo": p.get("titular"), "tema": p.get("tema") or []}
               for p in mem["piezas"].values() if (p.get("cuando") or "") >= desde] + list(extra)
     salida = []
@@ -1210,6 +1211,11 @@ def pasada(publicar: bool, cuantos: int = 0, solo_carrusel: bool = False, espera
         if not informe["corrida"]["topes"]:
             informe["estado"] = "nada"
             return informe
+        # 29/12/2026: un aviso de madrugada (el de las 4 de antes) cae en la corrida de las 22, que está apagada:
+        # el carrusel solo sale si lo disparan a su hora.
+        if modo == "carrusel" and ahora - inicio > timedelta(hours=2):
+            informe["estado"] = "fuera_de_hora"
+            return informe
         # Una sola corrida por horario: la de cron-job.org o la de respaldo de GitHub, la primera que llega.
         if publicar and os.environ.get("GITHUB_ACTIONS") == "true":
             guardia = TURNOS.Fila(AG.corrida_id(inicio))
@@ -1607,7 +1613,9 @@ def corrida_web(colas: dict, topes: dict, mem: dict, publicar: bool, carpeta: Pa
             if AG.vencida(c, ahora):                     # «quiénes cobran hoy» de ayer (29/12/2026)
                 informe.setdefault("avisos", []).append(f"nota de un día que ya pasó: {c['titulo'][:90]}")
                 continue
-            if not elegir([c], mem, 1, ahora, contadas):
+            # «ANSES: quiénes cobran hoy» se llama igual todos los días: la de ayer no puede frenar la de hoy.
+            horas = max(.1, (ahora - ahora.replace(hour=0, minute=0, second=0)).total_seconds() / 3600)
+            if not elegir([c], mem, 1, ahora, contadas, horas=horas if AG.de_un_dia(c) else 0):
                 continue
             intentos += 1
             if _una_pieza_web(c, mem, publicar, carpeta, ahora, dia, redactar, leer_una, informe, contadas,
@@ -1703,7 +1711,8 @@ def resumen(inf: dict) -> str:
                                                for i, e in enumerate(inf["elegidas_carrusel"], 1)))
         l.append("")
     if inf.get("estado"):
-        l.append({"ya_corrio": "Esta corrida ya la hizo otra (cron-job.org o el respaldo): no se hace nada.",
+        l.append({"fuera_de_hora": "Un aviso fuera de horario: no se hace nada.",
+                  "ya_corrio": "Esta corrida ya la hizo otra (cron-job.org o el respaldo): no se hace nada.",
                   "nada": "En este horario no sale ninguna categoría."}.get(inf["estado"], inf["estado"]))
         l.append("")
     if "candidatas" in inf:
