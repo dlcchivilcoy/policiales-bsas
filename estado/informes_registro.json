@@ -1350,90 +1350,110 @@
       "puntaje": 12,
       "temas": [],
       "motivo": "temas []; fuente 6; 0 días"
+    },
+    "6be6b276abe938": {
+      "url": "https://centrocepa.com.ar/documentos/informes/918-analisis-sobre-la-evolucion-reciente-del-complejo-yerbatero-datos-a-octubre-2026",
+      "fuente": "cepa",
+      "institucion": "Centro CEPA",
+      "titulo": "Analisis sobre la evolucion reciente del complejo yerbatero datos a octubre 2026",
+      "fecha": "2026-12-29",
+      "consultado": "2026-12-29",
+      "estado": "en_cola",
+      "hash": "48e3d2dc0f94ee32ab2e",
+      "pdf": "https://mcusercontent.com/e9c6f62a4dc825f6a9dab4e88/files/e186a2ed-9e62-33ee-f8b0-2a88c00e7bf1/2026.12.29_An_aacute_lisis_sobre_la_evoluci_oacute_n_reciente_del_complejo_yerbatero_Diciembre_2026_CEPA.pdf",
+      "puntaje": 40,
+      "temas": [
+        "alimentos",
+        "bolsillo",
+        "comercios",
+        "granos",
+        "exportaciones"
+      ],
+      "motivo": "temas ['alimentos', 'bolsillo', 'comercios', 'granos', 'exportaciones']; fuente 6; 0 días; tema repetido ['bolsillo', 'comercios', 'exportaciones']"
     }
   },
   "fuentes": {
     "fada": {
-      "ultima": "2026-12-29T01:40-03:00",
+      "ultima": "2026-12-29T19:30-03:00",
       "ok": false,
       "error": "TooManyRedirects: Exceeded maximum allowed redirects.",
       "items": 1
     },
     "came": {
-      "ultima": "2026-12-29T01:40-03:00",
+      "ultima": "2026-12-29T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "iaraf": {
-      "ultima": "2026-12-29T01:40-03:00",
+      "ultima": "2026-12-29T19:30-03:00",
       "ok": true,
       "error": "",
-      "items": 0
+      "items": 4
     },
     "ieral": {
-      "ultima": "2026-12-29T01:40-03:00",
+      "ultima": "2026-12-29T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "coninagro": {
-      "ultima": "2026-12-29T01:40-03:00",
+      "ultima": "2026-12-29T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "bcr": {
-      "ultima": "2026-12-29T01:40-03:00",
+      "ultima": "2026-12-29T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 4
     },
     "ipcva": {
-      "ultima": "2026-12-29T01:40-03:00",
+      "ultima": "2026-12-29T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 2
     },
     "ocla": {
-      "ultima": "2026-12-29T01:40-03:00",
+      "ultima": "2026-12-29T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "crea": {
-      "ultima": "2026-12-29T01:40-03:00",
+      "ultima": "2026-12-29T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 4
     },
     "crea_agroseries": {
-      "ultima": "2026-12-29T01:40-03:00",
+      "ultima": "2026-12-29T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "bcba": {
-      "ultima": "2026-12-29T01:40-03:00",
+      "ultima": "2026-12-29T19:30-03:00",
       "ok": false,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.bolsadecereales.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "ciara": {
-      "ultima": "2026-12-29T01:40-03:00",
+      "ultima": "2026-12-29T19:30-03:00",
       "ok": false,
       "error": "RuntimeError: pendiente: la página se arma con JavaScript: hace falta un navegador"
     },
     "idesa": {
-      "ultima": "2026-12-29T01:40-03:00",
+      "ultima": "2026-12-29T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "cepa": {
-      "ultima": "2026-12-29T01:40-03:00",
+      "ultima": "2026-12-29T19:30-03:00",
       "ok": true,
       "error": "",
-      "items": 0
+      "items": 15
     }
   }
 }
