@@ -32886,46 +32886,9 @@
       "cuando": "2026-12-28T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-29T13:22:34-03:00",
+  "actualizado": "2026-12-29T14:01:57-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-21T14:00:00-03:00": {
-      "dia": "2026-12-21",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué animal te tocó separar primero?",
-          "opciones": [],
-          "publico": "peones",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18151796680602561"
-            },
-            "facebook": {
-              "id": "1915192226304806"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18151796680602561"
-              },
-              "facebook": {
-                "id": "1915192226304806"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-21T16:00:00-03:00": {
       "bloque": "prueba",
       "items": [
@@ -35919,6 +35882,43 @@
       "publicado": {
         "instagram": {
           "id": "18206780665381906"
+        }
+      }
+    },
+    "2026-12-29T14:00:00-03:00": {
+      "dia": "2026-12-29",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué es lo que más te gusta del trabajo de campo?",
+          "opciones": [],
+          "publico": "peones",
+          "via": "lista",
+          "publicado": {
+            "instagram": {
+              "id": "18666975526004972"
+            },
+            "facebook": {
+              "id": "1164887612816162"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18666975526004972"
+              },
+              "facebook": {
+                "id": "1164887612816162"
+              }
+            }
+          ]
         }
       }
     }
