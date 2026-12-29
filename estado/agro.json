@@ -31014,33 +31014,9 @@
       "cuando": "2026-12-28T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-29T07:41:38-03:00",
+  "actualizado": "2026-12-29T08:21:08-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-21T07:55:00-03:00": {
-      "bloque": "prueba",
-      "items": [
-        {
-          "titular": "La ganadería argentina proyecta 51,5 millones de cabezas bovinas para 2026",
-          "url": "https://www.noticiasagropecuarias.com/2026/12/21/cambio-de-ciclo-para-la-ganaderia/",
-          "fuente": "Noticias AgroPecuarias",
-          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-12-21_0755_prueba/viral.mp4",
-          "duracion": 22.0,
-          "con": "foto",
-          "titulo_original": "Cambio de ciclo para la ganadería",
-          "nivel": 2,
-          "resumen": "CREA proyecta una recuperación del stock bovino tras tres años de liquidación y plantea diferentes escenarios productivos y económicos para 2027. (NAP) Después de tres años consecutivos de reducción del...",
-          "aprendido": [
-            "aprendido -5 (Noticias AgroPecuarias ×0.84, sin_dato ×0.88)"
-          ]
-        }
-      ],
-      "publicado": {
-        "instagram_prueba": {
-          "id": "18087050924754541"
-        }
-      }
-    },
     "2026-12-21T09:00:00-03:00": {
       "bloque": "prueba",
       "items": [
@@ -35947,6 +35923,46 @@
         "mercado": "Rosario",
         "unidad": "por tonelada",
         "condicion": "pizarra: entrega inmediata, pago contado, zona Rosario"
+      },
+      "2026-12-23": {
+        "fecha": "2026-12-23",
+        "productos": {
+          "trigo": {
+            "ars": 332100.0,
+            "usd": 205.0,
+            "estimado": false,
+            "direccion": "sube"
+          },
+          "maiz": {
+            "ars": 291600.0,
+            "usd": 180.0,
+            "estimado": true,
+            "direccion": "sube"
+          },
+          "girasol": {
+            "ars": 607500.0,
+            "usd": 375.0,
+            "estimado": true,
+            "direccion": "sube"
+          },
+          "soja": {
+            "ars": 585000.0,
+            "usd": 361.11,
+            "estimado": false,
+            "direccion": "sube"
+          },
+          "sorgo": {
+            "ars": 291600.0,
+            "usd": 180.0,
+            "estimado": true,
+            "direccion": "sube"
+          }
+        },
+        "tc": 1620.0,
+        "fuente": "Cámara Arbitral de Cereales de Rosario",
+        "mercado": "Rosario",
+        "unidad": "por tonelada",
+        "condicion": "pizarra: entrega inmediata, pago contado, zona Rosario"
       }
     },
     "bna": {
@@ -36565,6 +36581,20 @@
           "compra": 1621.0,
           "venta": 1630.0
         }
+      },
+      "2026-12-28": {
+        "fuente": "Banco Nación",
+        "hora": "17:00",
+        "billete": {
+          "fecha": "2026-12-28",
+          "compra": 1605.0,
+          "venta": 1655.0
+        },
+        "divisa": {
+          "fecha": "2026-12-28",
+          "compra": 1621.0,
+          "venta": 1630.0
+        }
       }
     },
     "a3500": {
@@ -36775,6 +36805,10 @@
       "2026-12-24": {
         "fecha": "2026-12-24",
         "valor": 1629.9277
+      },
+      "2026-12-28": {
+        "fecha": "2026-12-28",
+        "valor": 1629.996
       }
     },
     "chicago_soja": {
@@ -37060,7 +37094,11 @@
       },
       "2026-12-28": {
         "fecha": "2026-12-28",
-        "usd_t": 462.1
+        "usd_t": 461.8
+      },
+      "2026-12-29": {
+        "fecha": "2026-12-29",
+        "usd_t": 463.4
       }
     },
     "chicago_maiz": {
@@ -37346,7 +37384,11 @@
       },
       "2026-12-28": {
         "fecha": "2026-12-28",
-        "usd_t": 173.4
+        "usd_t": 172.2
+      },
+      "2026-12-29": {
+        "fecha": "2026-12-29",
+        "usd_t": 173.9
       }
     },
     "chicago_trigo": {
@@ -37632,7 +37674,11 @@
       },
       "2026-12-28": {
         "fecha": "2026-12-28",
-        "usd_t": 199.9
+        "usd_t": 197.7
+      },
+      "2026-12-29": {
+        "fecha": "2026-12-29",
+        "usd_t": 200.1
       }
     }
   },
@@ -38970,6 +39016,35 @@
         },
         "facebook": {
           "id": "1193045180367808"
+        },
+        "colab": {
+          "estado": "pendiente",
+          "detalle": "la invitación todavía no aparece"
+        }
+      }
+    },
+    "2026-12-29T08:15:00-03:00": {
+      "dia": "2026-12-29",
+      "placas": [
+        "portada",
+        "mapa",
+        "pueblos",
+        "alerta",
+        "clima",
+        "granos",
+        "dolar",
+        "chicago",
+        "cierre"
+      ],
+      "formato": "animado",
+      "gancho": "Alerta amarilla por tormentas en la zona",
+      "publicado": {
+        "instagram": {
+          "id": "18113909677949462",
+          "formato": "historia"
+        },
+        "facebook": {
+          "id": "1744821387172667"
         },
         "colab": {
           "estado": "pendiente",
