@@ -22651,6 +22651,182 @@
       "urgente": false,
       "potencial_carrusel": 2,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "35009be110b76d5a": {
+      "conversacion": 5,
+      "historia_concreta": 10,
+      "cercania_pba": 5,
+      "interes_productores": 3,
+      "impacto_economico": 2,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 32,
+      "commercial_score": 15,
+      "subtema": "agro",
+      "tema": "agroecología",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una historia de comercialización y distribución en Buenos Aires, pero queda lejos del día a día del productor de Chivilcoy.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "c0999c099f821af9": {
+      "conversacion": 8,
+      "historia_concreta": 12,
+      "cercania_pba": 5,
+      "interes_productores": 6,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 42,
+      "commercial_score": 20,
+      "subtema": "ganaderia",
+      "tema": "picudo rojo",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Alerta sanitaria por una plaga en palmeras en Entre Ríos; importa por el riesgo de expansión pero no pega directo en la zona aún.",
+      "tema_doc": "sanidad",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        60,
+        24
+      ]
+    },
+    "761a295a628b86c3": {
+      "conversacion": 15,
+      "historia_concreta": 10,
+      "cercania_pba": 15,
+      "interes_productores": 14,
+      "impacto_economico": 9,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 70,
+      "commercial_score": 50,
+      "subtema": "mercados",
+      "tema": "trigo",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Sube la estimación de cosecha de trigo a 26 millones de toneladas; interesa a toda la región triguera.",
+      "tema_doc": "campana",
+      "urgente": false,
+      "potencial_carrusel": 7,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "661fd4e03bf9e7e8": {
+      "conversacion": 12,
+      "historia_concreta": 12,
+      "cercania_pba": 5,
+      "interes_productores": 10,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 52,
+      "commercial_score": 32,
+      "subtema": "agro",
+      "tema": "tasas municipales",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Reclamo de la Mesa de Enlace de Córdoba por tasas de traslado; el tema fiscal interesa pero pasa en otra provincia.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        60,
+        42
+      ]
+    },
+    "7b6bbb9abacfa6cb": {
+      "conversacion": 10,
+      "historia_concreta": 12,
+      "cercania_pba": 8,
+      "interes_productores": 4,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 47,
+      "commercial_score": 32,
+      "subtema": "empresas",
+      "tema": "vicentin",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Oferta por un inmueble vinculado a Vicentin en CABA; más judicial y financiero que productivo para el chacarero.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        48,
+        43
+      ]
+    },
+    "ed81282e25863ad0": {
+      "conversacion": 12,
+      "historia_concreta": 10,
+      "cercania_pba": 15,
+      "interes_productores": 14,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 67,
+      "commercial_score": 55,
+      "subtema": "mercados",
+      "tema": "precios granos",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Cierre de año de precios de granos en Rosario; dato clave de referencia para los productores al vender.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "2ae7b88ede389da9": {
+      "conversacion": 8,
+      "historia_concreta": 9,
+      "cercania_pba": 2,
+      "interes_productores": 6,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 3,
+      "ai_score": 38,
+      "commercial_score": 22,
+      "subtema": "ganaderia",
+      "tema": "crecida ríos",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Facilidades del Senasa para evacuar hacienda por crecida de ríos en Chaco y Formosa; lejos de la zona.",
+      "tema_doc": "clima",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        52,
+        25
+      ]
+    },
+    "09cc1c47614368b3": {
+      "conversacion": 5,
+      "historia_concreta": 10,
+      "cercania_pba": 0,
+      "interes_productores": 5,
+      "impacto_economico": 3,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 29,
+      "commercial_score": 10,
+      "subtema": "ganaderia",
+      "tema": "sarna ovina",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Prórroga de alerta sanitaria por sarna ovina en Chubut; muy lejos de la realidad productiva de la zona.",
+      "tema_doc": "sanidad",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -24148,7 +24324,16 @@
       "https://news.agrofy.com.ar/noticia/217331/tango-4g-soja-argentina-mas-80-vainas-trae-cuatro-semillas": "2026-12-30",
       "https://agroempresario.com/publicacion/125514/san-francisco-del-monte-de-oro-impulsa-el-desarrollo-fruticola": "2026-12-30",
       "https://agroempresario.com/publicacion/125513/san-martin-fortalece-su-produccion-ganadera-con-la-faena-ovina": "2026-12-30",
-      "https://agroempresario.com/publicacion/125511/abra-pampa-impulsa-nuevas-alternativas-para-la-ganaderia-punena": "2026-12-30"
+      "https://agroempresario.com/publicacion/125511/abra-pampa-impulsa-nuevas-alternativas-para-la-ganaderia-punena": "2026-12-30",
+      "https://bichosdecampo.com/desde-su-deposito-en-el-mercado-central-lady-ortiz-coordina-una-red-que-abastece-a-mas-de-65-comercializadoras-agroecologicas-para-que-esos-alimentos-no-sean-un-privilegio-de-algunos-sino-el-dere": "2026-12-30",
+      "https://bichosdecampo.com/el-picudo-rojo-aparecio-en-concordia-y-el-senasa-busca-frenar-un-nuevo-foco-en-entre-rios": "2026-12-30",
+      "https://bichosdecampo.com/otro-cosechon-viene-en-camino-suben-la-estimacion-de-produccion-de-trigo-a-26-millones-de-toneladas": "2026-12-30",
+      "https://bichosdecampo.com/la-mesa-de-enlace-de-cordoba-volvio-a-la-carga-contra-el-cobro-de-tasas-municipales-por-las-guias-de-traslado-de-hacienda": "2026-12-30",
+      "https://lanacion.com.ar/economia/campo/ofrecieron-us600000-por-un-inmueble-de-una-empresa-vinculada-a-vicentin-que-estaba-valuado-en-us175-nid30122026": "2026-12-30",
+      "https://news.agrofy.com.ar/noticia/217341/trigo-cierra-2026-suba-285-soja-18-terminaron-precios-granos-rosario": "2026-12-30",
+      "https://argentina.gob.ar/noticias/deteccion-de-picudo-rojo-de-las-palmeras-en-el-departamento-concordia-provincia-de-entre": "2026-12-30",
+      "https://argentina.gob.ar/noticias/crecida-de-los-rios-parana-y-paraguay-se-sigue-facilitando-la-gestion-de-movimientos-para": "2026-12-30",
+      "https://argentina.gob.ar/noticias/se-prorroga-la-alerta-sanitaria-por-sarna-ovina-en-departamentos-de-la-provincia-de-chubut": "2026-12-30"
     },
     "titulo": {
       "investigaron 79 pastizales en 15 paises y revelaron que el pastoreo puede ayudar a su conservacion": "2026-12-20",
@@ -25644,7 +25829,16 @@
       "tango 4g la soja argentina en la que mas del 80 de las vainas trae cuatro semillas": "2026-12-30",
       "san francisco del monte de oro impulsa el desarrollo fruticola": "2026-12-30",
       "san martin fortalece su produccion ganadera con la faena ovina": "2026-12-30",
-      "abra pampa impulsa nuevas alternativas para la ganaderia punena": "2026-12-30"
+      "abra pampa impulsa nuevas alternativas para la ganaderia punena": "2026-12-30",
+      "desde su deposito en el mercado central lady ortiz coordina una red que abastece a mas de 65 comercializadoras agroecologicas para que esos alimentos no sean un privilegio de algunos sino el derecho de todos": "2026-12-30",
+      "el picudo rojo aparecio en concordia y el senasa busca frenar un nuevo foco en entre rios": "2026-12-30",
+      "otro cosechon viene en camino suben la estimacion de produccion de trigo a 26 millones de toneladas": "2026-12-30",
+      "la mesa de enlace de cordoba volvio a la carga contra el cobro de tasas municipales por las guias de traslado de hacienda": "2026-12-30",
+      "ofrecieron us 600 000 por un inmueble de una empresa vinculada a vicentin que estaba valuado en us 1 75 millones": "2026-12-30",
+      "el trigo cierra 2026 con una suba de 28 5 y la soja de 18 como terminaron los precios de los granos en rosario": "2026-12-30",
+      "deteccion de picudo rojo de las palmeras en el departamento concordia provincia de entre rios": "2026-12-30",
+      "crecida de los rios parana y paraguay se sigue facilitando la gestion de movimientos para evacuar hacienda": "2026-12-30",
+      "se prorroga la alerta sanitaria por sarna ovina en departamentos de la provincia de chubut": "2026-12-30"
     },
     "hash": {
       "e2de5a8f606f8712": "2026-12-20",
@@ -27140,81 +27334,19 @@
       "5282325496e7e8fb": "2026-12-30",
       "c511b37f8fd36255": "2026-12-30",
       "ca7bcda1a1bec50d": "2026-12-30",
-      "b84d8e99a78df47f": "2026-12-30"
+      "b84d8e99a78df47f": "2026-12-30",
+      "35009be110b76d5a": "2026-12-30",
+      "931a252550fc9584": "2026-12-30",
+      "761a295a628b86c3": "2026-12-30",
+      "661fd4e03bf9e7e8": "2026-12-30",
+      "7b6bbb9abacfa6cb": "2026-12-30",
+      "ed81282e25863ad0": "2026-12-30",
+      "c0999c099f821af9": "2026-12-30",
+      "2ae7b88ede389da9": "2026-12-30",
+      "09cc1c47614368b3": "2026-12-30"
     }
   },
   "elegidas": [
-    {
-      "id": "4d4169c053bc",
-      "cuando": "2026-12-22T19:40-03:00",
-      "titulo_original": "El temporal con granizo ya dejó hasta 24.000 hectáreas afectadas en la principal zona agrícola",
-      "descripcion": "Hay productores que deberán volver a sembrar y preocupa el impacto sobre el trigo pendiente de cosechar",
-      "fuente": "LA NACION Campo",
-      "url": "https://www.lanacion.com.ar/economia/campo/relevamiento-el-temporal-con-granizo-ya-dejo-hasta-24000-hectareas-afectadas-en-la-principal-zona-nid22122026/",
-      "titular": "Temporal con granizo afecta hasta 24.000 hectáreas en zona agrícola",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 25,
-        "historia_concreta": 18,
-        "cercania_pba": 20,
-        "interes_productores": 15,
-        "impacto_economico": 10,
-        "cercania_argentina": 5,
-        "potencial_reel": 5,
-        "ai_score": 98,
-        "commercial_score": 90,
-        "subtema": "agro",
-        "tema": "granizo y tormenta",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Temporal con granizo que destruyó miles de hectáreas en plena zona agrícola.",
-        "tema_doc": "clima",
-        "urgente": true,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -0.2,
-        "con_video": true
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "reel",
-      "turno": "2026-12-22T19:40:00-03:00",
-      "publicado": {
-        "youtube": {
-          "id": "6LKrKoFj5rI",
-          "url": "https://youtube.com/shorts/6LKrKoFj5rI",
-          "privacidad": "public",
-          "subida": "uploaded",
-          "miniatura": "portada del reel"
-        },
-        "web": {
-          "id": "3e64f071-2f7e-4482-bfde-1df68ed7d8ef",
-          "slug": "temporal-con-granizo-dejo-hasta-24-000-hectareas-afectadas-en-4472a7",
-          "url": "https://www.diariolacampaña.com.ar/n/temporal-con-granizo-dejo-hasta-24-000-hectareas-afectadas-en-4472a7",
-          "foto": true,
-          "video": true
-        },
-        "facebook": {
-          "omitido": "en Facebook de agro solo van los reels de datos y los sucesos (AGRO_FB_SOLO_DATOS=0 sube todo)"
-        },
-        "instagram": {
-          "id": "17952777963071876",
-          "portada": "propia"
-        },
-        "historia_instagram": {
-          "id": "18061372169581963"
-        },
-        "historia_facebook": {
-          "id": "1175457261554840"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_4d4169c053bc_portada.jpg"
-    },
     {
       "id": "f16dfdf64803",
       "cuando": "2026-12-22T21:35-03:00",
@@ -30402,9 +30534,283 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_cc7c3a1d5bfc_portada.jpg"
+    },
+    {
+      "id": "03afec0bae4e",
+      "cuando": "2026-12-30T19:40-03:00",
+      "titulo_original": "Qué clima se espera en la región agrícola para la primera semana del 2027",
+      "descripcion": "",
+      "fuente": "TN Campo",
+      "url": "https://tn.com.ar/campo/2026/12/30/que-clima-se-espera-en-la-region-agricola-para-la-primera-semana-del-2027/",
+      "titular": "Lluvias y calor llegan a la zona productiva",
+      "volanta": "Clima",
+      "score": {
+        "conversacion": 18,
+        "historia_concreta": 10,
+        "cercania_pba": 20,
+        "interes_productores": 15,
+        "impacto_economico": 7,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 78,
+        "commercial_score": 75,
+        "subtema": "agro",
+        "tema": "pronóstico",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "El pronóstico del clima para la primera semana del año en la región agrícola es información vital y de consulta obligada para el productor local.",
+        "tema_doc": "clima",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 3.5
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "reel",
+      "turno": "2026-12-30T19:40:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "1470bf4b-d9d0-467c-8ade-ffdf8bf429c7",
+          "slug": "pronostico-para-el-inicio-de-2027-lluvias-calor-intenso-y-80743b",
+          "url": "https://www.diariolacampaña.com.ar/n/pronostico-para-el-inicio-de-2027-lluvias-calor-intenso-y-80743b",
+          "foto": true,
+          "video": false
+        },
+        "facebook": {
+          "omitido": "el Facebook de agro ya tiene 5 posteos en 24 h (tope 6, 1 reservados para lo propio)"
+        },
+        "instagram": {
+          "id": "18110594855455634",
+          "portada": "propia"
+        },
+        "historia_instagram": {
+          "id": "18232172533347677"
+        },
+        "historia_facebook": {
+          "id": "30186875050904049"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_03afec0bae4e_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "0f263ed1acfe",
+      "rep": {
+        "id": "0f263ed1acfe",
+        "fuente": "Bichos de Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://bichosdecampo.com/feed/",
+        "url": "https://bichosdecampo.com/otro-cosechon-viene-en-camino-suben-la-estimacion-de-produccion-de-trigo-a-26-millones-de-toneladas/",
+        "canonical_url": "https://bichosdecampo.com/otro-cosechon-viene-en-camino-suben-la-estimacion-de-produccion-de-trigo-a-26-millones-de-toneladas",
+        "titulo": "¡Otro cosechón viene en camino! Suben la estimación de producción de trigo a 26 millones de toneladas",
+        "titulo_norm": "otro cosechon viene en camino suben la estimacion de produccion de trigo a 26 millones de toneladas",
+        "descripcion": "Argentina va camino a lograr nuevamente una supercosecha de trigo: la Bolsa de Cereales de Buenos Aires elevó la estimación a una base de 26,0 millones de toneladas. Si bien no alcanzaría el récord de 27,8 millones de toneladas registrado durante la campaña previa, se trata de la segunda mejor marca de la historia del […]",
+        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/grafico-19.png",
+        "autor": "Valor Soja",
+        "publicado": "2026-12-30T18:12-03:00",
+        "capturado": "2026-12-30T19:40-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "761a295a628b86c3",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "0f263ed1acfe",
+          "fuente": "Bichos de Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://bichosdecampo.com/feed/",
+          "url": "https://bichosdecampo.com/otro-cosechon-viene-en-camino-suben-la-estimacion-de-produccion-de-trigo-a-26-millones-de-toneladas/",
+          "canonical_url": "https://bichosdecampo.com/otro-cosechon-viene-en-camino-suben-la-estimacion-de-produccion-de-trigo-a-26-millones-de-toneladas",
+          "titulo": "¡Otro cosechón viene en camino! Suben la estimación de producción de trigo a 26 millones de toneladas",
+          "titulo_norm": "otro cosechon viene en camino suben la estimacion de produccion de trigo a 26 millones de toneladas",
+          "descripcion": "Argentina va camino a lograr nuevamente una supercosecha de trigo: la Bolsa de Cereales de Buenos Aires elevó la estimación a una base de 26,0 millones de toneladas. Si bien no alcanzaría el récord de 27,8 millones de toneladas registrado durante la campaña previa, se trata de la segunda mejor marca de la historia del […]",
+          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/grafico-19.png",
+          "autor": "Valor Soja",
+          "publicado": "2026-12-30T18:12-03:00",
+          "capturado": "2026-12-30T19:40-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "761a295a628b86c3",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 10,
+        "cercania_pba": 15,
+        "interes_productores": 14,
+        "impacto_economico": 9,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 70,
+        "commercial_score": 50,
+        "subtema": "mercados",
+        "tema": "trigo",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Sube la estimación de cosecha de trigo a 26 millones de toneladas; interesa a toda la región triguera.",
+        "tema_doc": "campana",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": -0.0
+      },
+      "cuando": "2026-12-30T19:40-03:00"
+    },
+    {
+      "id": "1a3668ec3939",
+      "rep": {
+        "id": "1a3668ec3939",
+        "fuente": "Bichos de Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://bichosdecampo.com/feed/",
+        "url": "https://bichosdecampo.com/la-mesa-de-enlace-de-cordoba-volvio-a-la-carga-contra-el-cobro-de-tasas-municipales-por-las-guias-de-traslado-de-hacienda/",
+        "canonical_url": "https://bichosdecampo.com/la-mesa-de-enlace-de-cordoba-volvio-a-la-carga-contra-el-cobro-de-tasas-municipales-por-las-guias-de-traslado-de-hacienda",
+        "titulo": "La Mesa de Enlace de Córdoba volvió a la carga contra el cobro de tasas municipales por las guías de traslado de hacienda",
+        "titulo_norm": "la mesa de enlace de cordoba volvio a la carga contra el cobro de tasas municipales por las guias de traslado de hacienda",
+        "descripcion": "La aprobación del presupuesto provincial 2027 sin cambios en las guías de traslado de hacienda reavivó el malestar del campo cordobés. Las entidades de la Mesa de Enlace de Córdoba volvieron a reclamar contra las tasas que municipios y comunas cobran por intervenir en los Documentos de Tránsito Electrónico (DUT.DT-e), advirtieron que analizan ir a […]",
+        "imagen_url": "",
+        "autor": "Bichos de campo",
+        "publicado": "2026-12-30T18:09-03:00",
+        "capturado": "2026-12-30T19:40-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "661fd4e03bf9e7e8",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "1a3668ec3939",
+          "fuente": "Bichos de Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://bichosdecampo.com/feed/",
+          "url": "https://bichosdecampo.com/la-mesa-de-enlace-de-cordoba-volvio-a-la-carga-contra-el-cobro-de-tasas-municipales-por-las-guias-de-traslado-de-hacienda/",
+          "canonical_url": "https://bichosdecampo.com/la-mesa-de-enlace-de-cordoba-volvio-a-la-carga-contra-el-cobro-de-tasas-municipales-por-las-guias-de-traslado-de-hacienda",
+          "titulo": "La Mesa de Enlace de Córdoba volvió a la carga contra el cobro de tasas municipales por las guías de traslado de hacienda",
+          "titulo_norm": "la mesa de enlace de cordoba volvio a la carga contra el cobro de tasas municipales por las guias de traslado de hacienda",
+          "descripcion": "La aprobación del presupuesto provincial 2027 sin cambios en las guías de traslado de hacienda reavivó el malestar del campo cordobés. Las entidades de la Mesa de Enlace de Córdoba volvieron a reclamar contra las tasas que municipios y comunas cobran por intervenir en los Documentos de Tránsito Electrónico (DUT.DT-e), advirtieron que analizan ir a […]",
+          "imagen_url": "",
+          "autor": "Bichos de campo",
+          "publicado": "2026-12-30T18:09-03:00",
+          "capturado": "2026-12-30T19:40-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "661fd4e03bf9e7e8",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 12,
+        "cercania_pba": 5,
+        "interes_productores": 10,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 52,
+        "commercial_score": 32,
+        "subtema": "agro",
+        "tema": "tasas municipales",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Reclamo de la Mesa de Enlace de Córdoba por tasas de traslado; el tema fiscal interesa pero pasa en otra provincia.",
+        "tema_doc": "reglas",
+        "urgente": false,
+        "potencial_carrusel": 4,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          60,
+          42
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 5.4
+      },
+      "cuando": "2026-12-30T19:40-03:00"
+    },
+    {
+      "id": "7ffb8db1a04c",
+      "rep": {
+        "id": "7ffb8db1a04c",
+        "fuente": "Agrofy News",
+        "tipo_fuente": "medio",
+        "source_url": "https://news.agrofy.com.ar/rss.xml",
+        "url": "https://news.agrofy.com.ar/noticia/217341/trigo-cierra-2026-suba-285-soja-18-terminaron-precios-granos-rosario",
+        "canonical_url": "https://news.agrofy.com.ar/noticia/217341/trigo-cierra-2026-suba-285-soja-18-terminaron-precios-granos-rosario",
+        "titulo": "El trigo cierra 2026 con una suba de 28,5% y la soja de 18%: cómo terminaron los precios de los granos en Rosario",
+        "titulo_norm": "el trigo cierra 2026 con una suba de 28 5 y la soja de 18 como terminaron los precios de los granos en rosario",
+        "descripcion": "La Bolsa de Comercio de Rosario informó que la plaza local despidió 2026 con actividad moderada, precios dispares entre los granos y el regreso de las ofertas abiertas por sorgo",
+        "imagen_url": "https://news.agrofystatic.com/portadas/cosecha_de_trigo-0qhq2.png",
+        "autor": "",
+        "publicado": "2026-12-30T18:12-03:00",
+        "capturado": "2026-12-30T19:40-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "ed81282e25863ad0",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "7ffb8db1a04c",
+          "fuente": "Agrofy News",
+          "tipo_fuente": "medio",
+          "source_url": "https://news.agrofy.com.ar/rss.xml",
+          "url": "https://news.agrofy.com.ar/noticia/217341/trigo-cierra-2026-suba-285-soja-18-terminaron-precios-granos-rosario",
+          "canonical_url": "https://news.agrofy.com.ar/noticia/217341/trigo-cierra-2026-suba-285-soja-18-terminaron-precios-granos-rosario",
+          "titulo": "El trigo cierra 2026 con una suba de 28,5% y la soja de 18%: cómo terminaron los precios de los granos en Rosario",
+          "titulo_norm": "el trigo cierra 2026 con una suba de 28 5 y la soja de 18 como terminaron los precios de los granos en rosario",
+          "descripcion": "La Bolsa de Comercio de Rosario informó que la plaza local despidió 2026 con actividad moderada, precios dispares entre los granos y el regreso de las ofertas abiertas por sorgo",
+          "imagen_url": "https://news.agrofystatic.com/portadas/cosecha_de_trigo-0qhq2.png",
+          "autor": "",
+          "publicado": "2026-12-30T18:12-03:00",
+          "capturado": "2026-12-30T19:40-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "ed81282e25863ad0",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 12,
+        "historia_concreta": 10,
+        "cercania_pba": 15,
+        "interes_productores": 14,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 3,
+        "ai_score": 67,
+        "commercial_score": 55,
+        "subtema": "mercados",
+        "tema": "precios granos",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Cierre de año de precios de granos en Rosario; dato clave de referencia para los productores al vender.",
+        "tema_doc": "precios",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 3.1
+      },
+      "cuando": "2026-12-30T19:40-03:00"
+    },
     {
       "id": "123912b893fb",
       "rep": {
@@ -30474,7 +30880,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 9.3
+        "aprendido": 9.4
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -30543,7 +30949,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 6.9
+        "aprendido": 6.5
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -30616,7 +31022,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 3.3
+        "aprendido": 3.1
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -30689,7 +31095,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": true,
-        "aprendido": -1.1
+        "aprendido": -1.2
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -30758,7 +31164,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -3.1
+        "aprendido": -3.4
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -30827,7 +31233,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 11.1
+        "aprendido": 10.6
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -30896,7 +31302,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 5.5
+        "aprendido": 4.9
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -30984,7 +31390,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -5.2
+        "aprendido": -5.5
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -31053,7 +31459,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 11.3
+        "aprendido": 11.4
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -31200,7 +31606,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 12.2
+        "aprendido": 11.7
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -31269,76 +31675,7 @@
         "policial_rural": false,
         "suceso": true,
         "empresa_agro": false,
-        "aprendido": 9.3
-      },
-      "cuando": "2026-12-30T17:45-03:00"
-    },
-    {
-      "id": "53fea38b0e54",
-      "rep": {
-        "id": "53fea38b0e54",
-        "fuente": "Agrofy News",
-        "tipo_fuente": "medio",
-        "source_url": "https://news.agrofy.com.ar/rss.xml",
-        "url": "https://news.agrofy.com.ar/noticia/217340/frio-brindis-ultimo-dia-ano-arranca-8-c-buenos-aires-tormentas-norte",
-        "canonical_url": "https://news.agrofy.com.ar/noticia/217340/frio-brindis-ultimo-dia-ano-arranca-8-c-buenos-aires-tormentas-norte",
-        "titulo": "¿Frío para el brindis? El último día del año arranca con 8 °C en Buenos Aires y tormentas en el norte",
-        "titulo_norm": "frio para el brindis el ultimo dia del ano arranca con 8 c en buenos aires y tormentas en el norte",
-        "descripcion": "Un ingreso de aire frío dejará mínimas de 8 a 12 °C en la mañana del jueves en la provincia de Buenos Aires, y el NOA, Formosa y Misiones tendrán tormentas; desde el viernes vuelven el viento norte y el calor",
-        "imagen_url": "https://news.agrofystatic.com/portadas/pronostico_para_fin_de_a_o-o5iqv.jpg",
-        "autor": "Ignacio López Amorín",
-        "publicado": "2026-12-30T17:27-03:00",
-        "capturado": "2026-12-30T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "1a04f5b12e6db580",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "53fea38b0e54",
-          "fuente": "Agrofy News",
-          "tipo_fuente": "medio",
-          "source_url": "https://news.agrofy.com.ar/rss.xml",
-          "url": "https://news.agrofy.com.ar/noticia/217340/frio-brindis-ultimo-dia-ano-arranca-8-c-buenos-aires-tormentas-norte",
-          "canonical_url": "https://news.agrofy.com.ar/noticia/217340/frio-brindis-ultimo-dia-ano-arranca-8-c-buenos-aires-tormentas-norte",
-          "titulo": "¿Frío para el brindis? El último día del año arranca con 8 °C en Buenos Aires y tormentas en el norte",
-          "titulo_norm": "frio para el brindis el ultimo dia del ano arranca con 8 c en buenos aires y tormentas en el norte",
-          "descripcion": "Un ingreso de aire frío dejará mínimas de 8 a 12 °C en la mañana del jueves en la provincia de Buenos Aires, y el NOA, Formosa y Misiones tendrán tormentas; desde el viernes vuelven el viento norte y el calor",
-          "imagen_url": "https://news.agrofystatic.com/portadas/pronostico_para_fin_de_a_o-o5iqv.jpg",
-          "autor": "Ignacio López Amorín",
-          "publicado": "2026-12-30T17:27-03:00",
-          "capturado": "2026-12-30T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "1a04f5b12e6db580",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 73,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "clima",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "El pronóstico de frío y el cambio de tiempo interesa a toda la provincia para fin de año.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 15
+        "aprendido": 9.4
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -31480,7 +31817,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 4.9
+        "aprendido": 5.1
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -31553,7 +31890,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 7.5
+        "aprendido": 7.6
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -31626,7 +31963,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 2.9
+        "aprendido": 3.0
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -31699,7 +32036,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 5.9
+        "aprendido": 6.1
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -31837,7 +32174,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 0.3
+        "aprendido": 0.0
       },
       "cuando": "2026-12-30T14:01-03:00"
     },
@@ -31910,7 +32247,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -0.2
+        "aprendido": 2.6
       },
       "cuando": "2026-12-30T14:01-03:00"
     },
@@ -31979,76 +32316,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 1.3
-      },
-      "cuando": "2026-12-30T14:01-03:00"
-    },
-    {
-      "id": "03afec0bae4e",
-      "rep": {
-        "id": "03afec0bae4e",
-        "fuente": "TN Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-        "url": "https://tn.com.ar/campo/2026/12/30/que-clima-se-espera-en-la-region-agricola-para-la-primera-semana-del-2027/",
-        "canonical_url": "https://tn.com.ar/campo/2026/12/30/que-clima-se-espera-en-la-region-agricola-para-la-primera-semana-del-2027",
-        "titulo": "Qué clima se espera en la región agrícola para la primera semana del 2027",
-        "titulo_norm": "que clima se espera en la region agricola para la primera semana del 2027",
-        "descripcion": "",
-        "imagen_url": "https://tn.com.ar/resizer/v2/MM6J7LNFPVHQXPMLYZQGBGWBNI.jpg?auth=1e55eea1bcaa951a8a5bf86955569c994ce414875030614af5d13995278d1a52",
-        "autor": "",
-        "publicado": "2026-12-30T12:29-03:00",
-        "capturado": "2026-12-30T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "e9c4fa1b166190a3",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "03afec0bae4e",
-          "fuente": "TN Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-          "url": "https://tn.com.ar/campo/2026/12/30/que-clima-se-espera-en-la-region-agricola-para-la-primera-semana-del-2027/",
-          "canonical_url": "https://tn.com.ar/campo/2026/12/30/que-clima-se-espera-en-la-region-agricola-para-la-primera-semana-del-2027",
-          "titulo": "Qué clima se espera en la región agrícola para la primera semana del 2027",
-          "titulo_norm": "que clima se espera en la region agricola para la primera semana del 2027",
-          "descripcion": "",
-          "imagen_url": "https://tn.com.ar/resizer/v2/MM6J7LNFPVHQXPMLYZQGBGWBNI.jpg?auth=1e55eea1bcaa951a8a5bf86955569c994ce414875030614af5d13995278d1a52",
-          "autor": "",
-          "publicado": "2026-12-30T12:29-03:00",
-          "capturado": "2026-12-30T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "e9c4fa1b166190a3",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 10,
-        "cercania_pba": 20,
-        "interes_productores": 15,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 78,
-        "commercial_score": 75,
-        "subtema": "agro",
-        "tema": "pronóstico",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "El pronóstico del clima para la primera semana del año en la región agrícola es información vital y de consulta obligada para el productor local.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 3.6
+        "aprendido": 1.1
       },
       "cuando": "2026-12-30T14:01-03:00"
     },
@@ -32117,81 +32385,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -6.8
-      },
-      "cuando": "2026-12-30T12:05-03:00"
-    },
-    {
-      "id": "e96df22e0080",
-      "rep": {
-        "id": "e96df22e0080",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/el-nino-mas-de-300000-cabezas-de-ganado-sufririan-un-atraso-productivo-en-entre-rios-nid30122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/el-nino-mas-de-300000-cabezas-de-ganado-sufririan-un-atraso-productivo-en-entre-rios-nid30122026",
-        "titulo": "El Niño: más de 300.000 cabezas de ganado sufrirían un atraso productivo en Entre Ríos",
-        "titulo_norm": "el nino mas de 300 000 cabezas de ganado sufririan un atraso productivo en entre rios",
-        "descripcion": "La provincia estima que un 8% de su rodeo bovino tendrá dificultades en el engorde y la producción, aunque mantiene buenas expectativas para el maíz y la soja; en Chaco evalúan declarar la emergencia agropecuaria y en Corrientes prácticamente concluyó el retiro de hacienda de las islas",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/O7KU35DODRF33LPSFKSP3VSQQQ.jpg?auth=172b9670f89b1d62b9aea8a786aa45cf636b21a7aff50adc8fcf1148c6acf814&smart=true",
-        "autor": "Belkis Martínez",
-        "publicado": "2026-12-30T10:24-03:00",
-        "capturado": "2026-12-30T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "b2f780d57d00cde2",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "e96df22e0080",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/el-nino-mas-de-300000-cabezas-de-ganado-sufririan-un-atraso-productivo-en-entre-rios-nid30122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/el-nino-mas-de-300000-cabezas-de-ganado-sufririan-un-atraso-productivo-en-entre-rios-nid30122026",
-          "titulo": "El Niño: más de 300.000 cabezas de ganado sufrirían un atraso productivo en Entre Ríos",
-          "titulo_norm": "el nino mas de 300 000 cabezas de ganado sufririan un atraso productivo en entre rios",
-          "descripcion": "La provincia estima que un 8% de su rodeo bovino tendrá dificultades en el engorde y la producción, aunque mantiene buenas expectativas para el maíz y la soja; en Chaco evalúan declarar la emergencia agropecuaria y en Corrientes prácticamente concluyó el retiro de hacienda de las islas",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/O7KU35DODRF33LPSFKSP3VSQQQ.jpg?auth=172b9670f89b1d62b9aea8a786aa45cf636b21a7aff50adc8fcf1148c6acf814&smart=true",
-          "autor": "Belkis Martínez",
-          "publicado": "2026-12-30T10:24-03:00",
-          "capturado": "2026-12-30T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "b2f780d57d00cde2",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 10,
-        "cercania_pba": 10,
-        "interes_productores": 11,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 54,
-        "commercial_score": 42,
-        "subtema": "ganaderia",
-        "tema": "clima ganadería",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Informa sobre impacto climático en hacienda de Entre Ríos, toca de cerca a productores ganaderos aunque sea otra provincia.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          58,
-          51
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 8.7,
-        "con_video": true
+        "aprendido": -7.0
       },
       "cuando": "2026-12-30T12:05-03:00"
     },
@@ -32338,7 +32532,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 6.0
+        "aprendido": 6.1
       },
       "cuando": "2026-12-30T12:05-03:00"
     },
@@ -32411,7 +32605,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -1.2
+        "aprendido": -1.4
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -32484,7 +32678,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -4.2
+        "aprendido": -4.4
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -32553,7 +32747,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -1.0
+        "aprendido": -1.1
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -32622,7 +32816,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 2.0
+        "aprendido": 1.8
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -32691,7 +32885,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 9.9
+        "aprendido": 8.7
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -32760,7 +32954,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 2.9
+        "aprendido": 3.0
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -32833,7 +33027,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 12.6
+        "aprendido": 12.9
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -32906,7 +33100,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 5.9
+        "aprendido": 6.1
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -32979,7 +33173,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 7.5
+        "aprendido": 7.6
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -33121,7 +33315,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -6.4
+        "aprendido": -6.7
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -33190,7 +33384,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -0.2
+        "aprendido": -0.4
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -33259,7 +33453,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 14.9
+        "aprendido": 14.8
       },
       "cuando": "2026-12-30T07:00-03:00"
     },
@@ -33332,7 +33526,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 10.1
+        "aprendido": 9.3
       },
       "cuando": "2026-12-30T07:00-03:00"
     },
@@ -33401,7 +33595,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -5.6
+        "aprendido": -5.8
       },
       "cuando": "2026-12-30T07:00-03:00"
     },
@@ -33470,7 +33664,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 0.3
+        "aprendido": 0.6
       },
       "cuando": "2026-12-29T21:35-03:00"
     },
@@ -33543,76 +33737,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -3.1
-      },
-      "cuando": "2026-12-29T19:40-03:00"
-    },
-    {
-      "id": "3db8da6e0063",
-      "rep": {
-        "id": "3db8da6e0063",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/a-sus-22-anos-ticiano-romero-no-conseguia-trabajo-como-programador-creo-una-aplicacion-para-organizar-las-tareas-en-el-campo-y-ahora-busca-llevarla-a-todo-el-pais/",
-        "canonical_url": "https://bichosdecampo.com/a-sus-22-anos-ticiano-romero-no-conseguia-trabajo-como-programador-creo-una-aplicacion-para-organizar-las-tareas-en-el-campo-y-ahora-busca-llevarla-a-todo-el-pais",
-        "titulo": "A sus 22 años, Ticiano Romero no conseguía trabajo como programador, creó una aplicación para organizar las tareas en el campo y ahora busca llevarla a todo el país",
-        "titulo_norm": "a sus 22 anos ticiano romero no conseguia trabajo como programador creo una aplicacion para organizar las tareas en el campo y ahora busca llevarla a todo el pais",
-        "descripcion": "A los 22 años, Ticiano Romero Carranza ya tiene su primer emprendimiento tecnológico en marcha. Se recibió de programador el año pasado, pero cuando salió a buscar trabajo se encontró con un mercado que no le ofrecía demasiadas oportunidades. Entonces decidió hacer algo que, en principio, iba a servirle como carta de presentación ante posibles […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-11.38.33-2-e1798574525986.jpeg",
-        "autor": "Diego Mañas",
-        "publicado": "2026-12-29T19:20-03:00",
-        "capturado": "2026-12-29T19:40-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "8d8f105b9c1c6aa2",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "3db8da6e0063",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/a-sus-22-anos-ticiano-romero-no-conseguia-trabajo-como-programador-creo-una-aplicacion-para-organizar-las-tareas-en-el-campo-y-ahora-busca-llevarla-a-todo-el-pais/",
-          "canonical_url": "https://bichosdecampo.com/a-sus-22-anos-ticiano-romero-no-conseguia-trabajo-como-programador-creo-una-aplicacion-para-organizar-las-tareas-en-el-campo-y-ahora-busca-llevarla-a-todo-el-pais",
-          "titulo": "A sus 22 años, Ticiano Romero no conseguía trabajo como programador, creó una aplicación para organizar las tareas en el campo y ahora busca llevarla a todo el país",
-          "titulo_norm": "a sus 22 anos ticiano romero no conseguia trabajo como programador creo una aplicacion para organizar las tareas en el campo y ahora busca llevarla a todo el pais",
-          "descripcion": "A los 22 años, Ticiano Romero Carranza ya tiene su primer emprendimiento tecnológico en marcha. Se recibió de programador el año pasado, pero cuando salió a buscar trabajo se encontró con un mercado que no le ofrecía demasiadas oportunidades. Entonces decidió hacer algo que, en principio, iba a servirle como carta de presentación ante posibles […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-11.38.33-2-e1798574525986.jpeg",
-          "autor": "Diego Mañas",
-          "publicado": "2026-12-29T19:20-03:00",
-          "capturado": "2026-12-29T19:40-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "8d8f105b9c1c6aa2",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 19,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 84,
-        "commercial_score": 65,
-        "subtema": "agtech",
-        "tema": "app rural",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Un joven programador crea una app para el campo ante la falta de empleo; historia con fuerte empatía y gran potencial local.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 1.5
+        "aprendido": -3.4
       },
       "cuando": "2026-12-29T19:40-03:00"
     },
@@ -33685,7 +33810,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -5.2
+        "aprendido": -2.3
       },
       "cuando": "2026-12-29T17:45-03:00"
     },
@@ -33754,7 +33879,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -1.1
+        "aprendido": -1.6
       },
       "cuando": "2026-12-29T17:45-03:00"
     },
@@ -33846,7 +33971,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -6.7
+        "aprendido": -6.8
       },
       "cuando": "2026-12-29T17:45-03:00"
     },
@@ -33919,7 +34044,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 0.4
+        "aprendido": 0.1
       },
       "cuando": "2026-12-29T17:45-03:00"
     },
@@ -33988,7 +34113,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 10.2
+        "aprendido": 9.8
       },
       "cuando": "2026-12-29T17:45-03:00"
     },
@@ -34057,7 +34182,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 3.2
+        "aprendido": 3.1
       },
       "cuando": "2026-12-29T17:45-03:00"
     },
@@ -34268,7 +34393,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 7.5
+        "aprendido": 7.6
       },
       "cuando": "2026-12-29T17:45-03:00"
     },
@@ -34337,7 +34462,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": true,
-        "aprendido": -7.6
+        "aprendido": -7.7
       },
       "cuando": "2026-12-29T14:01-03:00"
     },
@@ -34406,7 +34531,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": true,
-        "aprendido": 2.0
+        "aprendido": 1.8
       },
       "cuando": "2026-12-29T14:01-03:00"
     },
@@ -34475,7 +34600,7 @@
         "policial_rural": true,
         "suceso": true,
         "empresa_agro": false,
-        "aprendido": 13.1
+        "aprendido": 13.3
       },
       "cuando": "2026-12-29T14:01-03:00"
     },
@@ -34544,7 +34669,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": true,
-        "aprendido": -1.2
+        "aprendido": -1.5
       },
       "cuando": "2026-12-29T14:01-03:00"
     },
@@ -34613,7 +34738,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 3.5
+        "aprendido": 3.6
       },
       "cuando": "2026-12-29T14:01-03:00"
     },
@@ -34682,7 +34807,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -4.8
+        "aprendido": -4.9
       },
       "cuando": "2026-12-29T14:01-03:00"
     },
@@ -34755,7 +34880,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -1.7
+        "aprendido": -1.8
       },
       "cuando": "2026-12-29T12:05-03:00"
     },
@@ -34828,7 +34953,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 3.4
+        "aprendido": 3.2
       },
       "cuando": "2026-12-29T12:05-03:00"
     },
@@ -34970,7 +35095,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 9.2
+        "aprendido": 8.1
       },
       "cuando": "2026-12-29T12:05-03:00"
     },
@@ -35039,7 +35164,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 6.1
+        "aprendido": 6.3
       },
       "cuando": "2026-12-29T12:05-03:00"
     },
@@ -35112,7 +35237,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 9.1
+        "aprendido": 9.0
       },
       "cuando": "2026-12-29T12:05-03:00"
     },
@@ -35185,7 +35310,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -6.8
+        "aprendido": -7.0
       },
       "cuando": "2026-12-29T10:10-03:00"
     },
@@ -35254,7 +35379,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 1.4
+        "aprendido": 1.1
       },
       "cuando": "2026-12-29T10:10-03:00"
     },
@@ -35327,7 +35452,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -3.1
+        "aprendido": -3.4
       },
       "cuando": "2026-12-29T10:10-03:00"
     },
@@ -35472,148 +35597,10 @@
         "aprendido": 11.3
       },
       "cuando": "2026-12-29T10:10-03:00"
-    },
-    {
-      "id": "cd00b297c49c",
-      "rep": {
-        "id": "cd00b297c49c",
-        "fuente": "Agrofy News",
-        "tipo_fuente": "medio",
-        "source_url": "https://news.agrofy.com.ar/rss.xml",
-        "url": "https://news.agrofy.com.ar/noticia/217298/mas-200-mm-diciembre-dejaron-excesos-hidricos-corrientes-rios-santa-fe-cordoba-llego-limite-reservas",
-        "canonical_url": "https://news.agrofy.com.ar/noticia/217298/mas-200-mm-diciembre-dejaron-excesos-hidricos-corrientes-rios-santa-fe-cordoba-llego-limite-reservas",
-        "titulo": "Más de 200 mm en diciembre dejaron excesos hídricos en Corrientes, Entre Ríos y Santa Fe, y el este de Córdoba llegó al límite de sus reservas",
-        "titulo_norm": "mas de 200 mm en diciembre dejaron excesos hidricos en corrientes entre rios y santa fe y el este de cordoba llego al limite de sus reservas",
-        "descripcion": "La Oficina de Riesgo Agropecuario destacó que solamente en el extremo sur bonaerense se registraron unidades en déficit hídrico",
-        "imagen_url": "https://news.agrofystatic.com/lluviasjpg-207219.jpg",
-        "autor": "",
-        "publicado": "2026-12-29T06:37-03:00",
-        "capturado": "2026-12-29T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "b3549659bcc56571",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "cd00b297c49c",
-          "fuente": "Agrofy News",
-          "tipo_fuente": "medio",
-          "source_url": "https://news.agrofy.com.ar/rss.xml",
-          "url": "https://news.agrofy.com.ar/noticia/217298/mas-200-mm-diciembre-dejaron-excesos-hidricos-corrientes-rios-santa-fe-cordoba-llego-limite-reservas",
-          "canonical_url": "https://news.agrofy.com.ar/noticia/217298/mas-200-mm-diciembre-dejaron-excesos-hidricos-corrientes-rios-santa-fe-cordoba-llego-limite-reservas",
-          "titulo": "Más de 200 mm en diciembre dejaron excesos hídricos en Corrientes, Entre Ríos y Santa Fe, y el este de Córdoba llegó al límite de sus reservas",
-          "titulo_norm": "mas de 200 mm en diciembre dejaron excesos hidricos en corrientes entre rios y santa fe y el este de cordoba llego al limite de sus reservas",
-          "descripcion": "La Oficina de Riesgo Agropecuario destacó que solamente en el extremo sur bonaerense se registraron unidades en déficit hídrico",
-          "imagen_url": "https://news.agrofystatic.com/lluviasjpg-207219.jpg",
-          "autor": "",
-          "publicado": "2026-12-29T06:37-03:00",
-          "capturado": "2026-12-29T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "b3549659bcc56571",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 12,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 62,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "excesos hídricos",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Informa sobre el estado de las reservas de agua en zonas vecinas y la provincia.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 3.8
-      },
-      "cuando": "2026-12-29T07:00-03:00"
-    },
-    {
-      "id": "c67aa89fad8e",
-      "rep": {
-        "id": "c67aa89fad8e",
-        "fuente": "Qué Pasa En Bolívar",
-        "tipo_fuente": "medio",
-        "source_url": "https://quepasaenbolivar.com.ar/feed/",
-        "url": "https://quepasaenbolivar.com.ar/entidades-agropecuarias-reclaman-por-los-caminos-rurales-y-advierten-con-ir-a-la-justicia/",
-        "canonical_url": "https://quepasaenbolivar.com.ar/entidades-agropecuarias-reclaman-por-los-caminos-rurales-y-advierten-con-ir-a-la-justicia",
-        "titulo": "ENTIDADES AGROPECUARIAS RECLAMAN POR LOS CAMINOS RURALES Y ADVIERTEN CON IR A LA JUSTICIA",
-        "titulo_norm": "entidades agropecuarias reclaman por los caminos rurales y advierten con ir a la justicia",
-        "descripcion": "Con el contundente título “Basta de promesas. Muchas reuniones, muchas fotos y pocos hechos concretos”,... La entrada ENTIDADES AGROPECUARIAS RECLAMAN POR LOS CAMINOS RURALES Y ADVIERTEN CON IR A LA JUSTICIA se publicó primero en Q<>B.",
-        "imagen_url": "",
-        "autor": "santiurd@gmail.com",
-        "publicado": "2026-12-28T22:57-03:00",
-        "capturado": "2026-12-29T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "f807ef5eb859b7a8",
-        "localidad_medio": "Bolivar"
-      },
-      "grupo": [
-        {
-          "id": "c67aa89fad8e",
-          "fuente": "Qué Pasa En Bolívar",
-          "tipo_fuente": "medio",
-          "source_url": "https://quepasaenbolivar.com.ar/feed/",
-          "url": "https://quepasaenbolivar.com.ar/entidades-agropecuarias-reclaman-por-los-caminos-rurales-y-advierten-con-ir-a-la-justicia/",
-          "canonical_url": "https://quepasaenbolivar.com.ar/entidades-agropecuarias-reclaman-por-los-caminos-rurales-y-advierten-con-ir-a-la-justicia",
-          "titulo": "ENTIDADES AGROPECUARIAS RECLAMAN POR LOS CAMINOS RURALES Y ADVIERTEN CON IR A LA JUSTICIA",
-          "titulo_norm": "entidades agropecuarias reclaman por los caminos rurales y advierten con ir a la justicia",
-          "descripcion": "Con el contundente título “Basta de promesas. Muchas reuniones, muchas fotos y pocos hechos concretos”,... La entrada ENTIDADES AGROPECUARIAS RECLAMAN POR LOS CAMINOS RURALES Y ADVIERTEN CON IR A LA JUSTICIA se publicó primero en Q<>B.",
-          "imagen_url": "",
-          "autor": "santiurd@gmail.com",
-          "publicado": "2026-12-28T22:57-03:00",
-          "capturado": "2026-12-29T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "f807ef5eb859b7a8",
-          "localidad_medio": "Bolivar"
-        }
-      ],
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 18,
-        "cercania_pba": 20,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 89,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "caminos rurales",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Reclamo fuerte y directo por caminos rurales en una localidad vecina (Bolívar), tema que indigna y moviliza al productor.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 0.8
-      },
-      "cuando": "2026-12-29T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-30T19:00:20-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2026-12-30T19:47:52-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-12-22T20:40:00-03:00": {
       "bloque": "viral",
@@ -45536,7 +45523,11 @@
     "93f14158f165": "2026-12-30T17:45",
     "123912b893fb": "2026-12-30T17:45",
     "2e3b2780fa81": "2026-12-30T17:45",
-    "a89ba148fcb0": "2026-12-30T17:45"
+    "a89ba148fcb0": "2026-12-30T17:45",
+    "0f263ed1acfe": "2026-12-30T19:40",
+    "f5739fcdbc3a": "2026-12-30T19:40",
+    "1a3668ec3939": "2026-12-30T19:40",
+    "44be28c215df": "2026-12-30T19:40"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
