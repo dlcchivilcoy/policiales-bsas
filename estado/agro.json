@@ -35308,46 +35308,9 @@
       "cuando": "2026-12-28T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-29T21:43:02-03:00",
+  "actualizado": "2026-12-29T21:45:27-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-21T21:45:00-03:00": {
-      "dia": "2026-12-21",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué es lo que más te piden en el mostrador?",
-          "opciones": [],
-          "publico": "acopios",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18120836810610308"
-            },
-            "facebook": {
-              "id": "1415078750521365"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18120836810610308"
-              },
-              "facebook": {
-                "id": "1415078750521365"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-21T21:50:00-03:00": {
       "bloque": "prueba",
       "items": [
@@ -38301,6 +38264,43 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2026-12-29T21:45:00-03:00": {
+      "dia": "2026-12-29",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué consulta trajo el productor hoy?",
+          "opciones": [],
+          "publico": "acopios",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "17963893713290472"
+            },
+            "facebook": {
+              "id": "1060359423753215"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "17963893713290472"
+              },
+              "facebook": {
+                "id": "1060359423753215"
+              }
+            }
+          ]
+        }
       }
     }
   },
