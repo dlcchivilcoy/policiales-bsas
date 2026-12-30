@@ -32777,46 +32777,9 @@
       "cuando": "2026-12-29T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-30T13:22:04-03:00",
+  "actualizado": "2026-12-30T14:01:07-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-22T14:00:00-03:00": {
-      "dia": "2026-12-22",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué lote arrancás a laburar ahora?",
-          "opciones": [],
-          "publico": "contratistas",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18099627098162993"
-            },
-            "facebook": {
-              "id": "1096548146800617"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18099627098162993"
-              },
-              "facebook": {
-                "id": "1096548146800617"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-22T16:00:00-03:00": {
       "bloque": "prueba",
       "items": [],
@@ -35802,6 +35765,43 @@
       "publicado": {
         "instagram": {
           "id": "17920766880473576"
+        }
+      }
+    },
+    "2026-12-30T14:00:00-03:00": {
+      "dia": "2026-12-30",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué labor estás haciendo esta semana?",
+          "opciones": [],
+          "publico": "contratistas",
+          "via": "lista",
+          "publicado": {
+            "instagram": {
+              "id": "18135364336904054"
+            },
+            "facebook": {
+              "id": "1485230299855027"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18135364336904054"
+              },
+              "facebook": {
+                "id": "1485230299855027"
+              }
+            }
+          ]
         }
       }
     }
