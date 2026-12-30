@@ -291,6 +291,7 @@ def armar(nota: dict, carpeta: Path, redactar=None, leer_pagina=None, solo_web: 
                 clip = None
         if clip:
             pieza["video_original"] = medios["video"]
+            pieza["video_medio"] = PO.fuente_de({"url": medios["video_de"]}) if medios.get("video_de") else ""
             # 10/12/2026: sin la placa de cierre del medio (la de Clarín, sobre todo): reels/placa_medio.py.
             from reels import placa_medio as PM
             pieza["placa_medio"] = PM.quitar(clip, PO.fuente_de({"url": medios.get("video_de") or nota["url"]}),

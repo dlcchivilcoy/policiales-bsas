@@ -49,6 +49,7 @@ from nacionales import categorias as CAT
 from nacionales import filtro as F
 from nacionales import pasada as PA
 from nacionales import portales as PO
+from reels import credito_video as CREDITO
 from reels import fuente as FUENTE
 from reels import publicador as PUB
 
@@ -492,11 +493,12 @@ def publicar_prueba(pieza: dict, caption: str, grupo: str = "", orden_short: int
     la noche) y, si corresponde al grupo, el reel en Facebook."""
     marca = hashlib.sha1(pieza["url_original"].encode()).hexdigest()[:10]
     video = pieza.get("video") or {}
-    subida = PA._resultado(PA.dejar_reel_prueba, Path(video["archivo"]), caption, marca, video.get("portada") or "")
+    mp4_ig, caption_ig, credito = para_instagram(pieza, caption)
+    subida = PA._resultado(PA.dejar_reel_prueba, mp4_ig, caption_ig, marca, video.get("portada") or "")
     if subida.get("estado") != "ok":
         return subida
-    res = PA._resultado(PA.publicar_reel_prueba_url, subida["video_url"], caption, subida.get("portada_url") or "")
-    salida = dict(subida, **res)
+    res = PA._resultado(PA.publicar_reel_prueba_url, subida["video_url"], caption_ig, subida.get("portada_url") or "")
+    salida = dict(subida, **res, credito=credito)
     if prueba_a_facebook(grupo):
         salida["facebook"] = publicar_facebook(pieza, caption)
     if orden_short is not None and prueba_a_youtube():
@@ -528,7 +530,21 @@ def caption_prueba(pieza: dict) -> str:
     """El texto de Instagram de siempre con la fuente de la nota y del video (21/12/2026, reels/fuente.py): el
     reel de prueba va siempre con el video de la nota."""
     medio = PO.fuente_de(pieza.get("nota") or {})
-    return FUENTE.poner(PA.caption_instagram(pieza["guion"]), FUENTE.linea(medio, "video"))[:PUB.MAX_CAPTION_IG]
+    linea = FUENTE.linea(medio, "video", pieza.get("video_medio") or "")
+    return FUENTE.poner(PA.caption_instagram(pieza["guion"]), linea)[:PUB.MAX_CAPTION_IG]
+
+
+def para_instagram(pieza: dict, caption: str, poner_fn=None) -> tuple[Path, str, str]:
+    """(video, texto, dónde va el crédito) del reel de prueba. 30/12/2026: el medio se nombra en el VIDEO y no en el
+    texto (reels/credito_video.py). Si no se pudo estampar, el crédito vuelve al texto: siempre se nombra."""
+    mp4 = Path(pieza["video"]["archivo"])
+    if not CREDITO.activo() or not FUENTE.activa():
+        return mp4, caption, "texto" if FUENTE.MARCA in caption else ""
+    leyenda = CREDITO.texto(PO.fuente_de(pieza.get("nota") or {}), pieza.get("video_medio") or "")
+    copia = (poner_fn or CREDITO.poner)(mp4, leyenda, mp4.with_name(mp4.stem + "_ig.mp4")) if leyenda else None
+    if not copia:
+        return mp4, caption, "texto" if FUENTE.MARCA in caption else ""
+    return Path(copia), PA.caption_instagram(pieza["guion"])[:PUB.MAX_CAPTION_IG], "video"
 
 
 def publicar_facebook(pieza: dict, caption: str, lugar=None, publicar_fn=None, foto_fn=None) -> dict:

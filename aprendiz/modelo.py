@@ -37,6 +37,17 @@ CIUDAD_MIN = 3          # ciudades con menos reels van todas juntas a «otra»
 MIN_FILAS = 60          # con menos reels medidos no se decide nada: se sigue con las reglas de siempre
 
 
+CREDITO_EN_TEXTO_DESDE = "2026-12-21T15:23"
+
+
+def frenado_por_el_texto(fila: dict) -> bool:
+    """30/12/2026: los reels de prueba nacionales con «Fuente / Video: medio» en el texto se quedaron en ~130 vistas
+    (reels/credito_video.py). Eso no dice nada del medio, el tema ni la hora: en Instagram no se cuentan. Los que
+    llevan el crédito en el video sí."""
+    return (fila.get("circuito") == "nacional" and bool(fila.get("prueba_ig"))
+            and (fila.get("cuando") or "") >= CREDITO_EN_TEXTO_DESDE and fila.get("credito") != "video")
+
+
 def _vistas(fila: dict, red: str, metrica: str = "views"):
     """El número final de un posteo. `metrica`: «views» (el diario) o «reach» (agro, desde el 26/12/2026)."""
     m = (fila.get("redes", {}).get(red) or {}).get("m") or {}
@@ -76,7 +87,7 @@ def _grupo(nombre: str) -> str:
 
 def ajustar(filas: list[dict], red: str, ahora: datetime | None = None, metrica: str = "views") -> dict | None:
     """Ajusta el modelo de una red con los renglones que ya tienen su número final. None si hay pocos."""
-    medidas = [(f, _vistas(f, red, metrica)) for f in filas]
+    medidas = [(f, _vistas(f, red, metrica)) for f in filas if not (red == "ig" and frenado_por_el_texto(f))]
     medidas = [(f, v) for f, v in medidas if v is not None]
     if len(medidas) < MIN_FILAS:
         return None

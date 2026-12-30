@@ -91,6 +91,7 @@ def de_nacional(url: str, p: dict) -> dict | None:
     }
     if _ok(ig):
         fila["redes"]["ig"] = {"id": ig["id"], "cuando": fila["cuando"]}
+        fila["credito"] = ig.get("credito") or ""
     if _ok(yt):
         fila["redes"]["yt"] = {"id": yt["id"], "cuando": _hora_short(p, ig.get("cuando"))}
     fb = ig.get("facebook") or p.get("facebook") or {}
