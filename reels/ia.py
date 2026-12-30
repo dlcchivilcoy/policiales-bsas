@@ -20,6 +20,8 @@ import os
 import re
 import time
 
+from reels import entidades
+
 # EL MODELO BARATO PRIMERO (decidido por el editor el 27/09/2026, "para abaratar costos").
 # Medido ese día con 4 guiones reales y el precio oficial: el alias `gemini-flash-latest`
 # se había corrido SOLO a gemini-3.8-flash, el modelo pago caro (US$0,75/3,75 por 1M,
@@ -216,7 +218,8 @@ def _parsear(texto: str) -> dict:
     for c in candidatos:
         for variante in (c, re.sub(r",\s*([\]}])", r"\1", c)):
             try:
-                return json.loads(variante, strict=False)
+                # 29/12/2026: «Moquehu&aacute;» → «Moquehuá» (salió así en una placa del diario).
+                return entidades.todo(json.loads(variante, strict=False))
             except json.JSONDecodeError as e:
                 primero = primero or e
     pos = primero.pos

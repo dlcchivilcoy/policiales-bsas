@@ -55,6 +55,7 @@ from reels import cercania as CER
 from reels import colab_agro as CA
 from reels import cupo as CUPO
 from reels import distribuidor as DIST
+from reels import entidades
 from reels import geografia as GEO
 from reels import frescura as FR
 from reels import fuente as FUENTE
@@ -248,6 +249,9 @@ def _pedir(metodo: str, url: str, token: str = "", **kw) -> httpx.Response:
     """Un pedido HTTP. El token va en el ENCABEZADO, nunca en la URL: una URL termina
     en los mensajes de error, y de ahi en un log publico."""
     h = dict(kw.pop("headers", None) or {})
+    for campo in ("data", "params", "json"):        # última red: ningún texto sale con las tildes en código
+        if isinstance(kw.get(campo), dict):
+            kw[campo] = entidades.todo(kw[campo])
     if token:
         h.setdefault("Authorization", f"Bearer {token}")
     try:
