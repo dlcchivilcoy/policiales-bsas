@@ -22571,6 +22571,50 @@
       "urgente": false,
       "potencial_carrusel": 3,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "1f7fa5a2061faea0": {
+      "conversacion": 6,
+      "historia_concreta": 4,
+      "cercania_pba": 10,
+      "interes_productores": 9,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 42,
+      "commercial_score": 35,
+      "subtema": "ganaderia",
+      "tema": "lecheria",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un balance nacional de lechería sin una historia o lugar local que enganche al tambero de la zona.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        46,
+        36
+      ]
+    },
+    "46c13e82aaf991ca": {
+      "conversacion": 15,
+      "historia_concreta": 15,
+      "cercania_pba": 15,
+      "interes_productores": 8,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 64,
+      "commercial_score": 50,
+      "subtema": "empresas",
+      "tema": "sociedad rural",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Tiene nombre y apellido y cruce institucional, pero pasa en Lincoln, lejos de la zona de influencia directa de Chivilcoy.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -24076,7 +24120,10 @@
       "https://agroempresario.com/publicacion/125423/produccion-en-neuquen-frutas-en-escuelas-ferias-ganaderas-y-acuicultura": "2026-12-29",
       "https://agroempresario.com/publicacion/125418/caminos-rurales-en-anta-salta-reglamento-el-transito-pesado-con-lluvia": "2026-12-29",
       "https://agroempresario.com/publicacion/125417/tucuman-y-turingia-acuerdo-con-alemania-para-agroindustria-y-pymes": "2026-12-29",
-      "https://agroempresario.com/publicacion/125487/algodon-en-quimili-el-inta-evalua-cinco-variedades": "2026-12-29"
+      "https://agroempresario.com/publicacion/125487/algodon-en-quimili-el-inta-evalua-cinco-variedades": "2026-12-29",
+      "https://infocampo.com.ar/manteniendo-el-rumbo-la-lecheria-argentina-no-tiene-techo": "2026-12-29",
+      "https://news.agrofy.com.ar/noticia/217312/maiz-record-ya-se-exportaron-mas-45-millones-toneladas-cinco-empresas-concentran-tres-cuartos-embarq": "2026-12-29",
+      "https://lapostadelnoroeste.com.ar/un-productor-respondio-a-las-declaraciones-del-presidente-de-la-sociedad-rural-de-lincoln-y-pidio-una-rectificacion-publica": "2026-12-29"
     },
     "titulo": {
       "investigaron 79 pastizales en 15 paises y revelaron que el pastoreo puede ayudar a su conservacion": "2026-12-20",
@@ -25580,7 +25627,10 @@
       "produccion en neuquen frutas en escuelas ferias ganaderas y acuicultura": "2026-12-29",
       "caminos rurales en anta salta reglamento el transito pesado con lluvia": "2026-12-29",
       "tucuman y turingia acuerdo con alemania para agroindustria y pymes": "2026-12-29",
-      "algodon en quimili el inta evalua cinco variedades": "2026-12-29"
+      "algodon en quimili el inta evalua cinco variedades": "2026-12-29",
+      "manteniendo el rumbo la lecheria argentina no tiene techo": "2026-12-29",
+      "maiz record ya se exportaron mas de 45 millones de toneladas y cinco empresas concentran tres cuartos de los embarques": "2026-12-29",
+      "un productor respondio a las declaraciones del presidente de la sociedad rural de lincoln y pidio una rectificacion publica": "2026-12-29"
     },
     "hash": {
       "e2de5a8f606f8712": "2026-12-20",
@@ -27084,81 +27134,13 @@
       "d407ecd673baee02": "2026-12-29",
       "e8ae216fb867ef54": "2026-12-29",
       "7b5679fccd5f0539": "2026-12-29",
-      "08e38c398fc6bf87": "2026-12-29"
+      "08e38c398fc6bf87": "2026-12-29",
+      "1f7fa5a2061faea0": "2026-12-29",
+      "6cf8bb0ad7c66dc4": "2026-12-29",
+      "46c13e82aaf991ca": "2026-12-29"
     }
   },
   "elegidas": [
-    {
-      "id": "c437cbbf07c6",
-      "cuando": "2026-12-21T21:35-03:00",
-      "titulo_original": "El Niño: una inusual tormenta con fuertes lluvias y granizo golpeó a la principal zona agrícola del país",
-      "descripcion": "En la región núcleo, en las últimas horas se registraron importantes acumulados en un momento donde venía con demora la siembra de soja y de maíz y falta terminar la recolección del trigo",
-      "fuente": "LA NACION Campo",
-      "url": "https://www.lanacion.com.ar/economia/campo/freno-en-la-campana-una-inusual-tormenta-con-fuertes-lluvias-y-granizo-golpea-a-la-principal-zona-nid21122026/",
-      "titular": "Zona núcleo: tormentas y granizo frenan la cosecha de trigo y siembra",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 18,
-        "cercania_pba": 18,
-        "interes_productores": 15,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 91,
-        "commercial_score": 85,
-        "subtema": "agro",
-        "tema": "tormenta",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Afecta directo a la región núcleo con lluvias y granizo en plena campaña de siembra.",
-        "tema_doc": "clima",
-        "urgente": true,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -2.7,
-        "con_video": true
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "reel",
-      "turno": "2026-12-21T21:35:00-03:00",
-      "publicado": {
-        "youtube": {
-          "id": "AOAEnFTou7o",
-          "url": "https://youtube.com/shorts/AOAEnFTou7o",
-          "privacidad": "public",
-          "subida": "uploaded",
-          "miniatura": "portada del reel"
-        },
-        "web": {
-          "id": "9b09e498-d30b-4c22-a52f-dc810bcbedef",
-          "slug": "zona-nucleo-tormentas-granizo-y-mas-de-100-milimetros-frenan-la-d4fd78",
-          "url": "https://www.diariolacampaña.com.ar/n/zona-nucleo-tormentas-granizo-y-mas-de-100-milimetros-frenan-la-d4fd78",
-          "foto": true,
-          "video": true
-        },
-        "facebook": {
-          "omitido": "en Facebook de agro solo van los reels de datos y los sucesos (AGRO_FB_SOLO_DATOS=0 sube todo)"
-        },
-        "instagram": {
-          "id": "18105679727431252",
-          "portada": "propia"
-        },
-        "historia_instagram": {
-          "id": "18028714445951739"
-        },
-        "historia_facebook": {
-          "id": "1479182113772035"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_c437cbbf07c6_portada.jpg"
-    },
     {
       "id": "7809c434efa3",
       "cuando": "2026-12-22T07:00-03:00",
@@ -30382,9 +30364,145 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_2eb2a0152e44_portada.jpg"
+    },
+    {
+      "id": "3618f90fa185",
+      "cuando": "2026-12-29T21:35-03:00",
+      "titulo_original": "Con más de 660.000 cabezas de ganado afectadas, en Santa Fe evalúan declarar la emergencia agropecuaria por la crecida del río Paraná",
+      "descripcion": "",
+      "fuente": "TN Campo",
+      "url": "https://tn.com.ar/campo/2026/12/29/con-mas-de-660000-cabezas-de-ganado-afectadas-en-santa-fe-evaluan-declarar-la-emergencia-agropecuaria-por-la-crecida-del-parana/",
+      "titular": "Santa Fe evalúa la emergencia agropecuaria por la crecida del río Paraná",
+      "volanta": "Ganadería",
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 16,
+        "cercania_pba": 5,
+        "interes_productores": 11,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 64,
+        "commercial_score": 52,
+        "subtema": "ganaderia",
+        "tema": "paraná",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Afecta a miles de cabezas en Santa Fe por la crecida, un problema ganadero grave pero en otra provincia.",
+        "tema_doc": "clima",
+        "urgente": false,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          58,
+          71
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": -0.2
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "reel",
+      "turno": "2026-12-29T21:35:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "631a6526-caf6-4d56-916b-e92f45c290bd",
+          "slug": "santa-fe-evalua-declarar-la-emergencia-agropecuaria-por-la-d4caab",
+          "url": "https://www.diariolacampaña.com.ar/n/santa-fe-evalua-declarar-la-emergencia-agropecuaria-por-la-d4caab",
+          "foto": true,
+          "video": false
+        },
+        "facebook": {
+          "omitido": "el Facebook de agro ya tiene 5 posteos en 24 h (tope 6, 1 reservados para lo propio)"
+        },
+        "instagram": {
+          "id": "17950738965389604",
+          "portada": "propia"
+        },
+        "historia_instagram": {
+          "id": "18100353251163596"
+        },
+        "historia_facebook": {
+          "id": "2132795697401335"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_3618f90fa185_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "21c104b3b185",
+      "rep": {
+        "id": "21c104b3b185",
+        "fuente": "La Posta del Noroeste",
+        "tipo_fuente": "medio",
+        "source_url": "https://lapostadelnoroeste.com.ar/feed/",
+        "url": "https://lapostadelnoroeste.com.ar/un-productor-respondio-a-las-declaraciones-del-presidente-de-la-sociedad-rural-de-lincoln-y-pidio-una-rectificacion-publica/",
+        "canonical_url": "https://lapostadelnoroeste.com.ar/un-productor-respondio-a-las-declaraciones-del-presidente-de-la-sociedad-rural-de-lincoln-y-pidio-una-rectificacion-publica",
+        "titulo": "Un productor respondió a las declaraciones del presidente de la Sociedad Rural de Lincoln y pidió una rectificación pública",
+        "titulo_norm": "un productor respondio a las declaraciones del presidente de la sociedad rural de lincoln y pidio una rectificacion publica",
+        "descripcion": "ACUSACIONES. Julián Ginzo le envió una nota formal a la entidad a raíz de los dichos de Aníbal Fernández en La entrada Un productor respondió a las declaraciones del presidente de la Sociedad Rural de Lincoln y pidió una rectificación pública se publicó primero en La Posta del Noroeste.",
+        "imagen_url": "",
+        "autor": "Redacción",
+        "publicado": "2026-12-29T21:18-03:00",
+        "capturado": "2026-12-29T21:35-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "46c13e82aaf991ca",
+        "localidad_medio": "Lincoln"
+      },
+      "grupo": [
+        {
+          "id": "21c104b3b185",
+          "fuente": "La Posta del Noroeste",
+          "tipo_fuente": "medio",
+          "source_url": "https://lapostadelnoroeste.com.ar/feed/",
+          "url": "https://lapostadelnoroeste.com.ar/un-productor-respondio-a-las-declaraciones-del-presidente-de-la-sociedad-rural-de-lincoln-y-pidio-una-rectificacion-publica/",
+          "canonical_url": "https://lapostadelnoroeste.com.ar/un-productor-respondio-a-las-declaraciones-del-presidente-de-la-sociedad-rural-de-lincoln-y-pidio-una-rectificacion-publica",
+          "titulo": "Un productor respondió a las declaraciones del presidente de la Sociedad Rural de Lincoln y pidió una rectificación pública",
+          "titulo_norm": "un productor respondio a las declaraciones del presidente de la sociedad rural de lincoln y pidio una rectificacion publica",
+          "descripcion": "ACUSACIONES. Julián Ginzo le envió una nota formal a la entidad a raíz de los dichos de Aníbal Fernández en La entrada Un productor respondió a las declaraciones del presidente de la Sociedad Rural de Lincoln y pidió una rectificación pública se publicó primero en La Posta del Noroeste.",
+          "imagen_url": "",
+          "autor": "Redacción",
+          "publicado": "2026-12-29T21:18-03:00",
+          "capturado": "2026-12-29T21:35-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "46c13e82aaf991ca",
+          "localidad_medio": "Lincoln"
+        }
+      ],
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 15,
+        "cercania_pba": 15,
+        "interes_productores": 8,
+        "impacto_economico": 4,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 64,
+        "commercial_score": 50,
+        "subtema": "empresas",
+        "tema": "sociedad rural",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Tiene nombre y apellido y cruce institucional, pero pasa en Lincoln, lejos de la zona de influencia directa de Chivilcoy.",
+        "tema_doc": "reglas",
+        "urgente": false,
+        "potencial_carrusel": 3,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 3.3
+      },
+      "cuando": "2026-12-29T21:35-03:00"
+    },
     {
       "id": "c3fface7a489",
       "rep": {
@@ -30900,79 +31018,6 @@
         "suceso": false,
         "empresa_agro": false,
         "aprendido": 1.9
-      },
-      "cuando": "2026-12-29T17:45-03:00"
-    },
-    {
-      "id": "3618f90fa185",
-      "rep": {
-        "id": "3618f90fa185",
-        "fuente": "TN Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-        "url": "https://tn.com.ar/campo/2026/12/29/con-mas-de-660000-cabezas-de-ganado-afectadas-en-santa-fe-evaluan-declarar-la-emergencia-agropecuaria-por-la-crecida-del-parana/",
-        "canonical_url": "https://tn.com.ar/campo/2026/12/29/con-mas-de-660000-cabezas-de-ganado-afectadas-en-santa-fe-evaluan-declarar-la-emergencia-agropecuaria-por-la-crecida-del-parana",
-        "titulo": "Con más de 660.000 cabezas de ganado afectadas, en Santa Fe evalúan declarar la emergencia agropecuaria por la crecida del río Paraná",
-        "titulo_norm": "con mas de 660 000 cabezas de ganado afectadas en santa fe evaluan declarar la emergencia agropecuaria por la crecida del rio parana",
-        "descripcion": "",
-        "imagen_url": "https://tn.com.ar/resizer/v2/FS2PLT535NFCTOVPI3DFGI2DBQ.jpg?auth=d3a3b66c543318840d58540efa7e72ff29185df1a8ad6674867888e4d281f4da",
-        "autor": "",
-        "publicado": "2026-12-29T14:11-03:00",
-        "capturado": "2026-12-29T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "b802a550e7265efe",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "3618f90fa185",
-          "fuente": "TN Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-          "url": "https://tn.com.ar/campo/2026/12/29/con-mas-de-660000-cabezas-de-ganado-afectadas-en-santa-fe-evaluan-declarar-la-emergencia-agropecuaria-por-la-crecida-del-parana/",
-          "canonical_url": "https://tn.com.ar/campo/2026/12/29/con-mas-de-660000-cabezas-de-ganado-afectadas-en-santa-fe-evaluan-declarar-la-emergencia-agropecuaria-por-la-crecida-del-parana",
-          "titulo": "Con más de 660.000 cabezas de ganado afectadas, en Santa Fe evalúan declarar la emergencia agropecuaria por la crecida del río Paraná",
-          "titulo_norm": "con mas de 660 000 cabezas de ganado afectadas en santa fe evaluan declarar la emergencia agropecuaria por la crecida del rio parana",
-          "descripcion": "",
-          "imagen_url": "https://tn.com.ar/resizer/v2/FS2PLT535NFCTOVPI3DFGI2DBQ.jpg?auth=d3a3b66c543318840d58540efa7e72ff29185df1a8ad6674867888e4d281f4da",
-          "autor": "",
-          "publicado": "2026-12-29T14:11-03:00",
-          "capturado": "2026-12-29T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "b802a550e7265efe",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 16,
-        "cercania_pba": 5,
-        "interes_productores": 11,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 64,
-        "commercial_score": 52,
-        "subtema": "ganaderia",
-        "tema": "paraná",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Afecta a miles de cabezas en Santa Fe por la crecida, un problema ganadero grave pero en otra provincia.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          58,
-          71
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -0.2
       },
       "cuando": "2026-12-29T17:45-03:00"
     },
@@ -32734,75 +32779,6 @@
       "cuando": "2026-12-29T07:00-03:00"
     },
     {
-      "id": "ccd9dcd00830",
-      "rep": {
-        "id": "ccd9dcd00830",
-        "fuente": "El Regional Digital",
-        "tipo_fuente": "medio",
-        "source_url": "https://elregionaldigital.com.ar/feed/",
-        "url": "https://elregionaldigital.com.ar/son-productores-rurales-correran-otro-dakar-y-seran-embajadores-de-la-carne-vacuna-argentina/",
-        "canonical_url": "https://elregionaldigital.com.ar/son-productores-rurales-correran-otro-dakar-y-seran-embajadores-de-la-carne-vacuna-argentina",
-        "titulo": "Son productores rurales, correrán otro Dakar y serán embajadores de la Carne Vacuna Argentina",
-        "titulo_norm": "son productores rurales correran otro dakar y seran embajadores de la carne vacuna argentina",
-        "descripcion": "Desde Cabrera en el sur cordobés, Nicolas Cavigliasso y su esposa Valentina Pertigarini, vuelven a subirse al desafío de correr un nuevo #dakar , el quinto juntos, el 8vo. para Nicolas. Ambos son productores ganaderos, además de producir maní como agricultores. El piloto cordobés ya tiene en su haber dos Dakar ganados en distintas categorías.",
-        "imagen_url": "",
-        "autor": "ciri340043",
-        "publicado": "2026-12-29T06:27-03:00",
-        "capturado": "2026-12-29T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "2aa9d0fd4da447e0",
-        "localidad_medio": "9 de Julio"
-      },
-      "grupo": [
-        {
-          "id": "ccd9dcd00830",
-          "fuente": "El Regional Digital",
-          "tipo_fuente": "medio",
-          "source_url": "https://elregionaldigital.com.ar/feed/",
-          "url": "https://elregionaldigital.com.ar/son-productores-rurales-correran-otro-dakar-y-seran-embajadores-de-la-carne-vacuna-argentina/",
-          "canonical_url": "https://elregionaldigital.com.ar/son-productores-rurales-correran-otro-dakar-y-seran-embajadores-de-la-carne-vacuna-argentina",
-          "titulo": "Son productores rurales, correrán otro Dakar y serán embajadores de la Carne Vacuna Argentina",
-          "titulo_norm": "son productores rurales correran otro dakar y seran embajadores de la carne vacuna argentina",
-          "descripcion": "Desde Cabrera en el sur cordobés, Nicolas Cavigliasso y su esposa Valentina Pertigarini, vuelven a subirse al desafío de correr un nuevo #dakar , el quinto juntos, el 8vo. para Nicolas. Ambos son productores ganaderos, además de producir maní como agricultores. El piloto cordobés ya tiene en su haber dos Dakar ganados en distintas categorías.",
-          "imagen_url": "",
-          "autor": "ciri340043",
-          "publicado": "2026-12-29T06:27-03:00",
-          "capturado": "2026-12-29T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "2aa9d0fd4da447e0",
-          "localidad_medio": "9 de Julio"
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 18,
-        "cercania_pba": 10,
-        "interes_productores": 14,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 5,
-        "ai_score": 75,
-        "commercial_score": 70,
-        "subtema": "ganaderia",
-        "tema": "dakar",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Muy buena historia de productores locales que corren el Dakar y representan la carne vacuna; gran potencial para redes.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -0.1
-      },
-      "cuando": "2026-12-29T07:00-03:00"
-    },
-    {
       "id": "c67aa89fad8e",
       "rep": {
         "id": "c67aa89fad8e",
@@ -33715,7 +33691,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -0.8
+        "aprendido": -14.9
       },
       "cuando": "2026-12-28T17:45-03:00"
     },
@@ -35332,8 +35308,8 @@
       "cuando": "2026-12-28T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-29T21:04:33-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-29T21:43:02-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-12-21T21:45:00-03:00": {
       "dia": "2026-12-21",
@@ -45151,7 +45127,9 @@
     "bf0ab9921b07": "2026-12-29T19:40",
     "3db8da6e0063": "2026-12-29T19:40",
     "2d93478f0d15": "2026-12-29T19:40",
-    "c3fface7a489": "2026-12-29T19:40"
+    "c3fface7a489": "2026-12-29T19:40",
+    "21c104b3b185": "2026-12-29T21:35",
+    "0d22b5ce9d68": "2026-12-29T21:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
