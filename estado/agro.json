@@ -22827,6 +22827,94 @@
       "urgente": false,
       "potencial_carrusel": 3,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "8f389b84b2651bc5": {
+      "conversacion": 10,
+      "historia_concreta": 10,
+      "cercania_pba": 0,
+      "interes_productores": 5,
+      "impacto_economico": 4,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 35,
+      "commercial_score": 30,
+      "subtema": "ganaderia",
+      "tema": "guías ganaderas",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es un conflicto gremial y fiscal en Córdoba que no afecta directamente al bolsillo del productor de Chivilcoy.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "bd3cf5c5ed909019": {
+      "conversacion": 15,
+      "historia_concreta": 14,
+      "cercania_pba": 2,
+      "interes_productores": 10,
+      "impacto_economico": 7,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 55,
+      "commercial_score": 45,
+      "subtema": "ganaderia",
+      "tema": "vacunación aftosa",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Pelea institucional por la vacunación en Santa Fe, un tema sanitario importante pero lejos de la zona.",
+      "tema_doc": "sanidad",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        47,
+        65
+      ]
+    },
+    "55bbd0b1fe6d62e6": {
+      "conversacion": 9,
+      "historia_concreta": 12,
+      "cercania_pba": 12,
+      "interes_productores": 6,
+      "impacto_economico": 2,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 46,
+      "commercial_score": 28,
+      "subtema": "ganaderia",
+      "tema": "movimiento crea",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Fallecimiento de una referente histórica del movimiento CREA en el oeste bonaerense, de interés institucional local.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        43,
+        52
+      ]
+    },
+    "6a091a67b951f8b0": {
+      "conversacion": 15,
+      "historia_concreta": 10,
+      "cercania_pba": 10,
+      "interes_productores": 10,
+      "impacto_economico": 9,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 61,
+      "commercial_score": 50,
+      "subtema": "mercados",
+      "tema": "reglamento ue",
+      "ambito": "internacional",
+      "sensible": true,
+      "explicacion": "Entra en vigencia la norma europea libre de deforestación que afecta las exportaciones de soja y carne de Argentina.",
+      "tema_doc": "internacional",
+      "urgente": false,
+      "potencial_carrusel": 7,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -24333,7 +24421,11 @@
       "https://news.agrofy.com.ar/noticia/217341/trigo-cierra-2026-suba-285-soja-18-terminaron-precios-granos-rosario": "2026-12-30",
       "https://argentina.gob.ar/noticias/deteccion-de-picudo-rojo-de-las-palmeras-en-el-departamento-concordia-provincia-de-entre": "2026-12-30",
       "https://argentina.gob.ar/noticias/crecida-de-los-rios-parana-y-paraguay-se-sigue-facilitando-la-gestion-de-movimientos-para": "2026-12-30",
-      "https://argentina.gob.ar/noticias/se-prorroga-la-alerta-sanitaria-por-sarna-ovina-en-departamentos-de-la-provincia-de-chubut": "2026-12-30"
+      "https://argentina.gob.ar/noticias/se-prorroga-la-alerta-sanitaria-por-sarna-ovina-en-departamentos-de-la-provincia-de-chubut": "2026-12-30",
+      "https://infocampo.com.ar/cordobazo-fiscal-contra-las-guias-ganaderas-llaman-a-productores-a-cambiar-de-domicilio": "2026-12-30",
+      "https://lanacion.com.ar/economia/campo/polemica-en-santa-fe-excluiran-a-veterinarios-que-opten-por-vacunar-contra-la-aftosa-de-forma-nid30122026": "2026-12-30",
+      "https://lanacion.com.ar/economia/campo/tenia-100-anos-murio-haydee-carrique-de-capelle-una-mujer-ligada-a-los-origenes-de-un-cambio-en-el-nid30122026": "2026-12-30",
+      "https://clarin.com/rural/varias-postergaciones-entro-vigencia-reglamento-antideforestacion-ue-afecta-argentina_0_UESXq0Bguk.html": "2026-12-30"
     },
     "titulo": {
       "investigaron 79 pastizales en 15 paises y revelaron que el pastoreo puede ayudar a su conservacion": "2026-12-20",
@@ -25838,7 +25930,11 @@
       "el trigo cierra 2026 con una suba de 28 5 y la soja de 18 como terminaron los precios de los granos en rosario": "2026-12-30",
       "deteccion de picudo rojo de las palmeras en el departamento concordia provincia de entre rios": "2026-12-30",
       "crecida de los rios parana y paraguay se sigue facilitando la gestion de movimientos para evacuar hacienda": "2026-12-30",
-      "se prorroga la alerta sanitaria por sarna ovina en departamentos de la provincia de chubut": "2026-12-30"
+      "se prorroga la alerta sanitaria por sarna ovina en departamentos de la provincia de chubut": "2026-12-30",
+      "cordobazo fiscal contra las guias ganaderas llaman a productores a cambiar de domicilio": "2026-12-30",
+      "polemica en santa fe excluiran a veterinarios que opten por vacunar contra la aftosa de forma independiente": "2026-12-30",
+      "tenia 100 anos murio haydee carrique de capelle una mujer ligada a los origenes de un cambio en el campo": "2026-12-30",
+      "tras varias postergaciones entro en vigencia el reglamento antideforestacion de la ue como afecta a argentina": "2026-12-30"
     },
     "hash": {
       "e2de5a8f606f8712": "2026-12-20",
@@ -27343,67 +27439,14 @@
       "ed81282e25863ad0": "2026-12-30",
       "c0999c099f821af9": "2026-12-30",
       "2ae7b88ede389da9": "2026-12-30",
-      "09cc1c47614368b3": "2026-12-30"
+      "09cc1c47614368b3": "2026-12-30",
+      "8f389b84b2651bc5": "2026-12-30",
+      "bd3cf5c5ed909019": "2026-12-30",
+      "55bbd0b1fe6d62e6": "2026-12-30",
+      "6a091a67b951f8b0": "2026-12-30"
     }
   },
   "elegidas": [
-    {
-      "id": "f16dfdf64803",
-      "cuando": "2026-12-22T21:35-03:00",
-      "titulo_original": "Revés: la Justicia declaró inconstitucionales cinco resoluciones del Senasa sobre la importación de productos veterinarios",
-      "descripcion": "La Cámara Federal de La Plata hizo lugar al amparo de un laboratorio argentino y cuestionó la falta de respaldo técnico del régimen de autorización por equivalencia, que incluye a las vacunas contra la fiebre aftosa; la empresa pedirá una cautelar para impedir que continúe su aplicación",
-      "fuente": "LA NACION Campo",
-      "url": "https://www.lanacion.com.ar/economia/campo/reves-la-justicia-declaro-inconstitucionales-cinco-resoluciones-del-senasa-sobre-la-importacion-de-nid22122026/",
-      "titular": "Vacunas: declaran inconstitucionales normas del Senasa sobre importación",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 72,
-        "commercial_score": 55,
-        "subtema": "ganaderia",
-        "tema": "senasa vacunas",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Fallo judicial contra resoluciones del Senasa sobre productos veterinarios y aftosa.",
-        "tema_doc": "sanidad",
-        "urgente": true,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 5.4
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-22T21:35:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "beb97867-0ee4-422e-9f6d-a1452307033b",
-          "slug": "justicia-declara-inconstitucionales-cinco-resoluciones-del-9b1c94",
-          "url": "https://www.diariolacampaña.com.ar/n/justicia-declara-inconstitucionales-cinco-resoluciones-del-9b1c94",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18102335060125513",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_f16dfdf64803_portada.jpg"
-    },
     {
       "id": "77f35d3624cd",
       "cuando": "2026-12-23T07:00-03:00",
@@ -30597,9 +30640,227 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_03afec0bae4e_portada.jpg"
+    },
+    {
+      "id": "f893caecaf9d",
+      "cuando": "2026-12-30T21:35-03:00",
+      "titulo_original": "La crecida de los ríos y las lluvias arrinconan a los productores del norte: continúan evacuando al ganado y ya hay economías regionales con pérdidas",
+      "descripcion": "Los desbordes del Paraguay, el Paraná y arroyos, sumado a las constantes lluvias, golpean de lleno a la ganadería, obligando al constante traslado de los animales, y a algunas producciones agrícolas locales, como el tabaco.",
+      "fuente": "Clarín Rural",
+      "url": "https://www.clarin.com/rural/crecida-rios-lluvias-arrinconan-productores-norte-continuan-evacuando-ganado-economias-regionales-perdidas_0_Bt1MwlOwAA.html",
+      "titular": "Inundaciones en el Litoral y NEA obligan a evacuar hacienda vacuna",
+      "volanta": "Ganadería y Clima",
+      "score": {
+        "conversacion": 14,
+        "historia_concreta": 13,
+        "cercania_pba": 2,
+        "interes_productores": 10,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 56,
+        "commercial_score": 50,
+        "subtema": "ganaderia",
+        "tema": "inundaciones",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Las inundaciones y evacuaciones en el norte llaman la atención, aunque geográficamente esté lejos.",
+        "tema_doc": "clima",
+        "urgente": false,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          57,
+          54
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 15,
+        "con_video": true
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "reel",
+      "turno": "2026-12-30T21:35:00-03:00",
+      "publicado": {
+        "youtube": {
+          "id": "zcvnsgjxV5E",
+          "url": "https://youtube.com/shorts/zcvnsgjxV5E",
+          "privacidad": "public",
+          "subida": "uploaded",
+          "miniatura": "portada del reel"
+        },
+        "web": {
+          "id": "64d9fca5-06f7-4237-b226-764c4d35de9e",
+          "slug": "crecida-de-los-rios-y-lluvias-obligan-a-evacuar-hacienda-en-el-5b5889",
+          "url": "https://www.diariolacampaña.com.ar/n/crecida-de-los-rios-y-lluvias-obligan-a-evacuar-hacienda-en-el-5b5889",
+          "foto": true,
+          "video": true
+        },
+        "facebook": {
+          "id": "101271341650483_1818515253612804",
+          "formato": "foto"
+        },
+        "instagram": {
+          "id": "18131459383922279",
+          "portada": "propia"
+        },
+        "historia_instagram": {
+          "id": "18193419583369934"
+        },
+        "historia_facebook": {
+          "id": "1654975102582438"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_f893caecaf9d_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "47b86dff00ed",
+      "rep": {
+        "id": "47b86dff00ed",
+        "fuente": "LA NACION Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
+        "url": "https://www.lanacion.com.ar/economia/campo/polemica-en-santa-fe-excluiran-a-veterinarios-que-opten-por-vacunar-contra-la-aftosa-de-forma-nid30122026/",
+        "canonical_url": "https://lanacion.com.ar/economia/campo/polemica-en-santa-fe-excluiran-a-veterinarios-que-opten-por-vacunar-contra-la-aftosa-de-forma-nid30122026",
+        "titulo": "Polémica en Santa Fe: excluirán a veterinarios que opten por vacunar contra la aftosa de forma independiente",
+        "titulo_norm": "polemica en santa fe excluiran a veterinarios que opten por vacunar contra la aftosa de forma independiente",
+        "descripcion": "La Comisión de Sanidad Animal del Departamento General Obligado (Cosago) anunció que desafectará de manera definitiva a los profesionales que estén autorizados a vacunar por fuera de su estructura; hubo cuestionamientos de productores, entidades y del Senasa",
+        "imagen_url": "https://resizer.glanacion.com/resizer/v2/OIND2OAUZNDI3KZIFOIWAWKJRI.JPG?auth=bbcba4cb4e3f49324a59176872e70e1825d077e455e5f021101e675212bb342a&smart=true",
+        "autor": "Belkis Martínez",
+        "publicado": "2026-12-30T20:50-03:00",
+        "capturado": "2026-12-30T21:35-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "bd3cf5c5ed909019",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "47b86dff00ed",
+          "fuente": "LA NACION Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
+          "url": "https://www.lanacion.com.ar/economia/campo/polemica-en-santa-fe-excluiran-a-veterinarios-que-opten-por-vacunar-contra-la-aftosa-de-forma-nid30122026/",
+          "canonical_url": "https://lanacion.com.ar/economia/campo/polemica-en-santa-fe-excluiran-a-veterinarios-que-opten-por-vacunar-contra-la-aftosa-de-forma-nid30122026",
+          "titulo": "Polémica en Santa Fe: excluirán a veterinarios que opten por vacunar contra la aftosa de forma independiente",
+          "titulo_norm": "polemica en santa fe excluiran a veterinarios que opten por vacunar contra la aftosa de forma independiente",
+          "descripcion": "La Comisión de Sanidad Animal del Departamento General Obligado (Cosago) anunció que desafectará de manera definitiva a los profesionales que estén autorizados a vacunar por fuera de su estructura; hubo cuestionamientos de productores, entidades y del Senasa",
+          "imagen_url": "https://resizer.glanacion.com/resizer/v2/OIND2OAUZNDI3KZIFOIWAWKJRI.JPG?auth=bbcba4cb4e3f49324a59176872e70e1825d077e455e5f021101e675212bb342a&smart=true",
+          "autor": "Belkis Martínez",
+          "publicado": "2026-12-30T20:50-03:00",
+          "capturado": "2026-12-30T21:35-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "bd3cf5c5ed909019",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 14,
+        "cercania_pba": 2,
+        "interes_productores": 10,
+        "impacto_economico": 7,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 55,
+        "commercial_score": 45,
+        "subtema": "ganaderia",
+        "tema": "vacunación aftosa",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Pelea institucional por la vacunación en Santa Fe, un tema sanitario importante pero lejos de la zona.",
+        "tema_doc": "sanidad",
+        "urgente": false,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          47,
+          65
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 13.8
+      },
+      "cuando": "2026-12-30T21:35-03:00"
+    },
+    {
+      "id": "4da52b1ac5ce",
+      "rep": {
+        "id": "4da52b1ac5ce",
+        "fuente": "Clarín Rural",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.clarin.com/rss/rural/",
+        "url": "https://www.clarin.com/rural/varias-postergaciones-entro-vigencia-reglamento-antideforestacion-ue-afecta-argentina_0_UESXq0Bguk.html",
+        "canonical_url": "https://clarin.com/rural/varias-postergaciones-entro-vigencia-reglamento-antideforestacion-ue-afecta-argentina_0_UESXq0Bguk.html",
+        "titulo": "Tras varias postergaciones, entró en vigencia el reglamento antideforestación de la UE: cómo afecta a Argentina",
+        "titulo_norm": "tras varias postergaciones entro en vigencia el reglamento antideforestacion de la ue como afecta a argentina",
+        "descripcion": "La medida, que debía empezar a regir en 2024, comenzó a operar este miércoles. La soja, la carne vacuna y la madera son algunos de los productos que el exportador debe certificar su procedencia \"libre de deforestación\"",
+        "imagen_url": "https://www.clarin.com/img/2020/09/14/p1bh3krTN_1200x630__1.jpg",
+        "autor": "Clarin.com - Home",
+        "publicado": "2026-12-30T16:27-03:00",
+        "capturado": "2026-12-30T21:35-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "6a091a67b951f8b0",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "4da52b1ac5ce",
+          "fuente": "Clarín Rural",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.clarin.com/rss/rural/",
+          "url": "https://www.clarin.com/rural/varias-postergaciones-entro-vigencia-reglamento-antideforestacion-ue-afecta-argentina_0_UESXq0Bguk.html",
+          "canonical_url": "https://clarin.com/rural/varias-postergaciones-entro-vigencia-reglamento-antideforestacion-ue-afecta-argentina_0_UESXq0Bguk.html",
+          "titulo": "Tras varias postergaciones, entró en vigencia el reglamento antideforestación de la UE: cómo afecta a Argentina",
+          "titulo_norm": "tras varias postergaciones entro en vigencia el reglamento antideforestacion de la ue como afecta a argentina",
+          "descripcion": "La medida, que debía empezar a regir en 2024, comenzó a operar este miércoles. La soja, la carne vacuna y la madera son algunos de los productos que el exportador debe certificar su procedencia \"libre de deforestación\"",
+          "imagen_url": "https://www.clarin.com/img/2020/09/14/p1bh3krTN_1200x630__1.jpg",
+          "autor": "Clarin.com - Home",
+          "publicado": "2026-12-30T16:27-03:00",
+          "capturado": "2026-12-30T21:35-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "6a091a67b951f8b0",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 10,
+        "cercania_pba": 10,
+        "interes_productores": 10,
+        "impacto_economico": 9,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 61,
+        "commercial_score": 50,
+        "subtema": "mercados",
+        "tema": "reglamento ue",
+        "ambito": "internacional",
+        "sensible": true,
+        "explicacion": "Entra en vigencia la norma europea libre de deforestación que afecta las exportaciones de soja y carne de Argentina.",
+        "tema_doc": "internacional",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 8.4
+      },
+      "cuando": "2026-12-30T21:35-03:00"
+    },
     {
       "id": "0f263ed1acfe",
       "rep": {
@@ -31538,148 +31799,6 @@
       "cuando": "2026-12-30T17:45-03:00"
     },
     {
-      "id": "4ee481e29717",
-      "rep": {
-        "id": "4ee481e29717",
-        "fuente": "Clarín Rural",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.clarin.com/rss/rural/",
-        "url": "https://www.clarin.com/rural/manejar-vedette_0_98leg45NKg.html",
-        "canonical_url": "https://clarin.com/rural/manejar-vedette_0_98leg45NKg.html",
-        "titulo": "Como manejar la vedette",
-        "titulo_norm": "como manejar la vedette",
-        "descripcion": "El aumento del peso de faena impulsó la producción ganadera, pero también apareció un nubarrón: el exceso de engrasamiento. El especialista Darío Colombatto plantea estrategias de alimentación, recría y manejo del corral.",
-        "imagen_url": "https://www.clarin.com/img/2015/10/09/HJCoJCC7g_1200x630.jpg",
-        "autor": "Clarin.com - Home",
-        "publicado": "2026-12-30T12:23-03:00",
-        "capturado": "2026-12-30T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "de30a6139c5207cd",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "4ee481e29717",
-          "fuente": "Clarín Rural",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.clarin.com/rss/rural/",
-          "url": "https://www.clarin.com/rural/manejar-vedette_0_98leg45NKg.html",
-          "canonical_url": "https://clarin.com/rural/manejar-vedette_0_98leg45NKg.html",
-          "titulo": "Como manejar la vedette",
-          "titulo_norm": "como manejar la vedette",
-          "descripcion": "El aumento del peso de faena impulsó la producción ganadera, pero también apareció un nubarrón: el exceso de engrasamiento. El especialista Darío Colombatto plantea estrategias de alimentación, recría y manejo del corral.",
-          "imagen_url": "https://www.clarin.com/img/2015/10/09/HJCoJCC7g_1200x630.jpg",
-          "autor": "Clarin.com - Home",
-          "publicado": "2026-12-30T12:23-03:00",
-          "capturado": "2026-12-30T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "de30a6139c5207cd",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 10,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 55,
-        "commercial_score": 58,
-        "subtema": "ganaderia",
-        "tema": "engrasamiento",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Consejos técnicos útiles sobre manejo de hacienda y peso de faena para ganaderos.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          53,
-          59
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 11.7
-      },
-      "cuando": "2026-12-30T17:45-03:00"
-    },
-    {
-      "id": "c047cd470924",
-      "rep": {
-        "id": "c047cd470924",
-        "fuente": "Agrofy News",
-        "tipo_fuente": "medio",
-        "source_url": "https://news.agrofy.com.ar/rss.xml",
-        "url": "https://news.agrofy.com.ar/noticia/217337/despues-60-anos-campo-productor-abandono-establecimiento-islas-robos-hacienda",
-        "canonical_url": "https://news.agrofy.com.ar/noticia/217337/despues-60-anos-campo-productor-abandono-establecimiento-islas-robos-hacienda",
-        "titulo": "Después de 60 años en el campo, un productor abandonó su establecimiento en las islas por los robos de hacienda",
-        "titulo_norm": "despues de 60 anos en el campo un productor abandono su establecimiento en las islas por los robos de hacienda",
-        "descripcion": "Francisco Caminos decidió abandonar un campo ubicado en las islas frente a Colonia Teresa, después de sufrir robos de hacienda y el saqueo reiterado de instalaciones; aseguró que es la primera vez en más de 60 años de actividad que debe tomar una decisión de este tipo",
-        "imagen_url": "https://news.agrofystatic.com/portadas/FotoJet_-_2026-12-04T003141.785-pnazf.jpg",
-        "autor": "",
-        "publicado": "2026-12-30T17:33-03:00",
-        "capturado": "2026-12-30T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "69349296bbceba0d",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "c047cd470924",
-          "fuente": "Agrofy News",
-          "tipo_fuente": "medio",
-          "source_url": "https://news.agrofy.com.ar/rss.xml",
-          "url": "https://news.agrofy.com.ar/noticia/217337/despues-60-anos-campo-productor-abandono-establecimiento-islas-robos-hacienda",
-          "canonical_url": "https://news.agrofy.com.ar/noticia/217337/despues-60-anos-campo-productor-abandono-establecimiento-islas-robos-hacienda",
-          "titulo": "Después de 60 años en el campo, un productor abandonó su establecimiento en las islas por los robos de hacienda",
-          "titulo_norm": "despues de 60 anos en el campo un productor abandono su establecimiento en las islas por los robos de hacienda",
-          "descripcion": "Francisco Caminos decidió abandonar un campo ubicado en las islas frente a Colonia Teresa, después de sufrir robos de hacienda y el saqueo reiterado de instalaciones; aseguró que es la primera vez en más de 60 años de actividad que debe tomar una decisión de este tipo",
-          "imagen_url": "https://news.agrofystatic.com/portadas/FotoJet_-_2026-12-04T003141.785-pnazf.jpg",
-          "autor": "",
-          "publicado": "2026-12-30T17:33-03:00",
-          "capturado": "2026-12-30T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "69349296bbceba0d",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 22,
-        "historia_concreta": 18,
-        "cercania_pba": 10,
-        "interes_productores": 14,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 77,
-        "commercial_score": 70,
-        "subtema": "ganaderia",
-        "tema": "robos",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Productor abandona su campo tras 60 años por robos reiterados; indigna y moviliza.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": true,
-        "empresa_agro": false,
-        "aprendido": 9.4
-      },
-      "cuando": "2026-12-30T17:45-03:00"
-    },
-    {
       "id": "8701592cde50",
       "rep": {
         "id": "8701592cde50",
@@ -32179,79 +32298,6 @@
       "cuando": "2026-12-30T14:01-03:00"
     },
     {
-      "id": "cec17687036e",
-      "rep": {
-        "id": "cec17687036e",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/diez-kilos-mas-por-res-equivalen-a-500-mil-animales-mas-daniel-urcia-espera-que-en-2027-siga-aumentando-el-peso-de-la-hacienda-pero-advierte-que-debe-ser-sin-exceso-de-gra/",
-        "canonical_url": "https://bichosdecampo.com/diez-kilos-mas-por-res-equivalen-a-500-mil-animales-mas-daniel-urcia-espera-que-en-2027-siga-aumentando-el-peso-de-la-hacienda-pero-advierte-que-debe-ser-sin-exceso-de-gra",
-        "titulo": "“Diez kilos más por res equivalen a 500 mil animales más”: Daniel Urcía espera que en 2027 siga aumentando el peso de la hacienda, pero advierte que debe ser “sin exceso de grasa”",
-        "titulo_norm": "diez kilos mas por res equivalen a 500 mil animales mas daniel urcia espera que en 2027 siga aumentando el peso de la hacienda pero advierte que debe ser sin exceso de grasa",
-        "descripcion": "El 2027 puede ser otro año de recuperación para la ganadería argentina, aunque eso no necesariamente se traducirá en un salto importante de la cantidad de animales enviados a faena. Eso volvería a complicar las cosas para la industria frigorífica que este año redujo su nivel de actividad, de la mano de una menor oferta […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2021/11/faena-vacuna-1.jpg",
-        "autor": "Nicolas Razzetti",
-        "publicado": "2026-12-30T12:17-03:00",
-        "capturado": "2026-12-30T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "d3b8abb81a1701e5",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "cec17687036e",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/diez-kilos-mas-por-res-equivalen-a-500-mil-animales-mas-daniel-urcia-espera-que-en-2027-siga-aumentando-el-peso-de-la-hacienda-pero-advierte-que-debe-ser-sin-exceso-de-gra/",
-          "canonical_url": "https://bichosdecampo.com/diez-kilos-mas-por-res-equivalen-a-500-mil-animales-mas-daniel-urcia-espera-que-en-2027-siga-aumentando-el-peso-de-la-hacienda-pero-advierte-que-debe-ser-sin-exceso-de-gra",
-          "titulo": "“Diez kilos más por res equivalen a 500 mil animales más”: Daniel Urcía espera que en 2027 siga aumentando el peso de la hacienda, pero advierte que debe ser “sin exceso de grasa”",
-          "titulo_norm": "diez kilos mas por res equivalen a 500 mil animales mas daniel urcia espera que en 2027 siga aumentando el peso de la hacienda pero advierte que debe ser sin exceso de grasa",
-          "descripcion": "El 2027 puede ser otro año de recuperación para la ganadería argentina, aunque eso no necesariamente se traducirá en un salto importante de la cantidad de animales enviados a faena. Eso volvería a complicar las cosas para la industria frigorífica que este año redujo su nivel de actividad, de la mano de una menor oferta […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2021/11/faena-vacuna-1.jpg",
-          "autor": "Nicolas Razzetti",
-          "publicado": "2026-12-30T12:17-03:00",
-          "capturado": "2026-12-30T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "d3b8abb81a1701e5",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 11,
-        "historia_concreta": 10,
-        "cercania_pba": 10,
-        "interes_productores": 13,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 57,
-        "commercial_score": 50,
-        "subtema": "ganaderia",
-        "tema": "hacienda",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Las proyecciones sobre el peso de faena y la ganadería interesan a los productores ganaderos de la zona.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          52,
-          62
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 2.6
-      },
-      "cuando": "2026-12-30T14:01-03:00"
-    },
-    {
       "id": "7da04884b9f1",
       "rep": {
         "id": "7da04884b9f1",
@@ -32386,80 +32432,6 @@
         "suceso": false,
         "empresa_agro": false,
         "aprendido": -7.0
-      },
-      "cuando": "2026-12-30T12:05-03:00"
-    },
-    {
-      "id": "f893caecaf9d",
-      "rep": {
-        "id": "f893caecaf9d",
-        "fuente": "Clarín Rural",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.clarin.com/rss/rural/",
-        "url": "https://www.clarin.com/rural/crecida-rios-lluvias-arrinconan-productores-norte-continuan-evacuando-ganado-economias-regionales-perdidas_0_Bt1MwlOwAA.html",
-        "canonical_url": "https://clarin.com/rural/crecida-rios-lluvias-arrinconan-productores-norte-continuan-evacuando-ganado-economias-regionales-perdidas_0_Bt1MwlOwAA.html",
-        "titulo": "La crecida de los ríos y las lluvias arrinconan a los productores del norte: continúan evacuando al ganado y ya hay economías regionales con pérdidas",
-        "titulo_norm": "la crecida de los rios y las lluvias arrinconan a los productores del norte continuan evacuando al ganado y ya hay economias regionales con perdidas",
-        "descripcion": "Los desbordes del Paraguay, el Paraná y arroyos, sumado a las constantes lluvias, golpean de lleno a la ganadería, obligando al constante traslado de los animales, y a algunas producciones agrícolas locales, como el tabaco.",
-        "imagen_url": "https://www.clarin.com/img/2026/12/29/Ru97HW-sS_1200x630__1.jpg",
-        "autor": "Clarin.com - Home",
-        "publicado": "2026-12-30T06:33-03:00",
-        "capturado": "2026-12-30T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "08e325ca1238a7ad",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "f893caecaf9d",
-          "fuente": "Clarín Rural",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.clarin.com/rss/rural/",
-          "url": "https://www.clarin.com/rural/crecida-rios-lluvias-arrinconan-productores-norte-continuan-evacuando-ganado-economias-regionales-perdidas_0_Bt1MwlOwAA.html",
-          "canonical_url": "https://clarin.com/rural/crecida-rios-lluvias-arrinconan-productores-norte-continuan-evacuando-ganado-economias-regionales-perdidas_0_Bt1MwlOwAA.html",
-          "titulo": "La crecida de los ríos y las lluvias arrinconan a los productores del norte: continúan evacuando al ganado y ya hay economías regionales con pérdidas",
-          "titulo_norm": "la crecida de los rios y las lluvias arrinconan a los productores del norte continuan evacuando al ganado y ya hay economias regionales con perdidas",
-          "descripcion": "Los desbordes del Paraguay, el Paraná y arroyos, sumado a las constantes lluvias, golpean de lleno a la ganadería, obligando al constante traslado de los animales, y a algunas producciones agrícolas locales, como el tabaco.",
-          "imagen_url": "https://www.clarin.com/img/2026/12/29/Ru97HW-sS_1200x630__1.jpg",
-          "autor": "Clarin.com - Home",
-          "publicado": "2026-12-30T06:33-03:00",
-          "capturado": "2026-12-30T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "08e325ca1238a7ad",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 13,
-        "cercania_pba": 2,
-        "interes_productores": 10,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 56,
-        "commercial_score": 50,
-        "subtema": "ganaderia",
-        "tema": "inundaciones",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Las inundaciones y evacuaciones en el norte llaman la atención, aunque geográficamente esté lejos.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          57,
-          54
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 15,
-        "con_video": true
       },
       "cuando": "2026-12-30T12:05-03:00"
     },
@@ -35599,33 +35571,9 @@
       "cuando": "2026-12-29T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-30T20:41:49-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-30T21:42:42-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-22T21:00:00-03:00": {
-      "bloque": "prueba",
-      "items": [
-        {
-          "titular": "Corte Suprema confirma sobreseimiento de Domingo Cavallo por predio rural",
-          "url": "https://www.lanacion.com.ar/economia/campo/la-corte-dejo-firme-el-sobreseimiento-de-domingo-cavallo-por-la-venta-del-predio-a-la-sociedad-rural-nid22122026/",
-          "fuente": "La Nación",
-          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-12-22_2100_prueba/viral.mp4",
-          "duracion": 22.0,
-          "con": "foto",
-          "titulo_original": "La Corte dejó firme el sobreseimiento de Domingo Cavallo por la venta del predio a la Sociedad Rural Argentina",
-          "nivel": 0,
-          "resumen": "El máximo tribunal rechazó una queja del fiscal Raúl Pleé contra el fallo que había anulado las condenas por el paso del tiempo; no se pronunció sobre Carlos Menem porque la acción se extinguió con su muerte",
-          "aprendido": [
-            "aprendido +17 (suceso ×2.17, policial ×1.81)"
-          ]
-        }
-      ],
-      "publicado": {
-        "instagram_prueba": {
-          "id": "18059628677589917"
-        }
-      }
-    },
     "2026-12-22T21:45:00-03:00": {
       "dia": "2026-12-22",
       "bloque": "participa",
@@ -45542,7 +45490,10 @@
     "0f263ed1acfe": "2026-12-30T19:40",
     "f5739fcdbc3a": "2026-12-30T19:40",
     "1a3668ec3939": "2026-12-30T19:40",
-    "44be28c215df": "2026-12-30T19:40"
+    "44be28c215df": "2026-12-30T19:40",
+    "9cafeaa35398": "2026-12-30T21:35",
+    "47b86dff00ed": "2026-12-30T21:35",
+    "4da52b1ac5ce": "2026-12-30T21:35"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
