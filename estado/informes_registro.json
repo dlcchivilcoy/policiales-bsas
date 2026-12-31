@@ -1384,87 +1384,105 @@
       "puntaje": -2,
       "temas": [],
       "motivo": "temas []; fuente 8; 272 días"
+    },
+    "826f709e0d3ac2": {
+      "url": "https://www.iaraf.org/index.php/13-areas-de-estudio/area-fiscal/781-informe-economico-30-12-26",
+      "fuente": "iaraf",
+      "institucion": "IARAF",
+      "titulo": "Informe economico 30 12 26",
+      "fecha": "2026-12-30",
+      "consultado": "2026-12-31",
+      "estado": "en_cola",
+      "hash": "04dfb561557ce28413a5",
+      "pdf": "https://drive.google.com/uc?export=download&id=1-FP5WyrGBGT0hhPdf0dABRQ-vh7QmdLm",
+      "puntaje": 38,
+      "temas": [
+        "bolsillo",
+        "impuestos",
+        "empleo"
+      ],
+      "motivo": "temas ['bolsillo', 'impuestos', 'empleo']; fuente 8; 1 días; tema repetido ['bolsillo', 'empleo']"
     }
   },
   "fuentes": {
     "fada": {
-      "ultima": "2026-12-30T19:30-03:00",
+      "ultima": "2026-12-31T00:44-03:00",
       "ok": false,
       "error": "TooManyRedirects: Exceeded maximum allowed redirects.",
       "items": 1
     },
     "came": {
-      "ultima": "2026-12-30T19:30-03:00",
+      "ultima": "2026-12-31T00:44-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "iaraf": {
-      "ultima": "2026-12-30T19:30-03:00",
+      "ultima": "2026-12-31T00:44-03:00",
       "ok": true,
       "error": "",
-      "items": 4
+      "items": 5
     },
     "ieral": {
-      "ultima": "2026-12-30T19:30-03:00",
+      "ultima": "2026-12-31T00:44-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "coninagro": {
-      "ultima": "2026-12-30T19:30-03:00",
+      "ultima": "2026-12-31T00:44-03:00",
       "ok": true,
       "error": "",
-      "items": 0
+      "items": 3
     },
     "bcr": {
-      "ultima": "2026-12-30T19:30-03:00",
+      "ultima": "2026-12-31T00:44-03:00",
       "ok": true,
       "error": "",
       "items": 4
     },
     "ipcva": {
-      "ultima": "2026-12-30T19:30-03:00",
+      "ultima": "2026-12-31T00:44-03:00",
       "ok": true,
       "error": "",
       "items": 2
     },
     "ocla": {
-      "ultima": "2026-12-30T19:30-03:00",
+      "ultima": "2026-12-31T00:44-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "crea": {
-      "ultima": "2026-12-30T19:30-03:00",
+      "ultima": "2026-12-31T00:44-03:00",
       "ok": true,
       "error": "",
       "items": 4
     },
     "crea_agroseries": {
-      "ultima": "2026-12-30T19:30-03:00",
+      "ultima": "2026-12-31T00:44-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "bcba": {
-      "ultima": "2026-12-30T19:30-03:00",
+      "ultima": "2026-12-31T00:44-03:00",
       "ok": false,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.bolsadecereales.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "ciara": {
-      "ultima": "2026-12-30T19:30-03:00",
+      "ultima": "2026-12-31T00:44-03:00",
       "ok": false,
       "error": "RuntimeError: pendiente: la página se arma con JavaScript: hace falta un navegador"
     },
     "idesa": {
-      "ultima": "2026-12-30T19:30-03:00",
+      "ultima": "2026-12-31T00:44-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "cepa": {
-      "ultima": "2026-12-30T19:30-03:00",
+      "ultima": "2026-12-31T00:44-03:00",
       "ok": true,
       "error": "",
       "items": 15
