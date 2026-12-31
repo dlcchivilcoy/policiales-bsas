@@ -34512,46 +34512,9 @@
       "cuando": "2026-12-30T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-31T18:26:44-03:00",
+  "actualizado": "2026-12-31T19:00:26-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-23T19:00:00-03:00": {
-      "dia": "2026-12-23",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué te cruzaste en la recorrida?",
-          "opciones": [],
-          "publico": "agronomos",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "17921789982490080"
-            },
-            "facebook": {
-              "id": "2364386714362630"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "17921789982490080"
-              },
-              "facebook": {
-                "id": "2364386714362630"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-23T20:20:00-03:00": {
       "bloque": "prueba",
       "items": [],
@@ -37424,6 +37387,43 @@
       "publicado": {
         "instagram": {
           "id": "18115470193932718"
+        }
+      }
+    },
+    "2026-12-31T19:00:00-03:00": {
+      "dia": "2026-12-31",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué maleza da más pelea en los lotes?",
+          "opciones": [],
+          "publico": "agronomos",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18105764744438793"
+            },
+            "facebook": {
+              "id": "30597356763200359"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18105764744438793"
+              },
+              "facebook": {
+                "id": "30597356763200359"
+              }
+            }
+          ]
         }
       }
     }
