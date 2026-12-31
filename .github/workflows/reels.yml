@@ -69,7 +69,8 @@ on:
       origen:
         # cron-job.org manda "cron": es una pasada de horario, no una prueba a mano, y el
         # chequeo del motor (2 min) no tiene sentido repetirlo seis veces por día.
-        description: '"manual" (corrida a mano) o "cron" (la dispara cron-job.org a horario)'
+        # 31/12/2026: "segundo" es el disparo de las 23:45: corre solo si la de las 23:30 no salió (tools/respaldo.py).
+        description: '"manual" (corrida a mano), "cron" (cron-job.org a horario) o "segundo" (el de seguridad de las 23:45)'
         default: "manual"
       trabajos:
         # Para probar uno solo a mano. Las pasadas de horario (cron-job.org y el schedule) no lo
@@ -114,6 +115,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           EVENTO: ${{ github.event_name }}
           CRON: ${{ github.event.schedule }}
+          ORIGEN: ${{ github.event.inputs.origen }}
           REPO: ${{ github.repository }}
         run: python3 tools/respaldo.py
 
@@ -153,10 +155,11 @@ jobs:
         # que trae imageio-ffmpeg: es otro binario y ya pasó que le faltara un filtro. Esto
         # corre el autochequeo del propio bot. ~2 min; en las pasadas automáticas no se
         # repite, alcanza con la primera a mano después de traer una estética nueva.
-        if: github.event_name == 'workflow_dispatch' && github.event.inputs.origen != 'cron'
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.origen != 'cron' && github.event.inputs.origen != 'segundo'
         run: python tools/test_estetica.py
 
       - name: Traer las noticias
+        # 31/12/2026: suma los links que anotó la juntada de las 18 (juntada.yml, scraper/juntada.py).
         # "hoy" es el día calendario argentino. Cada pasada trae SOLO lo del día: no se
         # arrastra nada de ayer, aunque el medio lo haya publicado hace 20 horas.
         # Tarda de 1 a 8 minutos. El 27/09 quedó 3 h 18 min colgado esperando a un medio y
@@ -166,6 +169,7 @@ jobs:
         timeout-minutes: 20
         env:
           PYTHONUNBUFFERED: "1"
+          JUNTADA: ${{ vars.JUNTADA }}
         run: |
           python -m scraper.run --sin-navegador \
             --ventana "${{ github.event.inputs.ventana || 'hoy' }}"

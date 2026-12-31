@@ -1,0 +1,53 @@
+name: Juntada de notas de la zona
+
+# 31/12/2026 (pedido del editor): a las 18 anota las notas policiales del día de los medios de la zona, sin publicar nada
+# y sin IA, para que la corrida de las 23:30 (reels.yml) no pierda las que ya salieron de los listados cortos. Ver
+# scraper/juntada.py.
+#
+# Usa el `schedule:` de GitHub y no cron-job.org: si GitHub la larga una o dos horas tarde, igual llega antes de las 23:30.
+# Si un día no corre, la de las 23:30 trabaja como siempre. JUNTADA=0 (variable del repo) la apaga.
+on:
+  schedule:
+    - cron: "0 21 * * *"      # 18:00 de Argentina
+  workflow_dispatch: {}
+
+concurrency:
+  group: juntada
+  cancel-in-progress: false
+
+permissions:
+  contents: write             # estado/juntada.json
+
+jobs:
+  juntar:
+    if: ${{ format('x{0}', vars.JUNTADA) != 'x0' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Juntar las notas (no publica nada)
+        timeout-minutes: 20
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: python -m scraper.run --sin-navegador --ventana hoy --juntar
+
+      - name: Guardar los links
+        run: |
+          if [ -z "$(git status --porcelain estado/juntada.json)" ]; then
+            echo "No hay notas nuevas para guardar."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python tools/guardar_estado.py --solo juntada.json

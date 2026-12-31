@@ -25,6 +25,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from scraper import fetch
+from scraper import juntada
 from scraper.medios import MEDIOS, LOCALIDADES
 from scraper.keywords import puntuar
 
@@ -340,6 +341,8 @@ def main():
     ap.add_argument("--sin-ia", action="store_true",
                     help="(ya no hace falta: es el comportamiento por defecto)")
     ap.add_argument("--sin-navegador", action="store_true", help="saltea los sitios que necesitan Playwright")
+    ap.add_argument("--juntar", action="store_true",
+                    help="solo anota los links del dia para la corrida de la noche (scraper/juntada.py)")
     ap.add_argument("--limite-ia", type=int, default=400, help="tope de notas a mandar a Claude")
     args = ap.parse_args()
 
@@ -393,8 +396,17 @@ def main():
                   f"{medio['nombre'][:26]:<26} {len(notas):>3} candidatas "
                   f"{'  ' + err[:30] if err else ''}")
 
-    print(f"\n{len(candidatas)} candidatas tras el diccionario "
+    listadas = len(candidatas)
+    print(f"\n{listadas} candidatas tras el diccionario "
           f"({time.time() - t0:.0f}s)")
+    # 31/12/2026: las que se anotaron a las 18 y ya no figuran en ningun listado.
+    if ventana == "hoy" and not args.juntar:
+        juntadas = juntada.sumar(candidatas, _hoy_ar().isoformat())
+        if args.localidad:
+            juntadas = [n for n in juntadas if (n.get("localidad_medio") or "").lower() in pedidas]
+        if juntadas:
+            print(f"{len(juntadas)} mas de la juntada de la tarde que ya no estan en los listados")
+        candidatas += juntadas
     if not candidatas:
         print("Nada para procesar.")
         return 0
@@ -437,6 +449,15 @@ def main():
         print(f"{antes - len(unicas)} notas descartadas al conocerse su fecha real: "
               f"no son {cual}")
 
+    if args.juntar:
+        n = juntada.guardar(unicas, _hoy_ar().isoformat(), _ahora_ar().isoformat(timespec="seconds"))
+        print(f"\n=== Juntada: {len(unicas)} notas de ahora, {n} anotadas del dia, en {time.time() - t0:.0f}s ===")
+        return 0
+    rescatadas = [n for n in unicas if n.get("de_la_juntada")]
+    if rescatadas:
+        print(f"{len(rescatadas)} notas rescatadas de la juntada: "
+              + "; ".join(f"{n['medio']}: {n['titulo'][:60]}" for n in rescatadas[:10]))
+
     # 3) Confirmacion con IA — APAGADA por defecto (ver GUARDA_IA arriba)
     if not args.con_ia:
         print("\nSin clasificador de IA (es el default, y es gratis): la salida es la del "
@@ -477,7 +498,7 @@ def main():
     etiqueta = datetime.now().strftime("%Y-%m-%d_%H%M")
     base = escribir(finales, etiqueta)
 
-    guardar_diagnostico(ventana, diagnostico, len(candidatas), len(finales))
+    guardar_diagnostico(ventana, diagnostico, listadas, len(finales))
 
     print(f"\n=== {len(finales)} notas policiales en {time.time() - t0:.0f}s ===")
     print(f"  {base}.csv\n  {base}.json")

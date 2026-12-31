@@ -18,6 +18,10 @@ Qué decide, para cada trabajo por separado (policiales y nacionales):
 Como el workflow tiene un grupo de concurrencia, el respaldo arranca recién cuando terminó la
 pasada que tenía delante: lo que mira ya está cerrado.
 
+EL SEGUNDO DISPARO (31/12/2026, pedido del editor): el respaldo de GitHub de las 23:30 llega entre las 4 y las 5 y media de
+la mañana, cuando la franja de 00:00 a 02:00 ya pasó. Por eso cron-job.org dispara otra vez a las 23:45 con origen=segundo y
+se decide igual: si la de las 23:30 publicó, no hace nada; si no arrancó o se cortó, corre y llega al turno de las 00:00.
+
 Solo biblioteca estándar (corre con el python3 de la máquina, antes de instalar nada).
 Escribe `policiales=true|false` y `nacionales=true|false` en $GITHUB_OUTPUT.
 """
@@ -36,6 +40,8 @@ PASOS = {
 }
 TERMINADO = ("success", "failure")      # llegó al final (con o sin alguna red fallada)
 MARGEN_ANTES = timedelta(minutes=15)
+SEGUNDO = "segundo"                     # origen del disparo de las 23:45
+CRON_PASADA = "30 2 * * *"              # la pasada que cuida (UTC): el mismo horario que el schedule de reels.yml
 
 
 def horario_del_respaldo(cron: str, ahora: datetime) -> datetime:
@@ -56,9 +62,11 @@ def paso_terminado(jobs: list, trabajo: str, pasos: tuple) -> bool:
     return False
 
 
-def decidir(evento: str, cron: str, ahora: datetime, corridas, jobs_de) -> tuple:
+def decidir(evento: str, cron: str, ahora: datetime, corridas, jobs_de, origen: str = "") -> tuple:
     """({trabajo: correr}, motivo). `corridas(desde)` lista las workflow_dispatch desde esa
     hora; `jobs_de(id)` da los trabajos de una corrida. Se reemplazan en las pruebas."""
+    if evento == "workflow_dispatch" and origen == SEGUNDO:
+        evento, cron = "schedule", CRON_PASADA
     if evento != "schedule":
         return {t: True for t in PASOS}, f"corrida «{evento}»: no es el respaldo, corre"
     try:
@@ -106,7 +114,8 @@ def main():
     def jobs_de(run_id):
         return _api(f"/repos/{repo}/actions/runs/{run_id}/jobs?per_page=50").get("jobs") or []
 
-    flags, motivo = decidir(os.environ.get("EVENTO", ""), os.environ.get("CRON", ""), ahora, corridas, jobs_de)
+    flags, motivo = decidir(os.environ.get("EVENTO", ""), os.environ.get("CRON", ""), ahora, corridas, jobs_de,
+                             os.environ.get("ORIGEN", ""))
     print(motivo)
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
