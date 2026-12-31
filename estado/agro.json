@@ -26883,103 +26883,6 @@
   },
   "elegidas": [
     {
-      "id": "bff26f5bd74c",
-      "cuando": "2026-12-23T14:01-03:00",
-      "titulo_original": "Piedra y viento castigan al campo en el corazón agrícola del país",
-      "descripcion": "",
-      "fuente": "TN Campo",
-      "url": "https://tn.com.ar/campo/2026/12/23/piedra-y-viento-castigan-al-campo-en-el-corazon-agricola-del-pais/",
-      "titular": "Temporal de piedra y vientos de 100 km/h castiga al campo",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 5,
-        "ai_score": 84,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "tormenta y granizo",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Afecta directo a la producción por clima adverso en zona agrícola.",
-        "tema_doc": "clima",
-        "urgente": true,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 2.4
-      },
-      "apta": false,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-23T14:00:00-03:00"
-    },
-    {
-      "id": "4549f45da14e",
-      "cuando": "2026-12-23T14:01-03:00",
-      "titulo_original": "Desarrollan un mapa para anticipar el riesgo de incendios rurales",
-      "descripcion": "A partir de imágenes satelitales y modelos estadísticos, especialistas del INTA Anguil –La Pampa– elaboraron esta herramienta que permite identificar las áreas con mayor vulnerabilidad a los incendios rurales. Además, aporta información estratégica para la prevención y la toma de decisiones. En una ",
-      "fuente": "INTA",
-      "url": "https://intainforma.inta.gob.ar/desarrollan-un-mapa-para-anticipar-el-riesgo-de-incendios-rurales/",
-      "titular": "Crean mapa satelital en La Pampa para prevenir incendios rurales",
-      "volanta": "AgTech",
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 15,
-        "cercania_pba": 10,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 64,
-        "commercial_score": 50,
-        "subtema": "agro",
-        "tema": "incendios rurales",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Desarrollo tecnológico útil para prevención, aunque desarrollado en La Pampa.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": true,
-        "suceso": true,
-        "empresa_agro": false,
-        "aprendido": 2.8
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-23T14:00:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "6eab7f26-b044-4e9a-b02b-545090157b26",
-          "slug": "desarrollan-un-mapa-satelital-para-anticipar-el-riesgo-de-1fbb74",
-          "url": "https://www.diariolacampaña.com.ar/n/desarrollan-un-mapa-satelital-para-anticipar-el-riesgo-de-1fbb74",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18122942654120391",
-          "diapositivas": 5
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_4549f45da14e_portada.jpg"
-    },
-    {
       "id": "9bf67272e381",
       "cuando": "2026-12-23T17:45-03:00",
       "titulo_original": "¿Dónde lloverá y dónde habrá más de 40°C? El pronóstico para Navidad y el comienzo de 2027",
@@ -33849,46 +33752,9 @@
       "cuando": "2026-12-30T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-31T13:21:45-03:00",
+  "actualizado": "2026-12-31T14:01:13-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-23T14:00:00-03:00": {
-      "dia": "2026-12-23",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cuántas horas le metiste al tractor esta semana?",
-          "opciones": [],
-          "publico": "maquinistas",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18289757680293836"
-            },
-            "facebook": {
-              "id": "1689709656171798"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18289757680293836"
-              },
-              "facebook": {
-                "id": "1689709656171798"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-23T16:20:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -36716,6 +36582,43 @@
       "publicado": {
         "instagram": {
           "id": "18596648632072268"
+        }
+      }
+    },
+    "2026-12-31T14:00:00-03:00": {
+      "dia": "2026-12-31",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cuántas horas le metés al turno arriba de la máquina?",
+          "opciones": [],
+          "publico": "maquinistas",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18137868001858726"
+            },
+            "facebook": {
+              "id": "1209416184781545"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18137868001858726"
+              },
+              "facebook": {
+                "id": "1209416184781545"
+              }
+            }
+          ]
         }
       }
     }
