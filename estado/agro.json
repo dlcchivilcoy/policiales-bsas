@@ -32313,33 +32313,9 @@
       "cuando": "2026-12-29T19:40-03:00"
     }
   ],
-  "actualizado": "2026-12-31T07:40:56-03:00",
+  "actualizado": "2026-12-31T08:19:45-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-23T07:55:00-03:00": {
-      "bloque": "prueba",
-      "items": [
-        {
-          "titular": "Lavandas en La Pampa: familia produce flores y aceites en dos hectáreas",
-          "url": "https://www.lanacion.com.ar/revista-jardin/la-familia-que-convirtio-su-fascinacion-por-las-lavandas-en-un-emprendimiento-nid23122026/",
-          "fuente": "La Nación",
-          "reel": "/home/runner/work/policiales-bsas/policiales-bsas/salida_agro/2026-12-23_0755_prueba/viral.mp4",
-          "duracion": 22.0,
-          "con": "foto",
-          "titulo_original": "La familia que convirtió su fascinación por las lavandas en un emprendimiento",
-          "nivel": 1,
-          "resumen": "Dos hermanos y su madre decidieron apostar por un cultivo diferente en el campo familiar. Hoy tienen unas dos hectáreas de lavandas y elaboran productos a partir de sus flores",
-          "aprendido": [
-            "aprendido -2 (granos ×0.70, La Nación ×1.26)"
-          ]
-        }
-      ],
-      "publicado": {
-        "instagram_prueba": {
-          "id": "17924311650466710"
-        }
-      }
-    },
     "2026-12-23T10:50:00-03:00": {
       "bloque": "viral",
       "items": [
@@ -37103,6 +37079,46 @@
         "mercado": "Rosario",
         "unidad": "por tonelada",
         "condicion": "pizarra: entrega inmediata, pago contado, zona Rosario"
+      },
+      "2026-12-30": {
+        "fecha": "2026-12-30",
+        "productos": {
+          "trigo": {
+            "ars": 335550.0,
+            "usd": 207.0,
+            "estimado": false,
+            "direccion": "sube"
+          },
+          "maiz": {
+            "ars": 289350.0,
+            "usd": 178.5,
+            "estimado": false,
+            "direccion": "baja"
+          },
+          "girasol": {
+            "ars": 632190.0,
+            "usd": 390.0,
+            "estimado": false,
+            "direccion": "sube"
+          },
+          "soja": {
+            "ars": 587000.0,
+            "usd": 362.12,
+            "estimado": false,
+            "direccion": "baja"
+          },
+          "sorgo": {
+            "ars": 299880.0,
+            "usd": 185.0,
+            "estimado": true,
+            "direccion": "sube"
+          }
+        },
+        "tc": 1621.0,
+        "fuente": "Cámara Arbitral de Cereales de Rosario",
+        "mercado": "Rosario",
+        "unidad": "por tonelada",
+        "condicion": "pizarra: entrega inmediata, pago contado, zona Rosario"
       }
     },
     "bna": {
@@ -37749,6 +37765,20 @@
           "compra": 1620.0,
           "venta": 1629.0
         }
+      },
+      "2026-12-30": {
+        "fuente": "Banco Nación",
+        "hora": "17:00",
+        "billete": {
+          "fecha": "2026-12-30",
+          "compra": 1605.0,
+          "venta": 1655.0
+        },
+        "divisa": {
+          "fecha": "2026-12-30",
+          "compra": 1621.0,
+          "venta": 1630.0
+        }
       }
     },
     "a3500": {
@@ -37967,6 +37997,10 @@
       "2026-12-29": {
         "fecha": "2026-12-29",
         "valor": 1629.9718
+      },
+      "2026-12-30": {
+        "fecha": "2026-12-30",
+        "valor": 1628.805
       }
     },
     "chicago_soja": {
@@ -38260,7 +38294,11 @@
       },
       "2026-12-30": {
         "fecha": "2026-12-30",
-        "usd_t": 463.7
+        "usd_t": 465.3
+      },
+      "2026-12-31": {
+        "fecha": "2026-12-31",
+        "usd_t": 470.6
       }
     },
     "chicago_maiz": {
@@ -38554,7 +38592,11 @@
       },
       "2026-12-30": {
         "fecha": "2026-12-30",
-        "usd_t": 175.2
+        "usd_t": 174.8
+      },
+      "2026-12-31": {
+        "fecha": "2026-12-31",
+        "usd_t": 174.5
       }
     },
     "chicago_trigo": {
@@ -38848,7 +38890,11 @@
       },
       "2026-12-30": {
         "fecha": "2026-12-30",
-        "usd_t": 202.1
+        "usd_t": 202.5
+      },
+      "2026-12-31": {
+        "fecha": "2026-12-31",
+        "usd_t": 202.0
       }
     }
   },
@@ -40242,6 +40288,33 @@
         },
         "facebook": {
           "id": "1579487777343414"
+        },
+        "colab": {
+          "estado": "pendiente",
+          "detalle": "la invitación todavía no aparece"
+        }
+      }
+    },
+    "2026-12-31T08:15:00-03:00": {
+      "dia": "2026-12-31",
+      "placas": [
+        "portada",
+        "mapa",
+        "clima",
+        "granos",
+        "dolar",
+        "chicago",
+        "cierre"
+      ],
+      "formato": "animado",
+      "gancho": "La soja subió 1,2% en Rosario",
+      "publicado": {
+        "instagram": {
+          "id": "18113364794357433",
+          "formato": "historia"
+        },
+        "facebook": {
+          "id": "1887620645884230"
         },
         "colab": {
           "estado": "pendiente",
