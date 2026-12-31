@@ -50,6 +50,15 @@ def activo() -> bool:
     return (os.environ.get("COLAB_AGRO") or "0").strip().lower() in ("1", "true", "si", "sí", "on")
 
 
+# 31/12/2026: la única colaboración que quedó encendida, el carrusel de Campo de la mañana de @diarioyradio
+# (social_publisher/carruseles_categoria.py). Se reconoce por cómo arranca su texto. COLAB_AGRO_P6=0 la apaga.
+CARRUSEL_P6 = "📰 CAMPO ·"
+
+
+def p6_activo() -> bool:
+    return (os.environ.get("COLAB_AGRO_P6") or "1").strip().lower() not in ("0", "no", "false", "off")
+
+
 def _norm(texto: str) -> str:
     t = unicodedata.normalize("NFD", (texto or "").lower())
     return "".join(c for c in t if unicodedata.category(c) != "Mn")
@@ -146,7 +155,7 @@ def aceptar_pendientes(log=print) -> int:
     """Barrido (corrida de agro): acepta las invitaciones a colaborar que mandó @diarioyradio. Las de
     OTRAS cuentas no se tocan (en la cuenta quedan invitaciones viejas de cuando era @radiodelcentro).
     Devuelve cuántas aceptó; nunca lanza."""
-    if not activo():
+    if not (activo() or p6_activo()):
         return 0
     from reels import publicador as PB
     uid, tok = _agro()
@@ -161,6 +170,8 @@ def aceptar_pendientes(log=print) -> int:
         for inv in (r.json() or {}).get("data") or []:
             if (inv.get("media_owner_username") or "").lower() != CUENTA_DIARIO:
                 continue
+            if not activo() and not (inv.get("caption") or "").strip().startswith(CARRUSEL_P6):
+                continue                                  # con las colabs apagadas, solo el carrusel de Campo
             a = PB._pedir("POST", f"{PB.GRAPH}/{uid}/collaboration_invites", tok,
                           data={"media_id": str(inv.get("media_id")), "accept": "true"})
             if a.status_code < 400:

@@ -113,6 +113,18 @@ try:
     n = CA.aceptar_pendientes(log=lambda *_: None)
     aceptadas = [d["media_id"] for m, _u, d in pedidos if m == "POST"]
     chequear("barrido: acepta la de @diarioyradio y NO la de otras cuentas", n == 1 and aceptadas == ["M1"])
+    # 31/12/2026: con las colabs apagadas solo se acepta el carrusel de Campo de la mañana (la p6).
+    os.environ["COLAB_AGRO"] = "0"
+    INVITACIONES.append({"media_id": "M6", "media_owner_username": "diarioyradio", "caption": "📰 CAMPO · Lunes 4 de enero"})
+    INVITACIONES.append({"media_id": "M7", "media_owner_username": "otracuenta", "caption": "📰 CAMPO · Lunes 4 de enero"})
+    pedidos.clear()
+    n = CA.aceptar_pendientes(log=lambda *_: None)
+    chequear("barrido con las colabs apagadas: solo el carrusel de Campo de @diarioyradio",
+             n == 1 and [d["media_id"] for m, _u, d in pedidos if m == "POST"] == ["M6"])
+    os.environ["COLAB_AGRO_P6"] = "0"
+    chequear("COLAB_AGRO_P6=0 también la apaga", CA.aceptar_pendientes(log=lambda *_: None) == 0)
+    os.environ.pop("COLAB_AGRO_P6")
+    os.environ["COLAB_AGRO"] = "1"
     CA._agro = lambda: ("", "")
     chequear("sin claves de agro: no rompe, queda para el barrido",
              CA.aceptar("M1", log=lambda *_: None) == "sin credenciales")
