@@ -31,6 +31,9 @@ min; meta_short arma título, descripción y etiquetas para el buscador); los de
 (NAC_PRUEBA_FB_NOCHE), y la corrida de las 20 suma 3 policiales virales más, TN primero, solo para YouTube y Facebook
 (NAC_PRUEBA_NOCHE_EXTRA). El video va sin la placa de cierre del medio (reels/placa_medio.py).
 
+31/12/2026: APAGADAS las corridas de las 16 y de las 20: la reemplaza una sola, a las 20, que publica los 11 de 21:00 a
+02:00, uno cada 30 minutos (nacionales/noche.py). NAC_PRUEBA_NOCHE_UNICA=0 vuelve a lo de acá.
+
 `python -m nacionales.prueba --grupo virales|policiales|tarde [--publicar]`. NAC_PRUEBA_CUANTOS (5),
 NAC_PRUEBA_PASO_MIN (25), NAC_PRUEBA_VIRALES_HORA (18:00), NAC_PRUEBA_POLICIALES_HORA (20:00).
 """
@@ -320,7 +323,7 @@ GANCHOS = (
 )
 
 
-def candidatas_policiales(ahora: datetime, notas=None) -> tuple:
+def candidatas_policiales(ahora: datetime, notas=None, horas: int = HORAS_POLICIALES) -> tuple:
     """([candidatas, de más a menos puntos], avisos): una por hecho (el mismo hecho en TN y en Infobae es UNA,
     y más fuerte), tomada del portal que más seguido trae video."""
     avisos = []
@@ -328,7 +331,7 @@ def candidatas_policiales(ahora: datetime, notas=None) -> tuple:
         notas, fallas, _ = PO.bajar(FUENTES_POLICIALES)
         avisos += [f"policiales {f}" for f in fallas]
     ts = ahora.timestamp()
-    recientes = [n for n in notas if n.get("titulo") and ts - (n.get("fecha") or 0) <= HORAS_POLICIALES * 3600]
+    recientes = [n for n in notas if n.get("titulo") and ts - (n.get("fecha") or 0) <= horas * 3600]
     salida = []
     for grupo in F.agrupar(recientes):
         if all(PO.fuente_de(x) in SIN_VIDEO for x in grupo):
@@ -474,12 +477,12 @@ def meta_short(pieza: dict, publicar_en: datetime | None = None) -> dict:
             "status": status}
 
 
-def publicar_short(pieza: dict, ahora: datetime, orden: int, subir=None) -> dict:
-    """El reel como Short de YouTube, programado para la noche. Respeta el tope de Shorts del día."""
+def publicar_short(pieza: dict, ahora: datetime, orden: int, subir=None, ya: bool = False) -> dict:
+    """El reel como Short de YouTube, programado para la noche (`ya`: en el momento). Respeta el tope del día."""
     largo = PUB.largo_para_short(pieza)
     if largo:
         return {"estado": "omitida", "detalle": largo}
-    cuando = hora_short(ahora, orden)
+    cuando = None if ya else hora_short(ahora, orden)
     meta = meta_short(pieza, cuando)
     res = PA._resultado(subir or PUB.publicar_youtube, pieza, Path(pieza["video"]["archivo"]), meta)
     res["titulo"] = meta["snippet"]["title"]
@@ -584,9 +587,10 @@ def orden_noche(cola: list) -> list:
                                        -(c.get("puntos") or 0)))
 
 
-def _siguiente(cola: list, contadas: list, leer, carpeta, redactar, mem, publicar, ahora, informe, cuenta) -> tuple:
+def _siguiente(cola: list, contadas: list, leer, carpeta, redactar, mem, publicar, ahora, informe, cuenta,
+               intentos_max: int = INTENTOS_MAX) -> tuple:
     """(pieza armada, candidata) de la próxima nota de la cola que trae su video y pasa los controles, o (None, None)."""
-    while cola and cuenta[0] < INTENTOS_MAX:
+    while cola and cuenta[0] < intentos_max:
         c = cola.pop(0)
         cuenta[0] += 1
         if F.ya_contado(c, contadas):
@@ -802,11 +806,22 @@ def main():
     ap = argparse.ArgumentParser(description="Corrida propia de reels de prueba en Instagram")
     ap.add_argument("--grupo", choices=sorted(GRUPOS), required=True)
     ap.add_argument("--publicar", action="store_true")
+    ap.add_argument("--parte", type=int, choices=(1, 2), default=1)
     a = ap.parse_args()
     import entorno
     entorno.cargar()
     entorno.consola_utf8()
-    inf = corrida(a.grupo, a.publicar)
+    # 31/12/2026: una sola corrida, la de las 20, con los 11 reels de 21:00 a 02:00 (nacionales/noche.py).
+    from nacionales import noche as NOCHE
+    if NOCHE.activa() and a.grupo == "tarde":
+        print("La corrida de la tarde está apagada: los reels de prueba salen todos de 21:00 a 02:00.")
+        return
+    if NOCHE.activa() and a.grupo == "policiales":
+        inf = NOCHE.corrida(a.parte, a.publicar)
+    elif a.parte == 2:
+        return                                       # las corridas de antes no tienen segunda parte
+    else:
+        inf = corrida(a.grupo, a.publicar)
     print(resumen(inf))
 
 

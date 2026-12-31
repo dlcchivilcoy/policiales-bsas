@@ -11,6 +11,10 @@ name: Noticias nacionales
 #
 #   15:35 / 19:45  (25/11/2026: los virales de las 17:35 se apagaron y a las 15:35 sale la corrida «tarde»: 3
 #          policiales nacionales con video a las 16:00, 16:25 y 16:50; respaldo de GitHub a las 15:50.)
+#   20:00  REELS DE PRUEBA (31/12/2026, nacionales/noche.py): UNA corrida que busca y arma a las 20 y publica los 11 de
+#          21:00 a 02:00, uno cada 30 minutos. Va en dos partes seguidas (GitHub corta un trabajo a las 6 horas).
+#          cron-job.org con «prueba_policiales»; respaldo de GitHub a las 20:20. Reemplaza a las dos de acá abajo,
+#          que vuelven con la variable NAC_PRUEBA_NOCHE_UNICA=0 y sus horarios.
 #   17:35 / 19:45  CORRIDAS PROPIAS DE REELS DE PRUEBA (14/11/2026, nacionales/prueba.py): 5 virales con el video
 #          de la nota a las 18:00, 18:25, 18:50, 19:15 y 19:40 (la de las 17:35) y 5 policiales nacionales con video a
 #          las 20:00, 20:25, 20:50, 21:15 y 21:40 (la de las 19:45). Cada corrida busca, arma y espera sus turnos.
@@ -32,9 +36,8 @@ name: Noticias nacionales
 on:
   schedule:                 # GitHub usa UTC; Argentina es UTC-3 todo el año
     - cron: "20 10 * * *"   # 07:20 Argentina (respaldo de la de las 7, solo web)
-    - cron: "50 18 * * *"   # 15:50 Argentina: respaldo de la corrida de reels de prueba de la tarde (25/11/2026)
     # (17:50 Argentina —«50 20 * * *», respaldo de los virales de prueba— se sacó el 25/11/2026: virales apagados)
-    - cron: "55 22 * * *"   # 19:55 Argentina: respaldo de la de policiales
+    - cron: "20 23 * * *"   # 20:20 Argentina: respaldo de la de reels de prueba (31/12/2026: antes 19:55 y 15:50)
     # (22:20 Argentina —«20 1 * * *», respaldo del carrusel de las 22— la sacó el editor el 25/10/2026: carrusel apagado)
   workflow_dispatch:
     inputs:
@@ -60,6 +63,12 @@ permissions:
 jobs:
   nacionales:
     runs-on: ubuntu-latest
+    # 31/12/2026: la de reels de prueba va de 20:00 a 02:00 en dos partes, una detrás de la otra; el resto, en una.
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        parte: ${{ fromJSON((github.event.inputs.modo == 'prueba_policiales' || github.event.schedule == '20 23 * * *') && '[1, 2]' || '[1]') }}
     # La más larga: la de las 4, hasta 40 notas para la web (≈ 1 h); holgura de sobra.
     timeout-minutes: 330
     steps:
@@ -111,6 +120,9 @@ jobs:
           NAC_PRUEBA_FB: ${{ vars.NAC_PRUEBA_FB }}
           NAC_PRUEBA_PASO_MIN: ${{ vars.NAC_PRUEBA_PASO_MIN }}
           NAC_PRUEBA_TOTAL: ${{ vars.NAC_PRUEBA_TOTAL }}
+          NAC_PRUEBA_NOCHE_UNICA: ${{ vars.NAC_PRUEBA_NOCHE_UNICA }}
+          NOCHE_PRUEBA_HORA: ${{ vars.NOCHE_PRUEBA_HORA }}
+          NOCHE_PRUEBA_PASO: ${{ vars.NOCHE_PRUEBA_PASO }}
           NAC_PRUEBA_VIRALES_HORA: ${{ vars.NAC_PRUEBA_VIRALES_HORA }}
           NAC_PRUEBA_POLICIALES_HORA: ${{ vars.NAC_PRUEBA_POLICIALES_HORA }}
           NAC_PRUEBA_TARDE_HORA: ${{ vars.NAC_PRUEBA_TARDE_HORA }}
@@ -146,6 +158,7 @@ jobs:
           HIST_CORRESPONSALES: ${{ vars.HIST_CORRESPONSALES }}
           HIST_CORRESPONSALES_REEL: ${{ vars.HIST_CORRESPONSALES_REEL }}
           CRON_GH: ${{ github.event.schedule }}
+          PARTE: ${{ matrix.parte }}
           NACIONALES_VAR: ${{ vars.NACIONALES }}
         run: |
           set -o pipefail      # sin esto, el `| tee` se come la falla y la corrida no avisa
@@ -158,10 +171,10 @@ jobs:
           # Las corridas propias de reels de prueba (14/11/2026): cron-job.org a las 17:35 y 19:45, respaldos 17:50 y 19:55.
           GRUPO=""
           if [ "$MODO_INPUT" = "prueba_virales" ]; then GRUPO="virales"; fi
-          if [ "$MODO_INPUT" = "prueba_tarde" ] || [ "$CRON_GH" = "50 18 * * *" ]; then GRUPO="tarde"; fi
-          if [ "$MODO_INPUT" = "prueba_policiales" ] || [ "$CRON_GH" = "55 22 * * *" ]; then GRUPO="policiales"; fi
+          if [ "$MODO_INPUT" = "prueba_tarde" ]; then GRUPO="tarde"; fi
+          if [ "$MODO_INPUT" = "prueba_policiales" ] || [ "$CRON_GH" = "20 23 * * *" ]; then GRUPO="policiales"; fi
           if [ -n "$GRUPO" ]; then
-            PARGS="--grupo $GRUPO"
+            PARGS="--grupo $GRUPO --parte ${PARTE:-1}"
             if { [ "$PUBLICAR_VAR" = "1" ] || [ "$PUBLICAR_INPUT" = "si" ]; } && [ "$NACIONALES_VAR" != "0" ]; then
               PARGS="$PARGS --publicar"
             fi
@@ -183,7 +196,7 @@ jobs:
         uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: nacionales-${{ github.run_number }}
+          name: nacionales-${{ github.run_number }}-${{ matrix.parte }}
           path: |
             salida_nacionales/**/*.mp4
             salida_nacionales/**/*.jpg

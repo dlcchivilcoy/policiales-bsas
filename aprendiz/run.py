@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import math
+import os
 import statistics
 import sys
 from datetime import datetime, timedelta
@@ -115,7 +116,11 @@ def informe(base: dict, modelos: dict, ahora: datetime) -> tuple[str, str]:
         L += [f"- ~{s:.0f} — {f['titular']} ({f['medio']})" for f, s in mejores] + [""]
     hoy = ahora.date()
     plan = []
-    for grupo, n in (("tarde", 3), ("policiales", 2)):
+    # 31/12/2026: los de Instagram salen a hora fija (nacionales/noche.py; no se importa: acá no están sus librerías).
+    fija = (os.environ.get("NAC_PRUEBA_NOCHE_UNICA") or "1").strip() != "0"
+    if fija:
+        plan.append("Instagram: 11 reels a hora fija, de 21:00 a 02:00, uno cada 30 minutos; el sistema elige cuáles")
+    for grupo, n in () if fija else (("tarde", 3), ("policiales", 2)):
         hs = DE.horas_ig(grupo, datetime.combine(hoy, datetime.min.time(), R.TZ_AR), n, 25)
         if hs:
             plan.append(f"{grupo}: {', '.join(h.strftime('%H:%M') for h in hs)}")
