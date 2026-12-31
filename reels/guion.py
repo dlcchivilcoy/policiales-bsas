@@ -24,6 +24,7 @@ import os
 import re
 import unicodedata
 
+from reels import dia as DIA
 from reels import geografia as GEO
 from scraper.localidades import NOMBRES, nombre as nombre_localidad
 
@@ -556,6 +557,7 @@ def guion_ia(nota: dict, preferir: str = "") -> dict:
         f"Texto: {texto}"
         + (f"\nTexto completo de la nota (al final puede traer restos de otras notas de la página: "
            f"usá solo lo de este hecho): {completo}" if completo else "")
+        + DIA.pedido(nota)
     )
     texto = f"{texto} {completo}"                 # contra esto se mide la copia
     try:
@@ -658,6 +660,8 @@ def _salida_ia(datos: dict, detalle: str, nota: dict) -> dict:
                                           if _norm_frase(f) != _norm_frase(salida["bajada"])]
     salida["nota_web"] = "\n\n".join(parrafos)
     salida["laminas"] = laminas_ia(datos)
+    salida = DIA.aplicar(salida, nota)          # se lee al otro día: «este martes» y no «hoy» (31/12/2026)
+    salida["titular"] = _acortar(salida["titular"], MAX_TITULAR)
     return salida
 
 
@@ -1123,7 +1127,7 @@ def generar(nota: dict, usar_ia: bool = True, preferir: str = "", sitio: str = "
     loc, aviso = localidad_de_la_nota(nota)
     nota = dict(nota, localidad=loc)
 
-    g = guion_ia(nota, preferir) if usar_ia else guion_simple(nota)
+    g = DIA.aplicar(guion_ia(nota, preferir) if usar_ia else guion_simple(nota), nota)
     leido = _lugar_leido(g, nota)
     if leido:
         g["volanta"] = _volanta_con_lugar(g.get("volanta") or "", leido, loc)

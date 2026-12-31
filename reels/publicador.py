@@ -56,6 +56,7 @@ from reels import colab_agro as CA
 from reels import cupo as CUPO
 from reels import distribuidor as DIST
 from reels import entidades
+from reels import escala as ESC
 from reels import geografia as GEO
 from reels import frescura as FR
 from reels import fuente as FUENTE
@@ -1932,7 +1933,8 @@ MARGEN_PASADA_MIN = 10       # la última sale al menos 10 minutos antes de la p
 # 18:30 + 3 h = 21:30 (el último turno es a las 21:00). Con pasadas cada 3 h o menos no cambia nada.
 # 01/11/2026: con 6 reels el último va a las 21:30 → la pasada cierra a las 22:00 (18:30 + 3 h 30).
 # 18/11/2026: corrida a las 22:30, 6 cada 15 min de 23:00 a 00:15 → cierra a las 00:30 (22:30 + 2 h).
-VENTANA_PASADA_MIN = 120
+# 31/12/2026: corrida a las 23:30, 5 cada 30 min de 00:00 a 02:00 → cierra a las 02:15 (23:30 + 2 h 45).
+VENTANA_PASADA_MIN = 165
 
 
 def cierre_de_la_pasada(ahora_ar: datetime = None) -> datetime:
@@ -1988,6 +1990,18 @@ def localidad_de(p: dict) -> str:
     return ((p.get("geo") or {}).get("nombre") or p.get("localidad_hecho") or p.get("localidad") or "").strip().lower()
 
 
+# 31/12/2026 («que cada carrusel sea de un lugar distinto»): primero, uno por lugar. Si esa noche hay menos lugares que
+# turnos (pasa casi siempre), se completa con un SEGUNDO hecho de un lugar ya usado y no más. POL_POR_LUGAR=1: solo uno.
+POR_LUGAR_DEFAULT = 2
+
+
+def por_lugar() -> int:
+    try:
+        return max(1, int(os.environ.get("POL_POR_LUGAR") or POR_LUGAR_DEFAULT))
+    except ValueError:
+        return POR_LUGAR_DEFAULT
+
+
 def solo_las_que_entran(listas: list, ledger: dict, n: int, preferidas: set,
                         reservadas: frozenset = frozenset()) -> tuple:
     """(las `n` piezas de la pasada, salteadas).
@@ -2000,19 +2014,31 @@ def solo_las_que_entran(listas: list, ledger: dict, n: int, preferidas: set,
     - primera vuelta: la MEJOR de cada localidad, de a una por localidad;
     - segunda vuelta, solo si sobran lugares: la siguiente mejor de una localidad ya usada (otra noticia: el
       mismo hecho contado dos veces ya lo frenaron el relevamiento y la memoria).
-    Las que entran salen en el orden de la pasada (la más nueva primero). Una pieza que ya salió en todas
+    31/12/2026: con la ESCALA (reels/escala.py) manda la subcategoría del hecho —en la elección y en el orden de
+    salida, del asesinato al robo—, y no hay más de por_lugar() hechos de un mismo lugar ni dos seguidos si queda otro.
+    Con POL_ESCALA=0 salen en el orden de la pasada (la más nueva primero). Una pieza que ya salió en todas
     sus redes no ocupa lugar, y una que esta misma pasada ya había reservado (corrida repetida) entra sin
     ocupar uno nuevo y cuenta su localidad como usada."""
     def falta(p):
         return _falta(p, ledger)
     ya = [(i, p) for i, (p, _m) in enumerate(listas) if falta(p) and _clave(p) in reservadas]
     pendientes = [(i, p) for i, (p, _m) in enumerate(listas) if falta(p) and _clave(p) not in reservadas]
+    escala = ESC.activa()
     rango = sorted(pendientes, key=lambda x: (_clave(x[1]) in preferidas,
+                                              ESC.puntos(ESC.de_pieza(x[1])) if escala else 0,
                                               nivel_video(x[1]),
                                               x[1].get("viral") or 5,
                                               (x[1].get("geo") or {}).get("proximidad") or 0,
                                               -x[0]), reverse=True)
     usadas = {localidad_de(p) for _i, p in ya}
+    cuenta = {}                                            # hechos por lugar en la pasada
+    for _i, p in ya:
+        cuenta[localidad_de(p)] = cuenta.get(localidad_de(p), 0) + 1
+    # Los de esta pasada que ya salieron en todas sus redes (corrida repetida) también ocupan su lugar.
+    for p, _m in listas:
+        if not falta(p) and _clave(p) in reservadas:
+            usadas.add(localidad_de(p))
+            cuenta[localidad_de(p)] = cuenta.get(localidad_de(p), 0) + 1
     elegidas = []
     for i, p in rango:                                     # primera vuelta: una por localidad
         if len(elegidas) >= max(0, n):
@@ -2021,12 +2047,16 @@ def solo_las_que_entran(listas: list, ledger: dict, n: int, preferidas: set,
         if loc and loc in usadas:
             continue
         usadas.add(loc)
+        cuenta[loc] = cuenta.get(loc, 0) + 1
         elegidas.append(i)
-    for i, _p in rango:                                    # segunda vuelta: completar con otra noticia
+    for i, p in rango:                                     # segunda vuelta: completar con otra noticia
         if len(elegidas) >= max(0, n):
             break
-        if i not in elegidas:
-            elegidas.append(i)
+        loc = localidad_de(p)
+        if i in elegidas or (escala and loc and cuenta.get(loc, 0) >= por_lugar()):
+            continue
+        cuenta[loc] = cuenta.get(loc, 0) + 1
+        elegidas.append(i)
     entran = {i for i, _p in ya} | set(elegidas)
     quedan, salteadas = [], []
     for i, (p, m) in enumerate(listas):
@@ -2036,7 +2066,15 @@ def solo_las_que_entran(listas: list, ledger: dict, n: int, preferidas: set,
             salteadas.append({"orden": p.get("orden"), "titular": (p.get("guion") or {}).get("titular"),
                               "motivo": f"no entra en la pasada: como mucho {CUPO.maximo()} hechos "
                                         f"policiales por pasada, un reel cada {MINUTOS_ENTRE_POSTEOS} "
-                                        f"minutos ({max(0, n)} lugares libres)"})
+                                        f"minutos ({max(0, n)} lugares libres)"
+                                        + (f" y {por_lugar()} por lugar" if escala else "")})
+    if escala:
+        puesto = {i: k for k, (i, _p) in enumerate(rango)}
+        indice = {id(p): i for i, (p, _m) in enumerate(listas)}
+        salen = sorted([x for x in quedan if falta(x[0])], key=lambda x: (
+            -ESC.puntos(ESC.de_pieza(x[0])), puesto.get(indice[id(x[0])], -1)))
+        salen = ESC.en_orden([(0, x) for x in salen], lambda x: localidad_de(x[0]))
+        quedan = [x for x in quedan if not falta(x[0])] + salen
     return quedan, salteadas
 
 
@@ -2365,7 +2403,7 @@ def publicar_lote(carpeta: Path, redes=REDES, publicar: bool = False) -> dict:
     for p, _ in listas:
         geo = p.get("geo") or {}
         print(f"    · {geo.get('nombre') or p.get('localidad_hecho')}: {geo.get('distancia_km')} km "
-              f"({geo.get('precision') or 's/d'}), viral {p.get('viral') or 5} — "
+              f"({geo.get('precision') or 's/d'}), {ESC.NOMBRES[ESC.de_pieza(p)]}, viral {p.get('viral') or 5} — "
               f"{(p.get('guion') or {}).get('titular')}")
     # Lo que ya está en el canal de YouTube, para no repetir hechos (ver _ya_en_youtube).
     yt_recientes = []

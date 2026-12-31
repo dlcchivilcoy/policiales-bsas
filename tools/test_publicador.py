@@ -24,6 +24,9 @@ os.environ["POL_PARTIDOS"] = "todos"
 os.environ["POL_IG_PRUEBA"] = "0"
 sys.stdout.reconfigure(encoding="utf-8")      # la consola de Windows es cp1252
 import httpx
+# 31/12/2026: acá se prueba la mecánica con el orden y el cupo de antes; la escala y la franja de 00 a 02, en test_escala.py.
+os.environ["POL_ESCALA"] = "0"
+os.environ["MAX_POLICE_REELS_PER_PASS"] = "6"
 from reels import publicador as PUB
 
 # Las pruebas de la fila y del cupo usan la grilla completa de pasadas de antes (09:05 a 23:35): prueban
@@ -1658,9 +1661,9 @@ import importlib.util as _ilu  # noqa: E402
 _spec = _ilu.spec_from_file_location("_cupo_real", Path(_CUPO.__file__))
 _cupo_real = _ilu.module_from_spec(_spec)
 _spec.loader.exec_module(_cupo_real)
-chequear("policiales: UNA corrida a las 22:30 todos los días, máximo 6 (23:00 a 00:15, 18/11/2026)",
-         _cupo_real.PASADAS_AR == ((22, 30),) and _cupo_real.PASADAS_FINDE == ()
-         and _cupo_real.del_dia(datetime(2026, 10, 24)) == ((22, 30),) and _cupo_real.MAX_DEFAULT == 6)
+chequear("policiales: UNA corrida a las 23:30 todos los días, máximo 5 (00:00 a 02:00, 31/12/2026)",
+         _cupo_real.PASADAS_AR == ((23, 30),) and _cupo_real.PASADAS_FINDE == ()
+         and _cupo_real.del_dia(datetime(2026, 10, 24)) == ((23, 30),) and _cupo_real.MAX_DEFAULT == 5)
 _sin_video = {"url_original": "https://a/1", "viral": 9, "orden": 1, "guion": {"titular": "Sin video"}}
 _con_video = {"url_original": "https://a/2", "viral": 6, "orden": 2, "tenia_video": True, "guion": {"titular": "Con video"}}
 _entran, _fuera = PUB.solo_las_que_entran([(_sin_video, "a.mp4"), (_con_video, "b.mp4")], {}, 1, set())
@@ -1754,17 +1757,17 @@ with _tfc.TemporaryDirectory() as _tc:
 from datetime import timezone as _tzc  # noqa: E402
 _tz = _tzc(timedelta(hours=-3))
 _PA0 = PUB.PASADAS_AR
-PUB.PASADAS_AR = ((22, 30),)
-_CUPO.PASADAS_AR = ((22, 30),)
+PUB.PASADAS_AR = ((23, 30),)
+_CUPO.PASADAS_AR = ((23, 30),)
 PUB.MINUTOS_ENTRE_POSTEOS, PUB.VENTANA_PASADA_MIN = _MIN_REAL, _VENTANA_REAL
 try:
-    _c = PUB.cierre_de_la_pasada(datetime(2026, 10, 24, 22, 36, tzinfo=_tz))
-    chequear("policiales: la pasada de las 22:30 cierra a las 00:30 (18/11/2026), no la noche siguiente",
-             (_c.day, _c.hour, _c.minute) == (25, 0, 30))
+    _c = PUB.cierre_de_la_pasada(datetime(2026, 10, 24, 23, 36, tzinfo=_tz))
+    chequear("policiales: la pasada de las 23:30 cierra a las 02:15 (31/12/2026), no la noche siguiente",
+             (_c.day, _c.hour, _c.minute) == (25, 2, 15))
     _max0 = os.environ.get("MAX_POLICE_REELS_PER_PASS")
     os.environ.pop("MAX_POLICE_REELS_PER_PASS", None)
-    chequear("policiales: entran los 6 (23:00 a 00:15, cada 15 min)",
-             PUB.lugares_en_la_pasada(datetime(2026, 10, 24, 22, 36, tzinfo=_tz)) == 6)
+    chequear("policiales: entran los 5 (00:00 a 02:00, cada 30 min)",
+             PUB.lugares_en_la_pasada(datetime(2026, 10, 24, 23, 36, tzinfo=_tz)) == 5)
     if _max0 is None:
         os.environ.pop("MAX_POLICE_REELS_PER_PASS")
     else:

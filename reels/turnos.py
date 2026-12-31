@@ -32,10 +32,13 @@ TZ_AR = timezone(timedelta(hours=-3))
 # 20/10/2026: policiales comparte horario con nacionales (finde) y la de las 22 se cruza con la de las 21 de
 # nacionales; nacionales sale a los :15 y :45, así que policiales va a los :30 y :00 — uno cada 30 minutos,
 # el primero a los 30 minutos de la pasada, seguidos (ya no comparten fila: se intercalan por la hora).
-MINUTOS = 15                   # entre un posteo y el siguiente (18/11/2026: 15, los 6 entre 23:00 y 00:15)
+MINUTOS = 30                   # entre un posteo y el siguiente (31/12/2026: 30, los 5 entre 00:00 y 02:00; antes 15)
 DEMORA_PRIMERO = 30            # el primer turno, a los 30 minutos del horario de la pasada
 SEPARACION = 1                 # turnos entre dos policiales (2 = nunca dos seguidos, la fila vieja)
 POR_PASADA = 12                # turnos por pasada, como mucho
+# 31/12/2026: el último turno de policiales, a las 02:00 (corrida 23:30 + 2 h 30). Si la corrida arranca tarde salen menos,
+# no de madrugada.
+VENTANA_POLICIALES_MIN = 150
 TOLERANCIA_ATRASO = timedelta(minutes=3)   # un turno que empezó hace menos que esto todavía se usa
 API = "https://api.github.com"
 PREFIJO = "turnos"
@@ -223,7 +226,8 @@ def plan_policiales(fila: Fila, n: int, ahora: datetime) -> list:
     seguidos (ni pegados a uno policial que ya estaba). [(turno, hora)], sin tomarlos."""
     if n <= 0:
         return []
-    disponibles = libres(fila, ahora)
+    tope = inicio(fila.pid) + timedelta(minutes=VENTANA_POLICIALES_MIN)
+    disponibles = [(k, t) for k, t in libres(fila, ahora) if t <= tope]
     if not disponibles:
         return []
     ya = _policiales(fila.ocupados())

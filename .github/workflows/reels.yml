@@ -54,7 +54,7 @@ on:
     # (12:05 y 15:05 Argentina —«5 15» y «5 18»— las sacó el editor el 19/10/2026)
     # (18:05 y 23:35 Argentina —«5 21» y «35 2»— el editor las cambió el 20/10/2026 por estas:)
     # (lun-vie 20 y 22, sáb-dom 10, 14, 18 y 21: el editor las cambió el 24/10/2026 por estas, todos los días)
-    - cron: "30 1 * * *"    # 22:30 Argentina (18/11/2026; antes 18:30). Mismo horario que la corrida: tools/respaldo.py busca desde ahí
+    - cron: "30 2 * * *"    # 23:30 Argentina (31/12/2026: 5 carruseles de 00:00 a 02:00; antes 22:30). Mismo horario que la corrida: tools/respaldo.py busca desde ahí
   workflow_dispatch:
     inputs:
       cuantos:
@@ -179,6 +179,8 @@ jobs:
           GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
           GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
           VIDEO_CONTROL: ${{ vars.VIDEO_CONTROL }}   # 0 apaga el control de que el video sea de la nota (14/11/2026)
+          POL_DIA_NOMBRE: ${{ vars.POL_DIA_NOMBRE }}   # 0 = deja los «hoy» y las alertas del día (31/12/2026, reels/dia.py)
+          POL_ESCALA: ${{ vars.POL_ESCALA }}   # 0 apaga la escala de importancia (31/12/2026, reels/escala.py)
           POL_MEDIO_DOMINANTE: ${{ vars.POL_MEDIO_DOMINANTE }}   # 0 apaga el reparto entre medios de una ciudad (21/12/2026)
           # Respaldo pago, solo si se agotaron todas las gratis. Puede quedar vacío.
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -246,6 +248,8 @@ jobs:
           POL_FB_FOTO: ${{ vars.POL_FB_FOTO }}
           # La fila de 15 minutos con nacionales (18/10/2026). FILA_15=0 la apaga.
           FILA_15: ${{ vars.FILA_15 }}
+          POL_ESCALA: ${{ vars.POL_ESCALA }}         # 0 = el orden de antes (la más nueva primero)
+          POL_POR_LUGAR: ${{ vars.POL_POR_LUGAR }}   # hechos por lugar y por noche: 2; con 1, nunca se repite lugar
           # La nota de la web (reels/web.py): Wix del diario.
           WIX_API_KEY: ${{ secrets.WIX_API_KEY }}
           WIX_SITE_ID: ${{ secrets.WIX_SITE_ID }}

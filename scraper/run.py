@@ -62,8 +62,17 @@ def _momento(publicado):
         return None
 
 
+# 31/12/2026: la corrida de policiales es a las 23:30. Si el respaldo de GitHub arranca pasada la medianoche, «hoy» sigue
+# siendo el día que terminó (y lo que salió desde las 0): si no, no encontraría casi nada.
+HORA_CAMBIO_DE_DIA = 5
+
+
+def _ahora_ar():
+    return datetime.now(TZ_AR)
+
+
 def _hoy_ar():
-    return datetime.now(TZ_AR).date()
+    return (_ahora_ar() - timedelta(hours=HORA_CAMBIO_DE_DIA)).date()
 
 
 def _en_ventana(publicado, ventana, sin_fecha=True):
@@ -81,7 +90,7 @@ def _en_ventana(publicado, ventana, sin_fecha=True):
     if d is None:
         return sin_fecha
     if ventana == "hoy":
-        return d.astimezone(TZ_AR).date() == _hoy_ar()
+        return _hoy_ar() <= d.astimezone(TZ_AR).date() <= _ahora_ar().date()
     return d >= datetime.now(timezone.utc) - timedelta(hours=int(ventana))
 
 

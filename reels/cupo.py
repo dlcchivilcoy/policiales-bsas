@@ -21,7 +21,8 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 ARCHIVO = RAIZ / "estado" / "cupo_pasadas.json"
 # 01/11/2026 («una sola corrida, 6 reels cada media hora»): 6, de 19:00 a 21:30. Antes 5 (19:00 a 21:00).
-MAX_DEFAULT = 6
+# 31/12/2026: 5, de 00:00 a 02:00.
+MAX_DEFAULT = 5
 # Las pasadas de policiales, en hora argentina (cron-job.org, ver .github/workflows/reels.yml). Si
 # cambian los horarios de cron-job.org, se cambian acá.
 # 19/10/2026: el editor sacó las de las 09:05, 12:05, 15:05 y 21:05.
@@ -36,7 +37,9 @@ MAX_DEFAULT = 6
 # (DEMORA_PRIMERO 30, MINUTOS 30) la publica a las 19:00, 19:30, 20:00, 20:30 y 21:00.
 # 18/11/2026 (informe de métricas: los policiales rinden el doble a las 23; «correme a las 23hs la corrida de
 # policiales en ig/face»): la corrida a las 22:30 y los 6 de 23:00 a 00:15, uno cada 15 minutos.
-PASADAS_SEMANA = ((22, 30),)
+# 31/12/2026 («una franja diaria entre las 00 y las 02, que arranque la corrida a las 23:30, posteando cada media hora un
+# carrusel y que cada uno sea de un lugar distinto»): corrida a las 23:30 y 5 de 00:00 a 02:00, uno cada 30 minutos.
+PASADAS_SEMANA = ((23, 30),)
 PASADAS_FINDE = ()
 PASADAS_AR = PASADAS_SEMANA
 

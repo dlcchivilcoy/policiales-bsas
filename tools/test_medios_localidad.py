@@ -38,7 +38,7 @@ def nota(url, medio_dom, loc, titulo, tipo="robo"):
             "imagen": "x.jpg", "tipo": tipo, "gravedad": "media", "score_keywords": 12}
 
 chaca = nota("https://www.chacabuquero.com.ar/2026/12/choque.html", "chacabuquero.com.ar", "Chacabuco",
-             "Choque en la madrugada de Chacabuco")
+             "Robaron en la madrugada de Chacabuco")          # el mismo tipo de hecho: entre distintos manda la escala (31/12)
 red = nota("https://chacabucoenred.com/le-robaron-la-moto/", "chacabucoenred.com", "Chacabuco",
            "Le robaron la moto a un vecino")
 lobos = nota("https://lobos24.com.ar/robo", "lobos24.com.ar", "Lobos", "Robo en una casa de Lobos")

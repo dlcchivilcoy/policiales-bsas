@@ -29,6 +29,8 @@ import httpx
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from reels import cercania as CER
 from reels import declaracion as DE
+from reels import dia as DIA
+from reels import escala as ESC
 from reels import frescura as FR
 from reels import geografia as GEO
 from reels import guion as G
@@ -55,6 +57,8 @@ PESO_TIPO = {
     # Pedido del editor (27/09): las alertas meteorológicas generan mucho tráfico.
     "alerta_meteorologica": 85,
 }
+# Cuánto pesa la escala de importancia: el doble, para que un robo con video no le gane a un hecho más grave con foto.
+PESO_ESCALA = 2
 PESO_GRAVEDAD = {"fatal": 40, "grave": 25, "media": 10, "leve": 0}
 
 # FORMATO EN INSTAGRAM Y FACEBOOK (24/10/2026, pedido del editor: «policiales scrappeados: cambiarlo a formato
@@ -137,7 +141,10 @@ def _ya_publicado() -> list:
 
 def _puntaje(nota: dict) -> float:
     """Cuánto merece un reel esta nota."""
-    p = PESO_TIPO.get(nota.get("tipo") or "otro_policial", 35)
+    if ESC.activa():
+        p = PESO_ESCALA * ESC.puntos(ESC.de_nota(nota))      # la escala manda (31/12/2026, reels/escala.py)
+    else:
+        p = PESO_TIPO.get(nota.get("tipo") or "otro_policial", 35)
     p += PESO_GRAVEDAD.get(nota.get("gravedad") or "media", 10)
     p += min((nota.get("score_keywords") or 0), 24)      # el diccionario ya midió intensidad
     if nota.get("imagen"):
@@ -186,7 +193,8 @@ CONTENCION_MISMA_LOCALIDAD = 0.40
 # redes»). Antes, 5. Cada pieza sale en todas sus redes juntas, así que en cada red queda un reel cada 30
 # minutos como mucho; cuántas entran en una pasada lo decide el publicador (`lugares_en_la_pasada`).
 # 18/11/2026: 15, la corrida de policiales sale toda en la hora que mejor rinde (23:00 a 00:15).
-MINUTOS_ENTRE_POSTEOS = 15
+# 31/12/2026: 30 otra vez, 5 carruseles de 00:00 a 02:00.
+MINUTOS_ENTRE_POSTEOS = 30
 
 # Cuántas notas se ARMAN por pasada cuando no se pide un número (--cuantos 0): el tope de reels
 # de la pasada (3) más margen para las que se caen al armar. Variable POLICIALES_ARMAR_POR_PASADA.
@@ -670,6 +678,13 @@ def procesar(nota: dict, carpeta: Path, usar_ia: bool, idx: int,
     otro_hecho = "" if g.get("fuera_de_temario") else G.guion_de_otro_hecho(g, nota)
     if otro_hecho:
         return {"orden": idx, "descartada": True, "por_que_no": otro_hecho,
+                "localidad": nota.get("localidad_medio"), "medio": nota.get("medio"),
+                "titulo": nota.get("titulo"), "url_original": nota.get("url")}
+
+    # Se lee al otro día (31/12/2026, reels/dia.py): una alerta del tiempo que ya venció no sale.
+    vencida = "" if g.get("fuera_de_temario") else DIA.alerta_vencida(g, nota.get("texto_completo") or "")
+    if vencida:
+        return {"orden": idx, "descartada": True, "por_que_no": vencida,
                 "localidad": nota.get("localidad_medio"), "medio": nota.get("medio"),
                 "titulo": nota.get("titulo"), "url_original": nota.get("url")}
 
