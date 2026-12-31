@@ -48,6 +48,9 @@ TOLERANCIA_MIN = 15           # un turno que empezó hace menos que esto todaví
 MINUTOS_PARTE = 250           # lo que publica la primera parte (de 20:00 a 00:10)
 FB_FIN = "23:45"              # a las 00:00 arrancan en Facebook los policiales de la zona
 HECHOS = ("ok", "sin_confirmar")
+# Se subió el 31/12/2026 con la corrida vieja de las 19:45 ya en marcha: un respaldo de GitHub atrasado (llegan hasta 4 h
+# tarde) habría sumado otra tanda esa misma noche.
+PRIMERA_NOCHE = "2027-01-01"
 
 
 def activa() -> bool:
@@ -121,6 +124,10 @@ def corrida(parte: int, publicar: bool, notas=None, leer_pagina=None, redactar=N
     if plan[0] - ahora > timedelta(minutes=PR.anticipo_min()):
         informe["estado"] = "temprano"
         informe["avisos"].append(f"faltan más de {PR.anticipo_min()} minutos para las {plan[0]:%H:%M}: no se hace nada")
+        return informe
+    if dia < PRIMERA_NOCHE:
+        informe["estado"] = "todavia_no"
+        informe["avisos"].append(f"la corrida única arranca la noche del {PRIMERA_NOCHE}: no se hace nada")
         return informe
     if not mios:
         informe["estado"] = "fuera_de_hora"

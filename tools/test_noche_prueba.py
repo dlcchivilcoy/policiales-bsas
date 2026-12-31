@@ -102,6 +102,19 @@ chequear("…la primera parte termina antes de las 5 horas", m.fin1 - en(5, 20) 
 chequear("…la segunda termina a las 02:00", i2["turnos"] == HORAS[7:] and hh(m.t) == "02:00" and i2["estado"] == "ok")
 chequear("…todo queda en la noche del 5", {p["dia"] for p in m.mem["piezas"].values()} == {"2027-01-05"})
 
+# El arranque: la noche en que se subió (31/12/2026) ya había salido la corrida vieja.
+for nombre, t, estado in (("un respaldo atrasado del 31/12 no publica", datetime(2026, 12, 31, 22, 10, tzinfo=TZ), "todavia_no"),
+                          ("…ni pasada la medianoche", datetime(2027, 1, 1, 0, 40, tzinfo=TZ), "todavia_no")):
+    m = Mundo()
+    m.t = t
+    inf = m.correr(1)
+    chequear(nombre, inf["estado"] == estado and not m.ig and not m.fb and not m.yt)
+m = Mundo()
+m.t = datetime(2027, 1, 1, 19, 45, tzinfo=TZ)
+m.correr(1)
+m.correr(2)
+chequear("el 1/1 publica los 11, aunque el disparo siga siendo a las 19:45", [h for h, _ in m.ig] == HORAS)
+
 m = Mundo(acepta=lambda n, t: n < 4 or t >= en(6, 0, 25))    # corta en 4 y se destraba a las 00:25
 m.noche()
 chequear("un rechazo no corta la noche: salen 4, se frena y siguen desde las 00:30",
