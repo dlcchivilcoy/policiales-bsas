@@ -22739,6 +22739,94 @@
         48,
         52
       ]
+    },
+    "23182f07ca4c861f": {
+      "conversacion": 3,
+      "historia_concreta": 2,
+      "cercania_pba": 0,
+      "interes_productores": 1,
+      "impacto_economico": 0,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 13,
+      "commercial_score": 10,
+      "subtema": "agro",
+      "tema": "recetas",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una nota de consejos hogareños para las fiestas, sin impacto en la producción rural de la zona.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 3,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "5c33b58309f8a841": {
+      "conversacion": 9,
+      "historia_concreta": 4,
+      "cercania_pba": 12,
+      "interes_productores": 10,
+      "impacto_economico": 5,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 46,
+      "commercial_score": 32,
+      "subtema": "agro",
+      "tema": "faa",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Balance y pronóstico gremial de la FAA; habla de los productores chicos pero es un balance general sin un hecho local puntual.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 2,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        51,
+        41
+      ]
+    },
+    "bb095f0aa40ef79d": {
+      "conversacion": 2,
+      "historia_concreta": 0,
+      "cercania_pba": 0,
+      "interes_productores": 0,
+      "impacto_economico": 0,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 7,
+      "commercial_score": 5,
+      "subtema": "agro",
+      "tema": "balance",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un resumen interno de otro medio sobre sus notas más leídas del año, no aporta valor local.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "714464998047762b": {
+      "conversacion": 11,
+      "historia_concreta": 4,
+      "cercania_pba": 10,
+      "interes_productores": 12,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 52,
+      "commercial_score": 40,
+      "subtema": "mercados",
+      "tema": "granos",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Analiza los precios bajos de los granos y retenciones, un tema que preocupa al bolsillo del productor aunque es un análisis general.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        53,
+        52
+      ]
     }
   },
   "indice": {
@@ -24248,7 +24336,12 @@
       "https://bichosdecampo.com/termino-2026-con-la-soja-rescatada-por-el-aceite-pero-el-maiz-sigue-bajo-un-feroz-ataque-especulativo": "2026-12-31",
       "https://bichosdecampo.com/se-activo-una-via-agropecuaria-para-canalizar-la-solidaridad-hacia-los-pobladores-de-las-zonas-rurales-inundadas": "2026-12-31",
       "https://lanacion.com.ar/economia/campo/retenciones-segun-la-rural-la-baja-del-impuesto-permitira-a-los-productores-recuperar-us380-millones-nid31122026": "2026-12-31",
-      "https://lanacion.com.ar/economia/campo/inundaciones-el-campo-lanzo-una-campana-solidaria-para-ayudar-a-las-familias-afectadas-nid31122026": "2026-12-31"
+      "https://lanacion.com.ar/economia/campo/inundaciones-el-campo-lanzo-una-campana-solidaria-para-ayudar-a-las-familias-afectadas-nid31122026": "2026-12-31",
+      "https://agrositio.com.ar/canal-agrositio/mujeres-de-campo/250027-cocina-sin-desperdicio-como-ahorrar-cuidar-el-ambiente-y-comer-mejor-en-las-fiestas.html": "2026-12-31",
+      "https://agrositio.com.ar/noticia/250025-region-nucleo-cierra-el-2026-con-un-20-menos-de-lluvias-que-hace-un-ano-pero-diciembre-cambio-la-tendencia-llovio-un-63-mas-de-lo-normal.html": "2026-12-31",
+      "https://agrositio.com.ar/noticia/250021-tras-un-2026-desafiante-nos-espera-un-2027-con-un-gran-trabajo-por-los-pequenos-y-medianos-productores.html": "2026-12-31",
+      "https://bichosdecampo.com/que-sigan-entrando-en-2027-y-sean-felices-a-pesar-de-las-noticias-estas-fueron-los-diez-notas-de-bichos-de-campo-mas-leidas-en-2026": "2026-12-31",
+      "https://bichosdecampo.com/para-tener-en-cuenta-un-solo-grafico-para-entender-por-que-los-precios-de-los-granos-serian-para-llorar-en-circunstancias-normales": "2026-12-31"
     },
     "titulo": {
       "investigaron 79 pastizales en 15 paises y revelaron que el pastoreo puede ayudar a su conservacion": "2026-12-20",
@@ -25756,7 +25849,12 @@
       "termino el 2026 con la soja rescatada por el aceite pero el maiz sigue bajo un feroz ataque especulativo": "2026-12-31",
       "se activo una via agropecuaria para canalizar la solidaridad hacia los pobladores de las zonas rurales inundadas": "2026-12-31",
       "retenciones segun la rural la baja del impuesto permitira a los productores recuperar us 380 millones en 2027": "2026-12-31",
-      "inundaciones el campo lanzo una campana solidaria para ayudar a las familias afectadas": "2026-12-31"
+      "inundaciones el campo lanzo una campana solidaria para ayudar a las familias afectadas": "2026-12-31",
+      "cocina sin desperdicio como ahorrar cuidar el ambiente y comer mejor en las fiestas": "2026-12-31",
+      "la region nucleo cerro 2026 con 22 menos lluvias pero diciembre tuvo 63 mas agua de lo normal": "2026-12-31",
+      "andrea sarnari 2027 sera un gran desafio para los pequenos y medianos productores": "2026-12-31",
+      "que sigan entrando en 2027 y sean felices a pesar de las noticias estas fueron los diez notas de bichos de campo mas leidas en 2026": "2026-12-31",
+      "para tener en cuenta un solo grafico para entender por que los precios de los granos serian para llorar en circunstancias normales": "2026-12-31"
     },
     "hash": {
       "e2de5a8f606f8712": "2026-12-20",
@@ -27264,67 +27362,15 @@
       "fd7557489404dac4": "2026-12-31",
       "4608e8ce9772ca64": "2026-12-31",
       "ba0d3563fbc1d4e8": "2026-12-31",
-      "1192e40950edbd53": "2026-12-31"
+      "1192e40950edbd53": "2026-12-31",
+      "23182f07ca4c861f": "2026-12-31",
+      "8d389ed06355dd91": "2026-12-31",
+      "5c33b58309f8a841": "2026-12-31",
+      "bb095f0aa40ef79d": "2026-12-31",
+      "714464998047762b": "2026-12-31"
     }
   },
   "elegidas": [
-    {
-      "id": "ea2e020f96be",
-      "cuando": "2026-12-23T19:40-03:00",
-      "titulo_original": "Formosa está bajo agua, con fuertes pérdidas productivas y de infraestructura: “Tenemos para largo”, se lamenta el ganadero Johnny Nelson",
-      "descripcion": "El Niño no da tregua en Formosa y el avance del agua empieza a mostrar su cara más dramática en las zonas rurales. A los daños provocados por los temporales se suma la inundación de campos, el desborde de riachos y las dificultades para sostener la actividad productiva. En ese escenario, los pronóst",
-      "fuente": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/formosa-esta-bajo-agua-con-fuertes-perdidas-productivas-y-de-infraestructura-tenemos-para-largo-se-lamenta-el-ganadero-jhonny-nelson/",
-      "titular": "Formosa: inundaciones y cierre del paso fronterizo Clorinda-Puerto José Falcón",
-      "volanta": "Ganadería",
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 18,
-        "cercania_pba": 5,
-        "interes_productores": 10,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 5,
-        "ai_score": 65,
-        "commercial_score": 40,
-        "subtema": "ganaderia",
-        "tema": "inundaciones formosa",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Tragedia climática grave en el norte, pero muy lejos geográficamente de nuestra zona.",
-        "tema_doc": "clima",
-        "urgente": true,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 2.8
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-23T19:40:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "c0901e88-25ae-4d08-bde1-fd043c1fa2fa",
-          "slug": "inundaciones-en-formosa-cierran-el-paso-clorinda-puerto-jose-dccb17",
-          "url": "https://www.diariolacampaña.com.ar/n/inundaciones-en-formosa-cierran-el-paso-clorinda-puerto-jose-dccb17",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "18456496357134241",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_ea2e020f96be_portada.jpg"
-    },
     {
       "id": "4990676dbff4",
       "cuando": "2026-12-23T21:35-03:00",
@@ -30579,9 +30625,145 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_faf64f31718f_portada.jpg"
+    },
+    {
+      "id": "de5d8554feeb",
+      "cuando": "2026-12-31T19:40-03:00",
+      "titulo_original": "La producción de trigo llegaría a 26 millones de toneladas, la segunda mayor cosecha registrada",
+      "descripcion": "La Bolsa de Cereales elevó en un millón de toneladas su estimaciónpor los rindes del norte y oeste bonaerense; la cosecha avanzó 76,8 % y la siembra de soja llegó a 79,4 %",
+      "fuente": "Agrofy News",
+      "url": "https://news.agrofy.com.ar/noticia/217339/produccion-trigo-llegaria-26-millones-toneladas-segunda-mayor-cosecha-registrada",
+      "titular": "Trigo: estiman 26 millones de toneladas con gran cosecha",
+      "volanta": "Agricultura",
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 15,
+        "cercania_pba": 18,
+        "interes_productores": 15,
+        "impacto_economico": 9,
+        "cercania_argentina": 5,
+        "potencial_reel": 4,
+        "ai_score": 81,
+        "commercial_score": 65,
+        "subtema": "mercados",
+        "tema": "trigo",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "La suba de cosecha de trigo impacta directo en el noroeste bonaerense, mención explícita a la zona.",
+        "tema_doc": "campana",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": 4.8
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "reel",
+      "turno": "2026-12-31T19:40:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "c828ec41-1548-47fd-87c0-b468a64e882b",
+          "slug": "trigo-estiman-una-cosecha-de-26-millones-de-toneladas-y-avanza-de5d85",
+          "url": "https://www.diariolacampaña.com.ar/n/trigo-estiman-una-cosecha-de-26-millones-de-toneladas-y-avanza-de5d85",
+          "foto": true,
+          "video": false
+        },
+        "facebook": {
+          "omitido": "en Facebook de agro solo van los reels de datos y los sucesos (AGRO_FB_SOLO_DATOS=0 sube todo)"
+        },
+        "instagram": {
+          "id": "18479448811185664",
+          "portada": "propia"
+        },
+        "historia_instagram": {
+          "id": "18357701581253126"
+        },
+        "historia_facebook": {
+          "id": "2360032554540271"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_de5d8554feeb_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "a1bef7f92784",
+      "rep": {
+        "id": "a1bef7f92784",
+        "fuente": "Bichos de Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://bichosdecampo.com/feed/",
+        "url": "https://bichosdecampo.com/para-tener-en-cuenta-un-solo-grafico-para-entender-por-que-los-precios-de-los-granos-serian-para-llorar-en-circunstancias-normales/",
+        "canonical_url": "https://bichosdecampo.com/para-tener-en-cuenta-un-solo-grafico-para-entender-por-que-los-precios-de-los-granos-serian-para-llorar-en-circunstancias-normales",
+        "titulo": "Para tener en cuenta: Un solo gráfico para entender por qué los precios de los granos serían para llorar en circunstancias normales",
+        "titulo_norm": "para tener en cuenta un solo grafico para entender por que los precios de los granos serian para llorar en circunstancias normales",
+        "descripcion": "En circunstancias normales, el mercado agrícola argentino sería un “mar de lágrimas” por precios de los granos que –derechos de exportación mediante– serían en muchos casos insuficientes para hacer viable el negocio. Al 23 de diciembre pasado, según un informe elaborado por la Bolsa de Comercio de Rosario, quedan disponibles para vender 25,5 millones de […]",
+        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/grafico-20.png",
+        "autor": "Valor Soja",
+        "publicado": "2026-12-31T18:04-03:00",
+        "capturado": "2026-12-31T19:40-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "714464998047762b",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "a1bef7f92784",
+          "fuente": "Bichos de Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://bichosdecampo.com/feed/",
+          "url": "https://bichosdecampo.com/para-tener-en-cuenta-un-solo-grafico-para-entender-por-que-los-precios-de-los-granos-serian-para-llorar-en-circunstancias-normales/",
+          "canonical_url": "https://bichosdecampo.com/para-tener-en-cuenta-un-solo-grafico-para-entender-por-que-los-precios-de-los-granos-serian-para-llorar-en-circunstancias-normales",
+          "titulo": "Para tener en cuenta: Un solo gráfico para entender por qué los precios de los granos serían para llorar en circunstancias normales",
+          "titulo_norm": "para tener en cuenta un solo grafico para entender por que los precios de los granos serian para llorar en circunstancias normales",
+          "descripcion": "En circunstancias normales, el mercado agrícola argentino sería un “mar de lágrimas” por precios de los granos que –derechos de exportación mediante– serían en muchos casos insuficientes para hacer viable el negocio. Al 23 de diciembre pasado, según un informe elaborado por la Bolsa de Comercio de Rosario, quedan disponibles para vender 25,5 millones de […]",
+          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/grafico-20.png",
+          "autor": "Valor Soja",
+          "publicado": "2026-12-31T18:04-03:00",
+          "capturado": "2026-12-31T19:40-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "714464998047762b",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 11,
+        "historia_concreta": 4,
+        "cercania_pba": 10,
+        "interes_productores": 12,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 52,
+        "commercial_score": 40,
+        "subtema": "mercados",
+        "tema": "granos",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Analiza los precios bajos de los granos y retenciones, un tema que preocupa al bolsillo del productor aunque es un análisis general.",
+        "tema_doc": "precios",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          53,
+          52
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": -6.4
+      },
+      "cuando": "2026-12-31T19:40-03:00"
+    },
     {
       "id": "977fbd00569a",
       "rep": {
@@ -30671,152 +30853,6 @@
       "cuando": "2026-12-31T17:45-03:00"
     },
     {
-      "id": "e9c3ae85fa7e",
-      "rep": {
-        "id": "e9c3ae85fa7e",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/se-activo-una-via-agropecuaria-para-canalizar-la-solidaridad-hacia-los-pobladores-de-las-zonas-rurales-inundadas/",
-        "canonical_url": "https://bichosdecampo.com/se-activo-una-via-agropecuaria-para-canalizar-la-solidaridad-hacia-los-pobladores-de-las-zonas-rurales-inundadas",
-        "titulo": "Se activó una vía agropecuaria para canalizar la solidaridad hacia los pobladores de las zonas rurales inundadas",
-        "titulo_norm": "se activo una via agropecuaria para canalizar la solidaridad hacia los pobladores de las zonas rurales inundadas",
-        "descripcion": "La Sociedad Rural Argentina, junto con las asociaciones de criadores de Brahman, Braford, Brangus, Caballos Criollos, Hereford, Hampshire Down, Caballos de Polo y Boer, lanzaron un operativo para colaborar con las familias afectadas por las inundaciones en gran parte de la región noreste de nuestro país. La explicación es sencilla: estos ganaderos saben que las […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/8560a8ae-51f4-4620-9518-64a4540e2123-e1798736920670.jpg",
-        "autor": "Bichos de campo",
-        "publicado": "2026-12-31T14:10-03:00",
-        "capturado": "2026-12-31T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "4608e8ce9772ca64",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "e9c3ae85fa7e",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/se-activo-una-via-agropecuaria-para-canalizar-la-solidaridad-hacia-los-pobladores-de-las-zonas-rurales-inundadas/",
-          "canonical_url": "https://bichosdecampo.com/se-activo-una-via-agropecuaria-para-canalizar-la-solidaridad-hacia-los-pobladores-de-las-zonas-rurales-inundadas",
-          "titulo": "Se activó una vía agropecuaria para canalizar la solidaridad hacia los pobladores de las zonas rurales inundadas",
-          "titulo_norm": "se activo una via agropecuaria para canalizar la solidaridad hacia los pobladores de las zonas rurales inundadas",
-          "descripcion": "La Sociedad Rural Argentina, junto con las asociaciones de criadores de Brahman, Braford, Brangus, Caballos Criollos, Hereford, Hampshire Down, Caballos de Polo y Boer, lanzaron un operativo para colaborar con las familias afectadas por las inundaciones en gran parte de la región noreste de nuestro país. La explicación es sencilla: estos ganaderos saben que las […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/8560a8ae-51f4-4620-9518-64a4540e2123-e1798736920670.jpg",
-          "autor": "Bichos de campo",
-          "publicado": "2026-12-31T14:10-03:00",
-          "capturado": "2026-12-31T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "4608e8ce9772ca64",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 11,
-        "cercania_pba": 8,
-        "interes_productores": 8,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 50,
-        "commercial_score": 40,
-        "subtema": "ganaderia",
-        "tema": "inundaciones nea",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Campaña solidaria por inundaciones en el NEA; importa por la temática pero pasa lejos de Buenos Aires.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          48,
-          52
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 1.5
-      },
-      "cuando": "2026-12-31T17:45-03:00"
-    },
-    {
-      "id": "fca53f12adc6",
-      "rep": {
-        "id": "fca53f12adc6",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/inundaciones-el-campo-lanzo-una-campana-solidaria-para-ayudar-a-las-familias-afectadas-nid31122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/inundaciones-el-campo-lanzo-una-campana-solidaria-para-ayudar-a-las-familias-afectadas-nid31122026",
-        "titulo": "Inundaciones: el campo lanzó una campaña solidaria para ayudar a las familias afectadas",
-        "titulo_norm": "inundaciones el campo lanzo una campana solidaria para ayudar a las familias afectadas",
-        "descripcion": "La Sociedad Rural Argentina y las asociaciones de criadores de Brahman, Braford y Brangus impulsaron una colecta de fondos; también se sumaron otras organizaciones; Coninagro reclamó asistencia financiera para los productores damnificados",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/SGPHIBWIFJCDPMZ5JR4YABVNJU.png?auth=91997c852bd96afea93796c17a1145b7bab32c96137be57c9d3e1e61e05bdd17&smart=true",
-        "autor": "",
-        "publicado": "2026-12-31T14:13-03:00",
-        "capturado": "2026-12-31T17:45-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "1192e40950edbd53",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "fca53f12adc6",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/inundaciones-el-campo-lanzo-una-campana-solidaria-para-ayudar-a-las-familias-afectadas-nid31122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/inundaciones-el-campo-lanzo-una-campana-solidaria-para-ayudar-a-las-familias-afectadas-nid31122026",
-          "titulo": "Inundaciones: el campo lanzó una campaña solidaria para ayudar a las familias afectadas",
-          "titulo_norm": "inundaciones el campo lanzo una campana solidaria para ayudar a las familias afectadas",
-          "descripcion": "La Sociedad Rural Argentina y las asociaciones de criadores de Brahman, Braford y Brangus impulsaron una colecta de fondos; también se sumaron otras organizaciones; Coninagro reclamó asistencia financiera para los productores damnificados",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/SGPHIBWIFJCDPMZ5JR4YABVNJU.png?auth=91997c852bd96afea93796c17a1145b7bab32c96137be57c9d3e1e61e05bdd17&smart=true",
-          "autor": "",
-          "publicado": "2026-12-31T14:13-03:00",
-          "capturado": "2026-12-31T17:45-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "1192e40950edbd53",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 11,
-        "cercania_pba": 8,
-        "interes_productores": 8,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 50,
-        "commercial_score": 40,
-        "subtema": "ganaderia",
-        "tema": "inundaciones",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Es la misma noticia de la colecta por inundaciones y el pedido de Coninagro, sin impacto directo en Chivilcoy.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          48,
-          52
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 0.5
-      },
-      "cuando": "2026-12-31T17:45-03:00"
-    },
-    {
       "id": "b9c691a09fb8",
       "rep": {
         "id": "b9c691a09fb8",
@@ -30881,7 +30917,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -7.5
+        "aprendido": -7.2
       },
       "cuando": "2026-12-31T14:01-03:00"
     },
@@ -30954,7 +30990,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": true,
-        "aprendido": -2.9
+        "aprendido": -3.1
       },
       "cuando": "2026-12-31T14:01-03:00"
     },
@@ -31023,80 +31059,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -7.9
-      },
-      "cuando": "2026-12-31T14:01-03:00"
-    },
-    {
-      "id": "f6314886d4ce",
-      "rep": {
-        "id": "f6314886d4ce",
-        "fuente": "Clarín Rural",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.clarin.com/rss/rural/",
-        "url": "https://www.clarin.com/rural/polemica-santa-fe-denuncian-ente-sanitario-quiere-excluir-veterinarios-vacunen-aftosa-estructura_0_MESMch5GZI.html",
-        "canonical_url": "https://clarin.com/rural/polemica-santa-fe-denuncian-ente-sanitario-quiere-excluir-veterinarios-vacunen-aftosa-estructura_0_MESMch5GZI.html",
-        "titulo": "Polémica en Santa Fe: denuncian que un ente sanitario quiere excluir a los veterinarios que vacunen contra la aftosa por fuera de su estructura",
-        "titulo_norm": "polemica en santa fe denuncian que un ente sanitario quiere excluir a los veterinarios que vacunen contra la aftosa por fuera de su estructura",
-        "descripcion": "El Colegio de Médicos Veterinarios de Santa Fe cuestionó la decisión de CO.SA.GO. de desafectar definitivamente a los profesionales que acepten trabajar como vacunadores privados acreditados por el Senasa. La entidad advirtió que la medida restringe la libertad de elección de los productores y pidió que se expliquen sus fundamentos.",
-        "imagen_url": "https://www.clarin.com/img/2017/06/09/Sy6wSvdGW_1200x630.jpg",
-        "autor": "Clarin.com - Home",
-        "publicado": "2026-12-31T07:27-03:00",
-        "capturado": "2026-12-31T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "131dad2775308c8e",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "f6314886d4ce",
-          "fuente": "Clarín Rural",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.clarin.com/rss/rural/",
-          "url": "https://www.clarin.com/rural/polemica-santa-fe-denuncian-ente-sanitario-quiere-excluir-veterinarios-vacunen-aftosa-estructura_0_MESMch5GZI.html",
-          "canonical_url": "https://clarin.com/rural/polemica-santa-fe-denuncian-ente-sanitario-quiere-excluir-veterinarios-vacunen-aftosa-estructura_0_MESMch5GZI.html",
-          "titulo": "Polémica en Santa Fe: denuncian que un ente sanitario quiere excluir a los veterinarios que vacunen contra la aftosa por fuera de su estructura",
-          "titulo_norm": "polemica en santa fe denuncian que un ente sanitario quiere excluir a los veterinarios que vacunen contra la aftosa por fuera de su estructura",
-          "descripcion": "El Colegio de Médicos Veterinarios de Santa Fe cuestionó la decisión de CO.SA.GO. de desafectar definitivamente a los profesionales que acepten trabajar como vacunadores privados acreditados por el Senasa. La entidad advirtió que la medida restringe la libertad de elección de los productores y pidió que se expliquen sus fundamentos.",
-          "imagen_url": "https://www.clarin.com/img/2017/06/09/Sy6wSvdGW_1200x630.jpg",
-          "autor": "Clarin.com - Home",
-          "publicado": "2026-12-31T07:27-03:00",
-          "capturado": "2026-12-31T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "131dad2775308c8e",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 14,
-        "cercania_pba": 8,
-        "interes_productores": 10,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 57,
-        "commercial_score": 42,
-        "subtema": "ganaderia",
-        "tema": "aftosa",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Conflicto institucional y sanitario en Santa Fe sobre la exclusión de veterinarios en la vacunación antaftosa.",
-        "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          58,
-          52
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 15
+        "aprendido": -8.1
       },
       "cuando": "2026-12-31T14:01-03:00"
     },
@@ -31238,7 +31201,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -3.5
+        "aprendido": -3.8
       },
       "cuando": "2026-12-31T10:10-03:00"
     },
@@ -31307,7 +31270,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -2.5
+        "aprendido": -2.4
       },
       "cuando": "2026-12-31T10:10-03:00"
     },
@@ -31515,75 +31478,6 @@
       "cuando": "2026-12-31T10:10-03:00"
     },
     {
-      "id": "c0c0211fe82c",
-      "rep": {
-        "id": "c0c0211fe82c",
-        "fuente": "Bichos de Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://bichosdecampo.com/feed/",
-        "url": "https://bichosdecampo.com/los-balances-ganaderos-de-2026-ya-no-son-lo-que-fueron-los-ultimos-anos-en-un-ano-de-precios-estancados-la-hacienda-perdio-poder-de-compra-frente-a-la-inflacion-advirtio-farer/",
-        "canonical_url": "https://bichosdecampo.com/los-balances-ganaderos-de-2026-ya-no-son-lo-que-fueron-los-ultimos-anos-en-un-ano-de-precios-estancados-la-hacienda-perdio-poder-de-compra-frente-a-la-inflacion-advirtio-farer",
-        "titulo": "Los balances ganaderos de 2026 ya no son lo que fueron los últimos años: “En un año de precios estancados, la hacienda perdió poder de compra frente a la inflación”, advirtió Farer",
-        "titulo_norm": "los balances ganaderos de 2026 ya no son lo que fueron los ultimos anos en un ano de precios estancados la hacienda perdio poder de compra frente a la inflacion advirtio farer",
-        "descripcion": "La Federación de Asociaciones Rurales de Entre Ríos (FARER), que coordina muchos de los remates realizados en las rurales de dicha provincia, cerró un balance ganadero con claroscuros, como desde hace rato no se veían en el sector. Según este cierre, “los precios de la hacienda en pie registraron en diciembre una suba promedio del […]",
-        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/Remate-1.jpg",
-        "autor": "Bichos de campo",
-        "publicado": "2026-12-31T09:40-03:00",
-        "capturado": "2026-12-31T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "23ea733ac4acacff",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "c0c0211fe82c",
-          "fuente": "Bichos de Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://bichosdecampo.com/feed/",
-          "url": "https://bichosdecampo.com/los-balances-ganaderos-de-2026-ya-no-son-lo-que-fueron-los-ultimos-anos-en-un-ano-de-precios-estancados-la-hacienda-perdio-poder-de-compra-frente-a-la-inflacion-advirtio-farer/",
-          "canonical_url": "https://bichosdecampo.com/los-balances-ganaderos-de-2026-ya-no-son-lo-que-fueron-los-ultimos-anos-en-un-ano-de-precios-estancados-la-hacienda-perdio-poder-de-compra-frente-a-la-inflacion-advirtio-farer",
-          "titulo": "Los balances ganaderos de 2026 ya no son lo que fueron los últimos años: “En un año de precios estancados, la hacienda perdió poder de compra frente a la inflación”, advirtió Farer",
-          "titulo_norm": "los balances ganaderos de 2026 ya no son lo que fueron los ultimos anos en un ano de precios estancados la hacienda perdio poder de compra frente a la inflacion advirtio farer",
-          "descripcion": "La Federación de Asociaciones Rurales de Entre Ríos (FARER), que coordina muchos de los remates realizados en las rurales de dicha provincia, cerró un balance ganadero con claroscuros, como desde hace rato no se veían en el sector. Según este cierre, “los precios de la hacienda en pie registraron en diciembre una suba promedio del […]",
-          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/Remate-1.jpg",
-          "autor": "Bichos de campo",
-          "publicado": "2026-12-31T09:40-03:00",
-          "capturado": "2026-12-31T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "23ea733ac4acacff",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 14,
-        "cercania_pba": 12,
-        "interes_productores": 14,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 73,
-        "commercial_score": 70,
-        "subtema": "ganaderia",
-        "tema": "hacienda y inflación",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Balance ganadero que refleja la pérdida de poder de compra de la hacienda, toca directo el bolsillo del ganadero.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -0.6
-      },
-      "cuando": "2026-12-31T10:10-03:00"
-    },
-    {
       "id": "cab97e4ddd60",
       "rep": {
         "id": "cab97e4ddd60",
@@ -31730,75 +31624,6 @@
       "cuando": "2026-12-31T10:10-03:00"
     },
     {
-      "id": "de5d8554feeb",
-      "rep": {
-        "id": "de5d8554feeb",
-        "fuente": "Agrofy News",
-        "tipo_fuente": "medio",
-        "source_url": "https://news.agrofy.com.ar/rss.xml",
-        "url": "https://news.agrofy.com.ar/noticia/217339/produccion-trigo-llegaria-26-millones-toneladas-segunda-mayor-cosecha-registrada",
-        "canonical_url": "https://news.agrofy.com.ar/noticia/217339/produccion-trigo-llegaria-26-millones-toneladas-segunda-mayor-cosecha-registrada",
-        "titulo": "La producción de trigo llegaría a 26 millones de toneladas, la segunda mayor cosecha registrada",
-        "titulo_norm": "la produccion de trigo llegaria a 26 millones de toneladas la segunda mayor cosecha registrada",
-        "descripcion": "La Bolsa de Cereales elevó en un millón de toneladas su estimaciónpor los rindes del norte y oeste bonaerense; la cosecha avanzó 76,8 % y la siembra de soja llegó a 79,4 %",
-        "imagen_url": "https://news.agrofystatic.com/portadas/cosecha_de_trigo-0qhq2.png",
-        "autor": "",
-        "publicado": "2026-12-31T09:24-03:00",
-        "capturado": "2026-12-31T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "4323177ad908e5f0",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "de5d8554feeb",
-          "fuente": "Agrofy News",
-          "tipo_fuente": "medio",
-          "source_url": "https://news.agrofy.com.ar/rss.xml",
-          "url": "https://news.agrofy.com.ar/noticia/217339/produccion-trigo-llegaria-26-millones-toneladas-segunda-mayor-cosecha-registrada",
-          "canonical_url": "https://news.agrofy.com.ar/noticia/217339/produccion-trigo-llegaria-26-millones-toneladas-segunda-mayor-cosecha-registrada",
-          "titulo": "La producción de trigo llegaría a 26 millones de toneladas, la segunda mayor cosecha registrada",
-          "titulo_norm": "la produccion de trigo llegaria a 26 millones de toneladas la segunda mayor cosecha registrada",
-          "descripcion": "La Bolsa de Cereales elevó en un millón de toneladas su estimaciónpor los rindes del norte y oeste bonaerense; la cosecha avanzó 76,8 % y la siembra de soja llegó a 79,4 %",
-          "imagen_url": "https://news.agrofystatic.com/portadas/cosecha_de_trigo-0qhq2.png",
-          "autor": "",
-          "publicado": "2026-12-31T09:24-03:00",
-          "capturado": "2026-12-31T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "4323177ad908e5f0",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 15,
-        "cercania_pba": 18,
-        "interes_productores": 15,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 81,
-        "commercial_score": 65,
-        "subtema": "mercados",
-        "tema": "trigo",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "La suba de cosecha de trigo impacta directo en el noroeste bonaerense, mención explícita a la zona.",
-        "tema_doc": "campana",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 4.8
-      },
-      "cuando": "2026-12-31T10:10-03:00"
-    },
-    {
       "id": "3eaf8dc373c0",
       "rep": {
         "id": "3eaf8dc373c0",
@@ -31863,7 +31688,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -6.4
+        "aprendido": -6.5
       },
       "cuando": "2026-12-31T10:10-03:00"
     },
@@ -31936,7 +31761,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -11.4
+        "aprendido": -11.3
       },
       "cuando": "2026-12-31T07:00-03:00"
     },
@@ -32009,7 +31834,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 10.9
+        "aprendido": 10.6
       },
       "cuando": "2026-12-30T21:35-03:00"
     },
@@ -32151,7 +31976,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -0.2
+        "aprendido": -0.4
       },
       "cuando": "2026-12-30T19:40-03:00"
     },
@@ -32220,7 +32045,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 0.3
+        "aprendido": 0.2
       },
       "cuando": "2026-12-30T19:40-03:00"
     },
@@ -32293,7 +32118,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 8.2
+        "aprendido": 8.3
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -32362,7 +32187,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 2.7
+        "aprendido": 2.5
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -32508,7 +32333,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": true,
-        "aprendido": -5.6
+        "aprendido": -5.7
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -32734,7 +32559,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -8.5
+        "aprendido": -8.8
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -32803,7 +32628,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 13.2
+        "aprendido": 13.1
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -32876,7 +32701,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 3.5
+        "aprendido": 3.4
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -32949,7 +32774,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 5.7
+        "aprendido": 5.8
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -33095,7 +32920,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 6.5
+        "aprendido": 6.4
       },
       "cuando": "2026-12-30T17:45-03:00"
     },
@@ -33164,7 +32989,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 1.8
+        "aprendido": 2.0
       },
       "cuando": "2026-12-30T14:01-03:00"
     },
@@ -33233,7 +33058,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -6.6
+        "aprendido": -6.7
       },
       "cuando": "2026-12-30T14:01-03:00"
     },
@@ -33444,7 +33269,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 5.4
+        "aprendido": 5.5
       },
       "cuando": "2026-12-30T12:05-03:00"
     },
@@ -33517,7 +33342,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -7.5
+        "aprendido": -7.2
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -33659,7 +33484,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -6.5
+        "aprendido": -6.4
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -33728,7 +33553,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -4.7
+        "aprendido": -4.6
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -33939,7 +33764,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 10.9
+        "aprendido": 11.1
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -34012,7 +33837,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 6.5
+        "aprendido": 6.4
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -34085,7 +33910,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": 5.7
+        "aprendido": 5.8
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -34158,7 +33983,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -3.0
+        "aprendido": -2.7
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -34227,7 +34052,7 @@
         "policial_rural": false,
         "suceso": false,
         "empresa_agro": false,
-        "aprendido": -4.2
+        "aprendido": -4.5
       },
       "cuando": "2026-12-30T10:10-03:00"
     },
@@ -34299,221 +34124,10 @@
         "aprendido": -8.2
       },
       "cuando": "2026-12-30T10:10-03:00"
-    },
-    {
-      "id": "9d57389c775a",
-      "rep": {
-        "id": "9d57389c775a",
-        "fuente": "Maquinac",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.maquinac.com/feed/",
-        "url": "https://maquinac.com/2026/12/case-ih-cuenta-mas-trayectorias-de-productores-argentinos/",
-        "canonical_url": "https://maquinac.com/2026/12/case-ih-cuenta-mas-trayectorias-de-productores-argentinos",
-        "titulo": "Case IH cuenta más trayectorias de productores argentinos",
-        "titulo_norm": "case ih cuenta mas trayectorias de productores argentinos",
-        "descripcion": "En el tercer capítulo de la serie Historias Conectadas, la familia Ramos describe cómo el trabajo en el campo se convirtió en un legado que tomaron las nuevas generaciones. Mirá el video.",
-        "imagen_url": "https://maquinac.com/wp-content/uploads/2026/12/Case-IH-Historias-Conectada-capitulo-tercero.jpg",
-        "autor": "Jorge Freites",
-        "publicado": "2026-12-30T00:08-03:00",
-        "capturado": "2026-12-30T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "479218a2e46f9ce0",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "9d57389c775a",
-          "fuente": "Maquinac",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.maquinac.com/feed/",
-          "url": "https://maquinac.com/2026/12/case-ih-cuenta-mas-trayectorias-de-productores-argentinos/",
-          "canonical_url": "https://maquinac.com/2026/12/case-ih-cuenta-mas-trayectorias-de-productores-argentinos",
-          "titulo": "Case IH cuenta más trayectorias de productores argentinos",
-          "titulo_norm": "case ih cuenta mas trayectorias de productores argentinos",
-          "descripcion": "En el tercer capítulo de la serie Historias Conectadas, la familia Ramos describe cómo el trabajo en el campo se convirtió en un legado que tomaron las nuevas generaciones. Mirá el video.",
-          "imagen_url": "https://maquinac.com/wp-content/uploads/2026/12/Case-IH-Historias-Conectada-capitulo-tercero.jpg",
-          "autor": "Jorge Freites",
-          "publicado": "2026-12-30T00:08-03:00",
-          "capturado": "2026-12-30T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "479218a2e46f9ce0",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 10,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 5,
-        "ai_score": 61,
-        "commercial_score": 65,
-        "subtema": "maquinaria",
-        "tema": "case ih",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Historia de vida de una familia de productores y su relación con el trabajo rural y los fierros.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -2.1
-      },
-      "cuando": "2026-12-30T07:00-03:00"
-    },
-    {
-      "id": "847f72eccd77",
-      "rep": {
-        "id": "847f72eccd77",
-        "fuente": "El Regional Digital",
-        "tipo_fuente": "medio",
-        "source_url": "https://elregionaldigital.com.ar/feed/",
-        "url": "https://elregionaldigital.com.ar/impactantes-imagenes-de-la-tormenta-en-cordoba-calles-blancas-y-ramas-caidas/",
-        "canonical_url": "https://elregionaldigital.com.ar/impactantes-imagenes-de-la-tormenta-en-cordoba-calles-blancas-y-ramas-caidas",
-        "titulo": "Impactantes imágenes de la tormenta en Córdoba: calles blancas y ramas caídas",
-        "titulo_norm": "impactantes imagenes de la tormenta en cordoba calles blancas y ramas caidas",
-        "descripcion": "Un diluvio con abundante caída de granizo y fuertes ráfagas de viento se registró este martes a la noche en la ciudad de Córdoba. El fenómeno meteorológico dejó imágenes impactantes de las calles de la capital provincial llenas de piedras blancas, de ramas caídas y de La Cañada con su caudal embravecido. A continuación, las",
-        "imagen_url": "",
-        "autor": "ciri340043",
-        "publicado": "2026-12-30T07:02-03:00",
-        "capturado": "2026-12-30T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "f06ef0b9b2e348de",
-        "localidad_medio": "9 de Julio"
-      },
-      "grupo": [
-        {
-          "id": "847f72eccd77",
-          "fuente": "El Regional Digital",
-          "tipo_fuente": "medio",
-          "source_url": "https://elregionaldigital.com.ar/feed/",
-          "url": "https://elregionaldigital.com.ar/impactantes-imagenes-de-la-tormenta-en-cordoba-calles-blancas-y-ramas-caidas/",
-          "canonical_url": "https://elregionaldigital.com.ar/impactantes-imagenes-de-la-tormenta-en-cordoba-calles-blancas-y-ramas-caidas",
-          "titulo": "Impactantes imágenes de la tormenta en Córdoba: calles blancas y ramas caídas",
-          "titulo_norm": "impactantes imagenes de la tormenta en cordoba calles blancas y ramas caidas",
-          "descripcion": "Un diluvio con abundante caída de granizo y fuertes ráfagas de viento se registró este martes a la noche en la ciudad de Córdoba. El fenómeno meteorológico dejó imágenes impactantes de las calles de la capital provincial llenas de piedras blancas, de ramas caídas y de La Cañada con su caudal embravecido. A continuación, las",
-          "imagen_url": "",
-          "autor": "ciri340043",
-          "publicado": "2026-12-30T07:02-03:00",
-          "capturado": "2026-12-30T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "f06ef0b9b2e348de",
-          "localidad_medio": "9 de Julio"
-        }
-      ],
-      "score": {
-        "conversacion": 14,
-        "historia_concreta": 15,
-        "cercania_pba": 5,
-        "interes_productores": 6,
-        "impacto_economico": 4,
-        "cercania_argentina": 5,
-        "potencial_reel": 5,
-        "ai_score": 54,
-        "commercial_score": 35,
-        "subtema": "agro",
-        "tema": "temporal granizo",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Imágenes impactantes de granizo en Córdoba, pero queda lejos de la zona de influencia.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 2,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          54,
-          53
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 7.8
-      },
-      "cuando": "2026-12-30T07:00-03:00"
-    },
-    {
-      "id": "59713deb2f82",
-      "rep": {
-        "id": "59713deb2f82",
-        "fuente": "El Regional Digital",
-        "tipo_fuente": "medio",
-        "source_url": "https://elregionaldigital.com.ar/feed/",
-        "url": "https://elregionaldigital.com.ar/cuatro-claves-del-agro-argentino-para-el-ano-2027/",
-        "canonical_url": "https://elregionaldigital.com.ar/cuatro-claves-del-agro-argentino-para-el-ano-2027",
-        "titulo": "Cuatro claves del agro argentino para el año 2027",
-        "titulo_norm": "cuatro claves del agro argentino para el ano 2027",
-        "descripcion": "El 2027 comienza con bajas de retenciones para los principales cultivos y con récord de toneladas por vender. Los embarques de trigo en diciembre apuntan a máximos. La soja y el maíz están en buenas condiciones, aunque con retrasos en las labores. 1- En enero comienza a regir el esquema de baja gradual de derechos",
-        "imagen_url": "",
-        "autor": "ciri340043",
-        "publicado": "2026-12-30T00:04-03:00",
-        "capturado": "2026-12-30T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "476ee2e16379a3ec",
-        "localidad_medio": "9 de Julio"
-      },
-      "grupo": [
-        {
-          "id": "59713deb2f82",
-          "fuente": "El Regional Digital",
-          "tipo_fuente": "medio",
-          "source_url": "https://elregionaldigital.com.ar/feed/",
-          "url": "https://elregionaldigital.com.ar/cuatro-claves-del-agro-argentino-para-el-ano-2027/",
-          "canonical_url": "https://elregionaldigital.com.ar/cuatro-claves-del-agro-argentino-para-el-ano-2027",
-          "titulo": "Cuatro claves del agro argentino para el año 2027",
-          "titulo_norm": "cuatro claves del agro argentino para el ano 2027",
-          "descripcion": "El 2027 comienza con bajas de retenciones para los principales cultivos y con récord de toneladas por vender. Los embarques de trigo en diciembre apuntan a máximos. La soja y el maíz están en buenas condiciones, aunque con retrasos en las labores. 1- En enero comienza a regir el esquema de baja gradual de derechos",
-          "imagen_url": "",
-          "autor": "ciri340043",
-          "publicado": "2026-12-30T00:04-03:00",
-          "capturado": "2026-12-30T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "476ee2e16379a3ec",
-          "localidad_medio": "9 de Julio"
-        }
-      ],
-      "score": {
-        "conversacion": 18,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 14,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 72,
-        "commercial_score": 50,
-        "subtema": "mercados",
-        "tema": "retenciones y campaña",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Baja de retenciones y perspectivas de campaña 2027, toca el bolsillo y genera debate.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -5.2
-      },
-      "cuando": "2026-12-30T07:00-03:00"
     }
   ],
-  "actualizado": "2026-12-31T19:00:26-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2026-12-31T19:48:02-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-12-23T20:20:00-03:00": {
       "bloque": "prueba",
@@ -44538,7 +44152,22 @@
     "856aa6ad207e": "2026-12-31T14:01",
     "e9c3ae85fa7e": "2026-12-31T17:45",
     "fca53f12adc6": "2026-12-31T17:45",
-    "977fbd00569a": "2026-12-31T17:45"
+    "977fbd00569a": "2026-12-31T17:45",
+    "de5d8554feeb": "2026-12-31T10:10",
+    "cf681962e1ef": "2026-12-31T12:05",
+    "8701592cde50": "2026-12-30T17:45",
+    "4af034ae43c2": "2026-12-30T10:10",
+    "6f57199e7948": "2026-12-30T10:10",
+    "e6bff4800609": "2026-12-30T17:45",
+    "085701247304": "2026-12-30T10:10",
+    "f6dd75d139c8": "2026-12-30T17:45",
+    "7ffb8db1a04c": "2026-12-30T19:40",
+    "9ff6a9e30bd6": "2026-12-30T17:45",
+    "dc432c2ebfad": "2026-12-30T10:10",
+    "e8ff6f904062": "2026-12-30T12:05",
+    "83e9d9dba8c8": "2026-12-31T19:40",
+    "f0da05962f0b": "2026-12-30T17:45",
+    "a1bef7f92784": "2026-12-31T19:40"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
