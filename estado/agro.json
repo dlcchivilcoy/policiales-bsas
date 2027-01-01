@@ -31051,46 +31051,9 @@
       "cuando": "2026-12-31T10:10-03:00"
     }
   ],
-  "actualizado": "2027-01-01T18:25:35-03:00",
+  "actualizado": "2027-01-01T19:00:31-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-24T19:00:00-03:00": {
-      "dia": "2026-12-24",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué tanda de quesos sale en este turno?",
-          "opciones": [],
-          "publico": "lacteos",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18347844832261149"
-            },
-            "facebook": {
-              "id": "1208847765416054"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18347844832261149"
-              },
-              "facebook": {
-                "id": "1208847765416054"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-24T20:40:00-03:00": {
       "bloque": "viral",
       "items": [],
@@ -33911,6 +33874,43 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2027-01-01T19:00:00-03:00": {
+      "dia": "2027-01-01",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué queso sale más en tu planta?",
+          "opciones": [],
+          "publico": "lacteos",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18227915767350515"
+            },
+            "facebook": {
+              "id": "2298931114298917"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18227915767350515"
+              },
+              "facebook": {
+                "id": "2298931114298917"
+              }
+            }
+          ]
+        }
       }
     }
   },
