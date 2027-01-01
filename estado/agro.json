@@ -31089,46 +31089,9 @@
       "cuando": "2026-12-31T07:00-03:00"
     }
   ],
-  "actualizado": "2027-01-01T10:51:30-03:00",
+  "actualizado": "2027-01-01T11:00:27-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-24T11:00:00-03:00": {
-      "dia": "2026-12-24",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cómo aguantan los lotes esperando el agua?",
-          "opciones": [],
-          "publico": "agricultura",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18225669007352277"
-            },
-            "facebook": {
-              "id": "1172240719065536"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18225669007352277"
-              },
-              "facebook": {
-                "id": "1172240719065536"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-24T12:20:00-03:00": {
       "bloque": "prueba",
       "items": [
@@ -34011,6 +33974,43 @@
       "publicado": {
         "instagram": {
           "id": "18514150441099117"
+        }
+      }
+    },
+    "2027-01-01T11:00:00-03:00": {
+      "dia": "2027-01-01",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cuánto midió el chaparrón en tu zona?",
+          "opciones": [],
+          "publico": "agricultura",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18292430848289430"
+            },
+            "facebook": {
+              "id": "2287913948734510"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18292430848289430"
+              },
+              "facebook": {
+                "id": "2287913948734510"
+              }
+            }
+          ]
         }
       }
     }
