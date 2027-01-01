@@ -31088,46 +31088,9 @@
       "cuando": "2026-12-31T07:00-03:00"
     }
   ],
-  "actualizado": "2027-01-01T13:20:31-03:00",
+  "actualizado": "2027-01-01T14:01:49-03:00",
   "tema_ultimo": "blanco",
   "historias": {
-    "2026-12-24T14:00:00-03:00": {
-      "dia": "2026-12-24",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Qué categoría te tocó vacunar primero?",
-          "opciones": [],
-          "publico": "veterinarios",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "17963303208292694"
-            },
-            "facebook": {
-              "id": "3730137837155853"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "17963303208292694"
-              },
-              "facebook": {
-                "id": "3730137837155853"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-24T16:00:00-03:00": {
       "bloque": "prueba",
       "items": [],
@@ -33948,6 +33911,43 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2027-01-01T14:00:00-03:00": {
+      "dia": "2027-01-01",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Qué categoría te toca tactar primero?",
+          "opciones": [],
+          "publico": "veterinarios",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18453151618183845"
+            },
+            "facebook": {
+              "id": "3447636002109611"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18453151618183845"
+              },
+              "facebook": {
+                "id": "3447636002109611"
+              }
+            }
+          ]
+        }
       }
     }
   },
