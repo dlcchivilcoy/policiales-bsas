@@ -1420,87 +1420,104 @@
         "exportaciones"
       ],
       "motivo": "temas ['bolsillo', 'granos', 'exportaciones']; fuente 7; 0 días; tema repetido ['bolsillo', 'exportaciones']; poco material"
+    },
+    "d1d0fe5b821c94": {
+      "url": "https://www.iaraf.org/index.php/13-areas-de-estudio/area-fiscal/782-informe-economico-27-01-01",
+      "fuente": "iaraf",
+      "institucion": "IARAF",
+      "titulo": "Informe economico 27 01 01",
+      "fecha": "2027-01-01",
+      "consultado": "2027-01-01",
+      "estado": "en_cola",
+      "hash": "63e8ba2fe1225d17d19a",
+      "pdf": "https://drive.google.com/uc?export=download&id=1Zshi2knk8r7kkRstfn_blNeaEvTOSSf-",
+      "puntaje": 28,
+      "temas": [
+        "bolsillo",
+        "impuestos"
+      ],
+      "motivo": "temas ['bolsillo', 'impuestos']; fuente 8; 0 días; tema repetido ['bolsillo', 'impuestos']"
     }
   },
   "fuentes": {
     "fada": {
-      "ultima": "2026-12-31T19:30-03:00",
+      "ultima": "2027-01-01T19:30-03:00",
       "ok": false,
       "error": "TooManyRedirects: Exceeded maximum allowed redirects.",
       "items": 1
     },
     "came": {
-      "ultima": "2026-12-31T19:30-03:00",
+      "ultima": "2027-01-01T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "iaraf": {
-      "ultima": "2026-12-31T19:30-03:00",
+      "ultima": "2027-01-01T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 5
     },
     "ieral": {
-      "ultima": "2026-12-31T19:30-03:00",
+      "ultima": "2027-01-01T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 0
     },
     "coninagro": {
-      "ultima": "2026-12-31T19:30-03:00",
+      "ultima": "2027-01-01T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "bcr": {
-      "ultima": "2026-12-31T19:30-03:00",
+      "ultima": "2027-01-01T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 4
     },
     "ipcva": {
-      "ultima": "2026-12-31T19:30-03:00",
+      "ultima": "2027-01-01T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 2
     },
     "ocla": {
-      "ultima": "2026-12-31T19:30-03:00",
+      "ultima": "2027-01-01T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 3
     },
     "crea": {
-      "ultima": "2026-12-31T19:30-03:00",
+      "ultima": "2027-01-01T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 5
     },
     "crea_agroseries": {
-      "ultima": "2026-12-31T19:30-03:00",
+      "ultima": "2027-01-01T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "bcba": {
-      "ultima": "2026-12-31T19:30-03:00",
+      "ultima": "2027-01-01T19:30-03:00",
       "ok": false,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.bolsadecereales.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "ciara": {
-      "ultima": "2026-12-31T19:30-03:00",
+      "ultima": "2027-01-01T19:30-03:00",
       "ok": false,
       "error": "RuntimeError: pendiente: la página se arma con JavaScript: hace falta un navegador"
     },
     "idesa": {
-      "ultima": "2026-12-31T19:30-03:00",
+      "ultima": "2027-01-01T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 10
     },
     "cepa": {
-      "ultima": "2026-12-31T19:30-03:00",
+      "ultima": "2027-01-01T19:30-03:00",
       "ok": true,
       "error": "",
       "items": 15
