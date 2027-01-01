@@ -33783,46 +33783,9 @@
       "cuando": "2026-12-30T10:10-03:00"
     }
   ],
-  "actualizado": "2026-12-31T21:41:51-03:00",
+  "actualizado": "2026-12-31T21:45:21-03:00",
   "tema_ultimo": "grafito",
   "historias": {
-    "2026-12-23T21:45:00-03:00": {
-      "dia": "2026-12-23",
-      "bloque": "participa",
-      "items": [
-        {
-          "tipo": "participa",
-          "clave": "participa",
-          "pregunta": "¿Cuánto tocó esperar en la descarga?",
-          "opciones": [],
-          "publico": "transporte",
-          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-          "publicado": {
-            "instagram": {
-              "id": "18018493265995156"
-            },
-            "facebook": {
-              "id": "1867931077630096"
-            }
-          }
-        }
-      ],
-      "publicado": {
-        "estado": "listo",
-        "resultado": {
-          "items": [
-            {
-              "instagram": {
-                "id": "18018493265995156"
-              },
-              "facebook": {
-                "id": "1867931077630096"
-              }
-            }
-          ]
-        }
-      }
-    },
     "2026-12-23T21:50:00-03:00": {
       "bloque": "prueba",
       "items": [],
@@ -36682,6 +36645,47 @@
       "items": [],
       "publicado": {
         "omitido": "ninguna del campo trae video ni foto original usable"
+      }
+    },
+    "2026-12-31T21:45:00-03:00": {
+      "dia": "2026-12-31",
+      "bloque": "participa",
+      "items": [
+        {
+          "tipo": "participa",
+          "clave": "participa",
+          "pregunta": "¿Cómo están los caminos para salir con el camión?",
+          "opciones": [
+            "Buenos",
+            "Más o menos",
+            "Malisimos"
+          ],
+          "publico": "transporte",
+          "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+          "publicado": {
+            "instagram": {
+              "id": "18000974763027780"
+            },
+            "facebook": {
+              "id": "1160608040068000"
+            }
+          }
+        }
+      ],
+      "publicado": {
+        "estado": "listo",
+        "resultado": {
+          "items": [
+            {
+              "instagram": {
+                "id": "18000974763027780"
+              },
+              "facebook": {
+                "id": "1160608040068000"
+              }
+            }
+          ]
+        }
       }
     }
   },
