@@ -22523,6 +22523,94 @@
       "urgente": true,
       "potencial_carrusel": 8,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "b05fa5068f03ca04": {
+      "conversacion": 10,
+      "historia_concreta": 5,
+      "cercania_pba": 12,
+      "interes_productores": 12,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 52,
+      "commercial_score": 42,
+      "subtema": "ganaderia",
+      "tema": "ganadería 2027",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Es una entrevista de análisis macro sobre ganadería sin impacto local directo ni hechos concretos en la zona.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        50,
+        56
+      ]
+    },
+    "709292ece577af10": {
+      "conversacion": 0,
+      "historia_concreta": 0,
+      "cercania_pba": 0,
+      "interes_productores": 0,
+      "impacto_economico": 0,
+      "cercania_argentina": 5,
+      "potencial_reel": 0,
+      "ai_score": 5,
+      "commercial_score": 0,
+      "subtema": "agro",
+      "tema": "autopromoción",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una nota de autopromoción de un medio nacional, sin interés para el productor local.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 0,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "b4749be92992d8e1": {
+      "conversacion": 8,
+      "historia_concreta": 4,
+      "cercania_pba": 5,
+      "interes_productores": 8,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 39,
+      "commercial_score": 30,
+      "subtema": "mercados",
+      "tema": "divisas bcra",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Análisis macroeconómico y cambiario basado en informe del BCRA, sin anclaje local ni historia concreta.",
+      "tema_doc": "dolar",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "6146d7e3a6506cab": {
+      "conversacion": 8,
+      "historia_concreta": 4,
+      "cercania_pba": 10,
+      "interes_productores": 9,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 1,
+      "ai_score": 43,
+      "commercial_score": 32,
+      "subtema": "agro",
+      "tema": "federación agraria",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Repaso gremial y balance general de la FAA sobre el año que inicia, un formato muy institucional.",
+      "tema_doc": "reglas",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        47,
+        36
+      ]
     }
   },
   "indice": {
@@ -24028,7 +24116,11 @@
       "https://bichosdecampo.com/una-columna-desde-el-gallinero-tus-gallinas-te-ven-en-colores-que-vos-no-podes-ver-y-eso-es-solo-el-principio-de-la-fascinante-anatomia-de-estas-aves": "2027-01-01",
       "https://bichosdecampo.com/el-costo-de-quedarse-quieto-monica-ortolani-puso-numeros-a-la-indecision-comercial-de-los-agricultores-y-calculo-cuanto-se-pierde-por-no-aprovechar-las-oportunidades-que-brinda-el-m": "2027-01-01",
       "https://bichosdecampo.com/se-mantiene-el-pronostico-de-lluvias-abundantes-en-la-region-central-y-el-nea-pero-con-temperaturas-mas-moderadas": "2027-01-01",
-      "https://lacapital.com.ar/agro/exportaciones-rige-el-nuevo-reglamento-europeo-deforestacion-n10300487.html": "2027-01-01"
+      "https://lacapital.com.ar/agro/exportaciones-rige-el-nuevo-reglamento-europeo-deforestacion-n10300487.html": "2027-01-01",
+      "https://agrositio.com.ar/canal-agrositio/ganaderia-tv/250028-luciano-colombo-y-la-ganaderia-2027-precios-mas-tranquilos-consumo-interno-en-alza-y-expectativas-positivas-para-el-ano.html": "2027-01-01",
+      "https://bichosdecampo.com/relecturas-para-el-relajo-veraniego-la-mejor-redaccion-de-agro-del-pais-elije-sus-cronicas-favoritas-del-2026-para-disfrutar-en-las-vacaciones": "2027-01-01",
+      "https://bichosdecampo.com/asi-estamos-ya-no-alcanzan-las-divisas-generadas-por-todo-el-sector-agroindustrial-argentino-para-financiar-la-venta-de-dolares-a-precios-cuidados": "2027-01-01",
+      "https://lacapital.com.ar/agro/los-pequenos-y-medianos-productores-enfrentan-un-2027-complejo-n10300500.html": "2027-01-01"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 21 diciembre 2026": "2026-12-21",
@@ -25532,7 +25624,11 @@
       "una columna desde el gallinero tus gallinas te ven en colores que vos no podes ver y eso es solo el principio de la fascinante anatomia de estas aves": "2027-01-01",
       "el costo de quedarse quieto monica ortolani puso numeros a la indecision comercial de los agricultores y calculo cuanto se pierde por no aprovechar las oportunidades que brinda el mercado": "2027-01-01",
       "se mantiene el pronostico de lluvias abundantes en la region central y el nea pero con temperaturas mas moderadas": "2027-01-01",
-      "exportaciones rige el nuevo reglamento europeo sobre deforestacion": "2027-01-01"
+      "exportaciones rige el nuevo reglamento europeo sobre deforestacion": "2027-01-01",
+      "luciano colombo y la ganaderia 2027 precios mas tranquilos consumo interno en alza y expectativas positivas para el ano": "2027-01-01",
+      "relecturas para el relajo veraniego la mejor redaccion de agro del pais elije sus cronicas favoritas del 2026 para disfrutar en las vacaciones": "2027-01-01",
+      "asi estamos ya no alcanzan las divisas generadas por todo el sector agroindustrial argentino para financiar la venta de dolares a precios cuidados": "2027-01-01",
+      "los pequenos y medianos productores enfrentan un 2027 complejo": "2027-01-01"
     },
     "hash": {
       "94b4c15cb0e69ca1": "2026-12-21",
@@ -27036,81 +27132,14 @@
       "56ec07ac64299813": "2027-01-01",
       "6b7c0f7b42d3c324": "2027-01-01",
       "06bf0714d0a53045": "2027-01-01",
-      "0d80d1006d710bed": "2027-01-01"
+      "0d80d1006d710bed": "2027-01-01",
+      "b05fa5068f03ca04": "2027-01-01",
+      "709292ece577af10": "2027-01-01",
+      "b4749be92992d8e1": "2027-01-01",
+      "6146d7e3a6506cab": "2027-01-01"
     }
   },
   "elegidas": [
-    {
-      "id": "e5b6fe019122",
-      "cuando": "2026-12-24T17:45-03:00",
-      "titulo_original": "Alarma en Córdoba: una temible plaga suma hasta US$50 por hectárea al costo del maíz",
-      "descripcion": "Productores del norte de la provincia advierten sobre fuertes ataques del gusano cogollero, incluso en materiales genéticamente modificados para el control de insectos; la situación obliga a intensificar los monitoreos y realizar nuevas aplicaciones, mientras aún no se puede cuantificar el impacto s",
-      "fuente": "LA NACION Campo",
-      "url": "https://www.lanacion.com.ar/economia/campo/alarma-en-cordoba-una-temible-plaga-suma-hasta-us50-por-hectarea-al-costo-del-maiz-nid24122026/",
-      "titular": "Alarma en Córdoba por ataques de gusano cogollero en maíz",
-      "volanta": "Agricultura",
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 16,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 3,
-        "ai_score": 82,
-        "commercial_score": 75,
-        "subtema": "agro",
-        "tema": "gusano cogollero",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Alerta por plaga costosa en maíz; aunque es en Córdoba, preocupa y afecta a toda la región maicera.",
-        "tema_doc": "sanidad",
-        "urgente": true,
-        "potencial_carrusel": 8,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 4.3,
-        "con_video": true
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "reel",
-      "turno": "2026-12-24T17:45:00-03:00",
-      "publicado": {
-        "youtube": {
-          "id": "4GegC_EEavY",
-          "url": "https://youtube.com/shorts/4GegC_EEavY",
-          "privacidad": "public",
-          "subida": "uploaded",
-          "miniatura": "portada del reel"
-        },
-        "web": {
-          "id": "5d5c0e88-3a61-40fc-ae84-d59d00aa6747",
-          "slug": "alarma-en-cordoba-el-gusano-cogollero-en-maiz-encarece-los-b44447",
-          "url": "https://www.diariolacampaña.com.ar/n/alarma-en-cordoba-el-gusano-cogollero-en-maiz-encarece-los-b44447",
-          "foto": true,
-          "video": true
-        },
-        "facebook": {
-          "omitido": "en Facebook de agro solo van los reels de datos y los sucesos (AGRO_FB_SOLO_DATOS=0 sube todo)"
-        },
-        "instagram": {
-          "id": "18137277940834598",
-          "portada": "propia"
-        },
-        "historia_instagram": {
-          "id": "18148668241616946"
-        },
-        "historia_facebook": {
-          "id": "2898764977190817"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_e5b6fe019122_portada.jpg"
-    },
     {
       "id": "cf0f48d02b72",
       "cuando": "2026-12-24T19:40-03:00",
@@ -30391,9 +30420,149 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bf9a92a50969_portada.jpg"
+    },
+    {
+      "id": "10325c3856f2",
+      "cuando": "2027-01-01T17:45-03:00",
+      "titulo_original": "Evalúan alternativas de control frente al gusano cogollero en maíz",
+      "descripcion": "Ante la aparición de daños en híbridos Bt y la menor sensibilidad de algunas poblaciones a determinados productos químicos, un equipo de investigación del INTA Montecarlo evalúa distintas alternativas de control frente al gusano cogollero del maíz. Los especialistas recomiendan combinar el monitoreo",
+      "fuente": "INTA",
+      "url": "https://intainforma.inta.gob.ar/evaluan-alternativas-de-control-frente-al-gusano-cogollero-en-maiz/",
+      "titular": "Maíz: el INTA evalúa estrategias ante la resistencia del gusano cogollero",
+      "volanta": "Agricultura",
+      "score": {
+        "conversacion": 11,
+        "historia_concreta": 8,
+        "cercania_pba": 8,
+        "interes_productores": 12,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 52,
+        "commercial_score": 45,
+        "subtema": "agro",
+        "tema": "gusano cogollero",
+        "ambito": "argentina",
+        "sensible": false,
+        "explicacion": "Recomendaciones técnicas útiles del INTA sobre una plaga compleja que afecta al maíz.",
+        "tema_doc": "sanidad",
+        "urgente": false,
+        "potencial_carrusel": 6,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          60,
+          43
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": -2.8
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "reel",
+      "turno": "2027-01-01T17:45:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "c6711225-be16-49f3-bee8-0da833cc8903",
+          "slug": "maiz-el-inta-prueba-alternativas-de-control-ante-la-resistencia-f264c5",
+          "url": "https://www.diariolacampaña.com.ar/n/maiz-el-inta-prueba-alternativas-de-control-ante-la-resistencia-f264c5",
+          "foto": true,
+          "video": false
+        },
+        "facebook": {
+          "omitido": "en Facebook de agro solo van los reels de datos y los sucesos (AGRO_FB_SOLO_DATOS=0 sube todo)"
+        },
+        "instagram": {
+          "id": "18094008893301623",
+          "portada": "propia"
+        },
+        "historia_instagram": {
+          "id": "18594165937078109"
+        },
+        "historia_facebook": {
+          "id": "1664766288195722"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_10325c3856f2_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "0ec53d8f9084",
+      "rep": {
+        "id": "0ec53d8f9084",
+        "fuente": "Agrositio",
+        "tipo_fuente": "medio",
+        "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
+        "url": "https://www.agrositio.com.ar/canal-agrositio/ganaderia-tv/250028-luciano-colombo-y-la-ganaderia-2027-precios-mas-tranquilos-consumo-interno-en-alza-y-expectativas-positivas-para-el-ano.html",
+        "canonical_url": "https://agrositio.com.ar/canal-agrositio/ganaderia-tv/250028-luciano-colombo-y-la-ganaderia-2027-precios-mas-tranquilos-consumo-interno-en-alza-y-expectativas-positivas-para-el-ano.html",
+        "titulo": "Luciano Colombo y la Ganadería 2027: precios más tranquilos, consumo interno en alza y expectativas positivas para el año",
+        "titulo_norm": "luciano colombo y la ganaderia 2027 precios mas tranquilos consumo interno en alza y expectativas positivas para el ano",
+        "descripcion": "Preguntas y escenarios ganaderos. La necesidad de interpretar posibles escenarios productivos y comerciales. Una charla con el Cr Luciano Colombo, consignatario, Pte. de Colombo & Colombo y referente del sector. Analizó el cierre de 2026 y el inicio de 2027 en la ganadería: precios más tranquilos, consumo interno que repunta y exportaciones con desafíos. Aconseja no intervenir el mercado y sostiene que la clave está en producir más terneros...",
+        "imagen_url": "https://agrotv.agrositio.com/placas/lzgVBE9HxZg.jpg",
+        "autor": "info@agrositio.com (Ricardo Bindi)",
+        "publicado": "2027-01-01T15:53-03:00",
+        "capturado": "2027-01-01T17:45-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "b05fa5068f03ca04",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "0ec53d8f9084",
+          "fuente": "Agrositio",
+          "tipo_fuente": "medio",
+          "source_url": "https://www.agrositio.com.ar/rss/rss.php?area=destacadas",
+          "url": "https://www.agrositio.com.ar/canal-agrositio/ganaderia-tv/250028-luciano-colombo-y-la-ganaderia-2027-precios-mas-tranquilos-consumo-interno-en-alza-y-expectativas-positivas-para-el-ano.html",
+          "canonical_url": "https://agrositio.com.ar/canal-agrositio/ganaderia-tv/250028-luciano-colombo-y-la-ganaderia-2027-precios-mas-tranquilos-consumo-interno-en-alza-y-expectativas-positivas-para-el-ano.html",
+          "titulo": "Luciano Colombo y la Ganadería 2027: precios más tranquilos, consumo interno en alza y expectativas positivas para el año",
+          "titulo_norm": "luciano colombo y la ganaderia 2027 precios mas tranquilos consumo interno en alza y expectativas positivas para el ano",
+          "descripcion": "Preguntas y escenarios ganaderos. La necesidad de interpretar posibles escenarios productivos y comerciales. Una charla con el Cr Luciano Colombo, consignatario, Pte. de Colombo & Colombo y referente del sector. Analizó el cierre de 2026 y el inicio de 2027 en la ganadería: precios más tranquilos, consumo interno que repunta y exportaciones con desafíos. Aconseja no intervenir el mercado y sostiene que la clave está en producir más terneros...",
+          "imagen_url": "https://agrotv.agrositio.com/placas/lzgVBE9HxZg.jpg",
+          "autor": "info@agrositio.com (Ricardo Bindi)",
+          "publicado": "2027-01-01T15:53-03:00",
+          "capturado": "2027-01-01T17:45-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "b05fa5068f03ca04",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 10,
+        "historia_concreta": 5,
+        "cercania_pba": 12,
+        "interes_productores": 12,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 52,
+        "commercial_score": 42,
+        "subtema": "ganaderia",
+        "tema": "ganadería 2027",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Es una entrevista de análisis macro sobre ganadería sin impacto local directo ni hechos concretos en la zona.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 5,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          50,
+          56
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": -1.5
+      },
+      "cuando": "2027-01-01T17:45-03:00"
+    },
     {
       "id": "13a05b9face2",
       "rep": {
@@ -30529,75 +30698,6 @@
         "suceso": false,
         "empresa_agro": false,
         "aprendido": -2.9
-      },
-      "cuando": "2027-01-01T10:10-03:00"
-    },
-    {
-      "id": "f6924ca885b5",
-      "rep": {
-        "id": "f6924ca885b5",
-        "fuente": "Noticias AgroPecuarias",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.noticiasagropecuarias.com/feed/",
-        "url": "https://www.noticiasagropecuarias.com/2027/01/01/la-justicia-ratifica-la-autonomia-sindical-de-la-uatre/",
-        "canonical_url": "https://noticiasagropecuarias.com/2027/01/01/la-justicia-ratifica-la-autonomia-sindical-de-la-uatre",
-        "titulo": "La Justicia ratifica la autonomía sindical de la UATRE",
-        "titulo_norm": "la justicia ratifica la autonomia sindical de la uatre",
-        "descripcion": "De esta manera, se resguarda el principio del juez natural consagrado en el artículo 18 de la Constitución Nacional. (NAP) La Unión Argentina de Trabajadores Rurales y Estibadores (UATRE) celebra...",
-        "imagen_url": "",
-        "autor": "Eduardo Bustos",
-        "publicado": "2027-01-01T09:00-03:00",
-        "capturado": "2027-01-01T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "d68b9fa677f213a1",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "f6924ca885b5",
-          "fuente": "Noticias AgroPecuarias",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.noticiasagropecuarias.com/feed/",
-          "url": "https://www.noticiasagropecuarias.com/2027/01/01/la-justicia-ratifica-la-autonomia-sindical-de-la-uatre/",
-          "canonical_url": "https://noticiasagropecuarias.com/2027/01/01/la-justicia-ratifica-la-autonomia-sindical-de-la-uatre",
-          "titulo": "La Justicia ratifica la autonomía sindical de la UATRE",
-          "titulo_norm": "la justicia ratifica la autonomia sindical de la uatre",
-          "descripcion": "De esta manera, se resguarda el principio del juez natural consagrado en el artículo 18 de la Constitución Nacional. (NAP) La Unión Argentina de Trabajadores Rurales y Estibadores (UATRE) celebra...",
-          "imagen_url": "",
-          "autor": "Eduardo Bustos",
-          "publicado": "2027-01-01T09:00-03:00",
-          "capturado": "2027-01-01T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "d68b9fa677f213a1",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 12,
-        "historia_concreta": 10,
-        "cercania_pba": 15,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 61,
-        "commercial_score": 40,
-        "subtema": "empresas",
-        "tema": "uatre",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "La situación gremial de UATRE importa a empleadores rurales y trabajadores de la zona por el impacto en la actividad.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 4,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -2.8
       },
       "cuando": "2027-01-01T10:10-03:00"
     },
@@ -30949,83 +31049,10 @@
         "aprendido": -0.9
       },
       "cuando": "2026-12-31T10:10-03:00"
-    },
-    {
-      "id": "10325c3856f2",
-      "rep": {
-        "id": "10325c3856f2",
-        "fuente": "INTA",
-        "tipo_fuente": "oficial",
-        "source_url": "https://intainforma.inta.gob.ar/feed/",
-        "url": "https://intainforma.inta.gob.ar/evaluan-alternativas-de-control-frente-al-gusano-cogollero-en-maiz/",
-        "canonical_url": "https://intainforma.inta.gob.ar/evaluan-alternativas-de-control-frente-al-gusano-cogollero-en-maiz",
-        "titulo": "Evalúan alternativas de control frente al gusano cogollero en maíz",
-        "titulo_norm": "evaluan alternativas de control frente al gusano cogollero en maiz",
-        "descripcion": "Ante la aparición de daños en híbridos Bt y la menor sensibilidad de algunas poblaciones a determinados productos químicos, un equipo de investigación del INTA Montecarlo evalúa distintas alternativas de control frente al gusano cogollero del maíz. Los especialistas recomiendan combinar el monitoreo temprano, la rotación de modos de acción y el manejo integrado para sostener la eficacia de las herramientas disponibles. La entrada Evalúan alternativas de control frente al gusano cogollero en maíz se publicó primero en INTA Informa.",
-        "imagen_url": "https://intainforma.inta.gob.ar/wp-content/uploads/2026/12/gusano-cogollero.jpg",
-        "autor": "Cecilia Ayesta",
-        "publicado": "2026-12-31T07:00-03:00",
-        "capturado": "2026-12-31T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "28b718dc2c8188ec",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "10325c3856f2",
-          "fuente": "INTA",
-          "tipo_fuente": "oficial",
-          "source_url": "https://intainforma.inta.gob.ar/feed/",
-          "url": "https://intainforma.inta.gob.ar/evaluan-alternativas-de-control-frente-al-gusano-cogollero-en-maiz/",
-          "canonical_url": "https://intainforma.inta.gob.ar/evaluan-alternativas-de-control-frente-al-gusano-cogollero-en-maiz",
-          "titulo": "Evalúan alternativas de control frente al gusano cogollero en maíz",
-          "titulo_norm": "evaluan alternativas de control frente al gusano cogollero en maiz",
-          "descripcion": "Ante la aparición de daños en híbridos Bt y la menor sensibilidad de algunas poblaciones a determinados productos químicos, un equipo de investigación del INTA Montecarlo evalúa distintas alternativas de control frente al gusano cogollero del maíz. Los especialistas recomiendan combinar el monitoreo temprano, la rotación de modos de acción y el manejo integrado para sostener la eficacia de las herramientas disponibles. La entrada Evalúan alternativas de control frente al gusano cogollero en maíz se publicó primero en INTA Informa.",
-          "imagen_url": "https://intainforma.inta.gob.ar/wp-content/uploads/2026/12/gusano-cogollero.jpg",
-          "autor": "Cecilia Ayesta",
-          "publicado": "2026-12-31T07:00-03:00",
-          "capturado": "2026-12-31T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "28b718dc2c8188ec",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 11,
-        "historia_concreta": 8,
-        "cercania_pba": 8,
-        "interes_productores": 12,
-        "impacto_economico": 6,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 52,
-        "commercial_score": 45,
-        "subtema": "agro",
-        "tema": "gusano cogollero",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Recomendaciones técnicas útiles del INTA sobre una plaga compleja que afecta al maíz.",
-        "tema_doc": "sanidad",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          60,
-          43
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -2.8
-      },
-      "cuando": "2026-12-31T07:00-03:00"
     }
   ],
-  "actualizado": "2027-01-01T16:38:09-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2027-01-01T17:52:04-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-12-24T18:25:00-03:00": {
       "bloque": "viral",
@@ -41052,7 +41079,9 @@
     "c20b09f8a0b2": "2027-01-01T12:05",
     "a67ed48bd3ea": "2027-01-01T12:05",
     "6cf52f76c645": "2027-01-01T14:01",
-    "13a05b9face2": "2027-01-01T14:01"
+    "13a05b9face2": "2027-01-01T14:01",
+    "0ec53d8f9084": "2027-01-01T17:45",
+    "bd0722137fb0": "2027-01-01T17:45"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
