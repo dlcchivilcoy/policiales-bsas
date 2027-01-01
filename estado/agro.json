@@ -22371,6 +22371,98 @@
       "urgente": false,
       "potencial_carrusel": 4,
       "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "894630e0bacdbd37": {
+      "conversacion": 6,
+      "historia_concreta": 4,
+      "cercania_pba": 10,
+      "interes_productores": 9,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 42,
+      "commercial_score": 40,
+      "subtema": "maquinaria",
+      "tema": "maquinaria agrícola",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es un balance general de la industria sin anclaje en una fábrica local concreta.",
+      "tema_doc": "tecnologia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        40,
+        46
+      ]
+    },
+    "ec2d145a50961241": {
+      "conversacion": 8,
+      "historia_concreta": 4,
+      "cercania_pba": 10,
+      "interes_productores": 10,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 47,
+      "commercial_score": 42,
+      "subtema": "mercados",
+      "tema": "créditos bancarios",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Datos macroeconómicos y financieros de créditos, relevante pero sin historia humana ni local.",
+      "tema_doc": "dolar",
+      "urgente": false,
+      "potencial_carrusel": 6,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        46,
+        46
+      ]
+    },
+    "cc92a7fa730d44d6": {
+      "conversacion": 20,
+      "historia_concreta": 15,
+      "cercania_pba": 20,
+      "interes_productores": 15,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 4,
+      "ai_score": 87,
+      "commercial_score": 60,
+      "subtema": "agro",
+      "tema": "tormentas zona núcleo",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Alerta directa de clima y ventana de trabajo que afecta de lleno a los productores de la zona.",
+      "tema_doc": "clima",
+      "urgente": false,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "78126e87a525733e": {
+      "conversacion": 11,
+      "historia_concreta": 6,
+      "cercania_pba": 12,
+      "interes_productores": 11,
+      "impacto_economico": 6,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 53,
+      "commercial_score": 42,
+      "subtema": "ganaderia",
+      "tema": "tambo",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Habla de la crisis lechera general, interesante para tamberos de la zona pero muy macro.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 4,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+      "dobles": [
+        60,
+        47
+      ]
     }
   },
   "indice": {
@@ -23859,7 +23951,20 @@
       "https://noticiasagropecuarias.com/2027/01/01/por-un-ciberataque-debieron-bloquear-miles-de-tarjetas-de-credito-en-argentina": "2027-01-01",
       "https://noticiasagropecuarias.com/2027/01/01/la-liquidacion-del-campo-crecio-en-diciembre-pero-cerro-el-ano-4-abajo-vs-2025": "2027-01-01",
       "https://noticiasagropecuarias.com/2027/01/01/la-justicia-ratifica-la-autonomia-sindical-de-la-uatre": "2027-01-01",
-      "https://noticiasagropecuarias.com/2027/01/01/maiz-el-cereal-cerro-2026-con-altibajos-en-los-precios": "2027-01-01"
+      "https://noticiasagropecuarias.com/2027/01/01/maiz-el-cereal-cerro-2026-con-altibajos-en-los-precios": "2027-01-01",
+      "https://infocampo.com.ar/dolar-blue-dolar-hoy-dolar-mep-en-mendoza-1-enero-2027": "2027-01-01",
+      "https://infocampo.com.ar/euro-blue-euro-hoy-euro-oficial-1-enero-2027": "2027-01-01",
+      "https://infocampo.com.ar/precio-del-maiz-hoy-1-enero-2027": "2027-01-01",
+      "https://infocampo.com.ar/precio-del-trigo-hoy-1-enero-2027": "2027-01-01",
+      "https://infocampo.com.ar/precio-del-girasol-hoy-1-enero-2027": "2027-01-01",
+      "https://infocampo.com.ar/precio-de-la-soja-hoy-1-enero-2027": "2027-01-01",
+      "https://infocampo.com.ar/precio-del-sorgo-hoy-1-enero-2027": "2027-01-01",
+      "https://infocampo.com.ar/riesgo-pais-hoy-01-01-2027": "2027-01-01",
+      "https://clarin.com/rural/industria-maquinaria-agricola-cierra-ano-debajo-expectativas-apunta-caer-ventas-2027_0_H8AA5eEmaO.html": "2027-01-01",
+      "https://clarin.com/rural/credito-agro-alcanzo-record-historico-75-financiamiento-toma-dolares_0_wBabgNeuuL.html": "2027-01-01",
+      "https://news.agrofy.com.ar/noticia/217345/campo-tendra-cuatro-dias-secos-trabajar-antes-nuevas-tormentas-zona-nucleo": "2027-01-01",
+      "https://elregionaldigital.com.ar/el-tambo-cerro-el-2026-nuevamente-en-rojo": "2027-01-01",
+      "https://elregionaldigital.com.ar/el-cambio-de-ano-tomo-a-los-cultivos-de-gruesa-con-retraso-en-su-siembra": "2027-01-01"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 21 diciembre 2026": "2026-12-21",
@@ -25346,7 +25451,20 @@
       "por un ciberataque debieron bloquear miles de tarjetas de credito en argentina": "2027-01-01",
       "la liquidacion del campo crecio en diciembre pero cerro el ano 4 abajo vs 2025": "2027-01-01",
       "la justicia ratifica la autonomia sindical de la uatre": "2027-01-01",
-      "maiz el cereal cerro 2026 con altibajos en los precios": "2027-01-01"
+      "maiz el cereal cerro 2026 con altibajos en los precios": "2027-01-01",
+      "dolar blue a cuanto cotizan hoy en mendoza 1 enero 2027": "2027-01-01",
+      "euro blue hoy precio y cotizacion de este 1 enero 2027": "2027-01-01",
+      "precio del maiz en rosario hoy 1 enero 2027": "2027-01-01",
+      "precio del trigo en rosario hoy 1 enero 2027": "2027-01-01",
+      "precio del girasol en rosario hoy 1 enero 2027": "2027-01-01",
+      "precio de la soja en rosario hoy 1 enero 2027": "2027-01-01",
+      "precio del sorgo en rosario hoy 1 enero 2027": "2027-01-01",
+      "riesgo pais hoy 01 de enero de 2027": "2027-01-01",
+      "la industria de la maquinaria agricola cierra un ano por debajo de sus expectativas y apunta a no caer en ventas en 2027": "2027-01-01",
+      "el credito al agro alcanzo un record historico pero el 75 del financiamiento ya se toma en dolares": "2027-01-01",
+      "el campo tendra cuatro dias secos para trabajar antes de nuevas tormentas en la zona nucleo": "2027-01-01",
+      "el tambo cerro el 2026 nuevamente en rojo": "2027-01-01",
+      "el cambio de ano tomo a los cultivos de gruesa con retraso en su siembra": "2027-01-01"
     },
     "hash": {
       "94b4c15cb0e69ca1": "2026-12-21",
@@ -26833,67 +26951,23 @@
       "8ff8c8ed3d2752a7": "2027-01-01",
       "6363cde6c86d72b9": "2027-01-01",
       "d68b9fa677f213a1": "2027-01-01",
-      "eb538e875c3c933b": "2027-01-01"
+      "eb538e875c3c933b": "2027-01-01",
+      "b2dd6912d21f848c": "2027-01-01",
+      "12ef0c3be3f99782": "2027-01-01",
+      "ee1bf053fae26a66": "2027-01-01",
+      "f91f3ee9a25ecf17": "2027-01-01",
+      "ee79451774927d02": "2027-01-01",
+      "94ba354f6c35bfad": "2027-01-01",
+      "bff5a15785f6e8d1": "2027-01-01",
+      "54a6ffcdf679afb1": "2027-01-01",
+      "894630e0bacdbd37": "2027-01-01",
+      "ec2d145a50961241": "2027-01-01",
+      "cc92a7fa730d44d6": "2027-01-01",
+      "78126e87a525733e": "2027-01-01",
+      "e6b3a729eb0accbc": "2027-01-01"
     }
   },
   "elegidas": [
-    {
-      "id": "a8b2298a7a87",
-      "cuando": "2026-12-24T12:05-03:00",
-      "titulo_original": "Crónicas de campaña desde el lote: entre pérdidas por granizo y lotes que \"zafaron\"",
-      "descripcion": "Las tormentas de esta semana dejaron un impacto desparejo en la región. En General Arenales hubo cultivos “perdidos” por granizo y otros que \"zafaron\". En el sudeste de Córdoba, el viento dañó sobre todo instalaciones",
-      "fuente": "Agroclave (La Capital)",
-      "url": "https://www.lacapital.com.ar/agro/cronicas-campana-el-lote-perdidas-granizo-y-lotes-que-zafaron-n10299082.html",
-      "titular": "Temporal de granizo y fuertes lluvias causa daños en Buenos Aires",
-      "volanta": "Clima",
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 18,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 7,
-        "cercania_argentina": 5,
-        "potencial_reel": 4,
-        "ai_score": 84,
-        "commercial_score": 60,
-        "subtema": "agro",
-        "tema": "granizo",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Toca de cerca por la cercanía con General Arenales y el daño por granizo que preocupa en plena campaña gruesa.",
-        "tema_doc": "clima",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -4.4
-      },
-      "apta": true,
-      "revision": false,
-      "fuera_de_cupo": false,
-      "formato": "carrusel",
-      "turno": "2026-12-24T12:05:00-03:00",
-      "publicado": {
-        "web": {
-          "id": "226c2643-84f1-4a20-bf5d-7a4be35d3854",
-          "slug": "temporal-deja-perdidas-en-cultivos-y-anegamientos-en-general-c6eb75",
-          "url": "https://www.diariolacampaña.com.ar/n/temporal-deja-perdidas-en-cultivos-y-anegamientos-en-general-c6eb75",
-          "foto": true,
-          "video": false
-        },
-        "instagram": {
-          "id": "17918584527489280",
-          "diapositivas": 6
-        },
-        "facebook": {
-          "omitido": "los carruseles no van al Facebook de agro (AGRO_FB_CARRUSEL=1 los vuelve)"
-        }
-      },
-      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_a8b2298a7a87_portada.jpg"
-    },
     {
       "id": "a63dd2a2c4ef",
       "cuando": "2026-12-24T14:18-03:00",
@@ -30172,9 +30246,145 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_4dad9b5331c9_portada.jpg"
+    },
+    {
+      "id": "9e647846ba4a",
+      "cuando": "2027-01-01T12:05-03:00",
+      "titulo_original": "En plena cosecha, advierten que el trigo pierde poder de compra frente al gasoil",
+      "descripcion": "",
+      "fuente": "TN Campo",
+      "url": "https://tn.com.ar/campo/2027/01/01/en-plena-cosecha-advierten-que-el-trigo-pierde-poder-de-compra-frente-al-gasoil/",
+      "titular": "Trigo pierde poder de compra ante el gasoil",
+      "volanta": "Mercados",
+      "score": {
+        "conversacion": 20,
+        "historia_concreta": 12,
+        "cercania_pba": 15,
+        "interes_productores": 15,
+        "impacto_economico": 9,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 78,
+        "commercial_score": 45,
+        "subtema": "agro",
+        "tema": "trigo y gasoil",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Toca de lleno el bolsillo del productor en plena cosecha al comparar el valor del cereal con el combustible.",
+        "tema_doc": "costos",
+        "urgente": false,
+        "potencial_carrusel": 7,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": -2.0
+      },
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "reel",
+      "turno": "2027-01-01T12:05:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "782b9cd4-13c1-4608-97fb-b47cbd51e94d",
+          "slug": "el-trigo-pierde-poder-de-compra-frente-al-gasoil-y-los-fletes-5e5cb9",
+          "url": "https://www.diariolacampaña.com.ar/n/el-trigo-pierde-poder-de-compra-frente-al-gasoil-y-los-fletes-5e5cb9",
+          "foto": true,
+          "video": false
+        },
+        "facebook": {
+          "omitido": "en Facebook de agro solo van los reels de datos y los sucesos (AGRO_FB_SOLO_DATOS=0 sube todo)"
+        },
+        "instagram": {
+          "id": "18281332915305650",
+          "portada": "propia"
+        },
+        "historia_instagram": {
+          "id": "18191585689425665"
+        },
+        "historia_facebook": {
+          "id": "2551371195351597"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_9e647846ba4a_portada.jpg"
     }
   ],
   "pendientes": [
+    {
+      "id": "e92d6e07d37a",
+      "rep": {
+        "id": "e92d6e07d37a",
+        "fuente": "El Regional Digital",
+        "tipo_fuente": "medio",
+        "source_url": "https://elregionaldigital.com.ar/feed/",
+        "url": "https://elregionaldigital.com.ar/el-tambo-cerro-el-2026-nuevamente-en-rojo/",
+        "canonical_url": "https://elregionaldigital.com.ar/el-tambo-cerro-el-2026-nuevamente-en-rojo",
+        "titulo": "El tambo cerro el 2026 nuevamente en rojo",
+        "titulo_norm": "el tambo cerro el 2026 nuevamente en rojo",
+        "descripcion": "Entre febrero de 2024 y octubre de 2025, es decir en 21 meses consecutivos, se observaron tasas positivas de rentabilidad en torno a un promedio del 3,5%, pero entre noviembre 2025 y abril 2026 la tasa se torna negativa, recuperando una pequeña rentabilidad entre mayo y agosto de 2026, y en el cierre de 2026",
+        "imagen_url": "",
+        "autor": "ciri340043",
+        "publicado": "2027-01-01T10:52-03:00",
+        "capturado": "2027-01-01T12:05-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "78126e87a525733e",
+        "localidad_medio": "9 de Julio"
+      },
+      "grupo": [
+        {
+          "id": "e92d6e07d37a",
+          "fuente": "El Regional Digital",
+          "tipo_fuente": "medio",
+          "source_url": "https://elregionaldigital.com.ar/feed/",
+          "url": "https://elregionaldigital.com.ar/el-tambo-cerro-el-2026-nuevamente-en-rojo/",
+          "canonical_url": "https://elregionaldigital.com.ar/el-tambo-cerro-el-2026-nuevamente-en-rojo",
+          "titulo": "El tambo cerro el 2026 nuevamente en rojo",
+          "titulo_norm": "el tambo cerro el 2026 nuevamente en rojo",
+          "descripcion": "Entre febrero de 2024 y octubre de 2025, es decir en 21 meses consecutivos, se observaron tasas positivas de rentabilidad en torno a un promedio del 3,5%, pero entre noviembre 2025 y abril 2026 la tasa se torna negativa, recuperando una pequeña rentabilidad entre mayo y agosto de 2026, y en el cierre de 2026",
+          "imagen_url": "",
+          "autor": "ciri340043",
+          "publicado": "2027-01-01T10:52-03:00",
+          "capturado": "2027-01-01T12:05-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "78126e87a525733e",
+          "localidad_medio": "9 de Julio"
+        }
+      ],
+      "score": {
+        "conversacion": 11,
+        "historia_concreta": 6,
+        "cercania_pba": 12,
+        "interes_productores": 11,
+        "impacto_economico": 6,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 53,
+        "commercial_score": 42,
+        "subtema": "ganaderia",
+        "tema": "tambo",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Habla de la crisis lechera general, interesante para tamberos de la zona pero muy macro.",
+        "tema_doc": "ganaderia",
+        "urgente": false,
+        "potencial_carrusel": 4,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "dobles": [
+          60,
+          47
+        ],
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": true,
+        "aprendido": -0.8
+      },
+      "cuando": "2027-01-01T12:05-03:00"
+    },
     {
       "id": "1996b3ca1457",
       "rep": {
@@ -30312,144 +30522,6 @@
         "aprendido": -2.8
       },
       "cuando": "2027-01-01T10:10-03:00"
-    },
-    {
-      "id": "3d08c0c9cbcb",
-      "rep": {
-        "id": "3d08c0c9cbcb",
-        "fuente": "Infocampo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.infocampo.com.ar/feed/",
-        "url": "https://www.infocampo.com.ar/trabajadores-rurales-2027-inicia-con-un-aumento-del-5-en-la-prestacion-de-desempleo/",
-        "canonical_url": "https://infocampo.com.ar/trabajadores-rurales-2027-inicia-con-un-aumento-del-5-en-la-prestacion-de-desempleo",
-        "titulo": "Trabajadores rurales: 2027 inicia con un aumento del 5% en la prestación de desempleo",
-        "titulo_norm": "trabajadores rurales 2027 inicia con un aumento del 5 en la prestacion de desempleo",
-        "descripcion": "El Renatre precisó que el monto máximo llegará a $ 441.000 y el mínimo será de $ 220.500. La actualización comenzó a regir este viernes 1° de enero e incluye los adicionales para trabajadores rurales de determinadas provincias patagónicas.",
-        "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/12/voytenco-punos-arriba.png",
-        "autor": "infocampo",
-        "publicado": "2027-01-01T05:58-03:00",
-        "capturado": "2027-01-01T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "46d4ab5dab9293cc",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "3d08c0c9cbcb",
-          "fuente": "Infocampo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.infocampo.com.ar/feed/",
-          "url": "https://www.infocampo.com.ar/trabajadores-rurales-2027-inicia-con-un-aumento-del-5-en-la-prestacion-de-desempleo/",
-          "canonical_url": "https://infocampo.com.ar/trabajadores-rurales-2027-inicia-con-un-aumento-del-5-en-la-prestacion-de-desempleo",
-          "titulo": "Trabajadores rurales: 2027 inicia con un aumento del 5% en la prestación de desempleo",
-          "titulo_norm": "trabajadores rurales 2027 inicia con un aumento del 5 en la prestacion de desempleo",
-          "descripcion": "El Renatre precisó que el monto máximo llegará a $ 441.000 y el mínimo será de $ 220.500. La actualización comenzó a regir este viernes 1° de enero e incluye los adicionales para trabajadores rurales de determinadas provincias patagónicas.",
-          "imagen_url": "https://www.infocampo.com.ar/wp-content/uploads/2026/12/voytenco-punos-arriba.png",
-          "autor": "infocampo",
-          "publicado": "2027-01-01T05:58-03:00",
-          "capturado": "2027-01-01T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "46d4ab5dab9293cc",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 10,
-        "historia_concreta": 15,
-        "cercania_pba": 15,
-        "interes_productores": 10,
-        "impacto_economico": 5,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 61,
-        "commercial_score": 30,
-        "subtema": "empresas",
-        "tema": "prestación de desempleo",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Afecta a trabajadores rurales pero es un anuncio nacional y normativo que le importa más a gremios y contadores.",
-        "tema_doc": "reglas",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 3.8
-      },
-      "cuando": "2027-01-01T07:00-03:00"
-    },
-    {
-      "id": "9e647846ba4a",
-      "rep": {
-        "id": "9e647846ba4a",
-        "fuente": "TN Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-        "url": "https://tn.com.ar/campo/2027/01/01/en-plena-cosecha-advierten-que-el-trigo-pierde-poder-de-compra-frente-al-gasoil/",
-        "canonical_url": "https://tn.com.ar/campo/2027/01/01/en-plena-cosecha-advierten-que-el-trigo-pierde-poder-de-compra-frente-al-gasoil",
-        "titulo": "En plena cosecha, advierten que el trigo pierde poder de compra frente al gasoil",
-        "titulo_norm": "en plena cosecha advierten que el trigo pierde poder de compra frente al gasoil",
-        "descripcion": "",
-        "imagen_url": "https://tn.com.ar/resizer/v2/YSVDJ3325VBGLL3UENNOGRXH4Y.jpg?auth=8538636346b1c3f0f59a473ddd4fe34475c04ddc08bca9a4923dc08bae9b567b",
-        "autor": "",
-        "publicado": "2027-01-01T07:00-03:00",
-        "capturado": "2027-01-01T07:00-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "43dae1395918fac7",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "9e647846ba4a",
-          "fuente": "TN Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://tn.com.ar/arc/outboundfeeds/rss/category/campo/?outputType=xml",
-          "url": "https://tn.com.ar/campo/2027/01/01/en-plena-cosecha-advierten-que-el-trigo-pierde-poder-de-compra-frente-al-gasoil/",
-          "canonical_url": "https://tn.com.ar/campo/2027/01/01/en-plena-cosecha-advierten-que-el-trigo-pierde-poder-de-compra-frente-al-gasoil",
-          "titulo": "En plena cosecha, advierten que el trigo pierde poder de compra frente al gasoil",
-          "titulo_norm": "en plena cosecha advierten que el trigo pierde poder de compra frente al gasoil",
-          "descripcion": "",
-          "imagen_url": "https://tn.com.ar/resizer/v2/YSVDJ3325VBGLL3UENNOGRXH4Y.jpg?auth=8538636346b1c3f0f59a473ddd4fe34475c04ddc08bca9a4923dc08bae9b567b",
-          "autor": "",
-          "publicado": "2027-01-01T07:00-03:00",
-          "capturado": "2027-01-01T07:00-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "43dae1395918fac7",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 20,
-        "historia_concreta": 12,
-        "cercania_pba": 15,
-        "interes_productores": 15,
-        "impacto_economico": 9,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 78,
-        "commercial_score": 45,
-        "subtema": "agro",
-        "tema": "trigo y gasoil",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Toca de lleno el bolsillo del productor en plena cosecha al comparar el valor del cereal con el combustible.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 7,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -2.0
-      },
-      "cuando": "2027-01-01T07:00-03:00"
     },
     {
       "id": "a1bef7f92784",
@@ -30590,79 +30662,6 @@
         "suceso": false,
         "empresa_agro": false,
         "aprendido": -0.3
-      },
-      "cuando": "2026-12-31T14:01-03:00"
-    },
-    {
-      "id": "02d4fe8824c9",
-      "rep": {
-        "id": "02d4fe8824c9",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/nuestro-cliente-no-tiene-rentabilidad-la-maquinaria-agricola-cierra-un-ano-dispar-y-con-un-aluvion-nid31122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/nuestro-cliente-no-tiene-rentabilidad-la-maquinaria-agricola-cierra-un-ano-dispar-y-con-un-aluvion-nid31122026",
-        "titulo": "“Nuestro cliente no tiene rentabilidad”: la maquinaria agrícola cierra un año dispar y con un aluvión de equipos de China",
-        "titulo_norm": "nuestro cliente no tiene rentabilidad la maquinaria agricola cierra un ano dispar y con un aluvion de equipos de china",
-        "descripcion": "El mercado de cosechadoras mostró una evolución favorable, mientras que los segmentos de tractores y pulverizadoras enfrentaron mayores dificultades; el sector reclama mejores condiciones de financiamiento para impulsar las inversiones",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/A5P5UMM3ABE25GXBQEH5WJEQGY.jpg?auth=bb43dc7d73a119797e9b08d671c47ac97a6149d75afaf315812d02f54b0920ea&smart=true",
-        "autor": "Pilar Vazquez",
-        "publicado": "2026-12-31T12:41-03:00",
-        "capturado": "2026-12-31T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "b5a26f3e2727f355",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "02d4fe8824c9",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/nuestro-cliente-no-tiene-rentabilidad-la-maquinaria-agricola-cierra-un-ano-dispar-y-con-un-aluvion-nid31122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/nuestro-cliente-no-tiene-rentabilidad-la-maquinaria-agricola-cierra-un-ano-dispar-y-con-un-aluvion-nid31122026",
-          "titulo": "“Nuestro cliente no tiene rentabilidad”: la maquinaria agrícola cierra un año dispar y con un aluvión de equipos de China",
-          "titulo_norm": "nuestro cliente no tiene rentabilidad la maquinaria agricola cierra un ano dispar y con un aluvion de equipos de china",
-          "descripcion": "El mercado de cosechadoras mostró una evolución favorable, mientras que los segmentos de tractores y pulverizadoras enfrentaron mayores dificultades; el sector reclama mejores condiciones de financiamiento para impulsar las inversiones",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/A5P5UMM3ABE25GXBQEH5WJEQGY.jpg?auth=bb43dc7d73a119797e9b08d671c47ac97a6149d75afaf315812d02f54b0920ea&smart=true",
-          "autor": "Pilar Vazquez",
-          "publicado": "2026-12-31T12:41-03:00",
-          "capturado": "2026-12-31T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "b5a26f3e2727f355",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 9,
-        "historia_concreta": 8,
-        "cercania_pba": 10,
-        "interes_productores": 11,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 53,
-        "commercial_score": 45,
-        "subtema": "maquinaria",
-        "tema": "maquinaria agrícola",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Habla de la situación dispar del mercado de maquinaria agrícola y la llegada de equipos chinos.",
-        "tema_doc": "tecnologia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          50,
-          55
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": true,
-        "aprendido": 0.9
       },
       "cuando": "2026-12-31T14:01-03:00"
     },
@@ -31089,8 +31088,8 @@
       "cuando": "2026-12-31T07:00-03:00"
     }
   ],
-  "actualizado": "2027-01-01T11:00:27-03:00",
-  "tema_ultimo": "grafito",
+  "actualizado": "2027-01-01T12:13:05-03:00",
+  "tema_ultimo": "blanco",
   "historias": {
     "2026-12-24T12:20:00-03:00": {
       "bloque": "prueba",
@@ -41175,7 +41174,10 @@
     "4dad9b5331c9": "2027-01-01T10:10",
     "f6924ca885b5": "2027-01-01T10:10",
     "1996b3ca1457": "2027-01-01T10:10",
-    "8f414e7ec489": "2027-01-01T10:10"
+    "8f414e7ec489": "2027-01-01T10:10",
+    "e92d6e07d37a": "2027-01-01T12:05",
+    "c20b09f8a0b2": "2027-01-01T12:05",
+    "a67ed48bd3ea": "2027-01-01T12:05"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
