@@ -22463,6 +22463,66 @@
         60,
         47
       ]
+    },
+    "56ec07ac64299813": {
+      "conversacion": 10,
+      "historia_concreta": 5,
+      "cercania_pba": 5,
+      "interes_productores": 5,
+      "impacto_economico": 0,
+      "cercania_argentina": 5,
+      "potencial_reel": 5,
+      "ai_score": 35,
+      "commercial_score": 30,
+      "subtema": "ganaderia",
+      "tema": "gallinas",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "Es una nota curiosa sobre aves de traspatio que puede gustar en redes pero no mueve la aguja económica.",
+      "tema_doc": "ganaderia",
+      "urgente": false,
+      "potencial_carrusel": 5,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "6b7c0f7b42d3c324": {
+      "conversacion": 15,
+      "historia_concreta": 10,
+      "cercania_pba": 10,
+      "interes_productores": 12,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 2,
+      "ai_score": 62,
+      "commercial_score": 50,
+      "subtema": "mercados",
+      "tema": "comercialización",
+      "ambito": "argentina",
+      "sensible": true,
+      "explicacion": "Habla de costos por retener granos, un tema que genera debate pero no deja de ser un análisis general.",
+      "tema_doc": "precios",
+      "urgente": false,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
+    },
+    "06bf0714d0a53045": {
+      "conversacion": 18,
+      "historia_concreta": 15,
+      "cercania_pba": 15,
+      "interes_productores": 15,
+      "impacto_economico": 8,
+      "cercania_argentina": 5,
+      "potencial_reel": 5,
+      "ai_score": 81,
+      "commercial_score": 60,
+      "subtema": "agro",
+      "tema": "clima",
+      "ambito": "argentina",
+      "sensible": false,
+      "explicacion": "El pronóstico de lluvias y El Niño siempre importa al productor porque define cómo arranca la campaña.",
+      "tema_doc": "clima",
+      "urgente": true,
+      "potencial_carrusel": 8,
+      "via": "gemini:gemini-3.5-flash-lite (clave 1/1)"
     }
   },
   "indice": {
@@ -23964,7 +24024,11 @@
       "https://clarin.com/rural/credito-agro-alcanzo-record-historico-75-financiamiento-toma-dolares_0_wBabgNeuuL.html": "2027-01-01",
       "https://news.agrofy.com.ar/noticia/217345/campo-tendra-cuatro-dias-secos-trabajar-antes-nuevas-tormentas-zona-nucleo": "2027-01-01",
       "https://elregionaldigital.com.ar/el-tambo-cerro-el-2026-nuevamente-en-rojo": "2027-01-01",
-      "https://elregionaldigital.com.ar/el-cambio-de-ano-tomo-a-los-cultivos-de-gruesa-con-retraso-en-su-siembra": "2027-01-01"
+      "https://elregionaldigital.com.ar/el-cambio-de-ano-tomo-a-los-cultivos-de-gruesa-con-retraso-en-su-siembra": "2027-01-01",
+      "https://bichosdecampo.com/una-columna-desde-el-gallinero-tus-gallinas-te-ven-en-colores-que-vos-no-podes-ver-y-eso-es-solo-el-principio-de-la-fascinante-anatomia-de-estas-aves": "2027-01-01",
+      "https://bichosdecampo.com/el-costo-de-quedarse-quieto-monica-ortolani-puso-numeros-a-la-indecision-comercial-de-los-agricultores-y-calculo-cuanto-se-pierde-por-no-aprovechar-las-oportunidades-que-brinda-el-m": "2027-01-01",
+      "https://bichosdecampo.com/se-mantiene-el-pronostico-de-lluvias-abundantes-en-la-region-central-y-el-nea-pero-con-temperaturas-mas-moderadas": "2027-01-01",
+      "https://lacapital.com.ar/agro/exportaciones-rige-el-nuevo-reglamento-europeo-deforestacion-n10300487.html": "2027-01-01"
     },
     "titulo": {
       "clima hoy en mendoza el pronostico del tiempo para este 21 diciembre 2026": "2026-12-21",
@@ -25464,7 +25528,11 @@
       "el credito al agro alcanzo un record historico pero el 75 del financiamiento ya se toma en dolares": "2027-01-01",
       "el campo tendra cuatro dias secos para trabajar antes de nuevas tormentas en la zona nucleo": "2027-01-01",
       "el tambo cerro el 2026 nuevamente en rojo": "2027-01-01",
-      "el cambio de ano tomo a los cultivos de gruesa con retraso en su siembra": "2027-01-01"
+      "el cambio de ano tomo a los cultivos de gruesa con retraso en su siembra": "2027-01-01",
+      "una columna desde el gallinero tus gallinas te ven en colores que vos no podes ver y eso es solo el principio de la fascinante anatomia de estas aves": "2027-01-01",
+      "el costo de quedarse quieto monica ortolani puso numeros a la indecision comercial de los agricultores y calculo cuanto se pierde por no aprovechar las oportunidades que brinda el mercado": "2027-01-01",
+      "se mantiene el pronostico de lluvias abundantes en la region central y el nea pero con temperaturas mas moderadas": "2027-01-01",
+      "exportaciones rige el nuevo reglamento europeo sobre deforestacion": "2027-01-01"
     },
     "hash": {
       "94b4c15cb0e69ca1": "2026-12-21",
@@ -26964,7 +27032,11 @@
       "ec2d145a50961241": "2027-01-01",
       "cc92a7fa730d44d6": "2027-01-01",
       "78126e87a525733e": "2027-01-01",
-      "e6b3a729eb0accbc": "2027-01-01"
+      "e6b3a729eb0accbc": "2027-01-01",
+      "56ec07ac64299813": "2027-01-01",
+      "6b7c0f7b42d3c324": "2027-01-01",
+      "06bf0714d0a53045": "2027-01-01",
+      "0d80d1006d710bed": "2027-01-01"
     }
   },
   "elegidas": [
@@ -30309,81 +30381,144 @@
         }
       },
       "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_9e647846ba4a_portada.jpg"
-    }
-  ],
-  "pendientes": [
+    },
     {
-      "id": "e92d6e07d37a",
-      "rep": {
-        "id": "e92d6e07d37a",
-        "fuente": "El Regional Digital",
-        "tipo_fuente": "medio",
-        "source_url": "https://elregionaldigital.com.ar/feed/",
-        "url": "https://elregionaldigital.com.ar/el-tambo-cerro-el-2026-nuevamente-en-rojo/",
-        "canonical_url": "https://elregionaldigital.com.ar/el-tambo-cerro-el-2026-nuevamente-en-rojo",
-        "titulo": "El tambo cerro el 2026 nuevamente en rojo",
-        "titulo_norm": "el tambo cerro el 2026 nuevamente en rojo",
-        "descripcion": "Entre febrero de 2024 y octubre de 2025, es decir en 21 meses consecutivos, se observaron tasas positivas de rentabilidad en torno a un promedio del 3,5%, pero entre noviembre 2025 y abril 2026 la tasa se torna negativa, recuperando una pequeña rentabilidad entre mayo y agosto de 2026, y en el cierre de 2026",
-        "imagen_url": "",
-        "autor": "ciri340043",
-        "publicado": "2027-01-01T10:52-03:00",
-        "capturado": "2027-01-01T12:05-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "78126e87a525733e",
-        "localidad_medio": "9 de Julio"
-      },
-      "grupo": [
-        {
-          "id": "e92d6e07d37a",
-          "fuente": "El Regional Digital",
-          "tipo_fuente": "medio",
-          "source_url": "https://elregionaldigital.com.ar/feed/",
-          "url": "https://elregionaldigital.com.ar/el-tambo-cerro-el-2026-nuevamente-en-rojo/",
-          "canonical_url": "https://elregionaldigital.com.ar/el-tambo-cerro-el-2026-nuevamente-en-rojo",
-          "titulo": "El tambo cerro el 2026 nuevamente en rojo",
-          "titulo_norm": "el tambo cerro el 2026 nuevamente en rojo",
-          "descripcion": "Entre febrero de 2024 y octubre de 2025, es decir en 21 meses consecutivos, se observaron tasas positivas de rentabilidad en torno a un promedio del 3,5%, pero entre noviembre 2025 y abril 2026 la tasa se torna negativa, recuperando una pequeña rentabilidad entre mayo y agosto de 2026, y en el cierre de 2026",
-          "imagen_url": "",
-          "autor": "ciri340043",
-          "publicado": "2027-01-01T10:52-03:00",
-          "capturado": "2027-01-01T12:05-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "78126e87a525733e",
-          "localidad_medio": "9 de Julio"
-        }
-      ],
+      "id": "bf9a92a50969",
+      "cuando": "2027-01-01T14:01-03:00",
+      "titulo_original": "Carne: la caída en la disponibilidad de ganado podría limitar el crecimiento de las exportaciones",
+      "descripcion": "Un informe del IERAL de Fundación Mediterránea estimó que los frigoríficos habilitados para exportar a la Unión Europea tienen margen potencial para faenar otros 1,55 millones de animales por año; la faena bovina nacional cayó un 9,4% en los últimos doce meses",
+      "fuente": "LA NACION Campo",
+      "url": "https://www.lanacion.com.ar/economia/campo/carne-la-disponibilidad-de-ganado-podria-limitar-el-crecimiento-de-las-exportaciones-nid31122026/",
+      "titular": "Menos hacienda frena la exportación de carne a pesar del margen industrial",
+      "volanta": "Ganadería",
       "score": {
-        "conversacion": 11,
-        "historia_concreta": 6,
+        "conversacion": 9,
+        "historia_concreta": 11,
         "cercania_pba": 12,
-        "interes_productores": 11,
-        "impacto_economico": 6,
+        "interes_productores": 12,
+        "impacto_economico": 8,
         "cercania_argentina": 5,
         "potencial_reel": 2,
-        "ai_score": 53,
-        "commercial_score": 42,
+        "ai_score": 59,
+        "commercial_score": 55,
         "subtema": "ganaderia",
-        "tema": "tambo",
+        "tema": "exportación carnes",
         "ambito": "argentina",
         "sensible": true,
-        "explicacion": "Habla de la crisis lechera general, interesante para tamberos de la zona pero muy macro.",
+        "explicacion": "Informe sobre caída de faena y su impacto exportador, interesa al ganadero pero es macro.",
         "tema_doc": "ganaderia",
         "urgente": false,
-        "potencial_carrusel": 4,
+        "potencial_carrusel": 6,
         "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
         "dobles": [
-          60,
-          47
+          57,
+          63
         ],
         "de_zona": false,
         "policial_rural": false,
         "suceso": false,
-        "empresa_agro": true,
-        "aprendido": -0.8
+        "empresa_agro": false,
+        "aprendido": 1.3
       },
-      "cuando": "2027-01-01T12:05-03:00"
+      "apta": true,
+      "revision": false,
+      "fuera_de_cupo": false,
+      "formato": "reel",
+      "turno": "2027-01-01T14:00:00-03:00",
+      "publicado": {
+        "web": {
+          "id": "a107d58b-b9da-4b3e-84c2-21c5949c0667",
+          "slug": "escasez-de-hacienda-frena-el-potencial-exportador-de-carne-f8ab99",
+          "url": "https://www.diariolacampaña.com.ar/n/escasez-de-hacienda-frena-el-potencial-exportador-de-carne-f8ab99",
+          "foto": true,
+          "video": false
+        },
+        "facebook": {
+          "omitido": "en Facebook de agro solo van los reels de datos y los sucesos (AGRO_FB_SOLO_DATOS=0 sube todo)"
+        },
+        "instagram": {
+          "id": "18094967639282000",
+          "portada": "propia"
+        },
+        "historia_instagram": {
+          "id": "18663499279018385"
+        },
+        "historia_facebook": {
+          "id": "1497891515858544"
+        }
+      },
+      "portada_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/agro_bf9a92a50969_portada.jpg"
+    }
+  ],
+  "pendientes": [
+    {
+      "id": "13a05b9face2",
+      "rep": {
+        "id": "13a05b9face2",
+        "fuente": "Bichos de Campo",
+        "tipo_fuente": "medio",
+        "source_url": "https://bichosdecampo.com/feed/",
+        "url": "https://bichosdecampo.com/el-costo-de-quedarse-quieto-monica-ortolani-puso-numeros-a-la-indecision-comercial-de-los-agricultores-y-calculo-cuanto-se-pierde-por-no-aprovechar-las-oportunidades-que-brinda-el-m/",
+        "canonical_url": "https://bichosdecampo.com/el-costo-de-quedarse-quieto-monica-ortolani-puso-numeros-a-la-indecision-comercial-de-los-agricultores-y-calculo-cuanto-se-pierde-por-no-aprovechar-las-oportunidades-que-brinda-el-m",
+        "titulo": "“El costo de quedarse quieto”: Mónica Ortolani puso números a la indecisión comercial de los agricultores y calculó cuánto se pierde por no aprovechar las oportunidades que brinda el mercado",
+        "titulo_norm": "el costo de quedarse quieto monica ortolani puso numeros a la indecision comercial de los agricultores y calculo cuanto se pierde por no aprovechar las oportunidades que brinda el mercado",
+        "descripcion": "La Argentina acaba de cerrar una campaña agrícola histórica, con una producción de 172,4 millones de toneladas de granos, pero detrás de los récords productivos aparece una cuenta mucho menos celebrada: los dólares que los productores dejaron en el camino por no aprovechar las oportunidades comerciales que ofreció el mercado. La falta de atención a […]",
+        "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-14.50.46.jpeg",
+        "autor": "Nicolas Razzetti",
+        "publicado": "2027-01-01T12:52-03:00",
+        "capturado": "2027-01-01T14:01-03:00",
+        "idioma": "es",
+        "pais": "AR",
+        "hash": "6b7c0f7b42d3c324",
+        "localidad_medio": ""
+      },
+      "grupo": [
+        {
+          "id": "13a05b9face2",
+          "fuente": "Bichos de Campo",
+          "tipo_fuente": "medio",
+          "source_url": "https://bichosdecampo.com/feed/",
+          "url": "https://bichosdecampo.com/el-costo-de-quedarse-quieto-monica-ortolani-puso-numeros-a-la-indecision-comercial-de-los-agricultores-y-calculo-cuanto-se-pierde-por-no-aprovechar-las-oportunidades-que-brinda-el-m/",
+          "canonical_url": "https://bichosdecampo.com/el-costo-de-quedarse-quieto-monica-ortolani-puso-numeros-a-la-indecision-comercial-de-los-agricultores-y-calculo-cuanto-se-pierde-por-no-aprovechar-las-oportunidades-que-brinda-el-m",
+          "titulo": "“El costo de quedarse quieto”: Mónica Ortolani puso números a la indecisión comercial de los agricultores y calculó cuánto se pierde por no aprovechar las oportunidades que brinda el mercado",
+          "titulo_norm": "el costo de quedarse quieto monica ortolani puso numeros a la indecision comercial de los agricultores y calculo cuanto se pierde por no aprovechar las oportunidades que brinda el mercado",
+          "descripcion": "La Argentina acaba de cerrar una campaña agrícola histórica, con una producción de 172,4 millones de toneladas de granos, pero detrás de los récords productivos aparece una cuenta mucho menos celebrada: los dólares que los productores dejaron en el camino por no aprovechar las oportunidades comerciales que ofreció el mercado. La falta de atención a […]",
+          "imagen_url": "https://bichosdecampo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-14.50.46.jpeg",
+          "autor": "Nicolas Razzetti",
+          "publicado": "2027-01-01T12:52-03:00",
+          "capturado": "2027-01-01T14:01-03:00",
+          "idioma": "es",
+          "pais": "AR",
+          "hash": "6b7c0f7b42d3c324",
+          "localidad_medio": ""
+        }
+      ],
+      "score": {
+        "conversacion": 15,
+        "historia_concreta": 10,
+        "cercania_pba": 10,
+        "interes_productores": 12,
+        "impacto_economico": 8,
+        "cercania_argentina": 5,
+        "potencial_reel": 2,
+        "ai_score": 62,
+        "commercial_score": 50,
+        "subtema": "mercados",
+        "tema": "comercialización",
+        "ambito": "argentina",
+        "sensible": true,
+        "explicacion": "Habla de costos por retener granos, un tema que genera debate pero no deja de ser un análisis general.",
+        "tema_doc": "precios",
+        "urgente": false,
+        "potencial_carrusel": 8,
+        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
+        "de_zona": false,
+        "policial_rural": false,
+        "suceso": false,
+        "empresa_agro": false,
+        "aprendido": -3.7
+      },
+      "cuando": "2027-01-01T14:01-03:00"
     },
     {
       "id": "1996b3ca1457",
@@ -30595,75 +30730,6 @@
         "aprendido": 5.7
       },
       "cuando": "2026-12-31T19:40-03:00"
-    },
-    {
-      "id": "b9c691a09fb8",
-      "rep": {
-        "id": "b9c691a09fb8",
-        "fuente": "Infocampo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.infocampo.com.ar/feed/",
-        "url": "https://www.infocampo.com.ar/una-buena-en-la-crisis-del-vino-una-historica-bodega-renegocio-su-deuda-de-17-000-millones-y-evito-el-concurso/",
-        "canonical_url": "https://infocampo.com.ar/una-buena-en-la-crisis-del-vino-una-historica-bodega-renegocio-su-deuda-de-17-000-millones-y-evito-el-concurso",
-        "titulo": "Una buena en la crisis del vino: una histórica bodega renegoció su deuda de $17.000 millones y evitó el concurso",
-        "titulo_norm": "una buena en la crisis del vino una historica bodega renegocio su deuda de 17 000 millones y evito el concurso",
-        "descripcion": "Bodegas Bianchi logró un acuerdo con la totalidad de sus acreedores bancarios. La negociación llega tras un año de cheques rechazados, venta de activos y ajustes en su estructura.",
-        "imagen_url": "",
-        "autor": "Sol Devia",
-        "publicado": "2026-12-31T12:24-03:00",
-        "capturado": "2026-12-31T14:01-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "4c92c9b608b4dacb",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "b9c691a09fb8",
-          "fuente": "Infocampo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.infocampo.com.ar/feed/",
-          "url": "https://www.infocampo.com.ar/una-buena-en-la-crisis-del-vino-una-historica-bodega-renegocio-su-deuda-de-17-000-millones-y-evito-el-concurso/",
-          "canonical_url": "https://infocampo.com.ar/una-buena-en-la-crisis-del-vino-una-historica-bodega-renegocio-su-deuda-de-17-000-millones-y-evito-el-concurso",
-          "titulo": "Una buena en la crisis del vino: una histórica bodega renegoció su deuda de $17.000 millones y evitó el concurso",
-          "titulo_norm": "una buena en la crisis del vino una historica bodega renegocio su deuda de 17 000 millones y evito el concurso",
-          "descripcion": "Bodegas Bianchi logró un acuerdo con la totalidad de sus acreedores bancarios. La negociación llega tras un año de cheques rechazados, venta de activos y ajustes en su estructura.",
-          "imagen_url": "",
-          "autor": "Sol Devia",
-          "publicado": "2026-12-31T12:24-03:00",
-          "capturado": "2026-12-31T14:01-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "4c92c9b608b4dacb",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 15,
-        "historia_concreta": 15,
-        "cercania_pba": 10,
-        "interes_productores": 8,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 1,
-        "ai_score": 62,
-        "commercial_score": 60,
-        "subtema": "empresas",
-        "tema": "bodegas bianchi",
-        "ambito": "argentina",
-        "sensible": false,
-        "explicacion": "Informa sobre la renegociación de una deuda millonaria de una histórica bodega, relevante a nivel nacional.",
-        "tema_doc": "costos",
-        "urgente": false,
-        "potencial_carrusel": 5,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": -0.3
-      },
-      "cuando": "2026-12-31T14:01-03:00"
     },
     {
       "id": "615ce268d007",
@@ -30942,79 +31008,6 @@
       "cuando": "2026-12-31T10:10-03:00"
     },
     {
-      "id": "bf9a92a50969",
-      "rep": {
-        "id": "bf9a92a50969",
-        "fuente": "LA NACION Campo",
-        "tipo_fuente": "medio",
-        "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-        "url": "https://www.lanacion.com.ar/economia/campo/carne-la-disponibilidad-de-ganado-podria-limitar-el-crecimiento-de-las-exportaciones-nid31122026/",
-        "canonical_url": "https://lanacion.com.ar/economia/campo/carne-la-disponibilidad-de-ganado-podria-limitar-el-crecimiento-de-las-exportaciones-nid31122026",
-        "titulo": "Carne: la caída en la disponibilidad de ganado podría limitar el crecimiento de las exportaciones",
-        "titulo_norm": "carne la caida en la disponibilidad de ganado podria limitar el crecimiento de las exportaciones",
-        "descripcion": "Un informe del IERAL de Fundación Mediterránea estimó que los frigoríficos habilitados para exportar a la Unión Europea tienen margen potencial para faenar otros 1,55 millones de animales por año; la faena bovina nacional cayó un 9,4% en los últimos doce meses",
-        "imagen_url": "https://resizer.glanacion.com/resizer/v2/GT5XLNTGCRHXHC3VY5N32XE32U.jpg?auth=bbc0ce4ddf123b807be2525d18b6b76ffdb079da281c8e53e8f4040f0bcaf1e0&smart=true",
-        "autor": "",
-        "publicado": "2026-12-31T07:00-03:00",
-        "capturado": "2026-12-31T10:10-03:00",
-        "idioma": "es",
-        "pais": "AR",
-        "hash": "575362b3d2b4a5af",
-        "localidad_medio": ""
-      },
-      "grupo": [
-        {
-          "id": "bf9a92a50969",
-          "fuente": "LA NACION Campo",
-          "tipo_fuente": "medio",
-          "source_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/campo/?outputType=xml",
-          "url": "https://www.lanacion.com.ar/economia/campo/carne-la-disponibilidad-de-ganado-podria-limitar-el-crecimiento-de-las-exportaciones-nid31122026/",
-          "canonical_url": "https://lanacion.com.ar/economia/campo/carne-la-disponibilidad-de-ganado-podria-limitar-el-crecimiento-de-las-exportaciones-nid31122026",
-          "titulo": "Carne: la caída en la disponibilidad de ganado podría limitar el crecimiento de las exportaciones",
-          "titulo_norm": "carne la caida en la disponibilidad de ganado podria limitar el crecimiento de las exportaciones",
-          "descripcion": "Un informe del IERAL de Fundación Mediterránea estimó que los frigoríficos habilitados para exportar a la Unión Europea tienen margen potencial para faenar otros 1,55 millones de animales por año; la faena bovina nacional cayó un 9,4% en los últimos doce meses",
-          "imagen_url": "https://resizer.glanacion.com/resizer/v2/GT5XLNTGCRHXHC3VY5N32XE32U.jpg?auth=bbc0ce4ddf123b807be2525d18b6b76ffdb079da281c8e53e8f4040f0bcaf1e0&smart=true",
-          "autor": "",
-          "publicado": "2026-12-31T07:00-03:00",
-          "capturado": "2026-12-31T10:10-03:00",
-          "idioma": "es",
-          "pais": "AR",
-          "hash": "575362b3d2b4a5af",
-          "localidad_medio": ""
-        }
-      ],
-      "score": {
-        "conversacion": 9,
-        "historia_concreta": 11,
-        "cercania_pba": 12,
-        "interes_productores": 12,
-        "impacto_economico": 8,
-        "cercania_argentina": 5,
-        "potencial_reel": 2,
-        "ai_score": 59,
-        "commercial_score": 55,
-        "subtema": "ganaderia",
-        "tema": "exportación carnes",
-        "ambito": "argentina",
-        "sensible": true,
-        "explicacion": "Informe sobre caída de faena y su impacto exportador, interesa al ganadero pero es macro.",
-        "tema_doc": "ganaderia",
-        "urgente": false,
-        "potencial_carrusel": 6,
-        "via": "gemini:gemini-3.5-flash-lite (clave 1/1)",
-        "dobles": [
-          57,
-          63
-        ],
-        "de_zona": false,
-        "policial_rural": false,
-        "suceso": false,
-        "empresa_agro": false,
-        "aprendido": 1.3
-      },
-      "cuando": "2026-12-31T10:10-03:00"
-    },
-    {
       "id": "10325c3856f2",
       "rep": {
         "id": "10325c3856f2",
@@ -31088,8 +31081,8 @@
       "cuando": "2026-12-31T07:00-03:00"
     }
   ],
-  "actualizado": "2027-01-01T14:01:49-03:00",
-  "tema_ultimo": "blanco",
+  "actualizado": "2027-01-01T14:07:49-03:00",
+  "tema_ultimo": "grafito",
   "historias": {
     "2026-12-24T16:00:00-03:00": {
       "bloque": "prueba",
@@ -41114,7 +41107,9 @@
     "8f414e7ec489": "2027-01-01T10:10",
     "e92d6e07d37a": "2027-01-01T12:05",
     "c20b09f8a0b2": "2027-01-01T12:05",
-    "a67ed48bd3ea": "2027-01-01T12:05"
+    "a67ed48bd3ea": "2027-01-01T12:05",
+    "6cf52f76c645": "2027-01-01T14:01",
+    "13a05b9face2": "2027-01-01T14:01"
   },
   "banco_usados": {
     "bv_lluvia_01.mp4": "2026-11-17T07:00-03:00",
