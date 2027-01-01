@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T04:02:45.000Z",
+  "actualizado": "2027-01-01T04:32:22.000Z",
   "eventos": [
     {
       "id": "policiales:https://noticiasmercedes.com/mercedes-video-del-ataque-de-un-enfermero-drogado-a-sus-companera-en-hospital-blas-dubarry/",
@@ -211,6 +211,30 @@
       "volanta": "Siniestro vial en Mercedes",
       "categoria": "accidente_vial",
       "distancia_km": 60.3,
+      "radio_ok": true,
+      "plataformas": [
+        "x",
+        "tiktok"
+      ]
+    },
+    {
+      "id": "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-el-centro-de-chacabuco.html",
+      "origen": "policiales",
+      "tipo": "video",
+      "generado": "2027-01-01T04:32:22.000Z",
+      "titulo": "Incendio en una ex clínica de Chacabuco este jueves a las 8.00",
+      "descripcion": "Un incendio afectó este jueves 31/12/2026 a las 8.00 las instalaciones de un edificio desocupado en San Martín entre Santa Fe y Entre Ríos, donde funcionaban consultorios médicos.",
+      "texto_tiktok": "Un incendio afectó este jueves 31/12/2026 a las 8.00 un edificio desocupado en la zona céntrica de Chacabuco.\n\nEl siniestro ocurrió en un inmueble situado en la calle San Martín, entre Santa Fe y Entre Ríos.\n\nUn comerciante vecino advirtió el humo y dio aviso a los bomberos voluntarios, quienes forzaron la puerta principal para ingresar.\n\nLas llamas se concentraron en el área de recepción y se notificó a las inmobiliarias encargadas de la venta de la propiedad.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Incendio #BomberosVoluntarios #Policiales #BuenosAires",
+      "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2027-01-01_0235_07_chacabuco_incendio-en-una-ex-cl-nica-de-.mp4",
+      "duracion_seg": 13.0,
+      "nota_url": "https://www.diariolacampaña.com.ar/n/incendio-en-una-ex-clinica-en-la-zona-centrica-de-chacabuco-2f3eb1",
+      "youtube_url": "https://youtube.com/shorts/gi8TZfvQuLE",
+      "prioridad": 6,
+      "urgente": false,
+      "localidad": "Chacabuco",
+      "volanta": "Incendio en Chacabuco",
+      "categoria": "incendio",
+      "distancia_km": 50.1,
       "radio_ok": true,
       "plataformas": [
         "x",
