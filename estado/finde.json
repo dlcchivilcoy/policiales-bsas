@@ -469,6 +469,30 @@
           "id": "1223264823776710"
         }
       }
+    },
+    {
+      "fecha": "2027-01-02",
+      "dia": "sabado",
+      "clave": "agua",
+      "estado": "generado",
+      "carpeta": "salida_finde/2027-01-02_agua",
+      "duracion": 33.6,
+      "voz": [
+        "sin voz ni subtítulos"
+      ],
+      "cuando": "2027-01-01T20:01-03:00"
+    },
+    {
+      "fecha": "2027-01-03",
+      "dia": "domingo",
+      "clave": "tierra",
+      "estado": "generado",
+      "carpeta": "salida_finde/2027-01-03_tierra",
+      "duracion": 35.7,
+      "voz": [
+        "sin voz ni subtítulos"
+      ],
+      "cuando": "2027-01-01T20:02-03:00"
     }
   ],
   "plan": {
@@ -481,6 +505,8 @@
     "2026-12-19": "crecimiento",
     "2026-12-20": "aptitud",
     "2026-12-26": "internet",
-    "2026-12-27": "emergencias"
+    "2026-12-27": "emergencias",
+    "2027-01-02": "agua",
+    "2027-01-03": "tierra"
   }
 }
